@@ -1,4 +1,3 @@
-
 *HTML*
 
 <pre>
@@ -10,7 +9,8 @@
 </pre>
 
 *CSS*
-<pre>/* = Barre d'outils  = */
+<pre>
+/* = Barre d'outils  = */
 .tools { float: right; margin: 0; padding: 0; }
 .tools li {
 	margin: 0; margin-left: 0.5em;
