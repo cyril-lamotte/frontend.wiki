@@ -34,7 +34,7 @@
 ex: Complément d'adresse
 
 <pre>
-<div class="form-row no-label">
+<div class="form-row *no-label*">
 [...]
 </div>
 </pre>
