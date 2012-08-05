@@ -1,3 +1,7 @@
+<h2>Intro</h2>
+
+Apparait à la première tabulation (sur le modèle du "Site de la BBC":http://www.bbc.co.uk)
+
 <h2>HTML</h2>
 
 <pre>
