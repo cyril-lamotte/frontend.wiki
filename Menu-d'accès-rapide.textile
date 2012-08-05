@@ -1,0 +1,29 @@
+<h2>HTML</h2>
+
+<pre>
+<ul id="acc-links">
+	<li><a href="#a_nav">Aller au menu</a></li>
+	<li><a href="#a_content">Aller au contenu</a></li>
+	<li><a href="#a_search">Aller à la recherche</a></li>
+	<li><a href="#">Plan du site</a></li>
+</ul>
+</pre>
+
+<h2>CSS</h2>
+
+<pre>
+/* = Menu d'accès rapide = */
+#acc-links { margin: 0; padding: 0; }
+#acc-links li { display: inline; background: none; padding: 0; margin-right: 0.5em; }
+#acc-links a:link,
+#acc-links a:visited {
+	position: absolute; top: 0; left: -9999em;
+	background-color: #fff;
+	padding: 0.5em;
+}
+
+#acc-links a:focus,
+#acc-links a:active {
+	left: 0;
+}
+</pre>
