@@ -1,5 +1,4 @@
 *HTML*
-
 <pre>
 <ul class="tools">
 	<li><a href="#" role="button"><img src="http://placehold.it/50x30&text=Picto" title="Réduire la taille du texte" alt="Réduire la taille du texte" /></a></li>
