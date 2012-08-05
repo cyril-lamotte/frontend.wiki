@@ -1,6 +1,7 @@
 
+## Code
 
-<pre>
+`
 <div class="form-search" role="search">
 	<form action="#" method="post">				
 
@@ -12,4 +13,4 @@
 
 	</form>
 </div><!--/form-search-->
-</pre>
+`
