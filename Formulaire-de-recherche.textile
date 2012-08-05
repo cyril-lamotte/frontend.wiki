@@ -1,4 +1,4 @@
-## HTML
+<h2>HTML</h2>
 
 <pre>
 <div class="form-search" role="search">
