@@ -1,4 +1,4 @@
-## Code
+## HTML
 
 <pre><code>
 <div class="form-search" role="search">
@@ -12,5 +12,4 @@
 
 	</form>
 </div><!--/form-search-->
-</pre></code>
-
+</code></pre>
