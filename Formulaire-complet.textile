@@ -30,21 +30,17 @@
 ***
 
 <h2>Options</h2>
-<h3>Ligne sans label visible</h3>
+<h3>no-label : Ligne sans label visible</h3>
 ex: Complément d'adresse
 
 <pre>
-<div class="form-row *no-label*">
-[...]
-</div>
+<div class="form-row no-label"></div>
 </pre>
 
-<h3>Ligne sans espace avant la ligne suivante</h3>
+<h3>no-separator : Supprimer l'espacement avant la ligne suivante</h3>
 
 <pre>
-<div class="form-row no-separator">
-[...]
-</div>
+<div class="form-row no-separator"></div>
 </pre>
 
 
