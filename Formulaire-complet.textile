@@ -10,12 +10,28 @@
 
 <pre>
 <div class="form-row">
-	<label for="a1">Adresse</label>
-	<input type="text" value="" name="a1" id="a1" />
+	<label for="champ">Adresse</label>
+	<input type="text" value="" name="champ" id="champ" />
 </div>
 </pre>
 
-<h3>Ligne sans label</h3>
+<h3>Liste de choix (select)</h3>
+
+<pre>
+<div class="form-row">
+	<label for="champ">Liste de choix</label>
+	<select name="champ" id="champ">
+		<option value="o1">Option 1</option>
+		<option value="o2">Option 2</option>
+	</select>
+</div>
+</pre>
+
+***
+
+<h2>Options</h2>
+<h3>Ligne sans label visible</h3>
+ex: Complément d'adresse
 
 <pre>
 <div class="form-row no-label">
@@ -34,23 +50,7 @@
 
 ***
 
-	<div class="form-row ">
-		<label for="a2" class="hidden">Adresse 2</label>
-		<input type="text" value="" name="a2" id="a2" />
-	</div>
 
-	<div class="form-row">
-		<label for="cp">Code postal</label>
-		<input type="text" value="" name="cp" id="cp" />
-	</div>
-
-	<div class="form-row">
-		<label for="champ2">Liste de choix</label>
-		<select name="champ2" id="champ2">
-			<option value="o1">Option 1</option>
-			<option value="o2">Option 2</option>
-		</select>
-	</div>
 
 	<div class="form-row no-label">
 	
