@@ -40,8 +40,8 @@
 			<option value="02">02</option>
 		</select>
 
-		<label for="date-dd" class="is-hidden">Mois</label>
-		<select name="date-dd" id="date-dd">
+		<label for="date-jj" class="is-hidden">Mois</label>
+		<select name="date-jj" id="date-jj">
 			<option value="1">Janvier</option>
 			<option value="2">Février</option>
 			<option value="3">Mars</option>
@@ -57,7 +57,7 @@
 		</select>
 		
 		<label for="date-yyyy" class="is-hidden">Année</label>
-		<select name="YYYY" id="YYYY">
+		<select name="date-yyyy" id="date-yyyy">
 			<option value="2012">2012</option>
 			<option value="2011">2011</option>
 		</select>
