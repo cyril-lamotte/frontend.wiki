@@ -2,130 +2,122 @@
 
 <pre>
 <form action="#" method="post">
+<div class="form-row">
+
+</div>
+<div class="form-row">
+
+</div>
 </form>
 </pre>
 
 <h3>Champ texte</h3>
 
 <pre>
-<div class="form-row">
-	<label for="champ">Adresse</label>
-	<input type="text" value="" name="champ" id="champ" />
-</div>
+<label for="champ">Adresse</label>
+<input type="text" value="" name="champ" id="champ" />
 </pre>
 
 <h3>Liste de choix (select)</h3>
 
 <pre>
-<div class="form-row">
-	<label for="champ">Liste de choix</label>
-	<select name="champ" id="champ">
-		<option value="o1">Option 1</option>
-		<option value="o2">Option 2</option>
-	</select>
-</div>
+<label for="champ">Liste de choix</label>
+<select name="champ" id="champ">
+	<option value="o1">Option 1</option>
+	<option value="o2">Option 2</option>
+</select>
 </pre>
 
 <h3>Date</h3>
 
 <pre>
-<div class="form-row">
-	<fieldset>
-		<legend>Date</legend>
+<fieldset>
+	<legend>Date</legend>
 
-		<span class="label">Date</span>
-		<label for="date-dd" class="is-hidden">Jour</label>
-		<select name="date-dd" id="date-dd">
-			<option value="01">01</option>
-			<option value="02">02</option>
-		</select>
+	<span class="label">Date</span>
+	<label for="date-dd" class="is-hidden">Jour</label>
+	<select name="date-dd" id="date-dd">
+		<option value="01">01</option>
+		<option value="02">02</option>
+	</select>
 
-		<label for="date-jj" class="is-hidden">Mois</label>
-		<select name="date-jj" id="date-jj">
-			<option value="1">Janvier</option>
-			<option value="2">Février</option>
-			<option value="3">Mars</option>
-			<option value="4">Avril</option>
-			<option value="5">Mai</option>
-			<option value="6">Juin</option>
-			<option value="7">Juillet</option>
-			<option value="8">Août</option>
-			<option value="9">Septembre</option>
-			<option value="10">Octobre</option>
-			<option value="11">Novembre</option>
-			<option value="12">Décembre</option>
-		</select>
+	<label for="date-jj" class="is-hidden">Mois</label>
+	<select name="date-jj" id="date-jj">
+		<option value="1">Janvier</option>
+		<option value="2">Février</option>
+		<option value="3">Mars</option>
+		<option value="4">Avril</option>
+		<option value="5">Mai</option>
+		<option value="6">Juin</option>
+		<option value="7">Juillet</option>
+		<option value="8">Août</option>
+		<option value="9">Septembre</option>
+		<option value="10">Octobre</option>
+		<option value="11">Novembre</option>
+		<option value="12">Décembre</option>
+	</select>
 		
-		<label for="date-yyyy" class="is-hidden">Année</label>
-		<select name="date-yyyy" id="date-yyyy">
-			<option value="2012">2012</option>
-			<option value="2011">2011</option>
-		</select>
+	<label for="date-yyyy" class="is-hidden">Année</label>
+	<select name="date-yyyy" id="date-yyyy">
+		<option value="2012">2012</option>
+		<option value="2011">2011</option>
+	</select>
 			
-	</fieldset>
-</div>
+</fieldset>
 </pre>
 
 <h3>Liste d'options (Checkbox ou radio)</h3>
 
 <pre>
-<div class="form-row">
-	<fieldset class="multiple-choices">
-		<legend>Options</legend>
+<fieldset class="multiple-choices">
+	<legend>Options</legend>
 
-		<div class="options">
-			<input type="checkbox" value="" name="champ-1" id="champ-1" />
-			<label for="champ-1">Option 1</label>
-		</div>
-		
-		<div class="options">
-			<input type="radio" value="" name="champ-2" id="champ-2" />
-			<label for="champ-2">Option 2</label>
-		</div>
+	<div class="options">
+		<input type="checkbox" value="" name="champ-1" id="champ-1" />
+		<label for="champ-1">Option 1</label>
+	</div>
+	
+	<div class="options">
+		<input type="radio" value="" name="champ-2" id="champ-2" />
+		<label for="champ-2">Option 2</label>
+	</div>
 
-	</fieldset>
-</div>
+</fieldset>
 </pre>
 
 
 <h3>Liste d'options en ligne (Checkbox ou radio)</h3>
 
 <pre>
-<div class="form-row">
-	<fieldset class="multiple-choices inline-options">
-		<legend>Options</legend>
+<fieldset class="multiple-choices inline-options">
+	<legend>Options</legend>
 
-		<div class="choice">
-			<input type="checkbox" value="" name="champ-1" id="champ-1" />
-			<label for="champ-1">Option 1</label>
-		</div>
-		
-		<div class="choice">
-			<input type="radio" value="" name="champ-2" id="champ-2" />
-			<label for="champ-2">Option 2</label>
-		</div>
+	<div class="choice">
+		<input type="checkbox" value="" name="champ-1" id="champ-1" />
+		<label for="champ-1">Option 1</label>
+	</div>
+	
+	<div class="choice">
+		<input type="radio" value="" name="champ-2" id="champ-2" />
+		<label for="champ-2">Option 2</label>
+	</div>
 
-	</fieldset>
-</div>
+</fieldset>
 </pre>
 
 
 <h3>Zone de texte (textarea)</h3>
 
 <pre>
-<div class="form-row">
-	<label for="champ">Zone de texte</label>
-	<textarea name="champ" value="champ" cols="50" rows="5">Message par défaut</textarea>
-</div>
+<label for="champ">Zone de texte</label>
+<textarea name="champ" value="champ" cols="50" rows="5">Message par défaut</textarea>
 </pre>
 
 <h3>Fichier (file)</h3>
 
 <pre>
-<div class="form-row">
-	<label for="champ">Envoyer un fichier</label>
-	<input type="file" id="champ" name="champ" />
-</div>
+<label for="champ">Envoyer un fichier</label>
+<input type="file" id="champ" name="champ" />
 </pre>
 
 <h3>Boutons de validation</h3>
