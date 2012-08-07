@@ -1,12 +1,13 @@
 <h2>HTML</h2>
 
-<h3>Déclencheur :</h3>
+<h3>Déclencheur</h3>
 
 <pre>
 <a href="#" class="trigger" data-tooltip-id="tooltip-id-unique">Aide</a>
 </pre>
 
 <h3>Tooltip</h3>
+A place en fin de page avant le _</body>_
 
 <pre>
 <!-- Tooltip -->
@@ -14,7 +15,6 @@
 [HTML]
 </div><!-- /tooltip -->
 </pre>
-
 
 
 <h2>CSS</h2>
@@ -31,3 +31,15 @@ $('.trigger').tooltip({
 	'offset_y' : 30
 });
 </pre>
+
+<h2>Options</h2>
+
+
+*method* : Méthode pour déterminer la cible à afficher
+	title (default) : Le contenu de l'attribut title est utilisé.
+	data-tooltip-id : Attribut HTML indiquant l'id de l'élément cible.
+
+
+	* events : mousenter | click // Évènements jQuery déclencheurs
+	* position : top | right | bottom | left // Position par rapport à l'élément déclencheur
+	* offset_x, offset_y : Décalage par rapport à la position initiale
