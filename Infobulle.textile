@@ -7,7 +7,7 @@
 </pre>
 
 <h3>Tooltip</h3>
-A place en fin de page avant le _&lt;/body&gt;_
+A placer en fin de page avant le _&lt;/body&gt;_
 
 <pre>
 <!-- Tooltip -->
