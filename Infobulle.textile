@@ -34,10 +34,12 @@ $('.trigger').tooltip({
 
 <h3>Options</h3>
 *method* : Méthode pour déterminer la cible à afficher
-	title (default) : Le contenu de l'attribut title est utilisé.
-	data-tooltip-id : Attribut HTML indiquant l'id de l'élément cible.
+* title (default) : Le contenu de l'attribut title est utilisé.
+* data-tooltip-id : Attribut HTML indiquant l'id de l'élément cible.
 
+*events* : // Évènements jQuery déclencheurs
+*mousenter
+*click
 
-	* events : mousenter | click // Évènements jQuery déclencheurs
-	* position : top | right | bottom | left // Position par rapport à l'élément déclencheur
-	* offset_x, offset_y : Décalage par rapport à la position initiale
+*position* : top | right | bottom | left // Position par rapport à l'élément déclencheur
+*offset_x*, offset_y : Décalage par rapport à la position initiale
