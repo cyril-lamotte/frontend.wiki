@@ -38,8 +38,9 @@ $('.trigger').tooltip({
 * data-tooltip-id : Attribut HTML indiquant l'id de l'élément cible.
 
 *events* : // Évènements jQuery déclencheurs
-*mousenter
-*click
+* mousenter, click etc...
 
-*position* : top | right | bottom | left // Position par rapport à l'élément déclencheur
-*offset_x*, offset_y : Décalage par rapport à la position initiale
+*position* : Position par rapport à l'élément déclencheur
+* top | right | bottom | left
+
+*offset_x, offset_y* : Décalage en pixel par rapport à la position initiale
