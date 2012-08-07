@@ -32,9 +32,7 @@ $('.trigger').tooltip({
 });
 </pre>
 
-<h2>Options</h2>
-
-
+<h3>Options</h3>
 *method* : Méthode pour déterminer la cible à afficher
 	title (default) : Le contenu de l'attribut title est utilisé.
 	data-tooltip-id : Attribut HTML indiquant l'id de l'élément cible.
