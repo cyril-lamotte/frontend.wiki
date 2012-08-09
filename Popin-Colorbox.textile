@@ -1,0 +1,57 @@
+
+Récupérer la [dernière version de colorbox](https://github.com/jackmoore/colorbox)
+
+<h2>HTML</h2>
+
+<pre>
+<script src="assets/js/jQuery/jquery.colorbox-min.js"></script>
+</pre>
+
+Le choix de la classe est libre :
+<pre>
+<a href="#" class="popin">Colorbox</a>
+</pre>
+
+<h2>JavaScript</h2>
+
+Contenu déjà dans la page (inline)
+<pre>
+// Colorbox
+$('.popin').colorbox({
+	inline: true,
+	width: '450',
+	maxHeight: '60%',
+	opacity: 0.8,
+	overlayClose: true,
+	close: 'Fermer',
+	onOpen: function() {
+		$('a, :input, object').attr('tabindex', '-1');
+	},
+	onClosed: function() {
+		$('a, :input, object').attr('tabindex', '0');
+	}
+});
+</pre>
+
+Colorbox à appliquer dynamiquement (après chargement AJAX par example)
+<pre>
+// Colorbox
+$('.popin').live('click', function(event) {
+	$.fn.colorbox({
+		href: $(this).attr('href'),
+		inline: true,
+		width: '450',
+		maxHeight: '60%',
+		opacity: 0.8,
+		overlayClose: true,
+		close: 'Fermer',
+		onOpen: function() {
+			$('a, :input, object').attr('tabindex', '-1');
+		},
+		onClosed: function() {
+			$('a, :input, object').attr('tabindex', '0');
+		}
+});
+return false;
+});
+</pre>
