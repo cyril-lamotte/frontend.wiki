@@ -1,12 +1,13 @@
-
 <h2>HTML</h2>
 
 Récupérer la ("dernière version de colorbox":https://github.com/jackmoore/colorbox)
+
 <pre>
 <script src="assets/js/jQuery/jquery.colorbox-min.js"></script>
 </pre>
 
 Le choix de la classe est libre :
+
 <pre>
 <a href="#" class="popin">Colorbox</a>
 </pre>
@@ -14,6 +15,7 @@ Le choix de la classe est libre :
 <h2>JavaScript</h2>
 
 Contenu déjà dans la page (inline)
+
 <pre>
 // Colorbox
 $('.popin').colorbox({
