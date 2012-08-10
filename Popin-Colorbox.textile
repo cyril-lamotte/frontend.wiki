@@ -14,23 +14,28 @@ Les liens doivent pointer vers le contenu de la popin : #target (inline) ou  tar
 
 <h2>JavaScript</h2>
 
-Contenu déjà dans la page (inline)
+Si le popin est déjà dans la page (inline)
+
 
 <pre>
-// Colorbox
-$('.popin').colorbox({
-	inline: true,
-	width: '450',
-	maxHeight: '60%',
-	opacity: 0.8,
-	overlayClose: true,
-	close: 'Fermer',
-	onOpen: function() {
-		$('a, :input, object').attr('tabindex', '-1');
-	},
-	onClosed: function() {
-		$('a, :input, object').attr('tabindex', '0');
-	}
+$(document).ready(function() {
+
+	// Colorbox
+	$('.popin').colorbox({
+		inline: true,
+		width: '450',
+		maxHeight: '60%',
+		opacity: 0.8,
+		overlayClose: true,
+		close: 'Fermer',
+		onOpen: function() {
+			$('a, :input, object').attr('tabindex', '-1');
+		},
+		onClosed: function() {
+			$('a, :input, object').attr('tabindex', '0');
+		}
+	});
+
 });
 </pre>
 
