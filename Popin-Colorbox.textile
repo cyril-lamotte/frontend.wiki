@@ -12,6 +12,18 @@ Les liens doivent pointer vers le contenu de la popin : #target (inline) ou  tar
 <a href="#target" class="popin">Colorbox</a>
 </pre>
 
+
+Pour ne pas être visibles avant le déclenchement du script, insérer les popins dans un conteneur avec _display: none_
+
+<pre>
+<div class="colorbox-wrapper">
+	<div id="popin-exemple">
+		[HTML]
+	</dib>
+</div>
+</pre>
+
+
 <h2>JavaScript</h2>
 <h3>inline : le popin est dans la page</h3>
 
