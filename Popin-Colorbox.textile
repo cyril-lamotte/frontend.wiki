@@ -28,6 +28,14 @@ Pour ne pas être visibles avant le déclenchement du script, insérer les popin
 </pre>
 
 
+<h2>CSS</h2>
+
+<pre>
+<link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
+</pre>
+
+
+
 <h2>JavaScript</h2>
 <h3>inline : le popin est dans la page</h3>
 
