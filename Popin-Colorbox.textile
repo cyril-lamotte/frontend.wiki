@@ -23,6 +23,10 @@ Pour ne pas être visibles avant le déclenchement du script, insérer les popin
 </div>
 </pre>
 
+<pre>
+.colorbox-wrapper { display: none; }
+</pre>
+
 
 <h2>JavaScript</h2>
 <h3>inline : le popin est dans la page</h3>
