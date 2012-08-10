@@ -1,6 +1,7 @@
 <h2>HTML</h2>
 
 Récupérer la "dernière version de colorbox":https://github.com/jackmoore/colorbox
+Options : http://www.jacklmoore.com/colorbox
 
 <pre>
 <script src="assets/js/jQuery/jquery.colorbox-min.js"></script>
