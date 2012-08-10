@@ -14,8 +14,7 @@ Les liens doivent pointer vers le contenu de la popin : #target (inline) ou  tar
 
 <h2>JavaScript</h2>
 
-Si le popin est déjà dans la page (inline)
-
+Si le popin est dans la page (inline)
 
 <pre>
 $(document).ready(function() {
