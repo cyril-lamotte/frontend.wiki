@@ -61,3 +61,11 @@ $('.popin').live('click', function(event) {
 	return false;
 });
 </pre>
+
+<h3>Éviter les erreurs si le script n'est pas inséré</h3>
+<pre>
+if( $.fn.colorbox )
+{
+	...
+}
+</pre>
