@@ -13,8 +13,7 @@ Les liens doivent pointer vers le contenu de la popin : #target (inline) ou  tar
 </pre>
 
 <h2>JavaScript</h2>
-
-Si le popin est dans la page (inline)
+<h3>inline : le popin est dans la page</h3>
 
 <pre>
 $(document).ready(function() {
@@ -38,7 +37,8 @@ $(document).ready(function() {
 });
 </pre>
 
-Colorbox à appliquer dynamiquement (après chargement AJAX par example)
+<h3>inline : le popin est dans la page mais inséré dynamiquement</h3>
+
 <pre>
 // Colorbox
 $('.popin').live('click', function(event) {
@@ -56,7 +56,8 @@ $('.popin').live('click', function(event) {
 		onClosed: function() {
 			$('a, :input, object').attr('tabindex', '0');
 		}
-});
-return false;
+	});
+
+	return false;
 });
 </pre>
