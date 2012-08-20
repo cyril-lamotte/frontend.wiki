@@ -1,0 +1,6 @@
+<h2>Styler le placeholder HTML5</h2>
+<pre>
+input::-webkit-input-placeholder { color: #666; }
+input:-moz-placeholder { color: #666; }
+.placeholder { color: #666; }
+</pre>
