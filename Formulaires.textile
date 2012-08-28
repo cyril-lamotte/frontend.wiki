@@ -14,10 +14,10 @@
 </form>
 </pre>
 
-<h3>Champ texte</h3>
+<h3>Input type="text" - Champ texte</h3>
 
 <pre>
-<label for="champ">Adresse</label>
+<label for="champ">Champ texte</label>
 <input type="text" value="" name="champ" id="champ" />
 </pre>
 
