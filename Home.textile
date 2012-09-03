@@ -1,19 +1,21 @@
 <h2>Formulaires</h2>
-
 * [[Formulaire de connexion]]
 * [[Formulaire de recherche]]
 * [[Formulaires]]
+* [[Boutons]]
 
-[[Barre d'outils]]
+<h2>JavaScript</h2>
+* [[Placeholder]]
+* [[Infobulles personnalisées]]
+* [[Plugin jQuery : Collapse]]
+* [[Popin Colorbox]]
 
-Boutons
-Fil d'Ariane
+<h2>Autres composants</h2>
+* [[Menu d'accès rapide]]
+* [[Fil d'Ariane]]
+* [[Barre d'outils]]
+* [[Grille]]
 
-Grille
-Home
-Infobulles personnalisées
-Media queries & Responsive design
-Menu d'accès rapide
-Placeholder
-Plugin jQuery : Collapse
-Popin Colorbox
+
+* [[Media queries & Responsive design]]
+
