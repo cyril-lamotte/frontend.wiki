@@ -14,8 +14,8 @@
 * [[Menu d'accès rapide]]
 * [[Fil d'Ariane]]
 * [[Barre d'outils]]
+* [[Curseur personnalisé]]
 * [[Grille]]
 
 
 * [[Media queries & Responsive design]]
-
