@@ -1,6 +1,13 @@
 
+
+
 <pre><code><link href="css/mobile.css" rel="stylesheet" type="text/css" media="handheld, only screen and (max-device-width:480px)" />
 </code></pre>
 
 <pre><code><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+</code></pre>
+
+
+
+<pre><code>@media only screen and (max-device-width: 480px), only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
 </code></pre>
