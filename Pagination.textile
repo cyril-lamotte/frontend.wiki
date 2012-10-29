@@ -1,0 +1,21 @@
+<h2>Intro</h2>
+Liste de liens de pagination.
+
+<h2>HTML</h2>
+
+<pre>
+<ul class="pagination">
+	<li><a href="#">Précédent</a></li>
+	<li><a href="#" title="Page 1">1</a></li>
+	<li class="pagination-active">2</li>
+	<li><a href="#" title="Page 3">3</a></li>
+	<li><a href="#">Suivant</a></li>
+</ul>
+</pre>
+
+<h2>CSS</h2>
+
+<pre>
+/* = Pagination = */
+
+</pre>
