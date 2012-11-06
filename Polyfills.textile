@@ -1,0 +1,5 @@
+
+Liste de poylfills de Modernizr https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills
+
+<h2>Placeholder</h2>
+"Placeholder":https://github.com/mathiasbynens/jquery-placeholder
