@@ -5,10 +5,12 @@
 * [[Boutons]]
 
 <h2>JavaScript</h2>
+* [[Polyfills]]
 * [[Placeholder]]
 * [[Infobulles personnalisées]]
 * [[Plugin jQuery : Collapse]]
 * [[Popin Colorbox]]
+
 
 <h2>Autres composants</h2>
 * [[Menu d'accès rapide]]
