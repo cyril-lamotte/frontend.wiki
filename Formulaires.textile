@@ -86,7 +86,41 @@
 	</div>
 
 </fieldset>
+</pre>.btn-submit {
+	background: url('../images/jouve/btn-submit.png') repeat-x top left #163c79;
+	border: 1px solid #93a5c1;
+	color: #fff;
+	padding: 0.3em 1.2em;
+
+	  -webkit-border-radius: 2px;
+	     -moz-border-radius: 2px;
+	          border-radius: 2px;
+	  -moz-background-clip: padding; -webkit-background-clip: padding-box; background-clip: padding-box;
+	
+}
+.btn-submit:hover,
+.btn-submit:focus
+.btn-submit:active {
+	background: #39598d;
+}
+<pre>
+<fieldset class="multiple-choices">
+	<legend>Options</legend>
+
+	<div class="options">
+		<input type="checkbox" value="" name="champ-1" id="champ-1" />
+		<label for="champ-1">Option 1</label>
+	</div>
+	
+	<div class="options">
+		<input type="radio" value="" name="champ-2" id="champ-2" />
+		<label for="champ-2">Option 2</label>
+	</div>
+
+</fieldset>
 </pre>
+
+
 
 
 <h3>Liste d'options en ligne (Checkbox ou radio)</h3>
