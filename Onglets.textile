@@ -1,0 +1,35 @@
+
+<h2>Onglets avec ancres HTML</h2>
+
+<pre><code><ul class="add-content-tabs">
+		<li><a href="#add-content-theme" class="active">Choisir un thème</a></li>
+		<li><a href="#add-content-outil">Choisir un outil</a></li>
+		<li><a href="#add-content-rss">Ajouter un flux RSS</a></li>
+	</ul>
+
+</code></pre>
+
+*code basique à faire en plugin
+
+<pre><code>	// Masquer les onglets inactifs
+	$('.add-content-tab:not(.add-content-tab-active)').hide();
+	$('.add-content-tabs a').click(function(event) {
+
+		event.preventDefault();
+
+		// Ne rien faire au clic sur l'onglet actif
+		if( $(this).hasClass('active') )
+			return false;
+
+		// Désactiver l'onglet actif
+		$('.add-content-tab-active').hide().removeClass('add-content-tab-active');
+		$(this).parent().siblings('.active').removeClass('active');
+
+		// Afficher l'onglet correspondant
+		id = $(this).attr('href').substring($(this).attr('href').indexOf('#', 0));
+		$(id).fadeIn('slow').addClass('add-content-tab-active');
+		$(this).parent().addClass('active');
+
+	});
+
+</code></pre>
