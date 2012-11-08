@@ -71,22 +71,7 @@
 
 <h3>Liste d'options (Checkbox ou radio)</h3>
 
-<pre>
-<fieldset class="multiple-choices">
-	<legend>Options</legend>
-
-	<div class="options">
-		<input type="checkbox" value="" name="champ-1" id="champ-1" />
-		<label for="champ-1">Option 1</label>
-	</div>
-	
-	<div class="options">
-		<input type="radio" value="" name="champ-2" id="champ-2" />
-		<label for="champ-2">Option 2</label>
-	</div>
-
-</fieldset>
-</pre>.btn-submit {
+<pre>.btn-submit {
 	background: url('../images/jouve/btn-submit.png') repeat-x top left #163c79;
 	border: 1px solid #93a5c1;
 	color: #fff;
@@ -103,6 +88,8 @@
 .btn-submit:active {
 	background: #39598d;
 }
+</pre>
+
 <pre>
 <fieldset class="multiple-choices">
 	<legend>Options</legend>
