@@ -71,25 +71,6 @@
 
 <h3>Liste d'options (Checkbox ou radio)</h3>
 
-<pre>.btn-submit {
-	background: url('../images/jouve/btn-submit.png') repeat-x top left #163c79;
-	border: 1px solid #93a5c1;
-	color: #fff;
-	padding: 0.3em 1.2em;
-
-	  -webkit-border-radius: 2px;
-	     -moz-border-radius: 2px;
-	          border-radius: 2px;
-	  -moz-background-clip: padding; -webkit-background-clip: padding-box; background-clip: padding-box;
-	
-}
-.btn-submit:hover,
-.btn-submit:focus
-.btn-submit:active {
-	background: #39598d;
-}
-</pre>
-
 <pre>
 <fieldset class="multiple-choices">
 	<legend>Options</legend>
@@ -152,6 +133,26 @@
 	<input type="submit" name="Valider" value="Valider" >
 </div>
 </pre>
+
+<pre>.btn-submit {
+	background: url('../images/jouve/btn-submit.png') repeat-x top left #163c79;
+	border: 1px solid #93a5c1;
+	color: #fff;
+	padding: 0.3em 1.2em;
+
+	  -webkit-border-radius: 2px;
+	     -moz-border-radius: 2px;
+	          border-radius: 2px;
+	  -moz-background-clip: padding; -webkit-background-clip: padding-box; background-clip: padding-box;
+	
+}
+.btn-submit:hover,
+.btn-submit:focus
+.btn-submit:active {
+	background: #39598d;
+}
+</pre>
+
 
 ***
 
