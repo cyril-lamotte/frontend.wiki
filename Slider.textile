@@ -1,0 +1,110 @@
+
+Joindre jquery.slider.js
+
+<pre><code>        <div class="slider slider-actus-caisses" id="slider-actus-caisses">
+          <div class="slider-mask">
+          <div class="slider-wrapper">
+
+            <div class="slider-slide">
+              <div class="slider-content">
+                <a href="#article1"><img src="images/jouve/visuels/visuel-actu-caisses.jpg" alt="Destination du lien" /></a>
+              </div>
+            </div>
+
+            <div class="slider-slide">
+              <div class="slider-content">
+                <a href="#article1"><img src="images/jouve/visuels/visuel-actu-caisses.jpg" alt="Destination du lien" /></a>
+              </div>
+            </div>
+
+
+          </div><!--/slider-wrapper-->
+          </div><!--/slider-wrapper-->
+        </div><!--/slider-->
+</code></pre>
+
+<pre><code>
+/* = Slider = */
+
+.slider {
+	margin: 0 auto;
+	padding: 0;
+}
+.slider-slide {
+	position: relative;
+	width: 270px;
+	min-height: 220px;
+	margin: 1px 0;
+	background: no-repeat top left;
+}
+.slider-active .slider-slide {
+	float: left;
+	margin: 0;
+}
+.slider-active {
+	position: relative;
+}
+.slider-mask {
+	width: 830px;
+	overflow: hidden;
+	margin: 0 auto;
+	position: relative; 
+}
+
+
+.slider-control-next,
+.slider-control-prev {
+	width: 28px;
+	height: 28px;
+	background: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	position: absolute; top: 90px; left: 1em; 
+	z-index: 2;
+	cursor: pointer; 
+}
+.slider button::-moz-focus-inner { border: 0; padding: 0; }
+.slider-control-next { right: 1em; left: auto; }
+
+
+.slider-control-pause {
+	margin: 0;
+	padding: 0;
+	background: none;
+	border: 0;
+	position: absolute; bottom: 1em; right: 80px; 
+	z-index: 2;
+	cursor: pointer; 
+}
+
+
+
+.slider-content {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 250px;
+	padding: 25px;
+	background: rgba(0, 0, 0, 0.2);
+	color: #fff;
+}
+
+.slider-content h2 {
+	font-weight: bold;
+	text-transform: uppercase;
+	line-height: 1.2em;
+	font-size: 1.333em;
+	margin: 0 0 0.5em 0;
+}
+.slider-content a:link,
+.slider-content a:visited {
+	color: #fff;
+}
+.slider-date {
+	font-size: 0.834em;
+	font-family: Verdana, Arial, Helvetica, sans-serif; 
+}
+
+</code></pre>
