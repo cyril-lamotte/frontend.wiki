@@ -1,6 +1,3 @@
-
-<h2><h2>
-
 <h3>"Écouter" un dossier<h3>
 
 <pre><code>cd projet/
