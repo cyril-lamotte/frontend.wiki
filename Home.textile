@@ -10,6 +10,7 @@
 * [[Infobulles personnalisées]]
 * [[Plugin jQuery : Collapse]]
 * [[Popin Colorbox]]
+* [[Récupérer l'ancre dans l'URL]]
 
 
 <h2>Autres composants</h2>
