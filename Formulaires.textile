@@ -130,7 +130,7 @@
 <pre>
 <div class="buttons">
 	<a href="#" class="form-cancel">Annuler</a>
-	<input type="submit" name="Valider" value="Valider" >
+	<input type="submit" name="Valider" value="Valider" />
 </div>
 </pre>
 
