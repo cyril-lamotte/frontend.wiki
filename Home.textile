@@ -3,10 +3,10 @@
 * [[Formulaire de recherche]]
 * [[Formulaires]]
 * [[Boutons]]
+* [[Styler placeholder]]
 
 <h2>JavaScript</h2>
 * [[Polyfills]]
-* [[Placeholder]]
 * [[Infobulles personnalisées]]
 * [[Plugin jQuery : Collapse]]
 * [[Popin Colorbox]]
