@@ -1,0 +1,5 @@
+Récupérer l'ancre dans l'URL courante en JavaScript
+
+<pre><code>// Récupérer l'ancre
+	anchor = window.location.hash;
+	anchor = anchor.substring(1,anchor.length); // enleve le #</code></pre>
