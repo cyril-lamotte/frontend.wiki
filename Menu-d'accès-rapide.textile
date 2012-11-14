@@ -5,10 +5,9 @@ Apparait à la première tabulation (sur le modèle du "Site de la BBC":http://w
 
 <pre>
 <ul id="acc-links">
-	<li><a href="#a_nav">Aller au menu</a></li>
-	<li><a href="#a_content">Aller au contenu</a></li>
-	<li><a href="#a_search">Aller à la recherche</a></li>
-	<li><a href="#">Plan du site</a></li>
+	<li><a href="#a_nav">Menu</a></li>
+	<li><a href="#a_content">Contenu</a></li>
+	<li><a href="#a_search">Recherche</a></li>
 </ul>
 </pre>
 
