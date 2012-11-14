@@ -1,5 +1,5 @@
 <h2>Templates HTML</h2>
-* [[Templates HTML]]
+* [[Template HTML]]
 * [[Menu d'accès rapide]]
 * [[Grille]]
 * [[Fil d'Ariane]]
