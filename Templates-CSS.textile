@@ -1,5 +1,4 @@
-
-<h2>Style d'alignements basiques<h2>
+<h2>Style d'alignements basiques</h2>
 
 <pre><code>/* Style d'alignements - NE PAS MODIFIER */
 .left { text-align: left !important; }
