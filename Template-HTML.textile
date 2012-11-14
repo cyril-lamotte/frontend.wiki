@@ -8,8 +8,7 @@
 
 <h2>Head</h2>
 
-<pre><code>
-<head>
+<pre><code><head>
 
 	<meta charset="utf-8">
 	<title>Page - Site</title>
@@ -27,31 +26,13 @@
 
 <h2>Body</h2>
 
-<pre><code>
-<!--[if IE 9]><body class="ie ie9"><![endif]-->
+<pre><code><!--[if IE 9]><body class="ie ie9"><![endif]-->
 <!--[if IE 8]><body class="ie ie8"><![endif]-->
 <!--[if IE 7]><body class="ie ie7"><![endif]-->
 <!--[if (gt IE 7)|!(IE)]><!--><body><!--<![endif]-->
 
 </body>
 </code></pre>
-
-<pre><code>
-<head>
-
-	<meta charset="utf-8">
-	<title>Page - Site</title>
-
-	<!-- CSS : En production, regrouper & compresser les CSS -->
-	<link rel="stylesheet" media="all" href="assets/css/normalize.css" />
-	<link rel="stylesheet" media="all" href="assets/css/layout.css" />
-	<link rel="stylesheet" media="all" href="assets/css/form.css" />
-	<link rel="stylesheet" media="all" href="assets/css/styles.css" />
-
-	<link rel="shortcut icon" type="image/x-icon" href="assets/img/contents/favicon.ico" /> 
-	<link rel="icon" type="image/x-icon" href="assets/img/contents/favicon.ico" />
-
-</head></code></pre>
 
 <h2>Scripts</h2>
 
