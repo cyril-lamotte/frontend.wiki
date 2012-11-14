@@ -19,6 +19,7 @@
 	<link rel="stylesheet" media="all" href="assets/css/form.css" />
 	<link rel="stylesheet" media="all" href="assets/css/styles.css" />
 
+	<!-- Favicon -->
 	<link rel="shortcut icon" type="image/x-icon" href="assets/img/contents/favicon.ico" /> 
 	<link rel="icon" type="image/x-icon" href="assets/img/contents/favicon.ico" />
 
@@ -44,4 +45,3 @@ A placer en fin de page pour de meilleures performances
 <script src="assets/js/jquery.min.js"></script>
 <script src="assets/js/jQuery/script.js"></script>
 </code></pre>
-
