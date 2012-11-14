@@ -1,9 +1,18 @@
-<h2>Formulaires</h2>
+<h2>Templates HTML</h2>
+* [[Templates HTML]]
+* [[Menu d'accès rapide]]
+* [[Grille]]
+* [[Fil d'Ariane]]
+* [[Barre d'outils]]
 * [[Formulaire de connexion]]
 * [[Formulaire de recherche]]
 * [[Formulaires]]
 * [[Boutons]]
+
+<h2>CSS</h2>
 * [[Styler placeholder]]
+* [[Curseur personnalisé]]
+* [[SASS]]
 
 <h2>JavaScript</h2>
 * [[Polyfills]]
@@ -13,12 +22,5 @@
 * [[Récupérer l'ancre dans l'URL]]
 
 
-<h2>Autres composants</h2>
-* [[Menu d'accès rapide]]
-* [[Fil d'Ariane]]
-* [[Barre d'outils]]
-* [[Curseur personnalisé]]
-* [[Grille]]
-* [[SASS]]
-
+<h2>Autres</h2>
 * [[Media queries & Responsive design]]
