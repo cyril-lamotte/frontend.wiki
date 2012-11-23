@@ -15,7 +15,7 @@ Apparait à la première tabulation (sur le modèle du "Site de la BBC":http://w
 
 <pre>
 /* = Menu d'accès rapide = */
-#acc-links { margin: 0; padding: 0; }
+#acc-links { margin: 0; padding: 0; position: absolute; top: 0;	left: 0; }
 #acc-links li { display: inline; background: none; padding: 0; margin-right: 0.5em; }
 #acc-links a:link,
 #acc-links a:visited {
@@ -28,4 +28,6 @@ Apparait à la première tabulation (sur le modèle du "Site de la BBC":http://w
 #acc-links a:active {
 	left: 0;
 }
+
+.target { outline: 2px dashed red; overflow: hidden; }
 </pre>
