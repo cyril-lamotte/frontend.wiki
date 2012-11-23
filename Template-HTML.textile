@@ -11,6 +11,10 @@
 <pre><code><head>
 
 	<meta charset="utf-8">
+	<!--[if IE]>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<![endif]-->
+
 	<title>Page - Site</title>
 
 	<!-- CSS : En production, regrouper & compresser les CSS -->
