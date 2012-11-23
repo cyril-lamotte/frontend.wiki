@@ -19,6 +19,7 @@
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
 * [[Plugin jQuery : Collapse]]
+* [[Jquery UI Position]]
 * [[Popin Colorbox]]
 * [[Récupérer l'ancre dans l'URL]]
 
