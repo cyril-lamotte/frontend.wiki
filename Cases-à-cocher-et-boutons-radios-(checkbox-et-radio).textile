@@ -1,4 +1,4 @@
-<h3>Liste d'options (Checkbox ou radio)</h3>
+<h2>Liste d'options</h2>
 
 *form-inline-options* : Pour avoir les choix sur 1 ligne.
 
