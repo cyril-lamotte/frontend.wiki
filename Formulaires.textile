@@ -131,13 +131,10 @@
 
 ***
 
-<h2>Options</h2>
-<h3>no-label : Ligne sans label visible</h3>
+<h2>Options de mise en forme</h2>
+<h3>form-no-label : Ligne sans label visible</h3>
 ex: Complément d'adresse
-
-<pre>
-<div class="form-row no-label"></div>
-</pre>
+<pre><div class="form-row no-label"></div></pre>
 
 <h3>no-separator : Supprimer l'espacement avant la ligne suivante</h3>
 
