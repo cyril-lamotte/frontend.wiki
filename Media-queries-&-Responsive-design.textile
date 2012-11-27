@@ -1,6 +1,6 @@
 <h2>Media queries dans l'HTML</h2>
 
-<pre><code><link href="css/mobile.css" rel="stylesheet" type="text/css" *media="handheld, only screen and (max-device-width:480px)"* />
+<pre><code><link href="css/mobile.css" rel="stylesheet" type="text/css" media="handheld, only screen and (max-device-width:480px)" />
 </code></pre>
 
 <h2>Balise meta</h2>
