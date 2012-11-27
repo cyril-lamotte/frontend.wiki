@@ -1,10 +1,16 @@
-<h2>Templates HTML</h2>
+<h2>Types de champs</h2>
 * [[Champ texte - text]]
 * [[Liste de choix - select]]
 * [[Zone de texte - textarea]]
 * [[Cases à cocher et boutons radios (checkbox - radio)]]
 
+<h2>Ensemble de champs</h2>
 * [[Date]]
+
+<h2>Formulaires classiques</h2>
+* [[Formulaire de connexion]]
+* [[Formulaire de recherche]]
+
 
 <h2>Formulaire</h2>
 
