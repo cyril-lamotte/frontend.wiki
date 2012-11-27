@@ -1,4 +1,5 @@
-<h2>Formulaire</h2>
+<h2>Templates HTML</h2>
+* [[Ensemble de cases à cocher]]
 
 <pre>
 <form action="#" method="post">
