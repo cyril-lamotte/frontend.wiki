@@ -72,7 +72,7 @@
 <h3>Liste d'options (Checkbox ou radio)</h3>
 
 <pre>
-<fieldset class="multiple-choices">
+<fieldset class="form-choices">
 	<legend>Options</legend>
 
 	<div class="options">
@@ -94,7 +94,7 @@
 <h3>Liste d'options en ligne (Checkbox ou radio)</h3>
 
 <pre>
-<fieldset class="multiple-choices inline-options">
+<fieldset class="form-choices inline-options">
 	<legend>Options</legend>
 
 	<div class="choice">
