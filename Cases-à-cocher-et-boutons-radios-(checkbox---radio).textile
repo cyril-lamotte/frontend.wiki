@@ -1,40 +1,32 @@
 <h3>Liste d'options (Checkbox ou radio)</h3>
 
+*form-inline-options* : Pour avoir les choix sur 1 ligne.
+
 <pre>
-<fieldset class="form-choices">
+<fieldset class="form-options">
 	<legend>Options</legend>
 
 	<div class="options">
-		<input type="checkbox" value="" name="champ-1" id="champ-1" />
-		<label for="champ-1">Option 1</label>
+		<input type="checkbox" value="" name="cb-1" id="cb-1" />
+		<label for="cb-1">Case à cocher 1</label>
 	</div>
-	
+
 	<div class="options">
-		<input type="radio" value="" name="champ-2" id="champ-2" />
-		<label for="champ-2">Option 2</label>
+		<input type="checkbox" value="" name="cb-2" id="cb-2" />
+		<label for="cb-2">Case à cocher 2</label>
+	</div>
+
+	<div class="options">
+		<input type="radio" value="" name="rad" id="rad-1" />
+		<label for="rad-1">Radio 1</label>
+	</div>
+
+	<div class="options">
+		<input type="radio" value="" name="rad" id="rad-2" />
+		<label for="rad-2">Radio 2</label>
 	</div>
 
 </fieldset>
 </pre>
 
-
-
-
-<h3>Liste d'options en ligne (Checkbox ou radio)</h3>
-
-<pre>
-<fieldset class="form-choices inline-options">
-	<legend>Options</legend>
-
-	<div class="choice">
-		<input type="checkbox" value="" name="champ-1" id="champ-1" />
-		<label for="champ-1">Option 1</label>
-	</div>
-	
-	<div class="choice">
-		<input type="radio" value="" name="champ-2" id="champ-2" />
-		<label for="champ-2">Option 2</label>
-	</div>
-
-</fieldset>
-</pre>
+<h3>Liste d'options (Checkbox ou radio)</h3>
