@@ -13,6 +13,7 @@
 * [[Templates CSS]]
 * [[Styler placeholder]]
 * [[Curseur personnalisé]]
+* [[Media queries & Responsive design]]
 * [[SASS]]
 
 <h2>JavaScript</h2>
@@ -22,7 +23,3 @@
 * [[Jquery UI Position]]
 * [[Popin Colorbox]]
 * [[Récupérer l'ancre dans l'URL]]
-
-
-<h2>Autres</h2>
-* [[Media queries & Responsive design]]
