@@ -1,6 +1,6 @@
 <h2>Liste d'options</h2>
 
-*form-inline-options* : Pour avoir les choix sur 1 ligne.
+*form-inline-options* : Aligner les options sur 1 seule ligne.
 
 <pre>
 <fieldset class="form-options">
