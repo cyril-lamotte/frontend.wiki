@@ -7,11 +7,11 @@
 * [[Formulaire de connexion]]
 * [[Formulaire de recherche]]
 * [[Formulaires]]
-* [[Boutons]]
 
 <h2>CSS</h2>
 * [[Templates CSS]]
 * [[Styler placeholder]]
+* [[Boutons]]
 * [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
 * [[SASS]]
