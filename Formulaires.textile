@@ -135,10 +135,8 @@
 <h3>form-no-label : Ligne sans label visible</h3>
 ex: Complément d'adresse
 
-<pre><div class="form-row no-label"></div></pre>
+<pre><code><div class="form-row form-no-label"></div></code></pre>
 
-<h3>no-separator : Supprimer l'espacement avant la ligne suivante</h3>
+<h3>form-no-separator : Supprimer l'espacement avant la ligne suivante</h3>
 
-<pre>
-<div class="form-row no-separator"></div>
-</pre>
+<pre><div class="form-row no-separator"></div></pre>
