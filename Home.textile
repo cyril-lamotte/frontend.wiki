@@ -1,9 +1,7 @@
 <h2>Templates HTML</h2>
 * [[Template HTML]]
 * [[Menu d'accès rapide]]
-* [[Formulaires & champs]]
-* [[Formulaire de connexion]]
-* [[Formulaire de recherche]]
+* [[Formulaires]]
 * [[Grille]]
 * [[Fil d'Ariane]]
 * [[Barre d'outils]]
