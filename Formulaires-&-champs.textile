@@ -1,19 +1,55 @@
 <h2>Templates HTML</h2>
-* [[Ensemble de cases à cocher / radio]]
+* [[Champ texte - text]]
+* [[Liste de choix - select]]
+* [[Zone de texte - textarea]]
+* [[Cases à cocher et boutons radios - checkbox - radio]]
 
-<pre>
-<form action="#" method="post">
+* [[Date]]
+
+<h2>Formulaire</h2>
+
+<pre><form action="#" method="post">
 
 	<div class="form-row">
-		[...]
+		[champ]
 	</div>
 
 	<div class="form-row">
-		[...]
+		[champ]
 	</div>
-
 </form>
 </pre>
+
+
+<h3>Boutons de validation</h3>
+
+<pre>
+<div class="btn-group">
+	<a href="#" class="form-cancel">Annuler</a>
+	<input type="submit" name="Valider" value="Valider" />
+</div>
+</pre>
+
+<pre>.btn-submit {
+	background: url('../images/jouve/btn-submit.png') repeat-x top left #163c79;
+	border: 1px solid #93a5c1;
+	color: #fff;
+	padding: 0.3em 1.2em;
+
+	  -webkit-border-radius: 2px;
+	     -moz-border-radius: 2px;
+	          border-radius: 2px;
+	  -moz-background-clip: padding; -webkit-background-clip: padding-box; background-clip: padding-box;
+	
+}
+.btn-submit:hover,
+.btn-submit:focus
+.btn-submit:active {
+	background: #39598d;
+}
+</pre>
+
+
 
 <h3>Input type="text" - Champ texte</h3>
 
@@ -21,6 +57,7 @@
 <label for="champ">Champ texte</label>
 <input type="text" value="" name="champ" id="champ" />
 </pre>
+
 
 <h3>Liste de choix (select)</h3>
 
@@ -83,34 +120,6 @@
 <pre>
 <label for="champ">Envoyer un fichier</label>
 <input type="file" id="champ" name="champ" />
-</pre>
-
-<h3>Boutons de validation</h3>
-
-<pre>
-<div class="btn-group">
-	<a href="#" class="form-cancel">Annuler</a>
-	<input type="submit" name="Valider" value="Valider" />
-</div>
-</pre>
-
-<pre>.btn-submit {
-	background: url('../images/jouve/btn-submit.png') repeat-x top left #163c79;
-	border: 1px solid #93a5c1;
-	color: #fff;
-	padding: 0.3em 1.2em;
-
-	  -webkit-border-radius: 2px;
-	     -moz-border-radius: 2px;
-	          border-radius: 2px;
-	  -moz-background-clip: padding; -webkit-background-clip: padding-box; background-clip: padding-box;
-	
-}
-.btn-submit:hover,
-.btn-submit:focus
-.btn-submit:active {
-	background: #39598d;
-}
 </pre>
 
 
