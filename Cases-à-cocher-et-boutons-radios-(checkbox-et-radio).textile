@@ -31,7 +31,6 @@
 
 <h3>Case à cocher "CGU"</h3>
 
-<pre><code>
-	<input type="checkbox" value="" name="cb-2" id="cb-2" />
-	<label for="cb-2">Case à cocher 2</label>
+<pre><code><input type="checkbox" value="" name="cb-cgu-1" id="cb-cgu-1" />
+<label for="cb-cgu-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam vulputate fringilla orci a tempus. Curabitur tempor ultrices euismod. Sed vel dui dapibus sapien rhoncus elementum sed at elit. Sed venenatis magna quis elit dignissim tempor. Mauris feugiat augue ut mauris consequat</label>
 </code></pre>
