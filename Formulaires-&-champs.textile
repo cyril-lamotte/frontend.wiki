@@ -128,7 +128,7 @@
 <h3>Boutons de validation</h3>
 
 <pre>
-<div class="buttons">
+<div class="btn-group">
 	<a href="#" class="form-cancel">Annuler</a>
 	<input type="submit" name="Valider" value="Valider" />
 </div>
