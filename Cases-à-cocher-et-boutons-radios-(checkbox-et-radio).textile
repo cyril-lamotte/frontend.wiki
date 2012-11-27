@@ -29,4 +29,9 @@
 </fieldset>
 </pre>
 
-<h3>Liste d'options (Checkbox ou radio)</h3>
+<h3>Case à cocher "CGU"</h3>
+
+<pre><code>
+	<input type="checkbox" value="" name="cb-2" id="cb-2" />
+	<label for="cb-2">Case à cocher 2</label>
+</code></pre>
