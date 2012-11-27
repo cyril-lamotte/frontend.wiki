@@ -2,7 +2,7 @@
 * [[Champ texte - text]]
 * [[Liste de choix - select]]
 * [[Zone de texte - textarea]]
-* [[Cases à cocher et boutons radios (checkbox - radio)]]
+* [[Cases à cocher et boutons radios (checkbox et radio)]]
 
 <h2>Ensemble de champs</h2>
 * [[Date]]
