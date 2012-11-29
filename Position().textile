@@ -1,7 +1,6 @@
 Positionner un élément par rapport à un autre avec le plugin "position".
 
-<pre><code>$('#'+ id ).
-.position({
+<pre><code>$('#'+ id ).position({
 	of: $('.'+ id ),
 	my: 'left top',
 	at: 'left bottom',
