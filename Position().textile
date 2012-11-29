@@ -1,5 +1,7 @@
 Positionner un élément par rapport à un autre avec le plugin "position".
 
+Voir "Documentation complète":http://api.jqueryui.com/position/
+
 <pre><code>$('#'+ id ).position({
 	of: $('.'+ id ),
 	my: 'left top',
