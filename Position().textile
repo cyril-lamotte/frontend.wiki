@@ -1,0 +1,20 @@
+Positionner un élément par rapport à un autre avec le plugin "position".
+
+<pre><code>$('#'+ id ).
+.position({
+	of: $('.'+ id ),
+	my: 'left top',
+	at: 'left bottom',
+	collision : 'flip',
+	within : '.wrapper'
+});
+</code></pre>
+
+<h2>Paramètres de base</h2>
+
+*of* : Élément par rapport auquel se positionner
+*my* : Type de positionnement de la cible
+*at* : Type de positionnement par rapport à l'élément
+*collision* : Permettre le "flip" si l'élément positionné dépasse de la fenêtre ou d'un div
+*within* : Par défaut "windows", permet de spécifier un cadre (utile pour collision)
+
