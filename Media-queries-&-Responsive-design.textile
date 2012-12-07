@@ -19,6 +19,7 @@ maximum-scale : Niveau de zoom maximum
 <pre><code>@media only screen and (max-device-width: 480px), only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
 </code></pre>
 
+
 <h2>Media queries pour différents terminaux</h2>
 
 <pre><code>
@@ -91,3 +92,6 @@ only screen and (min-device-pixel-ratio : 1.5) {
 	width: auto;
 	box-sizing: border-box;
 }</code></pre>
+
+<h2>Menu responsive</h2>
+"Selectnav.js":http://lukaszfiszer.github.com/selectnav.js/
