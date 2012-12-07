@@ -83,3 +83,11 @@ only screen and (min-device-pixel-ratio : 1.5) {
 /* Styles */
 }
 </code></pre>
+
+<h2>Image responsive</h2>
+<pre><code>img {
+	max-width: 100%;
+	height: auto;
+	width: auto;
+	box-sizing: border-box;
+}</code></pre>
