@@ -56,15 +56,6 @@
 }
 </pre>
 
-
-<h3>Fichier (file)</h3>
-
-<pre>
-<label for="champ">Envoyer un fichier</label>
-<input type="file" id="champ" name="champ" />
-</pre>
-
-
 ***
 
 <h2>Options de mise en forme</h2>
