@@ -46,6 +46,6 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 A placer en fin de page pour de meilleures performances
 
 <pre><code><!-- Scripts : Placés en fin de page pour de meilleures performances -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/jQuery/script.js"></script>
+<script src="assets/js/jQuery/jquery.min.js"></script>
+<script src="assets/js/script.js"></script>
 </code></pre>
