@@ -1,6 +1,6 @@
 [[Formulaires]] / Ensemble de champs
 
-<h3>Date</h3>
+<h>HTML</h2>
 
 <pre>
 <fieldset>
