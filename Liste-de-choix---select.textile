@@ -1,4 +1,4 @@
-<h3>HTML</h3>
+<h2>HTML</h2>
 
 <pre>
 <label for="champ">Liste de choix</label>
