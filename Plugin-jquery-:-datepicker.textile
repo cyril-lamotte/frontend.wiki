@@ -1,4 +1,3 @@
-
 <h2>Documentation</h2>
-http://jqueryui.com/datepicker/#icon-trigger
+"JQuery Datepicker":http://jqueryui.com/datepicker/#icon-trigger
 
