@@ -56,15 +56,6 @@
 </pre>
 
 
-
-<h3>Input type="text" - Champ texte</h3>
-
-<pre>
-<label for="champ">Champ texte</label>
-<input type="text" value="" name="champ" id="champ" />
-</pre>
-
-
 <h3>Zone de texte (textarea)</h3>
 
 <pre>
