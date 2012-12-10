@@ -1,6 +1,6 @@
 [[Formulaires]] / Types de champs
 
-<h2>Input type="text" - Champ texte</h2>
+<h2>HTML</h2>
 
 <pre><label for="champ">Champ texte</label>
 <input type="text" value="" name="champ" id="champ" />
