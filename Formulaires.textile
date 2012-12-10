@@ -64,17 +64,6 @@
 <input type="text" value="" name="champ" id="champ" />
 </pre>
 
-
-<h3>Liste de choix (select)</h3>
-
-<pre>
-<label for="champ">Liste de choix</label>
-<select name="champ" id="champ">
-	<option value="o1">Option 1</option>
-	<option value="o2">Option 2</option>
-</select>
-</pre>
-
 <h3>Date</h3>
 
 <pre>
