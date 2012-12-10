@@ -1,4 +1,4 @@
-<< [[Formulaires]]
+[[Formulaires]] /
 
 <h2>HTML</h2>
 
