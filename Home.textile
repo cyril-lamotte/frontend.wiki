@@ -20,6 +20,7 @@
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
 * [[Plugin jQuery : Collapse]]
+* [[Plugin jQuery : Datepicker]]
 * [[Position()]]
 * [[Popin Colorbox]]
 * [[Récupérer l'ancre dans l'URL]]
