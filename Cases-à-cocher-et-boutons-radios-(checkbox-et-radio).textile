@@ -1,3 +1,5 @@
+[[Formulaires]] / Types de champs
+
 <h2>Liste d'options</h2>
 
 *form-inline-options* : Aligner les options sur 1 seule ligne.
