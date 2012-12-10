@@ -1,4 +1,4 @@
-[[Formulaires]] /
+[[Formulaires]] / Types de champs
 
 <h2>HTML</h2>
 
