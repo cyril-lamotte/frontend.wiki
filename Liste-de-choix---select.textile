@@ -1,7 +1,5 @@
 [[Formulaires]] / Types de champs
 
-***
-
 <h2>HTML</h2>
 
 <pre>
