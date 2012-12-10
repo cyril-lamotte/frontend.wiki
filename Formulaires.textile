@@ -4,6 +4,7 @@
 * [[Zone de texte - textarea]]
 * [[Cases à cocher et boutons radios (checkbox et radio)]]
 * [[Champ Fichier - file]]
+* [[Boutons - submit]]
 
 <h2>Ensemble de champs</h2>
 * [[Date]]
