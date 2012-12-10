@@ -1,5 +1,7 @@
 <h2>Documentation</h2>
-"JQuery Datepicker":http://jqueryui.com/datepicker/#icon-trigger
+* "Exemples":http://jqueryui.com/datepicker/#icon-trigger
+* "API":http://api.jqueryui.com/datepicker/
+
 
 <h2>Implémentation avec localisation</h2>
 
