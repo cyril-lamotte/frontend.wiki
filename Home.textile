@@ -25,7 +25,7 @@
 * [[Popin Colorbox]]
 * [[Récupérer l'ancre dans l'URL]]
 
-<h2>Accessibilité<h2>
+<h2>Accessibilité</h2>
 Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la liste GTA Accessiweb (Groupe de Travail de l'Accessibilité).
 
 * [[Images]]
