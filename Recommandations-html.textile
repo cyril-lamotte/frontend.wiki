@@ -1,6 +1,5 @@
 
-
-<h2>Zone dépliable<h2>
+<h2>Zone dépliable</h2>
 
 Les liens servant à déplier les zones, doivent avoir un attribut title indiquant l'action du lien.
 
