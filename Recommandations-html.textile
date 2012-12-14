@@ -1,0 +1,20 @@
+
+
+<h2>Zone dépliable<h2>
+
+Les liens servant à déplier les zones, doivent avoir un attribut title indiquant l'action du lien.
+
+<pre><code><a href="#" title="Déplier la zone 'en savoir plus'">En savoir plus</a>
+<a href="#" title="Replier la zone 'en savoir plus'">En savoir plus</a></code></pre>
+
+
+<h2>Images et boutons</h2>
+
+- Les boutons ne sont pas intégrés de façon accessibles : Dans le cas où les images ne sont pas téléchargées, les boutons seront invisibles.
+Une balise img avec un alt "Suivants" / "Précédents" doit être utilisée.
+
+
+<h2>Zone de contenu texte</h2>
+
+- Les zones de contenu textuel ne doivent pas avoir de hauteur (height) définie pour éviter que le contenu ne soit coupé.
+Il faut utiliser une hauteur minimum (min-height)
