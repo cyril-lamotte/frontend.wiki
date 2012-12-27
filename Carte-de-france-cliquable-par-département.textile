@@ -1,4 +1,4 @@
-<h2>Code</h2>
+<h2>Map HTML</h2>
 
 <pre><code>
 <map id="Map" name="Map">
