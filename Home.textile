@@ -6,6 +6,7 @@
 * [[Grille]]
 * [[Fil d'Ariane]]
 * [[Barre d'outils]]
+* [[Carte de France cliquable par département]]
 
 
 <h2>CSS</h2>
