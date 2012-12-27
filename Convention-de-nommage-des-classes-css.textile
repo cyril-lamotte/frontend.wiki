@@ -1,0 +1,13 @@
+<h2>Prefixes ou suffixes génériques</h2>
+
+Le plus dur est toujours de trouver des noms de classes, quelques pistes :
+
+<pre><code>-layout
+-item
+-area
+-content
+-group
+-body
+-header
+-footer
+-btn</code></pre>
