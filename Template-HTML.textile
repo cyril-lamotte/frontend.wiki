@@ -74,7 +74,7 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 		
 		<h2>Barre latérale</h2>
 		
-	</div><!-- /aside -->
+	</div><!-- /sidebar-->
 
 	<div class="page-body" role="main">
 
@@ -82,6 +82,8 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 
 </div><!--/page-->
 </code></pre>
+
+<h2>Navigation</h2>
 
 <pre><code><div class="nav">
 	
