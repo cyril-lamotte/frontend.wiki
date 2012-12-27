@@ -19,7 +19,7 @@
 * [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
 * [[SASS]]
-* [[Convention de nommage des class CSS]]
+* [[Convention de nommage des classes CSS]]
 
 <h2>JavaScript</h2>
 * [[Polyfills]]
