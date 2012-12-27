@@ -59,8 +59,7 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 
 <h2>Footer</h2>
 
-<pre><code>
-<div class="footer">
+<pre><code><div class="footer">
 
 	<ul>
 		<li><a href="#">Plan du site</a> |</li><!--
@@ -73,9 +72,12 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 </div><!--/footer-->
 </code></pre>
 
+<h2>Contenu</h2>
+[[Contenu WYSIWIG]]
+
 <h2>Scripts</h2>
 
-A placer avant </body> en fin de page pour de meilleures performances.
+A placer avant _/body_ en fin de page pour de meilleures performances.
 
 <pre><code><!-- Scripts : Placés en fin de page pour de meilleures performances -->
 <script src="assets/js/jQuery/jquery.min.js"></script>
