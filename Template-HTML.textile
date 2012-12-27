@@ -45,7 +45,7 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 
 <pre><code><div class="header" role="banner">
 
-	<h1>Header</h1>
+	<h1 class="header-title">Header</h1>
 
 </div><!--/header-->
 </code></pre>
