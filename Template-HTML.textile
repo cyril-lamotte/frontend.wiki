@@ -41,9 +41,41 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 </body>
 </code></pre>
 
+<h2>Header</h2>
+
+<pre><code><div class="header" role="banner">
+
+	<h1>Header</h1>
+
+</div><!--/header-->
+</code></pre>
+
+<h2>Corps de page</h2>
+
+<pre><code><div class="page">
+
+</div><!--/page-->
+</code></pre>
+
+<h2>Footer</h2>
+
+<pre><code>
+<div class="footer">
+
+	<ul>
+		<li><a href="#">Plan du site</a> |</li><!--
+		--><li><a href="#">Contact</a> |</li><!--
+		--><li><a href="#">Mentions légales</a></li>
+	</ul>
+	
+	<p>&copy; Copyright</p>
+
+</div><!--/footer-->
+</code></pre>
+
 <h2>Scripts</h2>
 
-A placer en fin de page pour de meilleures performances
+A placer avant </body> en fin de page pour de meilleures performances.
 
 <pre><code><!-- Scripts : Placés en fin de page pour de meilleures performances -->
 <script src="assets/js/jQuery/jquery.min.js"></script>
