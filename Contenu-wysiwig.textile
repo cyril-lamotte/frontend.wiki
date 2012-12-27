@@ -1,0 +1,81 @@
+
+
+<pre><code>
+<h1>Article</h1>
+
+<p>Lorem <sup>superscript</sup> dolor <sub>subscript</sub> amet, consectetuer adipiscing elit, <a href="#" title="test link">test link</a>.<br />
+<strong>Nullam dignissim</strong> convallis est. <b>Quisque aliquam</b>. <cite>cite</cite>.<br />
+<em>Nunc iaculis suscipit</em> dui. <i>Nam sit amet sem</i>. Aliquam libero nisi, imperdiet at, tincidunt nec, gravida vehicula, nisl.<br />
+Praesent mattis, massa quis luctus fermentum, turpis mi volutpat justo, eu volutpat enim diam eget metus.<br />
+Maecenas ornare tortor. Donec sed tellus eget sapien fringilla nonummy. <abbr title="National Basketball Association">NBA</abbr> Mauris a ante.<br />
+Suspendisse quam sem, consequat at, commodo vitae, feugiat in, nunc.<br />
+Morbi imperdiet augue quis tellus.  <abbr title="Avenue">AVE</abbr></p>
+
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+
+<blockquote>
+	<p>&#8220;This stylesheet is going to help so freaking much.&#8221;</p>
+</blockquote>
+
+<ul>
+ <li><a href="#">(lien)Montius nos tumore inusitato quodam et</a></li>
+ <li>Post hanc adclinis Libano monti</li>
+ <li>Sed fruatur sane hoc solacio atque hanc</li>
+ <li>Eminuit autem inter humilia supergressa</li>
+ <li>Fuerit toto in consulatu sine provincia,</li>
+</ul>
+
+<ol>
+ <li><a href="#">(lien)Montius nos tumore inusitato quodam et</a></li>
+ <li>Post hanc adclinis Libano monti</li>
+ <li>Sed fruatur sane hoc solacio atque hanc</li>
+ <li>Eminuit autem inter humilia supergressa</li>
+ <li>Fuerit toto in consulatu sine provincia,</li>
+</ol>
+
+<ul>
+ <li><a href="#">(lien)Montius nos tumore inusitato quodam et</a>
+	<ul>
+	 <li><a href="#">(lien)Montius nos tumore inusitato quodam et</a>
+		<ul>
+		 <li><a href="#">(lien)Montius nos tumore inusitato quodam et</a></li>
+		 <li>Post hanc adclinis Libano monti</li>
+		</ul>
+	 </li>
+	 <li>Post hanc adclinis Libano monti</li>
+	</ul>
+ </li>
+ <li>Post hanc adclinis Libano monti</li>
+</ul>
+
+<table>
+<caption>Titre du tableau</caption>
+<tbody>
+ <tr>
+	<th>Header</th>
+	<th>Header</th>
+	<th>Header</th>
+ </tr>
+ <tr>
+	<td>Data</td>
+	<td>Data</td>
+	<td>Data</td>
+ </tr>
+ <tr>
+	<td>Data</td>
+	<td>Data</td>
+	<td>Data</td>
+ </tr>
+ <tr>
+	<td>Data</td>
+	<td>Data</td>
+	<td>Data</td>
+ </tr>
+</tbody>
+</table>
+</code></pre>
