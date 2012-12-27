@@ -1,11 +1,10 @@
-
 <h2>Prévoir les onglets d'admin</h2>
 <pre><code>tabs primary</code></pre>
 
-<h2>Page active<h2>
+<h2>Page active</h2>
 Dans un menu de navigation, utiliser la classe « active » pour les liens indiquant la page courante.
 
-<h2>Pair / Impair<h2>
+<h2>Pair / Impair</h2>
 Pour appliquer un style une fois sur deux, utiliser les classes « odd » / « even » (Ex : Alternance de couleur sur les lignes d’un tableau)
 
 <h2>Ne pas utiliser</h2>
