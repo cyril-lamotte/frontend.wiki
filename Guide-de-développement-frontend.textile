@@ -8,7 +8,7 @@ bq. Steve Souders, ingénieur chez Google, anciennement chez Yahoo, et spéciali
 
 Un des objectifs de ce document est de tenter d’améliorer ce pourcentage en distillant les bonnes pratiques. Nous les adoptons pour les sites web produits par Jouve. Nous souhaitons que les prestataires participant à nos projets observent ces pratiques (Source).
 
-Ce Wiki n’est pas figé, il sera mis à jour au fil des expériences ou des remarques.
+_Ce Wiki n’est pas figé, il sera mis à jour au fil des expériences ou des remarques._
  
 ***
 
