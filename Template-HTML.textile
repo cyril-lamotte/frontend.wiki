@@ -20,6 +20,7 @@
 	<!-- CSS : En production, regrouper & compresser les CSS -->
 	<link rel="stylesheet" media="all" href="assets/css/normalize.css" />
 	<link rel="stylesheet" media="all" href="assets/css/layout.css" />
+	<link rel="stylesheet" media="all" href="assets/css/typo.css" />
 	<link rel="stylesheet" media="all" href="assets/css/form.css" />
 	<link rel="stylesheet" media="all" href="assets/css/styles.css" />
 
