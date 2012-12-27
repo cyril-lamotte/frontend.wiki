@@ -1,4 +1,5 @@
-<h2>[[Guide de développement frontend]]</h2>
+<h2>Bonnes pratiques</h2>
+* [[Guide de développement frontend]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
