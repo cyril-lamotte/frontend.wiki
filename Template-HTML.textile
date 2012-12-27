@@ -50,12 +50,6 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 </div><!--/header-->
 </code></pre>
 
-<h2>Corps de page</h2>
-
-<pre><code><div class="page">
-
-</div><!--/page-->
-</code></pre>
 
 <h2>Footer</h2>
 
@@ -71,6 +65,35 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 
 </div><!--/footer-->
 </code></pre>
+
+<h2>Corps de page</h2>
+
+<pre><code><div class="page">
+
+	<div class="sidebar">
+		
+		<h2>Barre latérale</h2>
+		
+	</div><!-- /aside -->
+
+	<div class="page-body" role="main">
+
+	</div><!--/page-body-->
+
+</div><!--/page-->
+</code></pre>
+
+<pre><code><div class="nav">
+	
+	<ul>
+		<li><a href="#">Page 1</a></li>
+		<li><a href="#">Page 2</a></li>
+		<li><a href="#">Page 3</a></li>
+	</ul>
+
+</div><!-- /nav --></code></pre>
+
+
 
 <h2>Contenu</h2>
 [[Contenu WYSIWIG]]
