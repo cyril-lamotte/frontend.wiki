@@ -21,6 +21,7 @@
 * [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
 * [[SASS]]
+* [[Bootstrap]]
 * [[Convention de nommage des classes CSS]]
 
 <h2>JavaScript</h2>
