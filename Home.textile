@@ -31,6 +31,7 @@
 * [[Plugin jQuery : Datepicker]]
 * [[Position()]]
 * [[Popin Colorbox]]
+* [[Carousel]]
 * [[Récupérer l'ancre dans l'URL]]
 * [[Tester l'existence d'une fonction]]
 
