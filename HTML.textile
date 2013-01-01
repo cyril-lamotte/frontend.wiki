@@ -19,3 +19,8 @@ doubles. (ex : _href="test.html"_)
 […]
 </div>< !--/header--></code></pre>
 * Utiliser la tabulation pour indenter le code.
+
+
+<h2>Rubriques</h2>
+
+[[Doctype]]
