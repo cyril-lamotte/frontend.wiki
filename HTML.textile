@@ -2,7 +2,7 @@
 
 * La structuration du code respecte la sémantique du contenu (Utilisation de <hx> pour les titres,
 <ul> pour les listes etc.).
-* Aucune balise de présentation n’est utilisée (<i>, <b>, <u>, <font> etc.).
+* Aucune balise de présentation n’est utilisée (i, b, u, font etc.).
 * Aucun attribut de présentation n’est utilisé (width, bgcolor etc.).
 * La structure des titres est cohérente et pertinente, sans saut de niveau de titre (voir "headings map pour Firefox":https://addons.mozilla.org/fr/firefox/addon/headingsmap/)
 * Les zones accueillant du contenu textuel sont extensibles : la cohérence visuelle du site n’est pas
