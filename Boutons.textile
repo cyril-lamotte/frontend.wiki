@@ -1,5 +1,4 @@
-
-<h2>Supprimer l'espace intérieur dans Firefox</h2>
+<h2>Supprimer l'espace à l'intérieur des _buttons_ ou _input_ dans Firefox</h2>
 <pre>
 button::-moz-focus-inner { border: 0; padding: 0; }
 </pre>
