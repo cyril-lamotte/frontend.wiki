@@ -1,3 +1,7 @@
+<h2>Outils de test de résolution / pixel ratio</h2>
+* "mqtest.io":http://mqtest.io/
+* "mobitest.me":http://mobitest.me/
+
 <h2>Media queries dans l'HTML</h2>
 
 <pre><code><link href="css/mobile.css" rel="stylesheet" type="text/css" media="handheld, only screen and (max-device-width:480px)" />
