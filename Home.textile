@@ -38,6 +38,7 @@
 <h2>Accessibilité</h2>
 Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la liste GTA Accessiweb (Groupe de Travail de l'Accessibilité).
 
+* [[ARIA]]
 * [[Outils d'analyse]]
 * [[Images]]
 * [[Tableaux]]
