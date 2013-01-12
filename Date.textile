@@ -1,5 +1,8 @@
 [[Formulaires]] / Ensemble de champs
 
+<h2>Rendu</h2>
+!https://raw.github.com/cyril-lamotte/frontend/master/img/wiki/date.png!
+
 <h2>HTML</h2>
 
 <pre>
@@ -37,4 +40,3 @@
 			
 </fieldset>
 </pre>
-
