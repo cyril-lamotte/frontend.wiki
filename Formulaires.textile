@@ -1,7 +1,6 @@
 <h2>Types de champs</h2>
 
 * [[Champ texte - text]]
-!https://raw.github.com/cyril-lamotte/frontend/master/img/wiki/form-text.png!
 * [[Liste de choix - select]]
 * [[Zone de texte - textarea]]
 * [[Cases à cocher et boutons radios (checkbox et radio)]]
