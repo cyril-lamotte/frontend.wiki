@@ -2,6 +2,8 @@
 
 <h2>HTML</h2>
 
+!https://raw.github.com/cyril-lamotte/frontend/master/img/wiki/form-connexion.png(Formulaire de connexion)!
+
 <pre>
 <div class="form-sign-in">
 	<form action="#" method="post">				
