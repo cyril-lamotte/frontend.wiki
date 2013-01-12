@@ -1,8 +1,10 @@
 [[Formulaires]] / Formulaires classiques
 
-<h2>HTML</h2>
+<h2>Rendu</h2>
 
 !https://raw.github.com/cyril-lamotte/frontend/master/img/wiki/form-connexion.png(Formulaire de connexion)!
+
+<h2>HTML</h2>
 
 <pre>
 <div class="form-sign-in">
