@@ -1,5 +1,9 @@
 [[Formulaires]] / Formulaires classiques
 
+<h2>Rendu</h2>
+
+!https://raw.github.com/cyril-lamotte/frontend/master/img/wiki/form-recherche.png!
+
 <h2>HTML</h2>
 
 <pre>
