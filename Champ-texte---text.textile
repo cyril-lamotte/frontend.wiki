@@ -1,5 +1,9 @@
 [[Formulaires]] / Types de champs
 
+<h2>Rendu</h2>
+
+!https://raw.github.com/cyril-lamotte/frontend/master/img/wiki/form-text.png!
+
 <h2>HTML</h2>
 
 <pre><label for="champ">Champ texte</label>
