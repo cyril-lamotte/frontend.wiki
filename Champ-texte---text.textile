@@ -9,3 +9,9 @@
 <pre><label for="champ">Champ texte</label>
 <input type="text" value="" name="champ" id="champ" />
 </pre>
+
+<h3>Avec placeholder</h3>
+
+<pre><label for="champ">Champ texte</label>
+<input type="text" value="" name="champ" id="champ" placeholder="Aide" />
+</pre>
