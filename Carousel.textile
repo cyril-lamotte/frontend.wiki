@@ -1,3 +1,5 @@
 
-moodular à tester
-http://www.gougouzian.fr/projects/jquery/moodular/index.php
+<h2>Moodular<h2>
+
+* "Site Moodular":http://www.gougouzian.fr/projects/jquery/moodular/index.php
+* "Github":https://github.com/gouz/moodular/issues
