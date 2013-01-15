@@ -20,7 +20,7 @@ Pour ne pas être visibles avant le déclenchement du script, insérer les popin
 <div class="colorbox-wrapper">
 	<div id="popin-exemple">
 		[HTML]
-	</dib>
+	</div>
 </div>
 </pre>
 
