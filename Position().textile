@@ -19,3 +19,36 @@ Voir "Documentation complète":http://api.jqueryui.com/position/
 *collision* : Permettre le "flip" si l'élément positionné dépasse de la fenêtre ou d'un div
 *within* : Par défaut "windows", permet de spécifier un cadre (utile pour collision)
 
+
+<h2>Exemple</h2>
+
+<pre><code>function pop() {
+
+
+	$('.pop').hide();
+	$('.pop-trigger').click(function(event) {
+
+		event.preventDefault();
+		event.stopPropagation();
+
+		var target = $(this).data('target');
+
+		$('#'+ target)
+			.toggle()
+			.position({
+				of: $(this),
+				my: 'left top',
+				at: 'left bottom'
+			});
+
+	});
+
+	$('.pop').click(function(event) {
+		event.stopPropagation();
+	});
+
+	$('body').click(function() {
+		$('.pop').hide();
+	});
+
+}</code></pre>
