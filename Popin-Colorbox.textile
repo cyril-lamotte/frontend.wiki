@@ -21,7 +21,7 @@ Pour ne pas être visibles avant le déclenchement du script, insérer les popin
 	<div id="popin-exemple">
 		[HTML]
 	</div>
-</div>
+</div><!--/colorbox-wrapper-->
 </pre>
 
 <pre>
