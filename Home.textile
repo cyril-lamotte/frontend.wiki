@@ -16,6 +16,7 @@
 
 <h2>CSS</h2>
 * [[Templates CSS]]
+* [[Centrer verticalement]]
 * [[Styler placeholder]]
 * [[Boutons]]
 * [[Curseur personnalisé]]
