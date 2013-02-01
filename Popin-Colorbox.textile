@@ -94,3 +94,9 @@ if( $.fn.colorbox )
 	...
 }
 </pre>
+
+<h3>Fermer au clic sur un élément</h3>
+<pre>$('.action-close').click(function() {
+	$.fn.colorbox.close();
+});
+</pre>
