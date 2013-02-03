@@ -4,7 +4,7 @@
 
 <h2>Mise en page</h2>
 
-<pre><code>/* Mise en page */
+<pre><code>/* = Mise en page = */
 .left { text-align: left !important; }
 .right { text-align: right !important; }
 .center { text-align: center !important; }
