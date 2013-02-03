@@ -2,9 +2,9 @@
 
 * "Github de normalize.css":https://github.com/necolas/normalize.css
 
-<h2>Style d'alignements basiques</h2>
+<h2>Mise en page</h2>
 
-<pre><code>/* Styles d'alignements - NE PAS MODIFIER */
+<pre><code>/* Mise en page */
 .left { text-align: left !important; }
 .right { text-align: right !important; }
 .center { text-align: center !important; }
@@ -14,17 +14,14 @@
 .valign-middle { vertical-align: middle !important; }
 .valign-bottom { vertical-align: bottom !important; }
 
-.float-left { float: left; }
-.float-right { float: right; }
+.pull-left { float: left; }
+.pull-right { float: right; }
 
-.clear-left { clear: left; }
-.clear-right { clear: right; }
-.clear-both { clear: both; }
 .clearer { clear: both; height: 0.01em; font-size: 0.01em; padding: 0; line-height: 0px; }
 
 .display-none { display: none; }
 .hidden { position: absolute; left: -9999px; top: 0; }
-/* /Styles d'alignements */
+/* /Mise en page */
 </code></pre>
 
 <h2>Balises de base</h2>
