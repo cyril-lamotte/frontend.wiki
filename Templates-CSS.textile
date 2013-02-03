@@ -55,8 +55,13 @@ code { border: 1px solid #eee; background-color: #fff; display: block; padding: 
 
 <pre><code>/* = Liens = */
 a:link,
-a:visited	{ color: #414141; text-decoration: none; }
+a:visited {
+	color: #414141;
+	text-decoration: none;
+}
 a:hover,
 a:focus,
-a:active { text-decoration: underline; }
+a:active {
+	text-decoration: underline;
+}
 </code></pre>
