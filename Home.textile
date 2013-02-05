@@ -3,6 +3,7 @@
 * [[Sublime Text]]
 * [[Drupal]]
 * [[FAQ]]
+* [[Machines virtuelles]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
