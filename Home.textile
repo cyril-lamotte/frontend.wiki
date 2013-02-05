@@ -4,6 +4,7 @@
 * [[Drupal]]
 * [[FAQ]]
 * [[Machines virtuelles]]
+* [[Ressources]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
