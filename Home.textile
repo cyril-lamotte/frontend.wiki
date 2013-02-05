@@ -1,4 +1,4 @@
-<h2>Bonnes pratiques</h2>
+<h2>Général</h2>
 * [[Guide de développement frontend]]
 * [[Sublime Text]]
 * [[Drupal]]
