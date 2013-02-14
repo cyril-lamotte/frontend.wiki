@@ -1,5 +1,4 @@
-
-* Dans le Terminal, entrer :
+* Dans Terminal, entrer :
 
 <pre><code>sudo pico /etc/hosts</code></pre>
 
