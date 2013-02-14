@@ -5,6 +5,7 @@
 * [[FAQ]]
 * [[Machines virtuelles]]
 * [[Ressources]]
+* [[Éditer le fichier hosts sous Mac]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
