@@ -10,7 +10,7 @@ Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
 Les liens doivent pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
 
 <pre>
-<a href="#target" class="popin">Colorbox</a>
+<a href="#target" class="popin-trigger">Colorbox</a>
 </pre>
 
 
@@ -44,7 +44,7 @@ Pour ne pas être visibles avant le déclenchement du script, insérer les popin
 $(document).ready(function() {
 
 	// Colorbox
-	$('.popin').colorbox({
+	$('.popin-trigger').colorbox({
 		inline: true,
 		width: '450',
 		maxHeight: '60%',
@@ -66,7 +66,7 @@ $(document).ready(function() {
 
 <pre>
 // Colorbox
-$('.popin').live('click', function(event) {
+$('.popin-trigger').live('click', function(event) {
 	$.fn.colorbox({
 		href: $(this).attr('href'),
 		inline: true,
