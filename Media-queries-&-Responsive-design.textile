@@ -10,12 +10,20 @@ Le gain est limité en phase de maquettage, mais est plus important coté dével
 * Supporté par l'écrasante majorité des mobiles
 * C'est de l'HTML5 utilisable aujourd'hui
 
-<h2>Media queries dans l'HTML</h2>
+
+<h2>Comment l'implémenter ?</h2>
+
+<h3>Dans la page HTML directement</h3>
 
 <pre><code><link href="css/mobile.css" rel="stylesheet" type="text/css" media="handheld, only screen and (max-device-width:480px)" />
 </code></pre>
 
-<h2>Balise meta</h2>
+<h3>Dans le CSS avec la commande</h3>
+
+<pre><code>@media handheld, only screen and (max-device-width:480px) {
+}</code></pre>
+
+<h3>Balise meta</h3>
 
 <pre><code><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
 </code></pre>
