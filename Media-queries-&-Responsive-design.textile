@@ -23,16 +23,6 @@ Le gain est limité en phase de maquettage, mais est plus important coté dével
 <pre><code>@media handheld, only screen and (max-device-width:480px) {
 }</code></pre>
 
-<h3>Balise meta</h3>
-
-<pre><code><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
-</code></pre>
-
-<h3>Paramètres</h3>
-user-scalable : Indiquer la possibilité de zoomer
-initial-scale : Niveau de zoom initial
-maximum-scale : Niveau de zoom maximum
-
 
 <h2>Media queries iPhone & iPad</h2>
 
@@ -104,6 +94,18 @@ only screen and (min-device-pixel-ratio : 1.5) {
 /* Styles */
 }
 </code></pre>
+
+
+<h2>Paramètres mobile avec la balise meta</h2>
+
+<pre><code><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+</code></pre>
+
+<h2>Options</h2>
+user-scalable : Indiquer la possibilité de zoomer
+initial-scale : Niveau de zoom initial
+maximum-scale : Niveau de zoom maximum
+
 
 <h2>Image responsive</h2>
 <pre><code>img {
