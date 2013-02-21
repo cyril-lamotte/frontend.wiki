@@ -1,6 +1,14 @@
-<h2>Outils de test de résolution / pixel ratio</h2>
-* "mqtest.io":http://mqtest.io/
-* "mobitest.me":http://mobitest.me/
+<h2>Qu'est-ce que c'est ?</h2>
+
+En opposition à la création d'une version mobile dédié d'un site web, avec cette technique, un seul template HTML existe, il est simplement adapté via CSS en fonction de la largeur de l'écran qu'il soit mobile / tablette / laptop / desktop.
+Le gain est limité en phase de maquettage, mais est plus important coté développement où la charge est proche de 0.
+
+<h3>Bénéfices :</h3>
+
+* Pas de version mobile à développer et maintenir
+* L'accessibilité est maintenue car les mêmes critères s'appliquent
+* Supporté par l'écrasante majorité des mobiles
+* C'est de l'HTML5 utilisable aujourd'hui
 
 <h2>Media queries dans l'HTML</h2>
 
@@ -99,3 +107,7 @@ only screen and (min-device-pixel-ratio : 1.5) {
 
 <h2>Menu responsive</h2>
 "Selectnav.js":http://lukaszfiszer.github.com/selectnav.js/
+
+<h2>Outils de test de résolution / pixel ratio</h2>
+* "mqtest.io":http://mqtest.io/
+* "mobitest.me":http://mobitest.me/
