@@ -3,13 +3,17 @@
 En opposition à la création d'une version mobile dédié d'un site web, avec cette technique, un seul template HTML existe, il est simplement adapté via CSS en fonction de la largeur de l'écran qu'il soit mobile / tablette / laptop / desktop.
 Le gain est limité en phase de maquettage, mais est plus important coté développement où la charge est proche de 0.
 
-<h3>Bénéfices :</h3>
+<h3>Bénéfices</h3>
 
 * Pas de version mobile à développer et maintenir
 * L'accessibilité est maintenue car les mêmes critères s'appliquent
 * Supporté par l'écrasante majorité des mobiles
 * C'est de l'HTML5 utilisable aujourd'hui
 
+<h3>Exemples</h3>
+
+* "barackobama.com":http://www.barackobama.com/
+* "Sony":http://www.sony.com/index.php
 
 <h2>Comment l'implémenter ?</h2>
 
