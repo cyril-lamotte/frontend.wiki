@@ -13,12 +13,12 @@ Le gain est limité en phase de maquettage, mais est plus important coté dével
 
 <h2>Comment l'implémenter ?</h2>
 
-<h3>Dans la page HTML directement</h3>
+<h3>a. Dans le code HTML avec l'attribut media de la balise link</h3>
 
 <pre><code><link href="css/mobile.css" rel="stylesheet" type="text/css" media="handheld, only screen and (max-device-width:480px)" />
 </code></pre>
 
-<h3>Dans le CSS avec la commande</h3>
+<h3>b. Dans les CSS avec @media</h3>
 
 <pre><code>@media handheld, only screen and (max-device-width:480px) {
 }</code></pre>
