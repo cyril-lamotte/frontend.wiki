@@ -9,4 +9,6 @@ On élargi légèrement ce spectre :
 
 _Évidemment cette liste peut être élargie sur demande (avec surcout potentiel notamment pour une compatibilité IE6)_
 
-<h2>Nous optimisons la compatibilité avec les navigateurs futurs en respectant les normes HTML établies par le W3C.</h2>
+<h2>Navigateurs futurs</h2>
+
+Nous optimisons la compatibilité avec les navigateurs futurs en respectant les normes HTML établies par le W3C.
