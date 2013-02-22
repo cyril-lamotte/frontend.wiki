@@ -8,6 +8,7 @@
 * [[Débugger sur iOS]]
 * [[Compatibilité navigateurs]]
 * [[Polices]]
+* [[Maquettes graphiques]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
