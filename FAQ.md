@@ -1,6 +1,6 @@
 <h2>Questions / Réponses</h2>
 
-<h3>La police de la maquette HTML est différente de la maquette graphique.</h3>
+<h3>Pourquoi la police de la maquette HTML est différente de la maquette graphique ?</h3>
 
 La police utilisée est _police poid taille_ , elle est identique au PSD.
 Un anti-crénelage des polices, qui donne un aspect différent (lissé), est appliqué sur les maquettes graphiques par **Photoshop**, c'est juste un réglage sur le logiciel mais cet effet n'est pas reproductible dans un navigateur.
