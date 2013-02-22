@@ -9,3 +9,14 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * Type et version du système d'exploitation
 * Paramétrage du système d'exploitation
 * Navigateur
+
+<h4>Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices possibles.</h4>
+
+* FF3.6
+* IE6 + WinXP (GDI)
+* IE8 + WinXP (Cleartype)
+* IE9 + Win7 (DirectDraw + Cleartype)
+* Mac
+
+<h4>Page de test de police</h4>
+* [webfontspecimen](http://webfontspecimen.com/ )
