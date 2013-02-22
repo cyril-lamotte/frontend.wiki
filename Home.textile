@@ -9,6 +9,7 @@
 * [[Compatibilité navigateurs]]
 * [[Polices]]
 * [[Maquettes graphiques]]
+* [[Contrôle de qualité HTML]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
