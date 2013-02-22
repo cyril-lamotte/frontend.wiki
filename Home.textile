@@ -2,7 +2,6 @@
 * [[Guide de développement frontend]]
 * [[Sublime Text]]
 * [[Drupal]]
-* [[FAQ]]
 * [[Machines virtuelles]]
 * [[Ressources]]
 * [[Éditer le fichier hosts sous Mac]]
