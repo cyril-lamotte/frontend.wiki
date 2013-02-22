@@ -8,6 +8,7 @@
 * [[Éditer le fichier hosts sous Mac]]
 * [[Débugger sur iOS]]
 * [[Compatibilité navigateurs]]
+* [[Polices]]
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
