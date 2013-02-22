@@ -1,5 +1,5 @@
 <h2>Général</h2>
-* [[Guide de développement frontend]]
+
 * [[Sublime Text]]
 * [[Drupal]]
 * [[Machines virtuelles]]
@@ -8,8 +8,14 @@
 * [[Débugger sur iOS]]
 * [[Compatibilité navigateurs]]
 * [[Polices]]
-* [[Maquettes graphiques]]
+
+
+<h2>Qualité</h2>
+
+* [[Guide de développement frontend]]
 * [[Contrôle de qualité HTML]]
+* [[Maquettes graphiques]]
+
 
 <h2>Templates HTML</h2>
 * [[Template HTML]]
@@ -56,3 +62,5 @@ Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la
 * "Différences RGAA / Accessiweb":https://docs.google.com/spreadsheet/ccc?key=0AggWBHerpSe2dFdSOEhYWTBmU1ZkT3B1emlOWF8zZGc&authkey=CNf5wq4G&hl=fr&authkey=CNf5wq4G#gid=0
 * [[Liens d'évitement]]
 * [[Recommandations HTML]]
+
+
