@@ -49,6 +49,7 @@
 * [[Carousel]]
 * [[Récupérer l'ancre dans l'URL]]
 * [[Tester l'existence d'une fonction]]
+* [[Preloader]]
 
 <h2>Accessibilité</h2>
 Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la liste GTA Accessiweb (Groupe de Travail de l'Accessibilité).
