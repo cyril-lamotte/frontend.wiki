@@ -1,3 +1,11 @@
+<h2>Principes généraux</h2>
+
+* Une feuille de style de mise à zéro doit être utilisée, on privilège "normalize.css":http://necolas.github.com/normalize.css/. Ce fichier ne doit pas être modifié.
+* Les éléments de bases (p, em, strong…) sont utilisables dans tous les contextes sans ajout de style. (ex : em doit produire de l’italique, espacements entre les p).
+* Chaque élément cliquable réagit au survol ou au focus (Classiquement, un soulignement ou un changement de couleur de fond).
+* Éviter de faire dépendre le style d’un élément de son contexte. Un élément (par exemple un bouton) peut être déplacé n’importe où sans que son apparence soit altérée. Une approche Orientée Objet est privilégiée.
+* Pour permettre l’agrandissement des caractères, les zones accueillant du contenu textuel ne sont pas fixées en hauteur (height).
+
 
 <h2>Compatibilité avec Internet explorer</h2>
 
