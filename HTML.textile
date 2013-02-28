@@ -23,4 +23,5 @@ doubles. (ex : _href="test.html"_)
 
 <h2>Rubriques</h2>
 
-[[Doctype]]
+* [[Doctype]]
+* [[Liens]]
