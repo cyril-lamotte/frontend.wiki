@@ -1,7 +1,7 @@
-
 Afin de cibler des styles CSS pour Internet Explorer, ne pas créer de feuille de styles spécialisée. Utiliser la syntaxe suivante autour de la balise body pour pouvoir cibler les différentes versions d'IE :
 
-<pre><code><!--[if IE 9]><body class="ie ie9"><![endif]-->
+<pre><code>
+<!--[if IE 9]><body class="ie ie9"><![endif]-->
 <!--[if IE 8]><body class="ie ie8"><![endif]-->
 <!--[if IE 7]><body class="ie ie7"><![endif]-->
 <!--[if (gt IE 9)|!(IE)]><!--><body><!--<![endif]--></code></pre>
