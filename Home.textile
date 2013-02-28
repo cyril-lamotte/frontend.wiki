@@ -1,7 +1,6 @@
 <h2>Général</h2>
 
 * [[Sublime Text]]
-* [[Drupal]]
 * [[Machines virtuelles]]
 * [[Ressources]]
 * [[Éditer le fichier hosts sous Mac]]
