@@ -57,6 +57,7 @@ Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la
 * [[ARIA]]
 * [[Outils d'analyse]]
 * [[Images]]
+* [[Liens]]
 * [[Tableaux]]
 * [[Player vidéo]]
 * [[Fenêtres modales (popins)]]
