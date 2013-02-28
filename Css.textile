@@ -37,6 +37,7 @@ font-family: Arial, Helvetica, sans-serif; /* OK */</code></pre>
 }</code></pre>
 
 * Lisibilité : Mettre des espaces après les sélecteurs, après les accolades ouvrantes, après les « : » et les « ; » et avant les accolades fermantes.
+
 Exemple sur 1 ligne :
 
 <pre><code>.logo-baseline { position: relative; top: 14px; }</code></pre>
