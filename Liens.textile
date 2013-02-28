@@ -1,4 +1,4 @@
-<h2>Ficher en téléchargement</h2>
+<h2>Fichier en téléchargement</h2>
 
 Les liens vers des fichiers en téléchargement doivent être codés avec un title reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenêtre :
 
