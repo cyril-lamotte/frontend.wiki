@@ -9,7 +9,7 @@
 <h2>Règles d’écriture</h2>
 
 * Insérer les "feuilles de styles dans l’entête":http://developer.yahoo.com/performance/rules.html#css_top.
-* "Utiliser _<link>_ plutôt que @import":http://developer.yahoo.com/performance/rules.html#csslink
+* "Utiliser la balise _link_ plutôt que @import":http://developer.yahoo.com/performance/rules.html#csslink
 * Privilégier les « class » plutôt que les « id » dans les sélecteurs. Utiliser les « id » uniquement pour les ancres, les ensembles de liens important (ex : _div id="menu"_) et les éléments utilisés par JavaScript.
 * Utiliser les préfixes vendeurs pour les propriétés récentes (border-radius, box-shadow etc.).
 * Les noms de classes choisis sont en minuscule, et doivent être représentatif de leur fonction.
@@ -19,28 +19,35 @@
 ** :focus : pour la navigation au clavier
 ** :active : pour la navigation au clavier avec IE
 * Le focus des liens n’est jamais supprimé (outline par défaut) ; il peut en revanche être remplacé pas un autre effet graphique.
-•	Quand une image de fond est appliquée, une couleur de fond est également présente pour maintenir la lisibilité en cas d’absence de l’image ou d’agrandissement du texte.
-•	Ne pas utiliser les styles en ligne (attribut style)
-•	Les tailles de police sont spécifiées en unité relative « em ». Les marges et padding peuvent être en « px » ou « em ».
-•	Chaque utilisation de font-family indique des polices de secours
-font-family: Arial; /* KO */
-font-family: Arial, Helvetica, sans-serif; /* OK */
-•	Commenter les blocs de codes
-/* = Menu d'accès rapide = */
+* Quand une image de fond est appliquée, une couleur de fond est également présente pour maintenir la lisibilité en cas d’absence de l’image ou d’agrandissement du texte.
+* Ne pas utiliser les styles en ligne (attribut style)
+* Les tailles de police sont spécifiées en unité relative « em ». Les marges et padding peuvent être en « px » ou « em ».
+* Chaque utilisation de font-family indique des polices de secours
+
+<pre><code>font-family: Arial; /* KO */
+font-family: Arial, Helvetica, sans-serif; /* OK */</code></pre>
+
+* Commenter les blocs de codes
+
+<pre><code>/* = Menu d'accès rapide = */
 #acc-links { margin: 0; padding: 0; display: inline; }
 #acc-links li {
 	display: inline; background: none; padding: 0 0 0 0.5em;
 	margin-right: 0.5em; border-left: 1px solid #3e3d40;
-}
-•	Lisibilité : Mettre des espaces après les sélecteurs, après les accolades ouvrantes, après les « : » et les « ; » et avant les accolades fermantes.
+}</code></pre>
+
+* Lisibilité : Mettre des espaces après les sélecteurs, après les accolades ouvrantes, après les « : » et les « ; » et avant les accolades fermantes.
 Exemple sur 1 ligne :
-.logo-baseline { position: relative; top: 14px; }
+
+<pre><code>.logo-baseline { position: relative; top: 14px; }</code></pre>
+
 Exemple en multiligne :
-.logo-baseline {
+
+<pre><code>.logo-baseline {
 	position: relative;
 	top: 14px;
 }
-
+</code></pre>
 
 
 <h2>Compatibilité avec Internet explorer</h2>
