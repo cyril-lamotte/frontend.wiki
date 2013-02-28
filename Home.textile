@@ -2,7 +2,6 @@
 
 * [[Sublime Text]]
 * [[Machines virtuelles]]
-* [[Ressources]]
 * [[Éditer le fichier hosts sous Mac]]
 * [[Débugger sur iOS]]
 * [[Compatibilité navigateurs]]
