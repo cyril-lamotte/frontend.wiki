@@ -4,5 +4,5 @@
 
 <pre><code>.is-hidden { position: absolute; left: -9999px; top: 0; }</code></pre>
 
-* Une balise _form_ enveloppe chaque formulaire
+* Une balise _form_ enveloppe chaque formulaire.
 * Les ensembles de cases à cocher / boutons radio sont rassemblés dans une balise _fieldset_ (accompagnée de la balise _legend_).
