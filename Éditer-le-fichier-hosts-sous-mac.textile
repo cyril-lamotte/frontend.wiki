@@ -1,7 +1,7 @@
-* Dans Terminal, entrer :
+# Dans Terminal, entrer :
 
 <pre><code>sudo pico /etc/hosts</code></pre>
 
-* Ajouter/Modifier/Supprimer la nouvelle ligne
-* CTRL+O pour enregistrer
-* CTRL+X pour quitter
+# Ajouter/Modifier/Supprimer la nouvelle ligne
+# CTRL+O pour enregistrer
+# CTRL+X pour quitter
