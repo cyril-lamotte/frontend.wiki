@@ -37,6 +37,7 @@
 * [[SASS]]
 * [[Bootstrap]]
 * [[Convention de nommage des classes CSS]]
+* "Éditeur de dégradé CSS":http://www.colorzilla.com/gradient-editor/
 
 <h2>JavaScript</h2>
 * [[Polyfills]]
