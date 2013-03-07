@@ -41,6 +41,7 @@
 <h2>JavaScript</h2>
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
+* [[Composants de formulaire personnalisés]]
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
 * [[Position()]]
