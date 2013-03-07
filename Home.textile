@@ -43,12 +43,14 @@
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
 * [[Composants de formulaire personnalisés]]
-* [[Plugin jQuery : Collapse]]
-* [[Plugin jQuery : Datepicker]]
-* [[Position()]]
-* [[Popin Colorbox]]
-* [[Carousel]]
 * [[Récupérer l'ancre dans l'URL]]
 * [[Tester l'existence d'une fonction]]
 * [[Preloader]]
 * "Caractères spéciaux en octal":http://www.pjb.com.au/comp/diacritics.html
+
+<h3>jQuery</h3>
+* [[Carousel]]
+* [[Position()]]
+* [[Popin Colorbox]]
+* [[Plugin jQuery : Collapse]]
+* [[Plugin jQuery : Datepicker]]
