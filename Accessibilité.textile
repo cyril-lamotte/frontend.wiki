@@ -1,7 +1,6 @@
-
 <h2>Référentiels</h2>
 
-* "RGAA":http://references.modernisation.gouv.fr/rgaa-accessibilite
+* "RGAA":http://references.modernisation.gouv.fr/rgaa-accessibilite ("Version web":http://www.rgaa.net/)
 * "Référentiel AccessiWeb 2.2":http://www.accessiweb.org/index.php/accessiweb_2.2_liste_deployee.html
 
 <h2>Bonnes pratiques</h2>
