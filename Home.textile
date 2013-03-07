@@ -51,3 +51,4 @@
 * [[Récupérer l'ancre dans l'URL]]
 * [[Tester l'existence d'une fonction]]
 * [[Preloader]]
+* "Caractères spéciaux en octal":http://www.pjb.com.au/comp/diacritics.html
