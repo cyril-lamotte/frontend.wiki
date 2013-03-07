@@ -16,6 +16,7 @@ _Ce Wiki n’est pas figé, il sera mis à jour au fil des expériences ou des r
 * [[HTML]]
 * [[CSS]]
 * [[JavaScript]]
+* [[Images]]
 * [[Zone de contenu]]
 * [[Drupal]]
 * [[Ressources]]
