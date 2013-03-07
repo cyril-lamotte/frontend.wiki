@@ -54,7 +54,7 @@ Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la
 
 * [[ARIA]]
 * [[Outils d'analyse]]
-* [[Images]]
+* [[Images accessibles]]
 * [[Liens]]
 * [[Tableaux]]
 * [[Player vidéo]]
