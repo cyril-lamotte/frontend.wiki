@@ -10,6 +10,7 @@
 
 <h2>Qualité</h2>
 
+* [[Accessibilité]]
 * [[Guide de développement frontend]]
 * [[Contrôle de qualité HTML]]
 * [[Maquettes graphiques]]
@@ -48,17 +49,3 @@
 * [[Récupérer l'ancre dans l'URL]]
 * [[Tester l'existence d'une fonction]]
 * [[Preloader]]
-
-<h2>Accessibilité</h2>
-Je liste ici les bonnes pratiques d'accessibilité rencontrées notamment sur la liste GTA Accessiweb (Groupe de Travail de l'Accessibilité).
-
-* [[ARIA]]
-* [[Outils d'analyse]]
-* [[Images accessibles]]
-* [[Liens]]
-* [[Tableaux]]
-* [[Player vidéo]]
-* [[Fenêtres modales (popins)]]
-* "Différences RGAA / Accessiweb":https://docs.google.com/spreadsheet/ccc?key=0AggWBHerpSe2dFdSOEhYWTBmU1ZkT3B1emlOWF8zZGc&authkey=CNf5wq4G&hl=fr&authkey=CNf5wq4G#gid=0
-* [[Liens d'évitement]]
-* [[Recommandations HTML]]
