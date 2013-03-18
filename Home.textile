@@ -1,6 +1,6 @@
 <h2>Sommaire</h2>
 
-* "Général":#gnral
+* "Général":https://github.com/cyril-lamotte/frontend/wiki#gnral
 
 
 <h2>Général</h2>
