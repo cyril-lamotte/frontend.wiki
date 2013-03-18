@@ -1,5 +1,5 @@
 * "Doctype":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#doctype
-* "Head":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#head
+* "Head":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#documenthead
 * "Body":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#body
 * "Corps de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#corps-de-page
 * "Header":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#header
@@ -16,7 +16,7 @@
 </html>
 </code></pre>
 
-<h2>Head</h2>
+<h2>Document Head</h2>
 
 <pre><code><head>
 
