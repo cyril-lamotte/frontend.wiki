@@ -1,6 +1,6 @@
 <h2>Sommaire</h2>
 
-* "Général":#general
+* "Général":#gnral
 
 
 <h2>Général</h2>
