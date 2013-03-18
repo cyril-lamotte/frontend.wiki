@@ -99,7 +99,7 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 
 
 <h2>Contenu</h2>
-[[Contenu WYSIWIG]]
+[[Contenu WYSIWYG]]
 
 <h2>Scripts</h2>
 
