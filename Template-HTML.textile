@@ -1,4 +1,11 @@
 * "Doctype":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#doctype
+* "Head":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#head
+* "Body":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#body
+* "Header":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#header
+* "Footer":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#footer
+* "Scripts":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#script
+
+
 
 <h2>Doctype</h2>
 
