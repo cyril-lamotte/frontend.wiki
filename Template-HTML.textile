@@ -5,7 +5,7 @@
 * "Footer":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#footer
 * "Scripts":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#script
 
-
+***
 
 <h2>Doctype</h2>
 
