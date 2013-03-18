@@ -3,7 +3,7 @@
 * "Body":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#body
 * "Corps de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#corps-de-page
 * "Header":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#header
-* "Footer":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#footer
+* "Pied de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#pieddepage
 * "Scripts":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#scripts
 
 ***
@@ -62,7 +62,7 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 </code></pre>
 
 
-<h2>Footer</h2>
+<h2>Footer (pied de page)</h2>
 
 <pre><code><div class="footer">
 
@@ -94,22 +94,6 @@ La balise body avec des commentaires conditionnels pour cibler des versions spé
 </div><!--/page-->
 </code></pre>
 
-<h2>Navigation</h2>
-
-<pre><code><div class="nav">
-	
-	<ul>
-		<li><a href="#">Page 1</a></li>
-		<li><a href="#">Page 2</a></li>
-		<li><a href="#">Page 3</a></li>
-	</ul>
-
-</div><!-- /nav --></code></pre>
-
-
-
-<h2>Contenu</h2>
-[[Contenu WYSIWYG]]
 
 <h2>Scripts</h2>
 
