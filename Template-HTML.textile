@@ -1,9 +1,9 @@
 * "Doctype":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#doctype
 * "Head":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#documenthead
 * "Body":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#body
-* "Corps de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#corps-de-page
 * "Header":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#header
-* "Pied de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#pieddepage
+* "Pied de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#footer-pied-de-page
+* "Corps de page":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#corps-de-page
 * "Scripts":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#scripts
 
 ***
@@ -16,7 +16,7 @@
 </html>
 </code></pre>
 
-<h2>Document Head</h2>
+<h2>Head (entête)</h2>
 
 <pre><code><head>
 
