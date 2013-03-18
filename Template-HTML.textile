@@ -1,7 +1,7 @@
-<h2>Doctype</h2>
 
 * "Doctype":#doctype
 
+<h2>Doctype</h2>
 
 <pre><code><!DOCTYPE HTML>
 <html lang="fr" xml:lang="fr">
