@@ -1,6 +1,6 @@
 <h2>Doctype</h2>
 
-* "Doctype":doctype
+* "Doctype":#doctype
 
 
 <pre><code><!DOCTYPE HTML>
