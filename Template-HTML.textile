@@ -1,5 +1,4 @@
-
-* "Doctype":#doctype
+* "Doctype":https://github.com/cyril-lamotte/frontend/wiki/Template-HTML#doctype
 
 <h2>Doctype</h2>
 
