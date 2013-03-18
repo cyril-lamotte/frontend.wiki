@@ -1,6 +1,12 @@
 <h2>Sommaire</h2>
 
 * "Général":https://github.com/cyril-lamotte/frontend/wiki#gnral
+* "Qualité":https://github.com/cyril-lamotte/frontend/wiki#qualit
+* "Templates HTML":https://github.com/cyril-lamotte/frontend/wiki#qualit
+* "CSS":https://github.com/cyril-lamotte/frontend/wiki#css
+* "JavaScript":https://github.com/cyril-lamotte/frontend/wiki#javascript
+
+
 
 
 <h2>Général</h2>
