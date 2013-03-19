@@ -36,11 +36,13 @@ Apparait à la première tabulation (sur le modèle du "Site de la BBC":http://w
 
 Mettre en évidence les destinations des liens d'évitement
 
+<h3>A exécuter au chargement de la page</h3>
+
 <pre><code>// Mettre en évidence les destinations des liens d'évitement
 $('#acc-links a')
 	.bind('focus blur', toggleTarget);</code></pre>
 
-
+<h3>Fonction</h3>
 
 <pre><code>/* Mettre en évidence les destinations des liens d'évitement */
 function toggleTarget() {
