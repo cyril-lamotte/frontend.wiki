@@ -31,3 +31,19 @@ Apparait à la première tabulation (sur le modèle du "Site de la BBC":http://w
 
 .target { outline: 2px dashed red; overflow: hidden; }
 </pre>
+
+<h2>JavaScript</h2>
+
+Mettre en évidence les destinations des liens d'évitement
+
+<pre><code>// Mettre en évidence les destinations des liens d'évitement
+$('#acc-links a')
+	.bind('focus', toggleTarget)
+	.bind('blur', toggleTarget);</code></pre>
+
+
+
+<pre><code>/* Mettre en évidence les destinations des liens d'évitement */
+function toggleTarget() {
+	$( this.hash ).toggleClass( 'target' );
+}</code></pre>
