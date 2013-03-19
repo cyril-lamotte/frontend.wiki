@@ -38,8 +38,7 @@ Mettre en évidence les destinations des liens d'évitement
 
 <pre><code>// Mettre en évidence les destinations des liens d'évitement
 $('#acc-links a')
-	.bind('focus', toggleTarget)
-	.bind('blur', toggleTarget);</code></pre>
+	.bind('focus blur', toggleTarget);</code></pre>
 
 
 
