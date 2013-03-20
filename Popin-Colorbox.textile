@@ -87,6 +87,32 @@ $('.popin-trigger').live('click', function(event) {
 });
 </pre>
 
+
+<h3>iFrame</h3>
+
+<pre>
+// Colorbox
+$('.popin-trigger').live('click', function(event) {
+	$.fn.colorbox({
+		iframe: true,
+		width: '450',
+		height: '60%',
+		opacity: 0.8,
+		overlayClose: true,
+		close: 'Fermer',
+		onOpen: function() {
+			$('a, :input, object').attr('tabindex', '-1');
+		},
+		onClosed: function() {
+			$('a, :input, object').attr('tabindex', '0');
+		}
+	});
+
+	return false;
+});
+</pre>
+
+
 <h3>Éviter les erreurs si le script n'est pas inséré</h3>
 <pre>
 if( $.fn.colorbox )
