@@ -39,6 +39,7 @@
 
 <h2>CSS</h2>
 * [[Templates CSS]]
+* [[CSS3]]
 * [[Centrer verticalement]]
 * [[Styler placeholder]]
 * [[Boutons]]
