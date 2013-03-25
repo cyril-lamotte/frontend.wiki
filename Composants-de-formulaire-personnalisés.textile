@@ -3,4 +3,4 @@
 
 <h2>Avec accessibilité</h2>
 
-"456bereastreet (Select uniquement)":http://www.456bereastreet.com/archive/201111/an_accessible_keyboard_friendly_custom_select_menu/
+* "456bereastreet (Select uniquement)":http://www.456bereastreet.com/archive/201111/an_accessible_keyboard_friendly_custom_select_menu/
