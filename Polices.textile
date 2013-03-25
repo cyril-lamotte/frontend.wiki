@@ -19,4 +19,4 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * Mac
 
 <h3>Page de test de police</h3>
-* [webfontspecimen](http://webfontspecimen.com/)
+* "WebFontSpécimen":http://webfontspecimen.com
