@@ -62,5 +62,6 @@
 * [[Carousel]]
 * [[Position()]]
 * [[Popin Colorbox]]
+* "scrollTo":https://github.com/flesler/jquery.scrollTo
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
