@@ -21,3 +21,10 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 <h3>Page de test de police</h3>
 * "WebFontSpécimen":http://webfontspecimen.com
 * "Polices communes Mac - Windows":http://www.ampsoft.net/webdesign-l/WindowsMacFonts.html
+
+<h3>Générateurs de fonts</h3>
+* "Font squirrel":http://www.fontsquirrel.com/tools/webfont-generator
+* "freefontconverter":http://www.freefontconverter.com/
+* "ttf 2 eot":http://www.kirsle.net/wizards/ttf2eot.cgi
+* "otf 2 woff":http://orionevent.comxa.com/otf2woff.html
+
