@@ -1,5 +1,6 @@
 <h2>Ressources</h2>
 
+* [Support de CSS3](http://fmbip.com/litmus)
 * Syntaxe des effets CSS3 : [css3please](http://css3please.com/)
 * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
 
