@@ -10,13 +10,14 @@
 
 <h2>Général</h2>
 
-* [[Sublime Text]]
-* [[Machines virtuelles]]
-* [[Éditer le fichier hosts sous Mac]]
-* [[Débugger sur iOS]]
 * [[Compatibilité navigateurs]]
-* [[Polices]]
+* [[Débugger sur iOS]]
+* [[Éditer le fichier hosts sous Mac]]
 * [[Emailling]]
+* [[Machines virtuelles]]
+* [[Placeholder]]
+* [[Polices]]
+* [[Sublime Text]]
 
 <h2>Qualité</h2>
 
