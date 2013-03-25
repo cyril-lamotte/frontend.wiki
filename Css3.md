@@ -6,3 +6,4 @@
 <h2>Compatibilité Internet Explorer</h2>
 
 * [CSS3pie](ttp://css3pie.com/)
+* [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
