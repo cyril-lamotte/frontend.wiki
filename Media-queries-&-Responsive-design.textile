@@ -61,3 +61,17 @@ Ce code permet un redimensionnement automatiques des images, elles ne dépassero
 <h2>Outils de test de résolution / pixel ratio</h2>
 * "mqtest.io":http://mqtest.io/
 * "mobitest.me":http://mobitest.me/
+
+<h2>Media queries avec Javascript</h2>
+
+La syntaxe des *media queries* peut-être utilisée pour déclencher des scripts avec la méthode "matchMedia".
+
+<pre><code>if (window.matchMedia("(min-width: 600px)").matches) {
+  /* La largeur minimum de l'affichage est 600 px inclus */
+} else {
+  /* L'affichage est inférieur à 600px de large */
+}</code></pre>
+
+
+* "matchMedia sur Alsacréations":http://www.alsacreations.com/article/lire/1500-matchmedia-javascript-media-queries.html
+
