@@ -33,6 +33,20 @@ En opposition à la création d'une version mobile dédié d'un site web, avec c
 @media only screen and (max-width: 480px) {}</code></pre>
 
 
+<h3>c. Media queries avec Javascript</h3>
+
+La syntaxe des *media queries* peut-être utilisée pour déclencher des scripts avec la méthode "matchMedia".
+
+<pre><code>if (window.matchMedia("(min-width: 600px)").matches) {
+  /* La largeur minimum de l'affichage est 600 px inclus */
+} else {
+  /* L'affichage est inférieur à 600px de large */
+}</code></pre>
+
+
+* "matchMedia sur Alsacréations":http://www.alsacreations.com/article/lire/1500-matchmedia-javascript-media-queries.html
+
+
 <h2>Paramètres mobile avec la balise meta</h2>
 
 <pre><code><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
@@ -62,16 +76,4 @@ Ce code permet un redimensionnement automatiques des images, elles ne dépassero
 * "mqtest.io":http://mqtest.io/
 * "mobitest.me":http://mobitest.me/
 
-<h2>Media queries avec Javascript</h2>
-
-La syntaxe des *media queries* peut-être utilisée pour déclencher des scripts avec la méthode "matchMedia".
-
-<pre><code>if (window.matchMedia("(min-width: 600px)").matches) {
-  /* La largeur minimum de l'affichage est 600 px inclus */
-} else {
-  /* L'affichage est inférieur à 600px de large */
-}</code></pre>
-
-
-* "matchMedia sur Alsacréations":http://www.alsacreations.com/article/lire/1500-matchmedia-javascript-media-queries.html
 
