@@ -26,13 +26,6 @@ En opposition à la création d'une version mobile dédié d'un site web, avec c
 <pre><code>@media handheld, only screen and (max-device-width:480px) {
 }</code></pre>
 
-
-<h2>Media queries iPhone & iPad</h2>
-
-<pre><code>@media only screen and (max-device-width: 480px), only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
-</code></pre>
-
-
 <h2>Media queries</h2>
 
 <pre><code>/* Petits écrans - tablettes - smartphones */
