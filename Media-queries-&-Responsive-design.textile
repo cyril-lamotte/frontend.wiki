@@ -38,13 +38,16 @@ En opposition à la création d'une version mobile dédié d'un site web, avec c
 <pre><code><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
 </code></pre>
 
-<h2>Options</h2>
+<h3>Options</h3>
 user-scalable : Indiquer la possibilité de zoomer
 initial-scale : Niveau de zoom initial
 maximum-scale : Niveau de zoom maximum
 
 
-<h2>Image responsive</h2>
+<h2>Images responsives</h2>
+
+Ce code permet un redimensionnement automatiques des images, elles ne dépasseront jamais de leur conteneur.
+
 <pre><code>img {
 	max-width: 100%;
 	height: auto;
