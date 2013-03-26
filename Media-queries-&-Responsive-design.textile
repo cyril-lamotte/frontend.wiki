@@ -23,11 +23,6 @@ En opposition à la création d'une version mobile dédié d'un site web, avec c
 
 <h3>b. Dans les CSS avec @media</h3>
 
-<pre><code>@media handheld, only screen and (max-device-width:480px) {
-}</code></pre>
-
-<h2>Media queries</h2>
-
 <pre><code>/* Petits écrans - tablettes - smartphones */
 @media only screen and (max-width: 950px) {}</code></pre>
 
