@@ -1,5 +1,6 @@
 * "uniformjs":http://uniformjs.com/
 * "customselect":http://adam.co/lab/jquery/customselect/
+* "iCheck":http://damirfoy.com/iCheck/
 
 <h2>Avec accessibilité</h2>
 
