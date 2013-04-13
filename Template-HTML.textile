@@ -8,6 +8,8 @@
 
 ***
 
+"Template global":http://dabblet.com/gist/5378510
+
 <h2>Doctype</h2>
 
 <pre><code><!DOCTYPE HTML>
