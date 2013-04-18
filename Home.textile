@@ -63,6 +63,7 @@
 <h3>jQuery</h3>
 * [[Carousel]]
 * [[Position()]]
+* [[Popin]]
 * [[Popin Colorbox]]
 * "scrollTo":https://github.com/flesler/jquery.scrollTo
 * [[Plugin jQuery : Collapse]]
