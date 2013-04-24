@@ -1,13 +1,9 @@
-
 <h2>Fallback placeholder HTML5</h2>
 
-<pre><code>
-// Fallback placeholder HTML5
+<pre><code>// Fallback placeholder HTML5
 if( ! Modernizr.input.placeholder)
 	jQuery('input[placeholder], textarea[placeholder]').placeholder();
 </code></pre>
-
-***
 
 <h2>Styler le placeholder HTML5</h2>
 
