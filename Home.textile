@@ -42,7 +42,7 @@
 * [[Templates CSS]]
 * [[CSS3]]
 * [[Centrer verticalement]]
-* [[Styler placeholder]]
+* [[Placeholder HTML5]]
 * [[Boutons]]
 * [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
@@ -52,6 +52,7 @@
 * "Émuler position: fixed avec IE6":https://gist.github.com/cyril-lamotte/5444366
 
 <h2>JavaScript</h2>
+* [[Placeholder HTML5]]
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
 * [[Composants de formulaire personnalisés]]
