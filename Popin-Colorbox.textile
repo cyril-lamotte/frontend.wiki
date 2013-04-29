@@ -126,3 +126,9 @@ if( $.fn.colorbox )
 	$.fn.colorbox.close();
 });
 </pre>
+
+Fermer une popin iframe
+
+<pre><code>$('button.icon-cancel').click(function() {
+	window.parent.$.fn.colorbox.close();
+});</code></pre>
