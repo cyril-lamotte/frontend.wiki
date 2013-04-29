@@ -51,7 +51,8 @@
 * [[Convention de nommage des classes CSS]]
 * "Émuler position: fixed avec IE6":https://gist.github.com/cyril-lamotte/5444366
 
-<h2>JavaScript</h2>
+<h2>Scripts</h2>
+* "Autocomplétion avec jQuery UI":https://gist.github.com/cyril-lamotte/5480296
 * [[Placeholder HTML5]]
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
@@ -61,6 +62,7 @@
 * [[Preloader]]
 * "Caractères spéciaux en octal":http://www.pjb.com.au/comp/diacritics.html
 * "Plugin pour la gestion du clavier":https://github.com/marquete/kibo
+
 
 <h3>jQuery</h3>
 * [[Carousel]]
