@@ -1,3 +1,3 @@
 <h2>Collection de formulaires</h2>
 * "Base d'un formulaire":http://codepen.io/cyril-lamotte/pen/iJdKk
-* "http://codepen.io/collection/rwgEy":Collection
+* "Collection":http://codepen.io/collection/rwgEy
