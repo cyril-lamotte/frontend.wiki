@@ -2,15 +2,6 @@
 
 * "http://codepen.io/collection/rwgEy":http://codepen.io/collection/rwgEy
 
-<h2>Types de champs</h2>
-
-* [[Champ texte - text]] ~ [ CSS : [[Styler placeholder]] ]
-* [[Liste de choix - select]]
-* [[Zone de texte - textarea]]
-* [[Cases à cocher et boutons radios (checkbox et radio)]]
-* [[Champ Fichier - file]]
-* [[Boutons - submit]]
-
 <h2>Ensemble de champs</h2>
 * [[Date]]
 
