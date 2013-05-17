@@ -31,7 +31,9 @@
 * "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
 * "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
 * [[Menu d'accès rapide]]
-* [[Formulaires]]
+* Formulaires
+** "Base d'un formulaire":http://codepen.io/cyril-lamotte/pen/iJdKk
+** "Collection":http://codepen.io/collection/rwgEy
 * [[iframe]]
 * [[Fil d'Ariane]]
 * [[Barre d'outils]]
