@@ -1,2 +1,1 @@
-
-* "Grille HTML":http://codepen.io/cyril-lamotte/details/Kneaj
+* "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
