@@ -1,8 +1,0 @@
-[[Formulaires]] / Types de champs
-
-<h2>HTML</h2>
-
-<pre>
-<label for="champ">Envoyer un fichier</label>
-<input type="file" id="champ" name="champ" />
-</pre>
