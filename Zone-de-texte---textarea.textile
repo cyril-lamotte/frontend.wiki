@@ -1,8 +1,0 @@
-[[Formulaires]] / Types de champs
-
-<h2>HTML</h2>
-
-<pre>
-<label for="champ">Zone de texte</label>
-<textarea name="champ" value="champ" cols="50" rows="5">Message par défaut</textarea>
-</pre>
