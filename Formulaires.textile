@@ -1,31 +1,4 @@
-<h2>Formulaire</h2>
-
-<pre><form action="#" method="post">
-
-	<div class="form-row">
-		[champ]
-	</div>
-
-	<div class="form-row">
-		[champ]
-	</div>
-</form>
-</pre>
-
 <h2>Collection de formulaires</h2>
 
-* "http://codepen.io/collection/rwgEy":http://codepen.io/collection/rwgEy
-
-
-
-***
-
-<h2>Options de mise en forme</h2>
-<h3>form-no-label : Ligne sans label visible</h3>
-ex: Complément d'adresse
-
-<pre><code><div class="form-row form-no-label"></div></code></pre>
-
-<h3>form-no-separator : Supprimer l'espacement avant la ligne suivante</h3>
-
-<pre><div class="form-row no-separator"></div></pre>
+* "Base d'un formulaire ":http://codepen.io/cyril-lamotte/pen/iJdKk
+* "http://codepen.io/collection/rwgEy":Collection
