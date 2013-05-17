@@ -17,6 +17,7 @@
 * [[Machines virtuelles]]
 * [[Placeholder]]
 * [[Polices]]
+* [[Snippets]]
 * [[Sublime Text]]
 
 <h2>Qualité</h2>
