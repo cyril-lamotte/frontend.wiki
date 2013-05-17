@@ -1,3 +1,2 @@
-
-* "Gallerie de snippets":http://codepen.io/cyril-lamotte/public/
+* "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
 * "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
