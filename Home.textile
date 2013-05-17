@@ -17,7 +17,6 @@
 * [[Machines virtuelles]]
 * [[Placeholder]]
 * [[Polices]]
-* [[Snippets]]
 * [[Sublime Text]]
 
 <h2>Qualité</h2>
@@ -29,11 +28,11 @@
 
 
 <h2>Templates HTML</h2>
-* [[Template HTML]]
+* "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
+* "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
 * [[Menu d'accès rapide]]
 * [[Formulaires]]
 * [[iframe]]
-* [[Grille]]
 * [[Fil d'Ariane]]
 * [[Barre d'outils]]
 * [[Carte de France cliquable par département]]
