@@ -1,3 +1,7 @@
+<h2>Collection de formulaires</h2>
+
+* "http://codepen.io/collection/rwgEy":http://codepen.io/collection/rwgEy
+
 <h2>Types de champs</h2>
 
 * [[Champ texte - text]] ~ [ CSS : [[Styler placeholder]] ]
@@ -9,10 +13,6 @@
 
 <h2>Ensemble de champs</h2>
 * [[Date]]
-
-<h2>Formulaires classiques</h2>
-* [[Formulaire de connexion]]
-* [[Formulaire de recherche]]
 
 
 <h2>Formulaire</h2>
