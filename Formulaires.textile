@@ -1,11 +1,3 @@
-<h2>Collection de formulaires</h2>
-
-* "http://codepen.io/collection/rwgEy":http://codepen.io/collection/rwgEy
-
-<h2>Ensemble de champs</h2>
-* [[Date]]
-
-
 <h2>Formulaire</h2>
 
 <pre><form action="#" method="post">
@@ -19,6 +11,12 @@
 	</div>
 </form>
 </pre>
+
+<h2>Collection de formulaires</h2>
+
+* "http://codepen.io/collection/rwgEy":http://codepen.io/collection/rwgEy
+
+
 
 ***
 
