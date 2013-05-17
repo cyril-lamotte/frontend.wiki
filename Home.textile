@@ -28,16 +28,22 @@
 
 
 <h2>Templates HTML</h2>
+
 * "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
 * "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
-* [[Menu d'accès rapide]]
+
+* Composants
+** [[iframe]]
+** [[Fil d'Ariane]]
+** [[Barre d'outils]]
+** [[Carte de France cliquable par département]]
+
+* Accessibilité
+** "Menu d'accès rapide":http://codepen.io/cyril-lamotte/pen/DFiaE
+
 * Formulaires
 ** "Base d'un formulaire":http://codepen.io/cyril-lamotte/pen/iJdKk
 ** "Collection":http://codepen.io/collection/rwgEy
-* [[iframe]]
-* [[Fil d'Ariane]]
-* [[Barre d'outils]]
-* [[Carte de France cliquable par département]]
 
 
 <h2>CSS</h2>
