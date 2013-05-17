@@ -15,7 +15,6 @@
 * [[Éditer le fichier hosts sous Mac]]
 * [[Emailling]]
 * [[Machines virtuelles]]
-* [[Placeholder]]
 * [[Polices]]
 * [[Sublime Text]]
 
@@ -31,6 +30,11 @@
 
 * "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
 * "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
+
+* [[Faux contenus]]
+** "Lorem Ipsum":http://fr.lipsum.com/feed/html
+** "Images placehold.it":http://placehold.it/ ("Exemple direct":http://placehold.it/350x150/CCCCCC.png)
+** "Placekitten":http://placekitten.com/
 
 * Composants
 ** [[iframe]]
