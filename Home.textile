@@ -48,7 +48,8 @@
 * Formulaires
 ** "Base d'un formulaire":http://codepen.io/cyril-lamotte/pen/iJdKk
 ** "Collection":http://codepen.io/collection/rwgEy
-
+** "Placeholder":http://codepen.io/cyril-lamotte/pen/ezuIL
+*** test
 
 <h2>CSS</h2>
 * [[Templates CSS]]
