@@ -68,7 +68,6 @@
 * [[Templates CSS]]
 * [[CSS3]]
 * [[Centrer verticalement]]
-* [[Boutons]]
 * [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
 * [[SASS]]
