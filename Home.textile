@@ -75,7 +75,6 @@
 
 <h2>Scripts</h2>
 * "Autocomplétion avec jQuery UI":https://gist.github.com/cyril-lamotte/5480296
-* [[Placeholder HTML5]]
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
 * [[Composants de formulaire personnalisés]]
