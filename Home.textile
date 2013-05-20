@@ -56,6 +56,7 @@
 *** "Sélection de fichier":http://codepen.io/cyril-lamotte/pen/lIyck
 *** "Sélection de date":http://codepen.io/cyril-lamotte/pen/Dfgyo
 *** "Boutons de validation":http://codepen.io/cyril-lamotte/pen/gLElo
+
 ** Formulaires complets
 ** "Formulaire de connexion":http://codepen.io/cyril-lamotte/pen/vrBpz
 ** "Formulaire de recherche":http://codepen.io/cyril-lamotte/pen/qtsfp
