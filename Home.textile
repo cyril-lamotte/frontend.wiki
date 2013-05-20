@@ -38,7 +38,6 @@
 ** [[Barre d'outils]]
 ** [[Carte de France cliquable par département]]
 ** [[Fil d'Ariane]]
-** "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
 ** "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
 ** [[iframe]]
 
