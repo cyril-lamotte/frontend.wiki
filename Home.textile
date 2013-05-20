@@ -45,8 +45,9 @@
 * Accessibilité
 ** "Menu d'accès rapide":http://codepen.io/cyril-lamotte/pen/DFiaE
 
-* Formulaires
+<h3>Formulaires</h3>
 ** "Base d'un formulaire":http://codepen.io/cyril-lamotte/pen/iJdKk
+** "Supprimer l’espace intérieur des buttons ou input dans Firefox":http://codepen.io/cyril-lamotte/pen/LtjJI
 ** "Placeholder":http://codepen.io/cyril-lamotte/pen/ezuIL
 ** Champs
 *** "Zone de texte":http://codepen.io/cyril-lamotte/pen/ezuIL
