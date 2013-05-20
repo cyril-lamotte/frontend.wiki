@@ -29,19 +29,21 @@
 
 <h2>Templates HTML</h2>
 
-* "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
-* "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
-
 * Faux contenus
 ** "Lorem Ipsum":http://fr.lipsum.com/feed/html
 ** "Images placehold.it":http://placehold.it/ ("Exemple direct":http://placehold.it/350x150/CCCCCC.png)
 ** "Placekitten":http://placekitten.com/
 
 * Composants
-** [[iframe]]
-** [[Fil d'Ariane]]
 ** [[Barre d'outils]]
 ** [[Carte de France cliquable par département]]
+** [[Fil d'Ariane]]
+** "Gallerie de snippets":http://codepen.io/cyril-lamotte/collections/
+** "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
+** [[iframe]]
+
+
+
 
 * Accessibilité
 ** "Menu d'accès rapide":http://codepen.io/cyril-lamotte/pen/DFiaE
