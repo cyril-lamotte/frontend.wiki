@@ -18,6 +18,8 @@
 * [[Polices]]
 * [[Sublime Text]]
 
+***
+
 <h2>Qualité</h2>
 
 * [[Accessibilité]]
@@ -29,23 +31,18 @@
 
 <h2>Templates HTML</h2>
 
-* Faux contenus
-** "Lorem Ipsum":http://fr.lipsum.com/feed/html
-** "Images placehold.it":http://placehold.it/ ("Exemple direct":http://placehold.it/350x150/CCCCCC.png)
-** "Placekitten":http://placekitten.com/
-
 * Composants
+** "Menu d'accès rapide (Accessibilité)":http://codepen.io/cyril-lamotte/pen/DFiaE
 ** [[Barre d'outils]]
 ** [[Carte de France cliquable par département]]
 ** [[Fil d'Ariane]]
 ** "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
 ** [[iframe]]
 
-
-
-
-* Accessibilité
-** "Menu d'accès rapide":http://codepen.io/cyril-lamotte/pen/DFiaE
+* Faux contenus
+** "Lorem Ipsum":http://fr.lipsum.com/feed/html
+** "Images placehold.it":http://placehold.it/ ("Exemple direct":http://placehold.it/350x150/CCCCCC.png)
+** "Placekitten":http://placekitten.com/
 
 * Formulaires
 ** "Base d'un formulaire":http://codepen.io/cyril-lamotte/pen/iJdKk
