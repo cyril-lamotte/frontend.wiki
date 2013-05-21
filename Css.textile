@@ -54,3 +54,4 @@ Exemple en multiligne :
 
 * [[Compatibilité avec Internet explorer]]
 * [[Textes en majuscules]]
+* [[Convention de nommage des classes CSS]]
