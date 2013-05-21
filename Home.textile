@@ -54,7 +54,13 @@
 
 <h2>CSS</h2>
 * [[Templates CSS]]
-* [[CSS3]]
+* CSS3
+** [Support de CSS3](http://fmbip.com/litmus)
+** Syntaxe des effets CSS3 : [css3please](http://css3please.com/)
+** [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
+** Compatibilité avec Internet Explorer
+*** [CSS3pie](ttp://css3pie.com/)
+*** [RGBa](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
 * [[Centrer verticalement]]
 * [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
