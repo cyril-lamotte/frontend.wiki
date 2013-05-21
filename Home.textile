@@ -19,6 +19,7 @@
 
 <h2>Templates HTML</h2>
 
+* "Template de page":http://codepen.io/cyril-lamotte/pen/nwpGC
 * Composants
 ** "Menu d'accès rapide (Accessibilité)":http://codepen.io/cyril-lamotte/pen/DFiaE
 ** [[Barre d'outils]]
