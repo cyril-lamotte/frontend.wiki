@@ -61,13 +61,13 @@
 ** Compatibilité avec Internet Explorer
 *** "CSS3pie":http://css3pie.com/
 *** "RGBa":http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer
-* [[Centrer verticalement]]
-* [[Curseur personnalisé]]
 * [[Media queries & Responsive design]]
 * [[SASS]]
 * [[Bootstrap]]
-* [[Convention de nommage des classes CSS]]
-* "Émuler position: fixed avec IE6":https://gist.github.com/cyril-lamotte/5444366
+* Snippets
+** "Comment centrer verticalement sur tous les navigateurs ?":http://www.alsacreations.com/tuto/lire/1032-comment-centrer-verticalement-sur-tous-les-navigateurs.html (Alsacréations)
+** [[Curseur personnalisé]]
+** "Émuler position: fixed avec IE6":https://gist.github.com/cyril-lamotte/5444366
 
 ***
 
