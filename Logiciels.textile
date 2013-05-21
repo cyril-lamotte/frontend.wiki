@@ -8,6 +8,7 @@
 ** "Clover":http://ejie.me/ - _Onglet avec l'explorateur windows_
 
 * Image
+** "Colormania":http://www.blacksunsoftware.com/colormania.html
 ** "PngOptimizer":http://psydk.org/PngOptimizer.php
 ** "TweakPNG":http://entropymine.com/jason/tweakpng/
 ** Suite Adobe (Photoshop / Illustrator)
