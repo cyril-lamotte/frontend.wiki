@@ -5,19 +5,6 @@
 * "Templates HTML":https://github.com/cyril-lamotte/frontend/wiki#templates-html
 * "CSS":https://github.com/cyril-lamotte/frontend/wiki#css
 * "JavaScript":https://github.com/cyril-lamotte/frontend/wiki#javascript
-* [[Logiciels]]
-
-***
-
-<h2>Général</h2>
-
-* [[Compatibilité navigateurs]]
-* [[Débugger sur iOS]]
-* [[Éditer le fichier hosts sous Mac]]
-* [[Emailling]]
-* [[Machines virtuelles]]
-* [[Polices]]
-* [[Sublime Text]]
 
 ***
 
@@ -97,3 +84,17 @@
 * "scrollTo":https://github.com/flesler/jquery.scrollTo
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
+
+***
+
+<h2>Divers</h2>
+
+* [[Compatibilité navigateurs]]
+* [[Débugger sur iOS]]
+* [[Éditer le fichier hosts sous Mac]]
+* [[Emailling]]
+* [[Logiciels]]
+* [[Machines virtuelles]]
+* [[Polices]]
+* [[Sublime Text]]
+
