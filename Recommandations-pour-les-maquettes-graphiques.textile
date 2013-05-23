@@ -1,15 +1,7 @@
 <h2>Objectif</h2>
 
 Les maquettes graphiques contiennent certains éléments difficilement intégrables, inaccessibles, non-optimisé ou faisant appel à des techniques non-standard et donc non-conseillées.
-
-Cette page liste des cas rencontrés appuyés par des exemples concrets. Il n’est pas figé et évoluera au gré des remarques et des évolutions des méthodes d’intégration.
-
-<h2>Livrables</h2>
-<h3>Organisation des PSD</h3>
-
-* Dossiers rangés et nommés de façon pertinente
-* Si des effets de survol ou autres états particuliers sont présent, nommer les calques en conséquence (ex : hover / survol) (Utiliser les compositions de calques)
-* Supprimer les dossiers / calques inutiles pour alléger le fichier
+Cette page liste les cas rencontrés couramment.
 
 <h2>Difficultés techniques</h2>
 <h3>Bouton "parcourir"</h3>
@@ -31,3 +23,10 @@ Il existe des techniques en JavaScript pour les remplacer par du HTML stylable, 
 * Listes de sélection
 * Boutons « Parcourir »
 
+
+<h2>Livrables</h2>
+<h3>Organisation des PSD</h3>
+
+* Dossiers rangés et nommés de façon pertinente.
+* Si des effets de survol ou autres états particuliers sont présent, nommer les calques en conséquence (ex: hover / survol / actif) (Utiliser les compositions de calques).
+* Supprimer les dossiers / calques inutiles pour alléger le fichier.
