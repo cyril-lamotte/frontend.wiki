@@ -1,9 +1,19 @@
-<h2>Qualité</h2>
+<h2>Qualité / projet</h2>
 
 * [[Accessibilité]]
 * [[Guide de développement frontend]]
 * [[Contrôle de qualité HTML]]
 * [[Maquettes graphiques]]
+* Questions projet
+** [[Compatibilité navigateurs]]
+** [[Polices]]
+* Workflow
+** "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
+** [[Machines virtuelles]]
+** [[Éditer le fichier hosts sous Mac]]
+** [[Logiciels]]
+** [[Sublime Text]]
+
 
 ***
 
@@ -17,6 +27,7 @@
 ** [[Fil d'Ariane]]
 ** "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
 ** [[iframe]]
+** [Support du HTML et CSS dans les clients courants](http://www.campaignmonitor.com/css/)
 
 * Faux contenus
 ** "Lorem Ipsum":http://fr.lipsum.com/feed/html
@@ -81,22 +92,3 @@
 * "scrollTo":https://github.com/flesler/jquery.scrollTo
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
-
-***
-
-<h2>Divers</h2>
-
-* Questions projet
-** [[Compatibilité navigateurs]]
-** [[Polices]]
-* Workflow
-** "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
-** [[Machines virtuelles]]
-** [[Éditer le fichier hosts sous Mac]]
-** [[Logiciels]]
-
-* [[Emailling]]
-
-
-
-* [[Sublime Text]]
