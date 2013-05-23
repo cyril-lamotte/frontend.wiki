@@ -7,7 +7,7 @@
 ** [[Compatibilité navigateurs]]
 
 * Maquette graphique
-** [[Stylez des composants d'interface (formulaire)]]
+** [[Styles des composants d'interface (formulaire)]]
 ** [[Style des boutons "parcourir"]]
 ** [[Polices personnalisées]]
 
