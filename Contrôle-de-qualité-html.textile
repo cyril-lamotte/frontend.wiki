@@ -1,4 +1,4 @@
-*1/ Contenu : Tous les éléments de la page sont-ils présents ?*
+* *1/ Contenu : Tous les éléments de la page sont-ils présents ?*
 ** Tous les éléments sont présents
 ** Les contenus sont corrects
  
