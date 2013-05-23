@@ -79,11 +79,14 @@
 ***
 
 <h2>Scripts</h2>
+
+* Snippets
+** [[Récupérer l'ancre dans l'URL]]
+
 * "Autocomplétion avec jQuery UI":https://gist.github.com/cyril-lamotte/5480296
 * [[Polyfills]]
 * [[Infobulles personnalisées]]
 * [[Composants de formulaire personnalisés]]
-* [[Récupérer l'ancre dans l'URL]]
 * [[Tester l'existence d'une fonction]]
 * [[Preloader]]
 * "Caractères spéciaux en octal":http://www.pjb.com.au/comp/diacritics.html
