@@ -33,5 +33,5 @@ Bonnes pratiques d'accessibilité rencontrées sur la liste GTA Accessiweb (Grou
 ** "Web Accessibility Toolbar":http://www.paciellogroup.com/resources/wat/ie
 * Lecteur d'écran
 ** "NVDA":http://www.nvda-fr.org/download.php
-*** "Voix "Virginie"":http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe
+*** "Voix 'Virginie'":http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe
 ** "Jaws":http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp
