@@ -11,20 +11,14 @@ Note : "Différences RGAA / Accessiweb":https://docs.google.com/spreadsheet/ccc?
 Bonnes pratiques d'accessibilité rencontrées sur la liste GTA Accessiweb (Groupe de Travail de l'Accessibilité).
 
 * [[Images accessibles]]
-
 * [[Liens]]
-
 * [[Tableaux]]
-
 * Multimedia
 ** [[Player vidéo]]
-
 * Scripts
 ** [[Fenêtres modales (popins)]]
-
 * Navigation
 * [[Liens d'évitement]]
-
 * [[Recommandations HTML]]
 
 <h2>Outils</h2>
