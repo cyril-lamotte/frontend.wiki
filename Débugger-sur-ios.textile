@@ -1,2 +1,0 @@
-
-* "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
