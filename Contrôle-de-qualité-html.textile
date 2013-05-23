@@ -1,8 +1,8 @@
-*1/ Contenu : Tous les éléments de la page sont-ils présents ?*
+# Contenu : Tous les éléments de la page sont-ils présents ?*
 * Tous les éléments sont présents
 * Les contenus sont corrects
  
-*2/ Fonctionnel : Est-ce utilisable ?*
+# Fonctionnel : Est-ce utilisable ?*
 * Tout est utilisable au clavier et à la souris.
 * Chaque champ de formulaire possède une étiquette connectées.
 * Chaque formulaire possède un bouton de soumission.
