@@ -2,7 +2,7 @@
 
 * [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite)
 ** [Version web](http://www.rgaa.net)
-*[Accessiweb 2.2](http://www.accessiweb.org/index.php/accessiweb_2.2_liste_deployee.html)
+* [Accessiweb 2.2](http://www.accessiweb.org/index.php/accessiweb_2.2_liste_deployee.html)
 
 [Différences RGAA / Accessiweb](https://docs.google.com/spreadsheet/ccc?key=0AggWBHerpSe2dFdSOEhYWTBmU1ZkT3B1emlOWF8zZGc&authkey=CNf5wq4G&hl=fr&authkey=CNf5wq4G#gid=0)
 
