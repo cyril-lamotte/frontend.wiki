@@ -4,7 +4,7 @@
  
 *2/ Fonctionnel : Est-ce utilisable ?*
 * Tout est utilisable au clavier et à la souris.
-* Chaque champ de formulaire possède une étiquette connectées.
+* Chaque champ de formulaire possède une étiquette connectée.
 * Chaque formulaire possède un bouton de soumission.
 * Les boutons / liens ont un effet au survol / tabulation.
  
