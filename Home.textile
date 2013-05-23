@@ -86,11 +86,17 @@
 
 <h2>Divers</h2>
 
-* [[Compatibilité navigateurs]]
-* "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
-* [[Éditer le fichier hosts sous Mac]]
+* Questions projet
+** [[Compatibilité navigateurs]]
+** [[Polices]]
+* Workflow
+** "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
+** [[Machines virtuelles]]
+** [[Éditer le fichier hosts sous Mac]]
+** [[Logiciels]]
+
 * [[Emailling]]
-* [[Logiciels]]
-* [[Machines virtuelles]]
-* [[Polices]]
+
+
+
 * [[Sublime Text]]
