@@ -5,12 +5,14 @@
 ** [[Guide accessibilité]]
 ** [[Contrôle de qualité HTML]]
 ** [[Compatibilité navigateurs]]
+
 * Maquette graphique
 ** [[Styles des composants d'interface (formulaire)]]
 ** [[Style des boutons "parcourir"]]
 ** [[Polices personnalisées]]
 * [[Logiciels]]
 ** [[Sublime Text]]
+
 * Trucs
 ** "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
 ** [[Éditer le fichier hosts sous Mac]]
