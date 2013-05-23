@@ -1,0 +1,10 @@
+Dans la mesure du possible, ne pas styler au-delà des possibilités de CSS les éléments de formulaire (case à cocher / radio / listes de sélection…) et de navigation (ascenseurs).
+Ce sont des composants systèmes, leur apparence et leur ergonomie est adpatée au système de la machine de l'utilisateur.
+Il existe des techniques en JavaScript pour les remplacer par du HTML stylable, mais ces techniques ne proposent pas les même fonctionnalités en matière d’ergonomie (impossibilité d’utiliser la roulette, les raccourcis claviers…). L’utilisabilité s’en trouve amoindrie pour l'utilisateur lambda, et ces techniques ne sont pas toutes accessibles.
+
+<h2>Composants d'interface impliqués</h2>
+
+* Cases à cocher
+* Boutons radios
+* Listes de sélection
+* Boutons « Parcourir » ([[Style des boutons "parcourir"]])
