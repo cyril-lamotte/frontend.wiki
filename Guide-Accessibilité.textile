@@ -17,9 +17,9 @@ Bonnes pratiques d'accessibilité rencontrées sur la liste GTA Accessiweb (Grou
 ** [[Player vidéo]]
 * Scripts
 ** [[Fenêtres modales (popins)]]
+** [[Recommandations d'accessibilité des scripts]]
 * Navigation
-* [[Liens d'évitement]]
-* [[Recommandations HTML]]
+** [[Liens d'évitement]]
 
 <h2>Outils</h2>
 
