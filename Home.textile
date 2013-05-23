@@ -1,13 +1,3 @@
-<h2>Sommaire</h2>
-
-* "Qualité":https://github.com/cyril-lamotte/frontend/wiki#qualit
-* "Templates HTML":https://github.com/cyril-lamotte/frontend/wiki#templates-html
-* "CSS":https://github.com/cyril-lamotte/frontend/wiki#css
-* "JavaScript":https://github.com/cyril-lamotte/frontend/wiki#javascript
-* "Divers":https://github.com/cyril-lamotte/frontend/wiki#divers
-
-***
-
 <h2>Qualité</h2>
 
 * [[Accessibilité]]
