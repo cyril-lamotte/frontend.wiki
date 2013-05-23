@@ -82,13 +82,10 @@
 * [[Preloader]]
 * "Caractères spéciaux en octal":http://www.pjb.com.au/comp/diacritics.html
 * "Plugin pour la gestion du clavier":https://github.com/marquete/kibo
-
-***
-
-<h3>jQuery</h3>
 * [[Carousel]]
 * [[Position()]]
 * [[Popin]]
 * "scrollTo":https://github.com/flesler/jquery.scrollTo
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
+
