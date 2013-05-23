@@ -1,4 +1,4 @@
-<h2>Qualité & recommandations</h2>
+<h2>Qualité, recommandations et outils</h2>
 
 * Qualité des intégrations
 ** [[Guide de développement frontend]]
