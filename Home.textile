@@ -3,7 +3,7 @@
 * [[Guide Accessibilité]]
 * [[Guide de développement frontend]]
 * [[Contrôle de qualité HTML]]
-* [[Maquettes graphiques]]
+* [[Recommandations pour les maquettes graphiques]]
 * Questions projet
 ** [[Compatibilité navigateurs]]
 ** [[Polices]]
