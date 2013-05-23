@@ -1,6 +1,6 @@
 * Chaque champ de formulaire est associé à une étiquette (qui peut-être masquée de façon accessible).
 
-<pre><code><label for="id" class="hidden">Label</label></code></pre>
+<pre><code><label for="id" class="is-hidden">Label</label></code></pre>
 
 <pre><code>.is-hidden { position: absolute; left: -9999px; top: 0; }</code></pre>
 
