@@ -1,6 +1,6 @@
 <h2>Qualité / projet</h2>
 
-* [[Accessibilité]]
+* [[Guide Accessibilité]]
 * [[Guide de développement frontend]]
 * [[Contrôle de qualité HTML]]
 * [[Maquettes graphiques]]
@@ -88,4 +88,3 @@
 * "scrollTo":https://github.com/flesler/jquery.scrollTo
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
-
