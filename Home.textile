@@ -87,7 +87,7 @@
 <h2>Divers</h2>
 
 * [[Compatibilité navigateurs]]
-* [[Débugger sur iOS]]
+* "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
 * [[Éditer le fichier hosts sous Mac]]
 * [[Emailling]]
 * [[Logiciels]]
