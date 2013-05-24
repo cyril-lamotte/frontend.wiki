@@ -60,7 +60,7 @@
 ***
 
 <h2>CSS</h2>
-* [[Templates CSS]]
+* "normalize.css":https://github.com/necolas/normalize.css
 * CSS3
 ** "Support de HTML5 & CSS3":http://fmbip.com/litmus
 ** Syntaxe des effets CSS3 : "css3please":http://css3please.com/
