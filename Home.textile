@@ -26,6 +26,7 @@
 * Composants
 ** "Menu d'accès rapide (Accessibilité)":http://codepen.io/cyril-lamotte/pen/DFiaE
 ** [[Barre d'outils]]
+** "Bloc HTML":http://codepen.io/cyril-lamotte/pen/hAnke
 ** [[Carte de France cliquable par département]]
 ** [[Fil d'Ariane]]
 ** "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
