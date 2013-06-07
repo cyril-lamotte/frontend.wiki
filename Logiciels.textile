@@ -9,6 +9,7 @@
 ** "FileZilla":https://filezilla-project.org/download.php?type=client
 ** "TortoiseSVN":http://tortoisesvn.net/downloads.html
 ** "Clover":http://ejie.me/ - _Onglet avec l'explorateur windows_
+** "SVNCleaner":https://code.google.com/p/svn-cleaner/
 
 * Image
 ** "Colormania":http://www.blacksunsoftware.com/colormania.html
