@@ -25,6 +25,8 @@
 ** "jQuery UI":http://jqueryui.com/
 ** "Modernir":http://modernizr.com/docs/
 
+* Outils
+** "shrinker":http://www.shrinker.ch Fusionner et compresser des CSS
 
 ***
 
