@@ -42,6 +42,7 @@
 ** "Grille HTML":http://codepen.io/cyril-lamotte/pen/Kneaj
 ** [[iframe]]
 ** "Onglets admin Drupal":http://codepen.io/cyril-lamotte/pen/excld
+** "Pagination":http://codepen.io/cyril-lamotte/pen/aBrzi
 
 * Emailling
 ** "Support du HTML et CSS dans les clients email courants":http://www.campaignmonitor.com/css/
