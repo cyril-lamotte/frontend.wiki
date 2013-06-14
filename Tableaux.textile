@@ -20,3 +20,7 @@ C'est le titre du tableau, son contenu doit être pertinent.
 
 <h3>Attribut _summary_</h3>
 C'est le résumé du tableau
+
+<h3>Exemples</h3>
+* "Tableaux accessibles":http://wet-boew.github.io/wet-boew/demos/tableparser/rowgroupheader-description-techniques.html#tblb113
+
