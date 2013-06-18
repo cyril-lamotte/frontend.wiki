@@ -105,6 +105,7 @@
 
 * "Autocomplétion avec jQuery UI":https://gist.github.com/cyril-lamotte/5480296
 * [[Polyfills]]
+* "IE expand select width":http://powerkiki.github.io/ie_expand_select_width/
 * [[Infobulles personnalisées]]
 * [[Composants de formulaire personnalisés]]
 * [[Preloader]]
