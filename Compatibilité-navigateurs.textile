@@ -7,6 +7,11 @@ On élargi légèrement ce spectre :
 * Chrome : Dernière version stable
 * Safari : 5+
 
+* Mobile
+** iPhone iOS 5
+** Android 2.3
+
+
 _Évidemment cette liste peut être élargie sur demande (avec surcout potentiel notamment pour une compatibilité IE6)_
 
 <h2>Navigateurs futurs</h2>
