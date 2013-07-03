@@ -9,7 +9,7 @@
 * Maquette graphique
 ** [[Styles des composants d'interface (formulaire)]]
 ** [[Style des boutons "parcourir"]]
-** [[Polices personnalisées]]
+** [[Polices]]
 
 * Logiciels
 ** [[Logiciels]]
@@ -79,6 +79,7 @@
 ** Compatibilité avec Internet Explorer
 *** "CSS3pie":http://css3pie.com/
 *** "RGBa":http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer
+* [[Polices]]
 * [[Media queries & Responsive design]]
 * [[SASS]]
 * [[Bootstrap]]
