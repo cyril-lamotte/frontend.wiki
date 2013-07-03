@@ -1,5 +1,4 @@
 
-
 *Pourquoi la police de la maquette HTML est différente de la maquette graphique ?*
 
 La police utilisée est _police poid taille_ , elle est identique au PSD.
@@ -10,7 +9,6 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * Paramétrage du système d'exploitation
 * Navigateur
 
-
 <h2>Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices possibles.</h2>
 
 * FF3.6
@@ -18,6 +16,11 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * IE8 + WinXP (Cleartype)
 * IE9 + Win7 (DirectDraw + Cleartype)
 * Mac
+
+<h2>Ajouter un contour sur les polices (A pour effet de lisser - Webkit uniquement) :</h2>
+
+<pre><code>-webkit-text-stroke-width: 0.5px;</code></pre>
+
 
 <h3>Page de test de police</h3>
 * "WebFontSpecimen":http://webfontspecimen.com
@@ -28,4 +31,3 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * "freefontconverter":http://www.freefontconverter.com/
 * "ttf 2 eot":http://www.kirsle.net/wizards/ttf2eot.cgi
 * "otf 2 woff":http://orionevent.comxa.com/otf2woff.html
-
