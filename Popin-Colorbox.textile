@@ -40,96 +40,57 @@ bq. Pour les popins "inline" (déjà dans la page) : les insérer dans un conten
 </pre>
 
 
-<h3>inline : le popin est dans la page</h3>
+<h3>Configuration du plugin</h3>
+On gère les popins dans une fonction _managePopins_
 
-<pre>
-$(document).ready(function() {
+<pre><code>$(document).ready(function() {
 
-	// Colorbox
-	$('.popin-trigger').colorbox({
-		inline: true,
-		width: '450',
-		maxHeight: '60%',
-		opacity: 0.8,
-		overlayClose: true,
-		close: 'Fermer',
-		onOpen: function() {
-			$('a, :input, object').attr('tabindex', '-1');
-		},
-		onClosed: function() {
-			$('a, :input, object').attr('tabindex', '0');
-		}
-	});
+	// Gérer les popins
+	managePopins();
 
-});
-</pre>
+}); // /ready
 
-<h3>inline : le popin est dans la page mais inséré dynamiquement</h3>
+var managePopins = function () {
 
-<pre>
-// Colorbox
-$('.popin-trigger').live('click', function(event) {
-	$.fn.colorbox({
-		href: $(this).attr('href'),
-		inline: true,
-		width: '450',
-		maxHeight: '60%',
-		opacity: 0.8,
-		overlayClose: true,
-		close: 'Fermer',
-		onOpen: function() {
-			$('a, :input, object').attr('tabindex', '-1');
-		},
-		onClosed: function() {
-			$('a, :input, object').attr('tabindex', '0');
-		}
-	});
+	// Éviter les erreurs si le plugin n'est pas joint
+	if ( ! $.fn.colorbox )
+		return false;
 
-	return false;
-});
-</pre>
+	// Configuration par défaut des popins "inline"
+	var cfgPopinInline = {
+			inline: true,
+			innerWidth: '570',
+			innerHeight: '60%',
+			opacity: 0.8,
+			overlayClose: false,
+			close: 'Fermer',
+			fadeOut: 100
+	}
 
 
-<h3>iFrame</h3>
+	// Configuration spécifiques
+	// -------------------------
 
-<pre>
-// Colorbox
-$('.popin-trigger').live('click', function(event) {
-	$.fn.colorbox({
-		iframe: true,
-		width: '450',
-		height: '60%',
-		opacity: 0.8,
-		overlayClose: true,
-		close: 'Fermer',
-		onOpen: function() {
-			$('a, :input, object').attr('tabindex', '-1');
-		},
-		onClosed: function() {
-			$('a, :input, object').attr('tabindex', '0');
-		}
-	});
+	// Popin "Analyse en cours"
+	var popinNomDuPopin = cfgPopinInline;
+	popinNomDuPopin .title = 'Titre du popin';
+	popinNomDuPopin .href = '#id-du-popin';
+	popinNomDuPopin .innerHeight = '180';
 
-	return false;
-});
-</pre>
+	$('.popin-trigger')colorbox( popinNomDuPopin );
 
-
-<h3>Éviter les erreurs si le script n'est pas inséré</h3>
-<pre>
-if( $.fn.colorbox )
-{
-	...
 }
-</pre>
+
+</code></pre>
 
 <h3>Fermer au clic sur un élément</h3>
+
 <pre>$('.action-close').click(function() {
 	$.fn.colorbox.close();
 });
 </pre>
 
-Fermer une popin iframe
+<h3>Fermer une popin iframe</h3>
 
 <pre><code>$('button.icon-cancel').click(function() {
 	window.parent.$.fn.colorbox.close();
