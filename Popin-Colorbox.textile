@@ -4,21 +4,27 @@
 * "Feuille de style":https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css
 * Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
 
-<h2>HTML</h2>
-
 <h3>Joindre le plugin</h3>
+
 <pre>
 <script src="assets/js/plugins/jquery.colorbox-min.js"></script>
 </pre>
 
+<pre>
+<link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
+</pre>
+
 <h3>Déclencheur</h3>
 Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
+
 <pre>
 <a href="#target" class="popin-trigger">Colorbox</a>
 <a href="target.html" class="popin-trigger">Colorbox</a>
 </pre>
 
-bq. Pour les popin "inline" : pour ne pas être visibles avant le déclenchement du script, insérer les popins dans un conteneur avec _display: none_
+<h3>Code du popin inline</h3>
+
+bq. Pour les popins "inline" (déjà dans la page) : les insérer dans un conteneur avec _display: none_ pour les laisser invisibles avant le déclenchement du script.
 
 <pre>
 <div class="colorbox-wrapper">
@@ -33,15 +39,6 @@ bq. Pour les popin "inline" : pour ne pas être visibles avant le déclenchement
 </pre>
 
 
-<h2>CSS</h2>
-
-<pre>
-<link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
-</pre>
-
-
-
-<h2>JavaScript</h2>
 <h3>inline : le popin est dans la page</h3>
 
 <pre>
