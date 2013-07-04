@@ -1,20 +1,23 @@
 <h2>HTML</h2>
 
-Récupérer la "dernière version de colorbox":https://github.com/jackmoore/colorbox
-Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
+* "dernière version de colorbox":https://github.com/jackmoore/colorbox
+* Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
 
+<h3>Joindre le plugin</h3>
 <pre>
-<script src="assets/js/jQuery/jquery.colorbox-min.js"></script>
+<script src="assets/js/plugins/jquery.colorbox-min.js"></script>
 </pre>
 
-Les liens doivent pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
+<h3>Déclencheur</h3>
+Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
 
 <pre>
 <a href="#target" class="popin-trigger">Colorbox</a>
+<a href="target.html" class="popin-trigger">Colorbox</a>
 </pre>
 
 
-Pour ne pas être visibles avant le déclenchement du script, insérer les popins dans un conteneur avec _display: none_
+bq. Pour les popin "inline" : pour ne pas être visibles avant le déclenchement du script, insérer les popins dans un conteneur avec _display: none_
 
 <pre>
 <div class="colorbox-wrapper">
