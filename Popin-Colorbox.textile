@@ -1,7 +1,10 @@
-<h2>HTML</h2>
+<h2>Téléchargement & options</h2>
 
-* "dernière version de colorbox":https://github.com/jackmoore/colorbox
+* "Script":https://github.com/jackmoore/colorbox
+* "Feuille de style":https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css
 * Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
+
+<h2>HTML</h2>
 
 <h3>Joindre le plugin</h3>
 <pre>
@@ -10,12 +13,10 @@
 
 <h3>Déclencheur</h3>
 Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
-
 <pre>
 <a href="#target" class="popin-trigger">Colorbox</a>
 <a href="target.html" class="popin-trigger">Colorbox</a>
 </pre>
-
 
 bq. Pour les popin "inline" : pour ne pas être visibles avant le déclenchement du script, insérer les popins dans un conteneur avec _display: none_
 
