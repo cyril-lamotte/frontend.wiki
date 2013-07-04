@@ -15,7 +15,7 @@
 <link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
 </pre>
 
-<h3>Déclencheur</h3>
+<h3>Mettre en place le déclencheur</h3>
 Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
 
 <pre>
@@ -23,7 +23,7 @@ Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.h
 <a href="target.html" class="popin-trigger">Colorbox</a>
 </pre>
 
-<h3>Code du popin inline</h3>
+<h3>Mettre en place le popin inline</h3>
 
 bq. Pour les popins "inline" (déjà dans la page) : les insérer dans un conteneur avec _display: none_ pour les laisser invisibles avant le déclenchement du script.
 
