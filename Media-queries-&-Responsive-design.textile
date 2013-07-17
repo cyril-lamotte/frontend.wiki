@@ -69,11 +69,18 @@ Ce code permet un redimensionnement automatiques des images, elles ne dépassero
 	box-sizing: border-box;
 }</code></pre>
 
+
+<h2>Transtions douces</h2>
+
+<pre><code>	-webkit-transition: all 1s ease-in-out;
+	-moz-transition: all 1s ease-in-out;
+	-o-transition: all 1s ease-in-out;
+	transition: all 1s ease-in-out;</code></pre>
+
 <h2>Menu responsive</h2>
 "Selectnav.js":http://lukaszfiszer.github.com/selectnav.js/
 
 <h2>Outils de test de résolution / pixel ratio</h2>
 * "mqtest.io":http://mqtest.io/
 * "mobitest.me":http://mobitest.me/
-
 
