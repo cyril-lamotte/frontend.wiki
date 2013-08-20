@@ -1,9 +1,9 @@
-<h3>"Écouter" un dossier</h3>
+### "Écouter" un dossier
 
-<pre><code>cd projet/
-sass --watch dossier_scss:dossier_css</code></pre>
+    cd projet/
+    sass --watch dossier_scss:dossier_css
 
 
-## Anatomie d'une règle
+### Anatomie d'une règle
 
     sass --style expanded --watch scss:css
