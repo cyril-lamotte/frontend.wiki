@@ -4,3 +4,6 @@
 sass --watch dossier_scss:dossier_css</code></pre>
 
 
+## Anatomie d'une règle
+
+    sass --style expanded --watch scss:css
