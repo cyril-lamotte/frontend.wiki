@@ -4,6 +4,6 @@
     sass --watch dossier_scss:dossier_css
 
 
-### Anatomie d'une règle
+### Style "expanded" de la sortie
 
     sass --style expanded --watch scss:css
