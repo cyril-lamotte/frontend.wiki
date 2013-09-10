@@ -116,3 +116,4 @@
 * [[Popin]]
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
+* "Hammer.js - Gérer les "gestes"":http://eightmedia.github.io/hammer.js/
