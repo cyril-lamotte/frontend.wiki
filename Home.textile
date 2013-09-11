@@ -91,6 +91,7 @@
 ** "Émuler position: fixed avec IE6":https://gist.github.com/cyril-lamotte/5444366
 ** "Flexbox":http://codepen.io/cyril-lamotte/pen/lnqfe
 ** "normalize.css":https://github.com/necolas/normalize.css
+** "IE10 : Masquer le 'clear-button'":http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx
 
 ***
 
