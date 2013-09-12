@@ -17,7 +17,7 @@
 ** [[Sublime Text]]
 
 * Trucs
-** "Inspecter sur iOS avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
+** "Inspecter sur iOS (iPhone, iPad) avec Safari":http://webdesign.tutsplus.com/tutorials/workflow-tutorials/quick-tip-using-web-inspector-to-debug-mobile-safari/
 ** [[Éditer le fichier hosts sous Mac]]
 ** [[Modifier l'UUID d'une MV VirtualBox]]
 
