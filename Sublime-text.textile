@@ -3,5 +3,5 @@
 * "Package Control":http://wbond.net/sublime_packages/package_control/installation _Gestion des packages_
 * Emmet - "Documentation":http://docs.emmet.io/ - "Cheat-sheet":http://docs.emmet.io/cheat-sheet/ _Écriture raccourcie_
 * Goto-css-declaration _Ouvrir les fichiers avec un raccourci_
-* Inc-Dec-Value _Augmenter / Diminuer les valeurs_
 * Side Bar _Ajout de fonctionnalité dans la barre latérale_
+* "livestyle":http://livestyle.emmet.io/ Styler en direct
