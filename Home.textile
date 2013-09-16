@@ -112,10 +112,11 @@
 * "IE expand select width":http://powerkiki.github.io/ie_expand_select_width/
 * [[Infobulles personnalisées]]
 * [[Composants de formulaire personnalisés]]
+* "Hammer.js - Gérer les 'gestes'":http://eightmedia.github.io/hammer.js/
 * [[Preloader]]
 * [[Carousel]]
 * [[Position()]]
 * [[Popin]]
 * [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
-* "Hammer.js - Gérer les 'gestes'":http://eightmedia.github.io/hammer.js/
+* "Trunk.js Menu responsive":http://www.roblukedesign.com/trunk/trunk.html
