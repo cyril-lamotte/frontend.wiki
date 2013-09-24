@@ -22,6 +22,8 @@
 ** [[Modifier l'UUID d'une MV VirtualBox]]
 
 * Documentation
+** "Google et microdonnées":https://support.google.com/webmasters/answer/99170?hl=fr
+** "schema.org":http://schema.org/docs/full.html Liste des schémas de microdonnées
 ** "jQuery":http://jquery.com/
 ** "jQuery UI":http://jqueryui.com/
 ** "Modernir":http://modernizr.com/docs/
