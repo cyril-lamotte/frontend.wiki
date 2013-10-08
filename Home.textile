@@ -76,8 +76,7 @@
 
 <h2>CSS</h2>
 * CSS3
-** "Animations Specs W3C":http://www.w3.org/TR/css3-animations/
-** "Transforms Specs W3C":http://www.w3.org/TR/css3-transforms/
+** Specs W3C : "Animations ":http://www.w3.org/TR/css3-animations/, "Transforms":http://www.w3.org/TR/css3-transforms/
 ** "Support de HTML5 & CSS3":http://fmbip.com/litmus
 ** Syntaxe des effets CSS3 : "css3please":http://css3please.com/
 ** "Éditeur de dégradé CSS3":http://www.colorzilla.com/gradient-editor/
