@@ -1,2 +1,0 @@
-* "Fancybox":http://fancyapps.com/fancybox/
-* [[Popin Colorbox]]
