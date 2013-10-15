@@ -1,9 +1,10 @@
-### "Écouter" un dossier
+# Installer SASS
+`gem install sass`
 
-    cd projet/
-    sass --watch dossier_scss:dossier_css
+### "Écouter" un dossier
+`cd projet/
+sass --watch dossier_scss:dossier_css`
 
 
 ### Style "expanded" de la sortie
-
-    sass --style expanded --watch scss:css
+`sass --style expanded --watch scss:css`
