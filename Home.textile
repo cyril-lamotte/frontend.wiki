@@ -76,6 +76,7 @@
 
 <h2>CSS</h2>
 * CSS3
+* "Micro clearfix":http://nicolasgallagher.com/micro-clearfix-hack/
 ** Specs W3C "Animations":http://www.w3.org/TR/css3-animations/, "Transforms":http://www.w3.org/TR/css3-transforms/
 ** "Support de HTML5 & CSS3":http://fmbip.com/litmus
 ** Syntaxe des effets CSS3 : "css3please":http://css3please.com/
