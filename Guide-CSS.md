@@ -1,8 +1,6 @@
-# Guide des feuilles de styles CSS, conseils et bonnes pratiques
+# Guide CSS, conseils et bonnes pratiques
 
----
-
-## Traductions
+## Source
 
 * [English](https://github.com/csswizardry/CSS-Guidelines)
 
