@@ -88,7 +88,7 @@ var managePopins = function () {
 
 ### Fermer au clic sur un élément
 
-```html
+```js
 $('.action-close').click(function() {
 	$.fn.colorbox.close();
 });
