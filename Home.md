@@ -1,8 +1,9 @@
 - [ ] a task list item
-- [ ] list syntax required
-- [ ] normal **formatting**, @mentions, #1234 refs
-- [ ] incomplete
-- [x] completed
+[ ] list syntax required
+[ ] normal **formatting**, @mentions, #1234 refs
+
+[ ] incomplete
+[x] completed
 
 
 <h2>Qualité, recommandations et outils</h2>
