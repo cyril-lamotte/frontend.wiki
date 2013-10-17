@@ -113,7 +113,7 @@
  * [[Preloader]]
  * [[Carousel]]
  * [[Position()]]
- * Popins, modales : [[Popin Colorbox]], "Fancybox](http://fancyapps.com/fancybox/)
+ * Popins, modales : [[Popin Colorbox]], [Fancybox](http://fancyapps.com/fancybox/)
  * [[Plugin jQuery : Collapse]]
  * [[Plugin jQuery : Datepicker]]
  * [Trunk.js Menu responsive](http://www.roblukedesign.com/trunk/trunk.html)
