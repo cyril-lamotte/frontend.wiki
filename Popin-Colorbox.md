@@ -7,9 +7,9 @@
 
 ### Joindre le plugin
 
-`html
+```html
 <script src="assets/js/plugins/jquery.colorbox-min.js"></script>
-`
+```
 
 
 <pre>
