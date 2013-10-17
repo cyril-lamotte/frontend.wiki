@@ -47,43 +47,43 @@
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
  * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
 
-* Emailling
+- Emailling
  * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 
-* Faux contenus
+- Faux contenus
  * [Lorem Ipsum](http://fr.lipsum.com/feed/html)
  * [Images placehold.it](http://placehold.it/) ([Exemple](http://placehold.it/350x150/CCCCCC.png))
  * [Placekitten](http://placekitten.com/)
 
-* Formulaires
+- Formulaires
  * Composants de saisie
-  * [Zone de texte](http://codepen.io/cyril-lamotte/pen/ezuIL)
-  * [Zone de texte multiligne](http://codepen.io/cyril-lamotte/pen/ErpKf)
-  * [Liste déroulante](http://codepen.io/cyril-lamotte/pen/jgxFA)
-  * [Case à cocher / Radio](http://codepen.io/cyril-lamotte/pen/rdusF)
-  * [Sélection de fichier](http://codepen.io/cyril-lamotte/pen/lIyck)
-  * [Sélection de date](http://codepen.io/cyril-lamotte/pen/Dfgyo)
-  * [Boutons de validation](http://codepen.io/cyril-lamotte/pen/gLElo)
+    * [Zone de texte](http://codepen.io/cyril-lamotte/pen/ezuIL)
+    * [Zone de texte multiligne](http://codepen.io/cyril-lamotte/pen/ErpKf)
+    * [Liste déroulante](http://codepen.io/cyril-lamotte/pen/jgxFA)
+    * [Case à cocher / Radio](http://codepen.io/cyril-lamotte/pen/rdusF)
+    * [Sélection de fichier](http://codepen.io/cyril-lamotte/pen/lIyck)
+    * [Sélection de date](http://codepen.io/cyril-lamotte/pen/Dfgyo)
+    * [Boutons de validation](http://codepen.io/cyril-lamotte/pen/gLElo)
  * [Formulaire base](http://codepen.io/cyril-lamotte/pen/iJdKk)
  * Formulaires complets
-  * [Formulaire de connexion](http://codepen.io/cyril-lamotte/pen/vrBpz)
-  * [Formulaire de recherche](http://codepen.io/cyril-lamotte/pen/qtsfp)
+    * [Formulaire de connexion](http://codepen.io/cyril-lamotte/pen/vrBpz)
+    * [Formulaire de recherche](http://codepen.io/cyril-lamotte/pen/qtsfp)
  * Snippets
-  * [Placeholder](http://codepen.io/cyril-lamotte/pen/ezuIL)
-  * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
+    * [Placeholder](http://codepen.io/cyril-lamotte/pen/ezuIL)
+    * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 
 ***
 
 ## CSS
-* CSS3
+- CSS3
  * Specs W3C "Animations](http://www.w3.org/TR/css3-animations/, "Transforms](http://www.w3.org/TR/css3-transforms/)
  * [Support de HTML5 & CSS3](http://fmbip.com/litmus)
  * Syntaxe des effets CSS3 : "css3please](http://css3please.com/)
  * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
  * Compatibilité avec Internet Explorer
-  * [CSS3pie](http://css3pie.com/)
-  * [RGBa](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
-* [Bootstrap](http://getbootstrap.com)
+    * [CSS3pie](http://css3pie.com/)
+    * [RGBa](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
+- [Bootstrap](http://getbootstrap.com)
  * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 * [[Media queries & Responsive design]]
 * [[Polices]]
@@ -101,25 +101,24 @@
 
 ## Scripts
 
-* Plugins
+- Plugins
  * [scrollTo](https://github.com/flesler/jquery.scrollTo)
  * [Gestion du clavier](https://github.com/marquete/kibo)
-* Snippets
+ * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
+ * [[Polyfills]]
+ * [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
+ * [[Infobulles personnalisées]]
+ * [[Composants de formulaire personnalisés]]
+ * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
+ * [[Preloader]]
+ * [[Carousel]]
+ * [[Position()]]
+ * Popins, modales : [[Popin Colorbox]], "Fancybox](http://fancyapps.com/fancybox/)
+ * [[Plugin jQuery : Collapse]]
+ * [[Plugin jQuery : Datepicker]]
+ * [Trunk.js Menu responsive](http://www.roblukedesign.com/trunk/trunk.html)
+- Snippets
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
  * [[Récupérer l'ancre dans l'URL]]
  * [[Tester l'existence d'une fonction]]
 
-
-* [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
-* [[Polyfills]]
-* [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
-* [[Infobulles personnalisées]]
-* [[Composants de formulaire personnalisés]]
-* [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
-* [[Preloader]]
-* [[Carousel]]
-* [[Position()]]
-* Popins, modales : [[Popin Colorbox]], "Fancybox](http://fancyapps.com/fancybox/)
-* [[Plugin jQuery : Collapse]]
-* [[Plugin jQuery : Datepicker]]
-* [Trunk.js Menu responsive](http://www.roblukedesign.com/trunk/trunk.html)
