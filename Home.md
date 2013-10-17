@@ -8,27 +8,27 @@
  * [[Compatibilité navigateurs]]
 
 - Maquette graphique
-* [[Styles des composants d'interface (formulaire)]]
-* [[Style des boutons "parcourir"]]
-* [[Polices]]
+ * [[Styles des composants d'interface (formulaire)]]
+ * [[Style des boutons "parcourir"]]
+ * [[Polices]]
 
-* Logiciels
+- Logiciels
  * [[Logiciels]]
  * [[Sublime Text]]
 
-* Trucs
+- Trucs
  * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
  * [[Éditer le fichier hosts sous Mac]]
  * [[Modifier l'UUID d'une MV VirtualBox]]
 
-* Documentation
+- Documentation
  * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
  * [Schémas de microdonnées](http://schema.org/docs/full.html)
  * [jQuery](http://jquery.com)
  * [jQuery UI](http://jqueryui.com)
  * [Modernir](http://modernizr.com/docs/)
 
-* Outils
+- Outils
  * [shrinker](http://www.shrinker.ch) Fusionner et compresser des CSS
 
 ***
