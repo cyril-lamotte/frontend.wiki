@@ -1,9 +1,10 @@
 ## Téléchargement & options
 
-* "Github":https://github.com/jackmoore/colorbox
-* "Script":https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js
-* "Feuille de style":https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css
-* Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
+* [Github](https://github.com/jackmoore/colorbox)
+* [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js)
+* [Feuille de style](https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css)
+* Options : www.jacklmoore.com/colorbox
+
 
 ### Joindre le plugin
 
@@ -11,40 +12,42 @@
 <script src="assets/js/plugins/jquery.colorbox-min.js"></script>
 ```
 
-
-<pre>
+```html
 <link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
-</pre>
+```
 
-<h3>Mettre en place le déclencheur</h3>
+### Mettre en place le déclencheur
 Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
 
-<pre>
+```html
 <a href="#target" class="popin-trigger">Colorbox</a>
 <a href="target.html" class="popin-trigger">Colorbox</a>
-</pre>
+```
 
-<h3>Mettre en place le popin inline</h3>
+### Mettre en place le popin inline
 
-bq. Pour les popins "inline" (déjà dans la page) : les insérer dans un conteneur avec _display: none_ pour les laisser invisibles avant le déclenchement du script.
 
-<pre>
+
+> Pour les popins "inline" (déjà dans la page) : les insérer dans un conteneur avec _display: none_ pour les laisser invisibles avant le déclenchement du script.
+
+```html
 <div class="colorbox-wrapper">
 	<div id="popin-exemple">
 		[HTML]
 	</div>
 </div><!--/colorbox-wrapper-->
-</pre>
+```
 
-<pre>
+```css
 .colorbox-wrapper { display: none; }
-</pre>
+```
 
 
-<h3>Configuration du plugin</h3>
+### Configuration du plugin
 On gère les popins dans une fonction _managePopins_
 
-<pre><code>$(document).ready(function() {
+```js
+$(document).ready(function() {
 
 	// Gérer les popins
 	managePopins();
@@ -81,18 +84,20 @@ var managePopins = function () {
 	$('.popin-trigger')colorbox( popinNomDuPopin );
 
 }
+```
 
-</code></pre>
+### Fermer au clic sur un élément
 
-<h3>Fermer au clic sur un élément</h3>
-
-<pre>$('.action-close').click(function() {
+```html
+$('.action-close').click(function() {
 	$.fn.colorbox.close();
 });
-</pre>
+```
 
-<h3>Fermer une popin iframe</h3>
+### Fermer une popin iframe
 
-<pre><code>$('button.icon-cancel').click(function() {
+```js
+$('button.icon-cancel').click(function() {
 	window.parent.$.fn.colorbox.close();
-});</code></pre>
+});
+```
