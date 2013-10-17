@@ -4,7 +4,6 @@
 
 ## Traductions
 
-* [русский](https://github.com/matmuchrapna/CSS-Guidelines/blob/master/README%20Russian.md)
 * [English](https://github.com/csswizardry/CSS-Guidelines)
 
 ---
