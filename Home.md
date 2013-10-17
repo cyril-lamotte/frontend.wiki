@@ -1,4 +1,3 @@
-
 ## Qualité, recommandations et outils
 
 * Qualité des intégrations
