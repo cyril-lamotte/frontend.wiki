@@ -1,13 +1,13 @@
-# Qualité, recommandations et outils
+### Qualité, recommandations et outils
 
-* Qualité des intégrations
+1. Qualité des intégrations
  * [[Guide de développement frontend]]
  * [Guidelines CSS](https://github.com/cyril-lamotte/frontend/blob/master/guidelines-css.md)
  * [[Guide accessibilité]]
  * [[Contrôle de qualité HTML]]
  * [[Compatibilité navigateurs]]
 
-## Maquette graphique
+1.  Maquette graphique
 * [[Styles des composants d'interface (formulaire)]]
 * [[Style des boutons "parcourir"]]
 * [[Polices]]
