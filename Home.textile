@@ -1,12 +1,4 @@
-- [ ] a task list item
-[ ] list syntax required
-[ ] normal **formatting**, @mentions, #1234 refs
-
-[ ] incomplete
-[x] completed
-
-
-<h2>Qualité, recommandations et outils</h2>
+## Qualité, recommandations et outils
 
 * Qualité des intégrations
 ** [[Guide de développement frontend]]
