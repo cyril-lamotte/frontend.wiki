@@ -78,7 +78,7 @@
 - CSS3
  * Specs W3C [Animations](http://www.w3.org/TR/css3-animations/), [Transforms](http://www.w3.org/TR/css3-transforms/)
  * [Support de HTML5 & CSS3](http://fmbip.com/litmus)
- * Syntaxe des effets CSS3 : "css3please](http://css3please.com/)
+ * Syntaxe des effets CSS3 : [css3please](http://css3please.com/)
  * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
  * Compatibilité avec Internet Explorer
     * [CSS3pie](http://css3pie.com/)
