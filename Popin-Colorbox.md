@@ -1,15 +1,16 @@
-<h2>Téléchargement & options</h2>
+## Téléchargement & options
 
 * "Github":https://github.com/jackmoore/colorbox
 * "Script":https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js
 * "Feuille de style":https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css
 * Options : "www.jacklmoore.com/colorbox":http://www.jacklmoore.com/colorbox
 
-<h3>Joindre le plugin</h3>
+### Joindre le plugin
 
-<pre>
+```html
 <script src="assets/js/plugins/jquery.colorbox-min.js"></script>
-</pre>
+```
+
 
 <pre>
 <link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
