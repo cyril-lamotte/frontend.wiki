@@ -1,4 +1,4 @@
-### Qualité, recommandations et outils
+# Qualité, recommandations et outils
 
 * Qualité des intégrations
  * [[Guide de développement frontend]]
@@ -7,7 +7,7 @@
  * [[Contrôle de qualité HTML]]
  * [[Compatibilité navigateurs]]
 
-#### Maquette graphique
+## Maquette graphique
 * [[Styles des composants d'interface (formulaire)]]
 * [[Style des boutons "parcourir"]]
 * [[Polices]]
