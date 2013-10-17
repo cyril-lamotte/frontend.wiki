@@ -31,7 +31,7 @@
 - Outils
  * [shrinker](http://www.shrinker.ch) Fusionner et compresser des CSS
 
-  *
+***
 
 ## HTML
 
@@ -72,7 +72,7 @@
   * [Placeholder](http://codepen.io/cyril-lamotte/pen/ezuIL)
   * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 
-  *
+***
 
 ## CSS
 * CSS3
@@ -97,7 +97,7 @@
  * [normalize.css](https://github.com/necolas/normalize.css)
  * [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx)
 
-  *
+***
 
 ## Scripts
 
