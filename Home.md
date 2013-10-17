@@ -8,7 +8,7 @@
  * [[Compatibilité navigateurs]]
 
 Maquette graphique
->
+>> 
 * [[Styles des composants d'interface (formulaire)]]
 * [[Style des boutons "parcourir"]]
 * [[Polices]]
