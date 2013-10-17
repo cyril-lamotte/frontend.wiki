@@ -2,7 +2,7 @@
 
 - Qualité d'intégration
  * [[Guide de développement frontend]]
- * [Guidelines CSS](https://github.com/cyril-lamotte/frontend/blob/master/guidelines-css.md)
+ * [[CSS Guidelines]]
  * [[Guide accessibilité]]
  * [[Contrôle de qualité HTML]]
  * [[Compatibilité navigateurs]]
@@ -121,4 +121,3 @@
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
  * [[Récupérer l'ancre dans l'URL]]
  * [[Tester l'existence d'une fonction]]
-
