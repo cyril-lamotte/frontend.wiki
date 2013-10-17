@@ -2,10 +2,10 @@
 
 * Qualité des intégrations
  * [[Guide de développement frontend]]
-** [Guidelines CSS](https://github.com/cyril-lamotte/frontend/blob/master/guidelines-css.md)
-** [[Guide accessibilité]]
-** [[Contrôle de qualité HTML]]
-** [[Compatibilité navigateurs]]
+    * [Guidelines CSS](https://github.com/cyril-lamotte/frontend/blob/master/guidelines-css.md)
+ * [[Guide accessibilité]]
+ * [[Contrôle de qualité HTML]]
+ * [[Compatibilité navigateurs]]
 
 * Maquette graphique
 ** [[Styles des composants d'interface (formulaire)]]
