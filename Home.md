@@ -1,7 +1,7 @@
 ## Qualité, recommandations et outils
 
 * Qualité des intégrations
- ** [[Guide de développement frontend]]
+* * [[Guide de développement frontend]]
 ** [Guidelines CSS](https://github.com/cyril-lamotte/frontend/blob/master/guidelines-css.md)
 ** [[Guide accessibilité]]
 ** [[Contrôle de qualité HTML]]
