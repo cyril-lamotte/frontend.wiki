@@ -1,6 +1,6 @@
 ### Qualité, recommandations et outils
 
->> Qualité d'intégration
+- Qualité d'intégration
  * [[Guide de développement frontend]]
  * [Guidelines CSS](https://github.com/cyril-lamotte/frontend/blob/master/guidelines-css.md)
  * [[Guide accessibilité]]
