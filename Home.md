@@ -1,4 +1,4 @@
-### Qualité, recommandations et outils
+## Qualité, recommandations et outils
 
 - Qualité d'intégration
  * [[Guide de développement frontend]]
@@ -74,7 +74,7 @@
 
 ***
 
-<h2>CSS</h2>
+## CSS
 * CSS3
 ** Specs W3C "Animations":http://www.w3.org/TR/css3-animations/, "Transforms":http://www.w3.org/TR/css3-transforms/
 ** "Support de HTML5 & CSS3":http://fmbip.com/litmus
@@ -99,8 +99,7 @@
 
 ***
 
-<h2>Scripts</h2>
-
+## Scripts
 
 * Plugins
 ** "scrollTo":https://github.com/flesler/jquery.scrollTo
