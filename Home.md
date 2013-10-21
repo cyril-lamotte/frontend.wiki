@@ -65,7 +65,6 @@
  * [Formulaire de connexion](http://codepen.io/cyril-lamotte/pen/vrBpz)
  * [Formulaire de recherche](http://codepen.io/cyril-lamotte/pen/qtsfp)
 - Snippets
- * [Placeholder](http://codepen.io/cyril-lamotte/pen/ezuIL)
  * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 
 ***
@@ -113,11 +112,13 @@
  * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
  * [[Preloader]]
  * [[Carousel]]
+ * [[Placeholder]]
  * [[Position()]]
  * Popins, modales : [[Popin Colorbox]], [Fancybox](http://fancyapps.com/fancybox/)
  * [[Plugin jQuery : Collapse]]
  * [[Plugin jQuery : Datepicker]]
  * [Trunk.js Menu responsive](http://www.roblukedesign.com/trunk/trunk.html)
+
 
 - Snippets
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
