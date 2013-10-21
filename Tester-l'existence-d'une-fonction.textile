@@ -1,5 +1,0 @@
-
-<pre><code>if( typeof nomFonction == 'function' ) {
-// La fonction existe
-}
-</code></pre>
