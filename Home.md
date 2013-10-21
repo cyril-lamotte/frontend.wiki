@@ -1,24 +1,5 @@
 ## HTML
 
-<div data-height="268" data-theme-id="0" data-slug-hash="DFiaE" data-user="cyril-lamotte" data-default-tab="js" class='codepen'><pre><code>$(document).ready(function() {
-
-	&#x2F;&#x2F; Mettre en évidence les destinations des liens d&#x27;évitement
-	skipLinks();
-
-}); &#x2F;&#x2F; &#x2F;ready
-
-
-&#x2F;&#x2F; Mettre en évidence les destinations des liens d&#x27;évitement
-var skipLinks = function() {
-
-  $(&#x27;#skip-links a&#x27;)
-		.bind(&#x27;focus blur&#x27;, function() { $( this.hash ).toggleClass( &#x27;target&#x27; ); });
- 
-}
-</code></pre>
-<p>See the Pen <a href='http://codepen.io/cyril-lamotte/pen/DFiaE'>%= penName %></a> by Cyril Lamotte (<a href='http://codepen.io/cyril-lamotte'>@cyril-lamotte</a>) on <a href='http://codepen.io'>CodePen</a></p>
-</div><script async src="//codepen.io/assets/embed/ei.js"></script>
-
 - Composants
  * [Menu d'accès rapide (Accessibilité)](http://codepen.io/cyril-lamotte/pen/DFiaE)
  * [[Barre d'outils]]
