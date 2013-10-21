@@ -40,12 +40,16 @@
  * [[Barre d'outils]]
  * [Bloc HTML](http://codepen.io/cyril-lamotte/pen/hAnke)
  * [Bloc media](http://codepen.io/cyril-lamotte/pen/aoCvq)
- * [[Carte de France cliquable par département]]
  * [[Fil d'Ariane]]
  * [Grille HTML](http://codepen.io/cyril-lamotte/pen/Kneaj)
- * [[iframe]]
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
  * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
+
+- Snippets
+ * [[Carte de France cliquable par département]]
+ * [[favicon]]
+ * [[iframe]]
+
 
 - Emailling
  * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
