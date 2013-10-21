@@ -1,38 +1,3 @@
-## Qualité, recommandations et outils
-
-- Qualité d'intégration
- * [[Guide de développement frontend]]
- * [[Guide CSS]]
- * [[Guide accessibilité]]
- * [[Contrôle de qualité HTML]]
- * [[Compatibilité navigateurs]]
-
-- Maquette graphique
- * [[Styles des composants d'interface (formulaire)]]
- * [[Style des boutons "parcourir"]]
- * [[Polices]]
-
-- Logiciels
- * [[Logiciels]]
- * [[Sublime Text]]
-
-- Trucs
- * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
- * [[Éditer le fichier hosts sous Mac]]
- * [[Modifier l'UUID d'une MV VirtualBox]]
-
-- Documentation
- * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
- * [Schémas de microdonnées](http://schema.org/docs/full.html)
- * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
-
-- Outils
- * [shrinker](http://www.shrinker.ch) Fusionner et compresser des CSS
- * Faux contenus : [Texte Lorem Ipsum](http://fr.lipsum.com/feed/html) / [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)) / [Image Placekitten](http://placekitten.com/)
-
-
-***
-
 ## HTML
 
 - Composants
@@ -49,6 +14,7 @@
  * [[Carte de France cliquable par département]]
  * [[favicon]]
  * [[iframe]]
+ * Lorem Ipsum : [Texte](http://fr.lipsum.com/feed/html) / [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)) / [Image Placekitten](http://placekitten.com/)
 
 
 ### Formulaires
@@ -125,3 +91,32 @@
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
  * [[Récupérer l'ancre dans l'URL]]
  * [[Tester l'existence d'une fonction]]
+
+***
+
+## Workflow
+
+- Qualité
+ * [[Guide de développement frontend]]
+ * [[Guide CSS]]
+ * [[Guide accessibilité]]
+ * [[Contrôle de qualité HTML]]
+ * [[Compatibilité navigateurs]]
+
+- Graphisme
+ * [[Styles des composants d'interface (formulaire)]]
+ * [[Style des boutons "parcourir"]]
+ * [[Polices]]
+
+- Logiciels
+ * [[Logiciels]]
+ * [[Sublime Text]]
+
+- Documentation
+ * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
+ * [[Éditer le fichier hosts sous Mac]]
+ * [[Modifier l'UUID d'une MV VirtualBox]]
+ * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
+ * [Schémas de microdonnées](http://schema.org/docs/full.html)
+ * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
+
