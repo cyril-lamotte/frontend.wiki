@@ -51,7 +51,7 @@
 * [[SASS]]
 * [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 * Snippets
- * [Comment centrer verticalement sur tous les navigateurs ?](http://www.alsacreations.com/tuto/lire/1032-comment-centrer-verticalement-sur-tous-les-navigateurs.html (Alsacréations))
+ * [Comment centrer verticalement sur tous les navigateurs ?](http://www.alsacreations.com/tuto/lire/1032-comment-centrer-verticalement-sur-tous-les-navigateurs.html)
  * [[Curseur personnalisé]]
  * [Émuler position: fixed avec IE6](https://gist.github.com/cyril-lamotte/5444366)
  * [Flexbox](http://codepen.io/cyril-lamotte/pen/lnqfe)
