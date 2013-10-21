@@ -27,10 +27,11 @@
  * [jQuery](http://jquery.com)
  * [jQuery UI](http://jqueryui.com)
  * [Modernir](http://modernizr.com/docs/)
+ * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 
 - Outils
  * [shrinker](http://www.shrinker.ch) Fusionner et compresser des CSS
-
+ * Faux contenus : [Texte Lorem Ipsum](http://fr.lipsum.com/feed/html) / [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)) / [Image Placekitten](http://placekitten.com/)
 ***
 
 ## HTML
@@ -50,14 +51,6 @@
  * [[favicon]]
  * [[iframe]]
 
-
-- Emailling
- * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
-
-- Faux contenus
- * [Lorem Ipsum](http://fr.lipsum.com/feed/html)
- * [Images placehold.it](http://placehold.it/) ([Exemple](http://placehold.it/350x150/CCCCCC.png))
- * [Placekitten](http://placekitten.com/)
 
 ### Formulaires
 - Composants d'interface
