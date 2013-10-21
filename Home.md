@@ -2,7 +2,7 @@
 
 - Qualité d'intégration
  * [[Guide de développement frontend]]
- * [[CSS Guidelines]]
+ * [[Guide CSS]]
  * [[Guide accessibilité]]
  * [[Contrôle de qualité HTML]]
  * [[Compatibilité navigateurs]]
