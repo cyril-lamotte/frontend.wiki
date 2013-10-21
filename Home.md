@@ -105,20 +105,21 @@
  * [scrollTo](https://github.com/flesler/jquery.scrollTo)
  * [Gestion du clavier](https://github.com/marquete/kibo)
  * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
- * [[Polyfills]]
- * [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
  * [[Infobulles personnalisées]]
  * [[Composants de formulaire personnalisés]]
  * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
  * [[Preloader]]
  * [[Carousel]]
- * [[Placeholder]]
  * [[Position()]]
  * Popins, modales : [[Popin Colorbox]], [Fancybox](http://fancyapps.com/fancybox/)
  * [[Plugin jQuery : Collapse]]
  * [[Plugin jQuery : Datepicker]]
  * [Trunk.js Menu responsive](http://www.roblukedesign.com/trunk/trunk.html)
 
+- Polyfills
+ * [[Placeholder]]
+ * [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
+ * [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
 
 - Snippets
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
