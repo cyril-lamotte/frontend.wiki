@@ -24,14 +24,12 @@
 - Documentation
  * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
  * [Schémas de microdonnées](http://schema.org/docs/full.html)
- * [jQuery](http://jquery.com)
- * [jQuery UI](http://jqueryui.com)
- * [Modernir](http://modernizr.com/docs/)
  * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 
 - Outils
  * [shrinker](http://www.shrinker.ch) Fusionner et compresser des CSS
  * Faux contenus : [Texte Lorem Ipsum](http://fr.lipsum.com/feed/html) / [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)) / [Image Placekitten](http://placekitten.com/)
+
 
 ***
 
@@ -99,6 +97,11 @@
 
 ## Scripts
 
+- Bibliothèques
+ * [jQuery](http://jquery.com)
+ * [jQuery UI](http://jqueryui.com)
+ * [Modernir](http://modernizr.com/docs/)
+
 - Plugins
  * [scrollTo](https://github.com/flesler/jquery.scrollTo)
  * [Gestion du clavier](https://github.com/marquete/kibo)
@@ -115,6 +118,7 @@
  * [[Plugin jQuery : Collapse]]
  * [[Plugin jQuery : Datepicker]]
  * [Trunk.js Menu responsive](http://www.roblukedesign.com/trunk/trunk.html)
+
 - Snippets
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
  * [[Récupérer l'ancre dans l'URL]]
