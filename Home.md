@@ -1,5 +1,9 @@
 ## HTML
 
+
+<p data-height="268" data-theme-id="0" data-slug-hash="DFiaE" data-user="cyril-lamotte" data-default-tab="result" class='codepen'>See the Pen <a href='http://codepen.io/cyril-lamotte/pen/DFiaE'>Menu d'accès rapide</a> by Cyril Lamotte (<a href='http://codepen.io/cyril-lamotte'>@cyril-lamotte</a>) on <a href='http://codepen.io'>CodePen</a></p>
+<script async src="//codepen.io/assets/embed/ei.js"></script>
+
 - Composants
  * [Menu d'accès rapide (Accessibilité)](http://codepen.io/cyril-lamotte/pen/DFiaE)
  * [[Barre d'outils]]
@@ -119,4 +123,3 @@
  * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
  * [Schémas de microdonnées](http://schema.org/docs/full.html)
  * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
-
