@@ -79,7 +79,7 @@ var managePopins = function () {
 	popinNomDuPopin .href = '#id-du-popin';
 	popinNomDuPopin .innerHeight = '180';
 
-	$('.popin-trigger')colorbox( popinNomDuPopin );
+	$('.popin-trigger').colorbox( popinNomDuPopin );
 
 }
 ```
