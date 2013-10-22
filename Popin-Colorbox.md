@@ -26,20 +26,18 @@ Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.h
 
 ### Mettre en place le popin inline
 
-
-
 > Pour les popins "inline" (déjà dans la page) : les insérer dans un conteneur avec _display: none_ pour les laisser invisibles avant le déclenchement du script.
 
 ```html
-<div class="colorbox-wrapper">
+<div class="popins-wrapper">
 	<div id="popin-exemple">
 		[HTML]
 	</div>
-</div><!--/colorbox-wrapper-->
+</div><!--/popins-wrapper-->
 ```
 
 ```css
-.colorbox-wrapper { display: none; }
+.popins-wrapper { display: none; }
 ```
 
 
