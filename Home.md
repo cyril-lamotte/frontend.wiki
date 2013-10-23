@@ -26,10 +26,6 @@
  * [Sélection de fichier](http://codepen.io/cyril-lamotte/pen/lIyck)
  * [Sélection de date](http://codepen.io/cyril-lamotte/pen/Dfgyo)
  * [Boutons de validation](http://codepen.io/cyril-lamotte/pen/gLElo)
-- [Formulaire base](http://codepen.io/cyril-lamotte/pen/iJdKk)
-- Formulaires complets
- * [Formulaire de connexion](http://codepen.io/cyril-lamotte/pen/vrBpz)
- * [Formulaire de recherche](http://codepen.io/cyril-lamotte/pen/qtsfp)
 - Snippets
  * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 
