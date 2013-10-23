@@ -5,7 +5,6 @@
  * [[Barre d'outils]]
  * [Bloc HTML](http://codepen.io/cyril-lamotte/pen/hAnke)
  * [Bloc media](http://codepen.io/cyril-lamotte/pen/aoCvq)
- * [[Fil d'Ariane]]
  * [Grille HTML](http://codepen.io/cyril-lamotte/pen/Kneaj)
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
  * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
