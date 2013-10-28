@@ -50,6 +50,10 @@ $(document).ready(function() {
 
 }); // /ready
 
+
+/* -----------------------------------------------
+	 Gérer les popins
+-------------------------------------------------- */
 var managePopins = function () {
 
 	// Éviter les erreurs si le plugin n'est pas joint
