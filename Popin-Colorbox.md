@@ -1,8 +1,6 @@
 ## Sources & options
 
-* [Github](https://github.com/jackmoore/colorbox)
-* [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js)
-* [Feuille de style](https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css)
+* [Github](https://github.com/jackmoore/colorbox) ( [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js) / [Feuille de style](https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css) )
 * Options : www.jacklmoore.com/colorbox
 
 
