@@ -1,4 +1,4 @@
-## Téléchargement & options
+## Sources & options
 
 * [Github](https://github.com/jackmoore/colorbox)
 * [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js)
