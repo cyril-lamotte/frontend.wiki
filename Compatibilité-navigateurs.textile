@@ -3,12 +3,12 @@ Le périmètre de compatibilité des navigateurs évolue régulièrement. La ré
 
 On élargi légèrement ce spectre :
 * Internet Explorer : 7+
-* Firefox : 4+
+* Firefox : 5+
 * Chrome : Dernière version stable
 * Safari : 5+
 
 * Mobile
-** iPhone iOS 5
+** iPhone iOS 6
 ** Android 2.3
 
 
