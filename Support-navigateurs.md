@@ -1,9 +1,7 @@
 ## Périmètre de test
 
 Le périmètre de test navigateurs évolue régulièrement, la base étant la 
-[Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/)
-
-On adapte légèrement ce spectre :
+[Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/). On adapte légèrement ce spectre :
 
 * Internet Explorer : 7+
 * Firefox : Dernière version stable
