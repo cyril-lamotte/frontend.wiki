@@ -25,3 +25,13 @@ Cette stratégie offre deux idées fondamentales :
 * Une notion de "degrés" de support
 
 ### Que veut dire "Support" ?
+
+Le support ne signifie pas que tout le monde obtient la même chose. S'attendre que deux utilisateurs utilisant des navigateurs différents aient une expérience identique met en échec la reconnaissance de l'essence hétérogène du Web.
+La disponibilité et l'accessibilité des contenu devrait être la priorité.
+
+Prenons la télévision. Certains téléspectateurs pourrait avoir une TV noir & blanc. Diffuser seulement en noir & blanc - par l'approche "plus petit dénominateur commun" - assure une expérience commune mais ne profite à personne. Exclure les possesseurs de TV noir & blanc - par l'approche "Vous devez installer ceci pour utiliser" - n'est pas satisfaisant non plus.
+
+Une stratégie de support approprié autorise tous les utilisateurs à consommer autant que leur environnement peut supporter. Cette approche - communément appelée "_Amélioration progressive_" - apporte une expérience enrichie ajoutée à un cœur accessible, sans compromettre ce cœur.
+
+
+
