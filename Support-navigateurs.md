@@ -33,5 +33,9 @@ Prenons la télévision. Certains téléspectateurs pourrait avoir une TV noir &
 
 Une stratégie de support approprié autorise tous les utilisateurs à consommer autant que leur environnement peut supporter. Cette approche - communément appelée "_Amélioration progressive_" - apporte une expérience enrichie ajoutée à un cœur accessible, sans compromettre ce cœur.
 
+### Amélioration progressive vs. Dégradation élégante (Progressive Enhancement vs. Graceful Degradation)
 
+Les concepts d'_Amélioration progressive_ et de _Dégradation élégante_ sont souvent appliquées pour décrire la stratégie de support navigateur.
+
+Ces deux concepts influences la prise de décision sur le support navigateur.
 
