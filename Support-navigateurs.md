@@ -1,7 +1,8 @@
 ## Périmètre de test
 
 Le périmètre de test navigateurs évolue régulièrement, la base étant la 
-[Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/). On adapte légèrement ce spectre :
+[Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/). On adapte légèrement ce spectre (
+> [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201210-201310)) :
 
 * Internet Explorer : 7+
 * Firefox : Dernière version stable
@@ -10,8 +11,6 @@ Le périmètre de test navigateurs évolue régulièrement, la base étant la
 * Supports tactiles
  * iPhone iOS 6
  * Android 2.3
-
-> [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201210-201310)
 
 > Cette liste peut être élargie sur demande (avec surcoût potentiel notamment pour un test IE6)
 
@@ -26,4 +25,3 @@ Cette stratégie offre deux idées fondamentales :
 * Une notion de "degrés" de support
 
 ### Que veut dire "Support" ?
-
