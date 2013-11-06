@@ -10,8 +10,8 @@ On adapte légèrement ce spectre :
 * Safari : Dernière version stable (desktop)
 
 * Supports tactiles
-** iPhone iOS 6
-** Android 2.3
+ ** iPhone iOS 6
+ ** Android 2.3
 
 
 > Cette liste peut être élargie sur demande (avec surcout potentiel notamment pour une compatibilité IE6)
