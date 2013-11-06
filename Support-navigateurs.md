@@ -17,14 +17,14 @@ On adapte légèrement ce spectre :
 
 ## Degrés de support des navigateurs
 
+Dans les 10 premières années du développement web professionnel, le support des navigateurs était binaire : Supportez-vous tel navigateur donné ? Si la réponse était "Non", l'accès au site était souvent empêché.
+
 Dans le développement web moderne, nous devons supporter _tout_ les navigateurs. Choisir d'exclure un segment d'utilisateurs est inapproprié et n'est pas nécessaire avec une stratégie de "_degrés de support_".
 
 Cette stratégie offre deux idées fondamentales :
 * Une définition plus large et plus souple du "support".
 * Une notion de "degrés" de support
 
+### Que veut dire "Support" ?
 
 
-### Navigateurs futurs
-
-Nous optimisons la compatibilité avec les navigateurs futurs en respectant les normes HTML établies par le W3C.
