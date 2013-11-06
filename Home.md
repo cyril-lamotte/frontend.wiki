@@ -96,7 +96,7 @@
  * [[Guide CSS]]
  * [[Guide accessibilité]]
  * [[Contrôle de qualité HTML]]
- * [[Compatibilité navigateurs]]
+ * [[Support navigateurs]]
 
 - Graphisme
  * [[Styles des composants d'interface (formulaire)]]
