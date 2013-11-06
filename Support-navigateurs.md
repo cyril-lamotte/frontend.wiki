@@ -1,6 +1,6 @@
-## Périmètre
+## Périmètre de test
 
-Le périmètre de support des navigateurs évolue régulièrement, la base étant la 
+Le périmètre de test navigateurs évolue régulièrement, la base étant la 
 [Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/)
 
 On adapte légèrement ce spectre :
@@ -13,7 +13,7 @@ On adapte légèrement ce spectre :
  * iPhone iOS 6
  * Android 2.3
 
-> Cette liste peut être élargie sur demande (avec surcoût potentiel notamment pour une compatibilité IE6)
+> Cette liste peut être élargie sur demande (avec surcoût potentiel notamment pour un test IE6)
 
 ## Degrés de support des navigateurs
 
