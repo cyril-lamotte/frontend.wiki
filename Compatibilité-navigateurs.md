@@ -1,14 +1,14 @@
 ## Périmètre
 
-Le périmètre de compatibilité des navigateurs évolue régulièrement. La base étant la 
+Le périmètre de compatibilité des navigateurs évolue régulièrement, la base étant la 
 [Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/)
 
 On adapte légèrement ce spectre :
+
 * Internet Explorer : 7+
 * Firefox : Dernière version stable
 * Chrome : Dernière version stable
 * Safari : Dernière version stable (desktop)
-
 * Supports tactiles
  * iPhone iOS 6
  * Android 2.3
