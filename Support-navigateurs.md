@@ -1,6 +1,6 @@
 ## Périmètre
 
-Le périmètre de compatibilité des navigateurs évolue régulièrement, la base étant la 
+Le périmètre de support des navigateurs évolue régulièrement, la base étant la 
 [Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/)
 
 On adapte légèrement ce spectre :
