@@ -43,7 +43,6 @@
  * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 * [[Media queries & Responsive design]]
 * [[Polices]]
-* [[SASS]]
 * [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 * Snippets
  * [Comment centrer verticalement sur tous les navigateurs ?](http://www.alsacreations.com/tuto/lire/1032-comment-centrer-verticalement-sur-tous-les-navigateurs.html)
