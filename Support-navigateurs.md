@@ -39,7 +39,7 @@ Une stratégie de support approprié autorise tous les utilisateurs à consommer
 
 Les concepts d'_Amélioration progressive_ et de _Dégradation élégante_ sont souvent appliquées pour décrire la stratégie de support navigateur.
 
-
+[TODO] Exemples, feature detection
 
 ### Conclusion
 
