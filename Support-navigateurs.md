@@ -39,5 +39,8 @@ Une stratégie de support approprié autorise tous les utilisateurs à consommer
 
 Les concepts d'_Amélioration progressive_ et de _Dégradation élégante_ sont souvent appliquées pour décrire la stratégie de support navigateur.
 
-Ces deux concepts influences la prise de décision sur le support navigateur.
 
+
+### Conclusion
+
+Les degrés de support fournissent une définition du support et un cadre pour apprivoiser le monde sans cesse croissant de navigateurs et les technologies frontend.
