@@ -56,11 +56,6 @@
 
 ## Scripts
 
-- Bibliothèques
- * [jQuery](http://jquery.com)
- * [jQuery UI](http://jqueryui.com)
- * [Modernir](http://modernizr.com/docs/)
-
 - Plugins
  * [scrollTo](https://github.com/flesler/jquery.scrollTo)
  * [Gestion du clavier](https://github.com/marquete/kibo)
