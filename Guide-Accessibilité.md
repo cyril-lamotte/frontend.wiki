@@ -27,12 +27,12 @@ Bonnes pratiques d'accessibilité rencontrées sur la liste GTA Accessiweb (Grou
 * [Contrast Analyser](http://www.paciellogroup.com/resources/contrastAnalyser)
 * Contrôler l'accessibilité du flash : [aDesigner](http://www.eclipse.org/actf/downloads/tools/aDesigner/)
 * Extensions Firefox
-** [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
-** [Wave toolbar](http://wave.webaim.org/toolbar/)
-** [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
+ * [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
+ * [Wave toolbar](http://wave.webaim.org/toolbar/)
+ * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
 * Extension Internet Explorer
-** [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
+ * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
 * Lecteur d'écran
-** [NVDA](http://www.nvda-fr.org/download.php)
-** [Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp)
-** [Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe)
+ * [NVDA](http://www.nvda-fr.org/download.php)
+ * [Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp)
+ * [Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe)
