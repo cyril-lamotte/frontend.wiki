@@ -1,7 +1,6 @@
 ## HTML
 
 - Composants
- * [[Barre d'outils]]
  * [Bloc HTML](http://codepen.io/cyril-lamotte/pen/hAnke)
  * [Bloc media](http://codepen.io/cyril-lamotte/pen/aoCvq)
  * [Grille HTML](http://codepen.io/cyril-lamotte/pen/Kneaj)
