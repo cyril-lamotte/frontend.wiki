@@ -1,8 +1,6 @@
 ## HTML
 
 - Composants
- * [Bloc HTML](http://codepen.io/cyril-lamotte/pen/hAnke)
- * [Bloc media](http://codepen.io/cyril-lamotte/pen/aoCvq)
  * [Grille HTML](http://codepen.io/cyril-lamotte/pen/Kneaj)
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
  * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
