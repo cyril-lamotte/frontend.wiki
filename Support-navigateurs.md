@@ -37,10 +37,10 @@ Une stratégie de support approprié autorise tous les utilisateurs à consommer
 
 On distingue 3 _degrés de support_ :
 
-**Degrés A :** Navigateur moderne, il permet d'avoir un rendu visuel poussé, retranscrivant fidèlement le design de départ.
+**Degrés A :** Navigateur moderne, il permet d'avoir un rendu visuel poussé, retranscrivant fidèlement le design initial.
 > Ex: Google Chrome, Mozilla Firefox, Safari Mac, Internet Explorer 10...
 
-**Degrés B :** Navigateur ancien (d'au moins 3 générations ou plus), fonctionnellement identique au grade A
+**Degrés B :** Navigateur ancien (d'au moins 3 générations ou plus), fonctionnellement identique au grade A, mais le rendu visuel de certain composant peut être dégradé par rapport au design initial.
 > Ex: Internet Explorer 8
 
 **Degrés C :** Navigateur antique ou rare, le contenu est prioritairement affiché, mais certaines fonctionnalités avancées peuvent être désactivées pour un maintient des performances et de l'accessibilité.
