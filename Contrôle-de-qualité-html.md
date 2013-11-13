@@ -26,9 +26,4 @@
 * Alignements
 * Textes (Polices / couleurs / tailles)
  
-*5/ Interopérabilité : Est-ce compatible avec les navigateurs cibles ?*
- 
- 
- 
-
- 
+*5/ Interopérabilité : Les navigateurs du périmètre de test sont-ils compatibles ?*
