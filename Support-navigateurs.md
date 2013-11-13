@@ -54,7 +54,7 @@ Les concepts d'_Amélioration progressive_ et de _Dégradation élégante_ sont 
 
 L'_Amélioration progressive_ peut permettre d'ajouter des fonctionnalités à un navigateur disposant de capacité particulières. Il est possible de déceler par exemple, si un navigateur est capable de gérer les interactions tactiles (ex: tablettes), et ainsi, proposer une interface adaptée à ces possibilités.
 
-La _Dégradation élégante_ au contraire, propose de base une fonctionnalité et permet au navigateur ne la supportant pas d'avoir accès au même contenu avec un rendu visuel dégradé.
+La _Dégradation élégante_ au contraire, propose de base une fonctionnalité et permet au navigateur ne la supportant pas d'avoir accès au même contenu avec un rendu visuel dégradé. Par exemple, sur certains anciens navigateurs, un coins arrondi devient carré, un fond en dégradé, devient uni, une animation est remplacée par une image fixe...
 
 Ces deux techniques ne sont pas incompatibles et peuvent être utilisées sur un même site web.
 
