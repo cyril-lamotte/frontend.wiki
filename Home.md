@@ -1,7 +1,6 @@
 ## HTML
 
 - Composants
- * [Menu d'accès rapide (Accessibilité)](http://codepen.io/cyril-lamotte/pen/DFiaE)
  * [[Barre d'outils]]
  * [Bloc HTML](http://codepen.io/cyril-lamotte/pen/hAnke)
  * [Bloc media](http://codepen.io/cyril-lamotte/pen/aoCvq)
