@@ -11,4 +11,4 @@
  * [Documentation](http://docs.emmet.io/)
  * [Cheat-sheet](http://docs.emmet.io/cheat-sheet/)
 * _Goto-css-declaration_ - Ouvrir les fichiers avec un raccourci
-* [livestyle](http://livestyle.emmet.io/) - Styler en direct dans le navigateur
+* [Livestyle](http://livestyle.emmet.io/) - Styler en direct dans le navigateur
