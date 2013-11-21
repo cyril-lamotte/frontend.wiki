@@ -89,7 +89,7 @@ var managePopins = function () {
 ### Fermer au clic sur un élément
 
 ```js
-$('.action-close').click(function() {
+$('button').click(function() {
 	$.fn.colorbox.close();
 });
 ```
@@ -97,7 +97,7 @@ $('.action-close').click(function() {
 ### Fermer une popin iframe
 
 ```js
-$('button.icon-cancel').click(function() {
+$('button').click(function() {
 	window.parent.$.fn.colorbox.close();
 });
 ```
