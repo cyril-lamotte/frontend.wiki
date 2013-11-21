@@ -75,7 +75,7 @@ var managePopins = function () {
 	// Configuration spécifiques
 	// -------------------------
 
-	// Popin "Analyse en cours"
+	// Popin X
 	var popinNomDuPopin = cfgPopinInline;
 	popinNomDuPopin .title = 'Titre du popin';
 	popinNomDuPopin .href = '#id-du-popin';
