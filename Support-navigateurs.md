@@ -12,7 +12,7 @@ Le périmètre de test navigateurs évolue régulièrement, la base étant la
  * iPhone iOS 6
  * Android 2.3
 
-> Cette liste peut être élargie sur demande (avec surcoût potentiel notamment pour étendre le périmètre vers IE6)
+> Cette liste peut être élargie sur demande (avec surcoût potentiel notamment pour étendre le périmètre vers les versions antérieur d'IE)
 
 ## Degrés de support des navigateurs
 
