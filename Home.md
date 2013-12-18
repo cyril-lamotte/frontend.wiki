@@ -13,14 +13,6 @@
 
 
 ### Formulaires
-- Composants d'interface
- * [Zone de texte](http://codepen.io/cyril-lamotte/pen/ezuIL)
- * [Zone de texte multiligne](http://codepen.io/cyril-lamotte/pen/ErpKf)
- * [Liste déroulante](http://codepen.io/cyril-lamotte/pen/jgxFA)
- * [Case à cocher / Radio](http://codepen.io/cyril-lamotte/pen/rdusF)
- * [Sélection de fichier](http://codepen.io/cyril-lamotte/pen/lIyck)
- * [Sélection de date](http://codepen.io/cyril-lamotte/pen/Dfgyo)
- * [Boutons de validation](http://codepen.io/cyril-lamotte/pen/gLElo)
 - Snippets
  * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 
