@@ -1,7 +1,6 @@
 ## HTML
 
 - Composants
- * [Grille HTML](http://codepen.io/cyril-lamotte/pen/Kneaj)
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
  * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
 
