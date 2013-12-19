@@ -61,7 +61,7 @@ var managePopins = function () {
 		return false;
 
 	// Configuration par défaut des popins "inline"
-	var cfgPopinInline = {
+	var cfgPopinDefault = {
 			inline: true,
 			innerWidth: '570',
 			innerHeight: '60%',
@@ -76,10 +76,10 @@ var managePopins = function () {
 	// -------------------------
 
 	// Popin X
-	var popinNomDuPopin = cfgPopinInline;
-	popinNomDuPopin .title = 'Titre du popin';
-	popinNomDuPopin .href = '#id-du-popin';
-	popinNomDuPopin .innerHeight = '180';
+	var popinNomDuPopin = $.extend({}, cfgPopinDefault);
+	popinNomDuPopin.title = 'Titre du popin';
+	popinNomDuPopin.href = '#id-du-popin';
+	popinNomDuPopin.innerHeight = '180';
 
 	$('.popin-trigger').colorbox( popinNomDuPopin );
 
