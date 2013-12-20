@@ -1,6 +1,6 @@
 ## Référentiels
 
-* [Accessiweb 2.2](http://www.accessiweb.org/index.php/accessiweb_2.2_liste_deployee.html)
+* [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html)
 * [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite)
  * [Version web](http://www.rgaa.net)
 
