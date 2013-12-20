@@ -1,6 +1,6 @@
 ## Référentiels
 
-* [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html)
+* [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (133 critères répartis dans 13 thématiques et un total de 330 tests)
 * [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite)
  * [Version web](http://www.rgaa.net)
 
