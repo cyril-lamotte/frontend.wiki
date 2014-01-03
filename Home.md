@@ -1,5 +1,8 @@
 ## HTML
 
+- HTML5
+ * [Specs HTML5](http://www.w3.org/TR/html5/)
+
 - Composants
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
  * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
