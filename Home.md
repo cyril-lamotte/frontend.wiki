@@ -1,6 +1,6 @@
 ## HTML
 
-- HTML5 &mdash; [Specs HTML5](http://www.w3.org/TR/html5/)
+- HTML5 &mdash; [Specs](http://www.w3.org/TR/html5/)
 
 - Composants
  * [Onglets admin Drupal](http://codepen.io/cyril-lamotte/pen/excld)
