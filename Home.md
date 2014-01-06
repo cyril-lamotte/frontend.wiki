@@ -1,6 +1,6 @@
 ## HTML
 
-- HTML5
+- HTML5 &ndash; 
  * [Specs HTML5](http://www.w3.org/TR/html5/)
 
 - Composants
@@ -55,7 +55,7 @@
  * [[Composants de formulaire personnalisés]]
  * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
  * [[Preloader]]
- * [[Carousel]]
+ * [[Carousels]]
  * [[Position()]]
  * Popins, modales : [[Popin Colorbox]], [Fancybox](http://fancyapps.com/fancybox/)
  * [[Plugin jQuery : Collapse]]
