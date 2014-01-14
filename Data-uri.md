@@ -1,4 +1,4 @@
-* [Base64-encoder](http://jpillora.com/base64-encoder/) &mdash; Encoder les images en base64
+* [Base64-encoder](http://jpillora.com/base64-encoder/) &mdash; Encodeur d'images en base64
 * [Article sur CSS-tricks](http://css-tricks.com/data-uris/)
 * [Article sur Alsacréations](http://www.alsacreations.com/article/lire/1439-data-uri-schema.html)
 
