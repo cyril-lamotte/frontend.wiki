@@ -29,7 +29,7 @@
  * Compatibilité avec Internet Explorer
     * [CSS3pie](http://css3pie.com/)
     * [RGBa](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
-- [Data URI]
+- [[Data URI]]
 - [Bootstrap](http://getbootstrap.com)
  * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 * [[Media queries & Responsive design]]
