@@ -13,4 +13,5 @@ Exemple :
 ```
 
 > Cette technique offre un gain de performance (moins de requêtes HTTP), mais doit être limitée aux images inférieures 4ko (poids d'une requête HTTP).
+
 > Compatibilité : IE8+
