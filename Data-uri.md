@@ -11,3 +11,5 @@ Exemple :
 	left center;
 }
 ```
+
+> Compatibilité : IE8+
