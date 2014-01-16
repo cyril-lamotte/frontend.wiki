@@ -72,8 +72,6 @@
 ## Workflow
 
 - Qualité
- * [[Guide de développement frontend]]
- * [[Guide CSS]]
  * [[Guide accessibilité]]
  * [[Contrôle de qualité HTML]]
  * [[Support navigateurs]]
