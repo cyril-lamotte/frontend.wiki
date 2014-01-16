@@ -1,5 +1,0 @@
-<h2>Fichier en téléchargement</h2>
-
-Les liens vers des fichiers en téléchargement doivent être codés avec un title reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenêtre :
-
-<pre><code><a href="#" title="Mon document - Format PDF, 42ko, nouvelle fenêtre" target="_blank">Mon document</a></code></pre>
