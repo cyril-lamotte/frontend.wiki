@@ -1,5 +1,0 @@
-<h2>Zone WYSIWYG</h2>
-
-Dans les zones destinées à recevoir du code HTML produit pas un composant WYSIWYG, les balises utilisées ne doivent pas avoir d’attributs « class » ou autre pour appliquer un style. L'utilisateur final n'ayant pas la possibilité d'insérer les attributs, le balisage doit être le plus simple possible dans ces zones (hx, ul li etc...).
-
-
