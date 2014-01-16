@@ -1,8 +1,0 @@
-Les textes en majuscule doivent être gérés avec « text-transform : uppercase » (Dans l’HTML, aucun texte ne doit être écrit en majuscules).
-
-<pre><code><h3>TEXTE EN MAJUSCULES INCORRECT</h3>
-<h3>Texte en majuscules correct</h3> (+ uppercase en CSS)</code></pre>
-
-Dans le cas contraire, un lecteur d’écran prononcera les lettres une par une (T-E-X-T-E E-N…) au lieu de l’énoncer normalement.
-
-*Note :* Les sigles sont écris en majuscules mais sont balisés avec `<abbr>` ou <acronym>.
