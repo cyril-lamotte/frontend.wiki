@@ -1,10 +1,6 @@
 ## HTML
 
 - HTML5 &mdash; [Specs](http://www.w3.org/TR/html5/)
-
-- Composants
- * [Pagination](http://codepen.io/cyril-lamotte/pen/aBrzi)
-
 - Snippets
  * [[Carte de France cliquable par département]]
  * [[favicon]]
