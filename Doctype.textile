@@ -1,9 +1,0 @@
-* La déclaration du type de document (DTD) à utiliser est celle de l’HTML 5 :
-<pre><code><!DOCTYPE HTML></code></pre>
-
-* Chaque page produite est valide selon la DTD sélectionnée. Le validateur du W3C est l’outil de
-contrôle de référence.
-
-<h3>Outils</h3>
-* "Validateur W3C":http://validator.w3.org/
-* "HTML Validator pour Firefox":http://users.skynet.be/mgueury/mozilla/
