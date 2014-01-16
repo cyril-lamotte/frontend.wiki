@@ -1,31 +1,3 @@
-<h2>Principes généraux</h2>
-
-* Une feuille de style de mise à zéro doit être utilisée, on privilège "normalize.css":http://necolas.github.com/normalize.css/. Ce fichier ne doit pas être modifié.
-* Les éléments de bases (p, em, strong…) sont utilisables dans tous les contextes sans ajout de style. (ex : em doit produire de l’italique, espacements entre les p).
-* Chaque élément cliquable réagit au survol ou au focus (Classiquement, un soulignement ou un changement de couleur de fond).
-* Éviter de faire dépendre le style d’un élément de son contexte. Un élément (par exemple un bouton) peut être déplacé n’importe où sans que son apparence soit altérée. Une approche Orientée Objet est privilégiée.
-* Pour permettre l’agrandissement des caractères, les zones accueillant du contenu textuel ne sont pas fixées en hauteur (height).
-
-<h2>Règles d’écriture</h2>
-
-* Insérer les "feuilles de styles dans l’entête":http://developer.yahoo.com/performance/rules.html#css_top.
-* "Utiliser la balise _link_ plutôt que @import":http://developer.yahoo.com/performance/rules.html#csslink
-* Privilégier les « class » plutôt que les « id » dans les sélecteurs. Utiliser les « id » uniquement pour les ancres, les ensembles de liens important (ex : _div id="menu"_) et les éléments utilisés par JavaScript.
-* Utiliser les préfixes vendeurs pour les propriétés récentes (border-radius, box-shadow etc.).
-* Les noms de classes choisis sont en minuscule, et doivent être représentatif de leur fonction.
-* Éviter d’utiliser « !important », réserver cette notation pour  les styles très spécifiques.
-* Au survol, les styles de tous les états des liens / boutons sont spécifiés :
-** :hover : pour le survol
-** :focus : pour la navigation au clavier
-** :active : pour la navigation au clavier avec IE
-* Le focus des liens n’est jamais supprimé (outline par défaut) ; il peut en revanche être remplacé pas un autre effet graphique.
-* Quand une image de fond est appliquée, une couleur de fond est également présente pour maintenir la lisibilité en cas d’absence de l’image ou d’agrandissement du texte.
-* Ne pas utiliser les styles en ligne (attribut style)
-* Les tailles de police sont spécifiées en unité relative « em ». Les marges et padding peuvent être en « px » ou « em ».
-* Chaque utilisation de font-family indique des polices de secours
-
-<pre><code>font-family: Arial; /* KO */
-font-family: Arial, Helvetica, sans-serif; /* OK */</code></pre>
 
 * Commenter les blocs de codes
 
