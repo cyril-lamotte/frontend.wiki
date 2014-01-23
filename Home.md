@@ -81,9 +81,7 @@
  * [[Style des boutons "parcourir"]]
  * [[Polices]]
 
-- Logiciels
- * [[Logiciels]]
- * [[Sublime Text]]
+- [[Logiciels]]
 
 - Documentation
  * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
