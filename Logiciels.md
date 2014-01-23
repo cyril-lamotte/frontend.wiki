@@ -1,5 +1,6 @@
 * Editeurs
-** (Sublime Text)[http://www.sublimetext.com]
+ * (WinMerge)[http://winmerge.org/?lang=fr]
+ * (Sublime Text)[http://www.sublimetext.com]
 
 ## Packages Sublime Text
 
@@ -13,8 +14,6 @@
 * [Livestyle](http://livestyle.emmet.io/) - Styler en direct dans le navigateur
 
 
-
-** (WinMerge)[http://winmerge.org/?lang=fr]
 
 * Test
 ** (VirtualBox)[https://www.virtualbox.org/wiki/Downloads]
