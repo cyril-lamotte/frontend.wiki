@@ -4,6 +4,7 @@
 
 * Test
 ** "VirtualBox":https://www.virtualbox.org/wiki/Downloads
+** "Genymotion":http://www.genymotion.com/ &mdash; VM Android
 
 * Gestion de fichiers
 ** "FileZilla":https://filezilla-project.org/download.php?type=client
