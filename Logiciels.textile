@@ -9,7 +9,7 @@
 * Gestion de fichiers
 ** "FileZilla":https://filezilla-project.org/download.php?type=client
 ** "TortoiseSVN":http://tortoisesvn.net/downloads.html
-** "Clover":http://ejie.me/ - _Onglet avec l'explorateur windows_
+** "Clover":http://ejie.me/ &mdash; _Onglet avec l'explorateur windows_
 ** "SVNCleaner":https://code.google.com/p/svn-cleaner/
 ** "Github":http://windows.github.com
 
