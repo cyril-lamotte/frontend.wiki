@@ -42,6 +42,7 @@
 
 ## Scripts
 
+- [Se passer de jQuery youmightnotneedjquery.com](http://youmightnotneedjquery.com/)
 - Plugins
  * [scrollTo](https://github.com/flesler/jquery.scrollTo)
  * [Gestion du clavier](https://github.com/marquete/kibo)
