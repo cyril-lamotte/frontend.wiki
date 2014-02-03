@@ -2,7 +2,7 @@
 
 Le périmètre de test navigateurs évolue régulièrement, la base étant la 
 [Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/). On adapte légèrement ce spectre 
-([Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201210-201310)) :
+([Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201301-201401)) :
 
 * Internet Explorer : 8+
 * Firefox : Dernière version stable
