@@ -23,9 +23,11 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 * Structure des titres pertinente.
 
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-1
+
 * Attributs alt / title complétés si nécessaire et pertinents.
 
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-2
+
 * Contenus accessibles sans JS.
 
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-2
@@ -33,6 +35,7 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 * Agrandissement à 200% sans perte de contenu.
 
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-4
+
 * Validation W3C.
 * Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
 * Les tableaux de données sont structurés (légende / entêtes / résumé)
