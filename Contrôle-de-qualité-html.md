@@ -15,6 +15,7 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 * Chaque champ de formulaire possède une étiquette connectée.
 
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-11-1
+
 * Chaque formulaire possède un bouton de soumission.
 * Les boutons / liens ont un effet au survol / tabulation.
  
