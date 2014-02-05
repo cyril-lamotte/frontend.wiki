@@ -7,24 +7,30 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
  
 **2/ Fonctionnel : Est-ce utilisable ?**
 * Tout est utilisable au clavier et à la souris.
+
 > Utilisation du clavier &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-3
 
 > Focus visible  &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-7
 
 * Chaque champ de formulaire possède une étiquette connectée.
+
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-11-1
 * Chaque formulaire possède un bouton de soumission.
 * Les boutons / liens ont un effet au survol / tabulation.
  
 **3/ Accessible : Répond-on au critères d'accessibilité ?**
 * Structure des titres pertinente.
+
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-1
 * Attributs alt / title complétés si nécessaire et pertinents.
+
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-2
 * Contenus accessibles sans JS.
+
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-2
 
 * Agrandissement à 200% sans perte de contenu.
+
 > http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-4
 * Validation W3C.
 * Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
