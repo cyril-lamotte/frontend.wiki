@@ -8,6 +8,7 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 **2/ Fonctionnel : Est-ce utilisable ?**
 * Tout est utilisable au clavier et à la souris.
 > Utilisation du clavier &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-3
+
 > Focus visible  &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-7
 
 * Chaque champ de formulaire possède une étiquette connectée.
