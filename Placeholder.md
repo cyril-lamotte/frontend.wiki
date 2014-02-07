@@ -10,7 +10,10 @@ $(document).ready(function() {
 ```
 
 ```js
-// Chargement des scripts fallback uniquement en cas de besoin
+/* -----------------------------------------------------------------------------
+   Chargement des scripts fallback uniquement en cas de besoin
+----------------------------------------------------------------------------- */
+
 var managePolyfills = function () {
 
 	Modernizr.load({
@@ -20,7 +23,7 @@ var managePolyfills = function () {
 
 			// Placeholder
 			if( $.fn.placeholder )
-				$('input[placeholder]').placeholder();
+				$('input[placeholder], textarea[placeholder]').placeholder();
 
 		}
 	});
