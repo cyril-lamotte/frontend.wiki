@@ -1,4 +1,4 @@
-<h2>Compatibilité</h2>
+## Compatibilité
 
 * Pour une compatibilité avec IE, le curseur doit être au format cur.
 * Pour IE, le fichier cur doit intégrer le hotspot (zone de clic). Il est par défaut en haut à gauche. (Modifiable avec "RWCursorEditor":http://www.rw-designer.com/cursor-maker)
