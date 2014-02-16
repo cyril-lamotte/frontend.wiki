@@ -1,6 +1,6 @@
-<h2>Map HTML</h2>
+## Map HTM
 
-<pre><code>
+```html
 <map id="Map" name="Map">
 	<area href="departement=59" shape="poly" coords="336,1,340,1,351,25,370,23,384,46,412,55,413,76,396,70,370,71,371,54,351,28,336,28,326,5,326,3" title="Nord" alt="Nord" />
 	<area href="departement=62" shape="poly" coords="319,5,325,8,338,33,353,33,367,54,366,71,347,66,337,60,323,60,309,48,302,47,306,10" title="Pas-de-calais" alt="Pas-de-calais" />
@@ -115,4 +115,4 @@
 	<area href="departement=78" coords="214,1073,239,1023,271,991,254,968,264,949,250,930,184,915,168,903,137,914,164,1007,195,1045,198,1065" shape="poly" title="Yvelines" alt="Yvelines" />
 	<area href="#carte-idf" coords="291,142,309,178,316,193,328,189,337,196,340,204,359,202,366,188,379,185,383,176,387,172,378,165,380,152,362,134,342,137,327,128,303,128" shape="poly" title="ÃŽle de France" alt="ÃŽle de France" />
 </map>
-</code></pre>
+```html
