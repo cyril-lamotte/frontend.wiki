@@ -1,4 +1,4 @@
-> **Note :** Pour faciliter la navigation dans les pages, le logo du site doit pointer vers `index.html`
+> **Note :** Pour faciliter la navigation dans les pages, le lien du logo dans le header des page doit pointer vers `index.html`
 
 Fichier | Description
 --------|------------
