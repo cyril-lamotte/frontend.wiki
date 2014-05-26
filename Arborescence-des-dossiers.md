@@ -1,5 +1,8 @@
 Fichier | Description
 --------|------------
+index.html | Listing des pages
+*.html | Pages HTML
+README.txt | Notes sur le projet (Particularités, accessibilité, versions de SASS, ou documentations complémentaires)
 assets/ | Contient tous les fichiers actifs (images, css...)
 assets/css/ | Feuilles de styles
 assets/css/plugins | Feuilles de styles des plugins
@@ -13,6 +16,3 @@ assets/js/[[components.js]] | Fonctions
 assets/js/lib | Bibliothèques (ex: jQuery, Modernizr...)
 assets/js/plugins | Plugins jQuery ou autres...
 assets/scss/ | Feuilles de style SASS
-index.html | Listing des pages
-*.html | Pages HTML
-README.txt | Notes sur le projet (Particularités, accessibilité, versions de SASS, ou documentations complémentaires)
