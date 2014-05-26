@@ -1,9 +1,9 @@
+### Conventions
 
-## Convention d'écriture
-
-* Balises, attributs et valeurs en minuscules, les valeurs d’attributs sont
+* Balises, attributs et valeurs sont notés en minuscules, les valeurs d’attributs sont
 entourées de guillemets doubles.
-* Utiliser la tabulation pour indenter le code.
+* Indentation du  code avec la `tabulation`.
+* Les `div` fermants sont commentés
 
 ```html
 <!--Header-->
@@ -12,30 +12,24 @@ entourées de guillemets doubles.
 </div><!--/header-->
 ```
 
+### Interopérabilité avec les anciennes versions d'IE
 
-
-
-## Recommandations
-
-### Maintenabilité & évolutivité
-
-* Afin de cibler des styles CSS pour Internet Explorer, ne pas créer de feuille
-de styles spécialisée. Utiliser la syntaxe suivante autour de la balise `html`
-pour pouvoir cibler les différentes versions d’IE :
+* Afin de cibler des styles CSS pour _Internet Explorer_, utiliser la syntaxe suivante autour de la balise `html` :
 
 ```html
-<!--[if lte IE 7]><html lang="fr" class="ie7 oldies"><![endif]-->
-<!--[if IE 8]><html lang="fr" class="ie8 oldies"><![endif]-->
+<!--[if lte IE 7]><html lang="fr" class="ie7 lte-ie8"><![endif]-->
+<!--[if IE 8]><html lang="fr" class="ie8 lte-ie8"><![endif]-->
 <!--[if IE 9]><html lang="fr" class="ie9"><![endif]-->
 <!--[if gt IE 9]><!--><html lang="fr"><!--<![endif]-->
 ```
+Upda
+> Exemple [layout.html](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
 
-Ainsi, dans le CSS, écrire la ligne “standard”, puis les lignes spécifiques à
-Internet Explorer.
+Ainsi, en CSS, écrire la ligne “standard”, puis les lignes spécifiques IE :
 
 ```css
-.test li { padding: 0; background: none; }
-.ie7 .test li { overflow: hidden; zoom: 1; }
+.test { color: #000; }
+.ie7 .test { zoom: 1; }
 ```
 
 Limiter le plus possible l’utilisation de ces styles spécifiques.
