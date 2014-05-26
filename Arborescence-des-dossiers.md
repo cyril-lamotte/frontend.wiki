@@ -1,3 +1,5 @@
+> Pour faciliter la navigation dans les pages, le logo du site doit pointer vers `index.html`
+
 Fichier | Description
 --------|------------
 index.html | Listing des pages
