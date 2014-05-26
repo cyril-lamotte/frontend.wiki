@@ -12,9 +12,9 @@ assets/fonts/ | Polices
 assets/img/ | Images
 assets/img/contents/ | Images de contenu (ex : illustrations d'article)
 assets/js/ | Javascripts
-assets/js/[[domready.js]] | Lancement des scripts au chargement de toutes les pages
-assets/js/[[home.js]] | Lancement des scripts spécifiques à la page d'accueil
-assets/js/[[components.js]] | Fonctions
+assets/js/[domready.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/domready.js) | Lancement des scripts au chargement de toutes les pages
+assets/js/[home.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/home.js) | Lancement des scripts spécifiques à la page d'accueil
+assets/js/[components.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/components.js) | Fonctions
 assets/js/lib/ | Bibliothèques (ex: jQuery, Modernizr...)
 assets/js/plugins/ | Plugins jQuery ou autres...
 assets/scss/ | Feuilles de style SASS
