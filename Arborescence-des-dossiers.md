@@ -13,6 +13,6 @@ assets/js/ | Javascripts
 assets/js/[[domready.js]] | Lancement des scripts au chargement de toutes les pages
 assets/js/[[home.js]] | Lancement des scripts spécifiques à la page d'accueil
 assets/js/[[components.js]] | Fonctions
-assets/js/lib | Bibliothèques (ex: jQuery, Modernizr...)
-assets/js/plugins | Plugins jQuery ou autres...
+assets/js/lib/ | Bibliothèques (ex: jQuery, Modernizr...)
+assets/js/plugins/ | Plugins jQuery ou autres...
 assets/scss/ | Feuilles de style SASS
