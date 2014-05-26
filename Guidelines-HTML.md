@@ -1,14 +1,3 @@
-## Introduction
-
-### Objectifs
-
-En travaillant sur des projets d'envergure, il est important de travailler de
-façon unifiée dans le but de :
-
-* Garder des gabarits HTML maintenables & extensibles
-* Atteindre un niveau d'accessibilité AA
-
-
 
 ## Convention d'écriture
 
