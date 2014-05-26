@@ -1,14 +1,19 @@
-og | bird | Description
-----:|------|----
-assets/ | foo  | foo
-index.html | bar  | bar
-*.html | baz  | baz
-README.txt | baz  | baz
+Fichier | Description
+-------:|------------
+assets/ | Contient tous les fichiers actifs (images, css...)
+assets/css/ | Feuilles de styles
+assets/css/plugins | Feuilles de styles des plugins
+assets/fonts/ | Polices
+assets/img/ | Images
+assets/img/contents/ | Images de contenu (ex : illustrations d'article)
+assets/js/ | Javascripts
+assets/js/[[domready.js]] | Lancement des scripts au chargement de toutes les pages
+assets/js/[[home.js]] | Lancement des scripts spécifiques à la page d'accueil
+assets/js/[[components.js]] | Fonctions
+assets/js/lib | Bibliothèques (ex: jQuery, Modernizr...)
+assets/js/plugins | Plugins jQuery ou autres...
 
-```
-
-
-
-
-
-```
+assets/scss/ | 
+index.html | Listing des pages
+*.html | Pages HTML
+README.txt | Notes sur le projet (Particularités, accessibilité, versions de SASS, ou documentations complémentaires)
