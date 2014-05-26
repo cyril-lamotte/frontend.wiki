@@ -1,13 +1,44 @@
 ## Introduction
 
-### Objectifs
 
-En travaillant sur des projets d'envergure, il est important de travailler de
-façon unifiée dans le but de garder les feuilles de style lisibles, maintenables & extensibles.
+### Interopérabilité avec les anciennes versions d'IE
 
-Pour satisfaire ces objectifs, on essayera d'appliquer une syntaxe et un
-formatage cohérent, et de cadrer l'attitude à avoir pour écrire et architecturer
-le CSS.
+* Afin de cibler des styles CSS pour _Internet Explorer_, utiliser la syntaxe suivante autour de la balise `html` (Exemple : [layout.html](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)):
+
+```html
+<!--[if lte IE 7]><html lang="fr" class="ie7 lte-ie8"><![endif]-->
+<!--[if IE 8]><html lang="fr" class="ie8 lte-ie8"><![endif]-->
+<!--[if IE 9]><html lang="fr" class="ie9"><![endif]-->
+<!--[if gt IE 9]><!--><html lang="fr"><!--<![endif]-->
+```
+
+Ainsi, en CSS, écrire la ligne “standard”, puis les lignes spécifiques à IE :
+
+```css
+.test { color: #000; }
+.ie7 .test { zoom: 1; }
+```
+
+Limiter le plus possible l’utilisation de ces styles spécifiques.
+De plus, éviter d’utiliser des hacks CSS (ex : « _margin : » ou « html * » etc.).
+
+
+* Le plus dur est toujours de trouver des noms de classes, quelques pistes :
+
+```css
+-body
+-btn
+-content
+-data
+-group
+-item
+-layout
+-title
+-more
+```
+
+
+
 
 
 ## Conventions d'écriture
