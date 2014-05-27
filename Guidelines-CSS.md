@@ -35,6 +35,12 @@
 
 * [[Interopérabilité-avec-Internet-Explorer]]
 
+Ne pas faire :
+
+```css
+div.conteniar.bleu .conteniarbody .block.open .blockbody ul.droptrue li{clear: both;width: 96%;height: 28px;font-family: 'Open Sans', sans-serif;  font-weight:600;font-size: 13px;color: #303030;line-height: 23px;padding: 6px 0px 0px 30px;margin: 0px 0px 2px 0px;}
+```
+
 ### Maintenabilité & évolutivité
 
 * Ne pas utiliser les styles en ligne (attribut style)
