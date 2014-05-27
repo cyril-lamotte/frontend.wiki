@@ -2,7 +2,7 @@
 
 * Indentation avec des espaces (pas de tabulation)
  - Les règles-enfants sont indentées
- - Un espace après le sélecteur, avant et après les accolades, et après les ":".
+ - Un espace après le sélecteur, avant et après les accolades, et après les ":"
 * Utiliser des `-` (tirets) pour délimiter les noms de classe
 * Saut de ligne entre chaque règle, après les accolades et après chaque propriété
 * Ne pas insérer les unités lorsque c'est inutile (`margin: 0;`)
