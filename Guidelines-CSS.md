@@ -1,21 +1,3 @@
-## Introduction
-
-
-
-* Le plus dur est toujours de trouver des noms de classes, quelques pistes :
-
-```css
--body
--btn
--content
--data
--group
--item
--layout
--title
--more
-```
-
 ## Conventions d'écriture
 
 * [[Interopérabilité-avec-Internet-Explorer]]
@@ -116,3 +98,23 @@ font-family: Arial, Helvetica, sans-serif; /* OK */
 * Pour permettre l’agrandissement des caractères, les zones accueillant du contenu textuel ne sont pas fixées en hauteur (jamais de `height`).
 * Le focus des liens n’est jamais supprimé (outline par défaut) ; il peut en revanche être remplacé pas un autre effet graphique.
 * Quand une image de fond est appliquée, une couleur de fond est également présente pour maintenir la lisibilité en cas d’absence de l’image ou d’agrandissement du texte.
+
+
+## Noms de classes
+
+Le plus dur est toujours de trouver des noms de classes ! quelques pistes de suffixe :
+
+```css
+-wrapper
+-body
+-content
+-section
+-btn
+-data
+-value
+-group
+-item
+-layout
+-title
+-more
+```
