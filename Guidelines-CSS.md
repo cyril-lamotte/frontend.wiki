@@ -1,29 +1,16 @@
-## Conventions d'écriture
+## Formatage d'une règle
 
-* [[Interopérabilité-avec-Internet-Explorer]]
-* Un commentaire pour chaque groupe de règles
-* Les règles-enfants sont indentés
-* Indentation avec 2 espaces
-* Utiliser `-` pour délimiter les noms de classe
-
-* Formatage d'une règle :
- - Un espace aprés le sélecteur, avant et aprés les accolades, et aprés les ":".
- - Retour à la ligne après l'accolade
- - Retour à la ligne après chaque propriété (exception possible si moins de 3 propriétés)
- - 1 point virgule aprés chaque propriété (Charge au minifieur d'optimiser)
- - Les propriétés sont indentées
- - 1 saut de ligne entre deux règles
- - Ne pas insérer les unités lorsque c'est inutile (`margin: 0`)
- - Sélecteurs d'attribut entre guillemets
-
-* Assurez-vous de toujours nommer vos classes judicieusement ; garder un nom
-aussi court que possible, mais aussi long que nécessaire. S'assurer que les
-objets ou les abstractions sont très vaguement nommés (par exemple `.ui-list`,
-`.media`) pour permettre une meilleure réutilisation.
+* Indentation avec des espaces (pas de tabulation)
+ - Les règles-enfants sont indentées
+ - Un espace après le sélecteur, avant et après les accolades, et après les ":".
+* Utiliser des `-` (tirets) pour délimiter les noms de classe
+* Saut de ligne entre chaque règle, après les accolades et après chaque propriété
+* Ne pas insérer les unités lorsque c'est inutile (`margin: 0;`)
+* Sélecteurs d'attribut entre guillemets
 
 ```css
 /* -----------------------------------------------------------------------------
-   Exemple
+   Un commentaire pour chaque groupe de règles
 ----------------------------------------------------------------------------- */
 
 .footer-list {
@@ -38,13 +25,15 @@ objets ou les abstractions sont très vaguement nommés (par exemple `.ui-list`,
     border-left: 1px solid #017a97;
   }
 
-  .footer-list input[type="text"] {
-    border: 1px solid #000;
-  }
+    .footer-list input[type="text"] {
+      border: 1px solid #000;
+    }
 ```
 
 
 ## Recommandations
+
+* [[Interopérabilité-avec-Internet-Explorer]]
 
 ### Maintenabilité & évolutivité
 
@@ -102,19 +91,29 @@ font-family: Arial, Helvetica, sans-serif; /* OK */
 
 ## Noms de classes
 
-Le plus dur est toujours de trouver des noms de classes ! quelques pistes de suffixe :
+S'assurer de toujours nommer les classes judicieusement ; garder un nom
+aussi court que possible, mais aussi long que nécessaire. S'assurer que les
+objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour permettre une meilleure réutilisation. Le plus dur est toujours de trouver des noms de classes ! quelques pistes de suffixe :
+
+### Conteneurs
 
 ```css
 -wrapper
 -body
 -content
 -section
--btn
--data
--value
 -group
 -item
--layout
+```
+
+### Composants d'UI
+
+```css
+-btn
 -title
 -more
+-ui
+-list
+-data
+-value
 ```
