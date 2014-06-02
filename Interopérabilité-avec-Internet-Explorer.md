@@ -1,3 +1,5 @@
+## Cibler le CSS pour IE
+
 Afin de cibler des styles CSS pour _Internet Explorer_, utiliser la syntaxe suivante autour de la balise `html` (Exemple : [layout.html](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)):
 
 ```html
@@ -14,7 +16,7 @@ Ainsi, en CSS, écrire la ligne “standard”, puis les lignes spécifiques à 
 .ie7 .test { zoom: 1; }
 ```
 
-## Attention
+## Attention !
 
 * Limiter le plus possible l'utilisation de ces styles spécifiques pour optimiser la maintenance.
 * Éviter d'utiliser des hacks CSS (ex : « _margin : » ou « html * » etc.).
