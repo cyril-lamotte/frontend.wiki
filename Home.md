@@ -24,7 +24,7 @@ observent ces pratiques.
 
 _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou des remarques._
 
-- [[Arborescence des dossiers]]
+- [[Fichiers et arborescence]]
 - [[Guidelines CSS]]
 - [[Guidelines HTML]]
 - [[Guidelines JS]]
