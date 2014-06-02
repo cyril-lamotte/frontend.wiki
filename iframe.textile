@@ -1,4 +1,0 @@
-<h2>Code HTML</h2>
-
-<pre><code><iframe src="iframe.html" title="Titre de l'iframe pour l'accessibilité" width="524" height="500" frameborder="0" allowtransparency="true"></iframe>
-</code></pre>
