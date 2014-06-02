@@ -1,6 +1,15 @@
-> **Note :** Pour faciliter la navigation dans les pages, le lien du logo dans le header des page doit pointer vers `index.html`
+# Liens
 
-Fichier | Description
+* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
+* Pour faciliter la navigation dans les pages, le lien du logo dans le header des page doit pointer vers `index.html`
+
+## Encodage
+
+Les fichiers doivent être encodés en `UTF-8`
+
+## Arborescence
+
+Fichier ou dossier | Description
 --------|------------
 [index.html](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/index.html) | Listing des pages
 *.html | Pages HTML
@@ -19,4 +28,3 @@ assets/js/lib/ | Bibliothèques (ex: jQuery, Modernizr...)
 assets/js/plugins/ | Plugins jQuery ou autres...
 assets/scss/ | Feuilles de style SASS
 
-> Les fichiers doivent être encodés en `UTF-8`
