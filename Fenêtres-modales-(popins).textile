@@ -1,8 +1,0 @@
-Pour être accessible, un popin doit proposer les possibilités suivantes :
-
-* Pouvoir ouvrir/fermer la fenêtre avec uniquement le clavier.
-* Une fois ouverte, la tabulation est possible uniquement à l'intérieur de la fenêtre. (En ajoutant dynamiquement target="-1" sur les composants d'interface de la page mère.)
-* A la fermeture, la tabulation est restaurée, et le focus est restitué sur l'élément déclencheur initial.
-* Sans JavaScript, le contenu doit être accessible.
-
-Un popin n'est pas une nouvelle fenêtre, la mentions "nouvelle fenêtre" est par conséquent inutile voire nuisible pour l'utilisateur.
