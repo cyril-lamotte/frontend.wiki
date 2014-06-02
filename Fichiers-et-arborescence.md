@@ -1,4 +1,4 @@
-## Encodage
+## Encodage des fichiers
 
 Les fichiers doivent être encodés en `UTF-8`
 
