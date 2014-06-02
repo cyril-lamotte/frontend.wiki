@@ -18,4 +18,4 @@ Ainsi, en CSS, écrire la ligne “standard”, puis les lignes spécifiques à 
 
 * Limiter le plus possible l'utilisation de ces styles spécifiques pour optimiser la maintenance.
 * Éviter d'utiliser des hacks CSS (ex : « _margin : » ou « html * » etc.).
-* Éviter d'utiliser des polyfills quand l'unique but est de simplifier le développement (ex : selectivizr, prefix-free). _Les utilisateurs d'IE ont suffisamment de lenteurs pour ne pas les surcharger de scripts_
+* Éviter d'utiliser des polyfills quand l'unique but est de simplifier le développement (ex : selectivizr, prefix-free). _IE est déjà suffisamment lent, inutile de le surcharger_
