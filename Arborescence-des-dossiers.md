@@ -18,3 +18,5 @@ assets/js/[functions.js](https://github.com/cyril-lamotte/frontend/blob/master/b
 assets/js/lib/ | Bibliothèques (ex: jQuery, Modernizr...)
 assets/js/plugins/ | Plugins jQuery ou autres...
 assets/scss/ | Feuilles de style SASS
+
+> Les fichiers doivent être encodés en `UTF-8`
