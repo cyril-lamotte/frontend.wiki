@@ -21,6 +21,11 @@ entourées de guillemets doubles.
 * [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr)
 * [Réduire le nombre d’éléments dans le DOM](http://developer.yahoo.com/performance/rules.html#min_dom)
 
+### Liens
+
+* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
+* Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
+
 ### Accessibilité
 
 * Chaque page produite est valide selon la DTD sélectionnée. Le validateur du W3C
