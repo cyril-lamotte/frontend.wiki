@@ -14,5 +14,8 @@ Ainsi, en CSS, écrire la ligne “standard”, puis les lignes spécifiques à 
 .ie7 .test { zoom: 1; }
 ```
 
-Limiter le plus possible l’utilisation de ces styles spécifiques.
-De plus, éviter d’utiliser des hacks CSS (ex : « _margin : » ou « html * » etc.).
+## Attention
+
+* Limiter le plus possible l'utilisation de ces styles spécifiques pour optimiser la maintenance.
+* Éviter d'utiliser des hacks CSS (ex : « _margin : » ou « html * » etc.).
+* Éviter d'utiliser des polyfills quand l'unique but est de simplifier le développement (ex : selectivizr, prefix-free). _Les utilisateurs d'IE ont suffisamment de lenteurs pour ne pas les surcharger de scripts_
