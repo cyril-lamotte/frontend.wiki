@@ -1,4 +1,4 @@
-# Liens
+## Liens
 
 * L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
 * Pour faciliter la navigation dans les pages, le lien du logo dans le header des page doit pointer vers `index.html`
