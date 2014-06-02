@@ -1,6 +1,6 @@
 ## Encodage des fichiers
 
-Les fichiers doivent être encodés en `UTF-8`
+Les fichiers doivent être encodés en `UTF-8`.
 
 ## Arborescence
 
