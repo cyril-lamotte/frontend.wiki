@@ -1,6 +1,6 @@
 ## Breakpoints
 
-Ci-dessous les points de _ruptures principaux_, au besoin des points de ruptures intermédiaires peuvent être nécessaires.
+Ci-dessous les _points de ruptures_ principaux, au besoin des points de ruptures intermédiaires peuvent être nécessaires.
 
 Taille d'écrans | Largeurs en px
 ----------------|---------------
