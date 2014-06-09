@@ -1,5 +1,7 @@
 ## Breakpoints
 
+Ci-dessous les points de _ruptures principaux_, au besoin des points de ruptures intermédiaires peuvent être nécessaires.
+
 Taille d'écrans | Largeurs en px
 ----------------|---------------
 Très petits écrans / Smartphone | < 768px
