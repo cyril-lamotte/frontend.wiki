@@ -10,3 +10,10 @@ Petits écrans / Tablettes | ≥ 768px
 Écrans larges / Bureaux | ≥ 1200px
 
 > Les données sont basées sur la référence de bootstrap (http://getbootstrap.com/css/#responsive-utilities)
+
+
+## Périmètre de compatibilité
+
+Le RWD est compatible à partir d'IE9 (http://caniuse.com/#feat=css-mediaqueries)
+Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, il n'y a pas de tablette/smartphone sous IE8.
+
