@@ -25,7 +25,7 @@ entourées de guillemets doubles.
 
 ### Qualité & Accessibilité
 
-* Chaque page produite est valide selon la DTD sélectionnée. Le [http://validator.w3.org/#validate_by_input](Validateur w3c)
+* Chaque page produite est valide selon la DTD sélectionnée. Le [Validateur w3c](http://validator.w3.org/#validate_by_input)
 est l’outil de contrôle de référence.
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
 `ul` pour les listes etc...).
