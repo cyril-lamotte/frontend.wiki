@@ -2,7 +2,7 @@
 
 * Balises, attributs et valeurs sont notés en minuscules, les valeurs d’attributs sont
 entourées de guillemets doubles.
-* Indentation du  code avec des `tabulation`.
+* Indentation du  code avec des `tabulations`.
 * Notation des classes/id en anglais
 * Les `div` fermants sont commentés :
 
