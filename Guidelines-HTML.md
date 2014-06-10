@@ -23,11 +23,6 @@ entourées de guillemets doubles.
 * [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr)
 * [Réduire le nombre d’éléments dans le DOM](http://developer.yahoo.com/performance/rules.html#min_dom)
 
-### Liens
-
-* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
-* Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
-
 ### Qualité & Accessibilité
 
 * Chaque page produite est valide selon la DTD sélectionnée. Le [http://validator.w3.org/#validate_by_input](Validateur w3c)
@@ -71,6 +66,10 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 * Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou button type="submit" avec une balise image à l'intérieur)
 
 
+### Liens dans les maquettes
+
+* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
+* Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
 ## Drupal
 
 ### Prévoir les onglets d'admin
