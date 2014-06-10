@@ -2,8 +2,9 @@
 
 * Balises, attributs et valeurs sont notés en minuscules, les valeurs d’attributs sont
 entourées de guillemets doubles.
-* Indentation du  code avec la `tabulation`.
-* Les `div` fermants sont commentés
+* Indentation du  code avec des `tabulation`.
+* Notation des classes/id en anglais
+* Les `div` fermants sont commentés :
 
 ```html
 <!--Header-->
@@ -15,7 +16,7 @@ entourées de guillemets doubles.
 
 ### Qualité & performances
 
-* La déclaration du type de document (DTD) à utiliser est celle de l’HTML 5 : `<!DOCTYPE HTML>`
+* La déclaration du type de document (DTD) à utiliser est celle de l’HTML 5 : `<!DOCTYPE html>`
 * Aucune balise de présentation n’est utilisée (_i_, _b_, _u_, _font_ etc.).
 * Utiliser les notations raccourcies d'HTML5 pour les balises `<script>`, `<meta>`, et `<link>` ([exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html))
 * Insérer les [feuilles de styles dans l’entête](http://developer.yahoo.com/performance/rules.html#css_top).
@@ -27,9 +28,9 @@ entourées de guillemets doubles.
 * L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
 * Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
 
-### Accessibilité
+### Qualité & Accessibilité
 
-* Chaque page produite est valide selon la DTD sélectionnée. Le validateur du W3C
+* Chaque page produite est valide selon la DTD sélectionnée. Le [http://validator.w3.org/#validate_by_input](Validateur w3c)
 est l’outil de contrôle de référence.
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
 `ul` pour les listes etc...).
