@@ -49,13 +49,17 @@ div.conteniar.bleu .conteniarbody .block.open .blockbody ul.droptrue li{clear: b
 * Les zones de contenus alimentées par un CMS doivent maintenir les styles classiques des éléments de base.
 (p, em, strong…) (ex : `em` doit produire de l’italique, `strong` du gras etc...
 * Éviter Les sélecteurs interminables (Ex : `#site .menu #foo #bar .active {...}`)
+
 > * Un long sélecteur implique des problèmes de performances coté navigateur client.
 > * IL rend le code difficilement maintenable et réutilisable.
 > * C'est trop compliqué !
+
 * Éviter les `!important` & ne pas appliquer un style sur un id (`#foo {...}`)
+
 > La spécificité des #id et des important est trop importante, ce qui les rend
 > difficiles à surcharger (difficulté de maintenance) et oblige à étendre les
 > sélecteurs ce qui n'est pas bon pour les performances (voir question précédente).
+
 * Éviter de faire dépendre le style d’un élément de son contexte. Un élément
 (par exemple un bouton) peut être déplacé n’importe où sans que son apparence
 soit altérée. Une approche Orientée Objet est privilégiée.
