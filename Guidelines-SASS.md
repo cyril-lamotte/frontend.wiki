@@ -1,4 +1,5 @@
+## Installation
 
-## Installation de SASS / Compass et des plugins
+* [[Installation de SASS/Compass]]
 
-[[Installation de SASS/Compass]]
+## Arborescence SCSS
