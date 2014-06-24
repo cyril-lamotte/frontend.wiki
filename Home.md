@@ -26,6 +26,7 @@ _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou d
 
 - [[Fichiers et arborescence]]
 - [[Guidelines CSS]]
+- [[Guidelines SASS]]
 - [[Guidelines HTML]]
 - [[Guidelines JS]]
 - [[Guidelines Responsive Design]]
