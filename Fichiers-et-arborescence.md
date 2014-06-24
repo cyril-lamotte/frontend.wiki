@@ -21,5 +21,5 @@ assets/js/[home.js](https://github.com/cyril-lamotte/frontend/blob/master/boiler
 assets/js/[functions.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/functions.js) | Fonctions
 assets/js/lib/ | Bibliothèques (ex: jQuery, Modernizr...)
 assets/js/plugins/ | Plugins jQuery ou autres...
-assets/scss/ | Feuilles de style SASS
+[assets/scss/](Guidelines SASS) | Feuilles de style SASS
 
