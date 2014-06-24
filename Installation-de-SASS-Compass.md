@@ -2,7 +2,7 @@
 * Installer SASS avec : `gem install sass`
 * Installer Compass avec : `gem install compass`
 
-> Vérifier le numéro de version installée avec 'ruby -v'.
+> Vérifier le numéro de version installée avec `ruby -v`, `sass -v`, `compass -v`
 
 ## Plugins
 
