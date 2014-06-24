@@ -2,4 +2,17 @@
 
 * [[Installation de SASS/Compass]]
 
-## Arborescence SCSS
+## Arborescence du dossier *SCSS/*
+
+Fichier ou dossier | Description
+--------|------------
+style.scss | Génère la css principale `style.css`, importe toutes les bibliothèque (ex: Compass)
+print.scss | Génère la css d'impression `print.css`
+partials/ | Contient les SCSS inclus
+partials/general/ | Styles globaux & helpers
+partials/pages/ |  // Styles spécifiques par pages ou modules
+partials/ui/ |     // Éléments d'interface récurrents
+partials/vendors/ | // Mixins tierce partie
+
+theme.scss // Variables du site (couleurs / polices / breakpoints...)
+
