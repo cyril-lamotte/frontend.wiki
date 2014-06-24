@@ -1,40 +1,17 @@
-
-## Ruby
-
 * Télécharger Ruby sur http://rubyinstaller.org
-* Ouvrir un terminal Windows et tapper 'ruby -v' pour vérifier le numéro de version installée.
+* Installer SASS avec : `gem install sass`
+* Installer Compass avec : `gem install compass`
 
-## SASS
-
-```
-gem install sass
-```
-
-## Compass
-
-```
-gem install compass
-```
+> Vérifier le numéro de version installée avec 'ruby -v'.
 
 ## Plugins
 
 Plugin | Description | Installation
 -------|-------------|-------------
-[Globbing](https://github.com/chriseppstein/sass-globbing) | Permet d'importer un dossier en un seul '@import'. | `gem install sass-globbing`
+[Globbing](https://github.com/chriseppstein/sass-globbing) | Importer un dossier en un seul '@import' | `gem install sass-globbing`
+[Bundler](http://bundler.io/) | Gestion des dépendances | `gem install bundler`
 
-
-
-
-
-## Bundler
-Gestion des dépendances
-
-Documentation : http://bundler.io/
-
-```
-gem install bundler
-```
-
+### Aide sur bundler
 Utilisation : Se placer dans le dossier du projet, et créer le fichier de dépendance "Gemfile" avec :
 
 ```
