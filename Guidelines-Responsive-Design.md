@@ -1,3 +1,12 @@
+## A placer dans le `<head>` HTML
+
+```html
+<meta name="viewport" content="initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
+```
+
+[Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
+
 ## Breakpoints
 
 Ci-dessous les _points de ruptures_ principaux. Si nécessaires, des points de ruptures intermédiaires peuvent être ajoutés.
