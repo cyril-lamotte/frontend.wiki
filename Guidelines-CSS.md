@@ -71,7 +71,7 @@ CSS, la deuxième à une fonction JS.
 <div class="style-css action-javascript">...</div>
 ```
 
-* Tous les composants que vous créez doivent être laissés totalement libres de
+* Les composants créés doivent être laissés totalement libres de
 largeurs, ils doivent toujours rester fluides et leurs largeurs doivent être
 régies par un système de parent / de grille.
 
