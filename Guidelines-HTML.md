@@ -45,6 +45,7 @@ au lieu de l’énoncer normalement.
 
 * Les liens vers des fichiers en téléchargement doivent être codés avec un title
 reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenêtre :
+
 > Le mieux étant d'afficher ces informations dans l'intitulé du lien.
 
 ```html
