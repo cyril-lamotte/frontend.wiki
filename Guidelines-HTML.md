@@ -20,7 +20,7 @@ entourées de guillemets doubles.
 * Aucune balise de présentation n’est utilisée (_i_, _b_, _u_, _font_ etc.).
 * Utiliser les notations raccourcies d'HTML5 pour les balises `<script>`, `<meta>`, et `<link>` ([exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html))
 * Insérer les [feuilles de styles dans l’entête](http://developer.yahoo.com/performance/rules.html#css_top).
-* [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr)
+* [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr ou tout script nécessitant une exécution immédiate)
 * [Réduire le nombre d’éléments dans le DOM](http://developer.yahoo.com/performance/rules.html#min_dom)
 
 ### Qualité & Accessibilité
