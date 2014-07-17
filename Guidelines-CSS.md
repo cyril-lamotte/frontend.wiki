@@ -51,7 +51,7 @@ div.conteniar.bleu .conteniarbody .block.open .blockbody ul.droptrue li{clear: b
 * Éviter Les sélecteurs interminables (Ex : `#site .menu #foo #bar .active {...}`)
 
 > * Un long sélecteur implique des problèmes de performances coté navigateur client.
-> * IL rend le code difficilement maintenable et réutilisable.
+> * Il rend le code difficilement maintenable et réutilisable.
 > * C'est trop compliqué !
 
 * Éviter les `!important` & ne pas appliquer un style sur un id (`#foo {...}`)
