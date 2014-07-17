@@ -62,9 +62,9 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 .is-hidden { position: absolute; left: -9999px; top: 0; }
 ```
 
-* Une balise _form_ enveloppe chaque formulaire.
-* Les ensembles de cases à cocher / boutons radio sont rassemblés dans une balise _fieldset_ (accompagnée de la balise _legend_).
-* Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou button type="submit" avec une balise image à l'intérieur)
+* Une balise `<form>` enveloppe chaque formulaire.
+* Les ensembles de cases à cocher / boutons radio sont rassemblés dans une balise `<fieldset>` (accompagnée de la balise `<legend>`).
+* Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou `<button type="submit"` avec une balise image à l'intérieur)
 
 
 ### Liens dans les maquettes
