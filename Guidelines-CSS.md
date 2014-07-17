@@ -43,8 +43,8 @@ div.conteniar.bleu .conteniarbody .block.open .blockbody ul.droptrue li{clear: b
 
 ### Maintenabilité & évolutivité
 
-* Ne pas utiliser les styles en ligne (attribut style)
-* Éviter les CSS > 2000 lignes (Avec un préprocesseur SASS par exemple)
+* Ne pas utiliser les styles en ligne (attribut `style=""`)
+* Éviter les CSS > 2000 lignes (En utilisant un préprocesseur SASS par exemple)
 * Utiliser une feuille de style de mise à zéro, on privilégie [normalize.css](http://necolas.github.com/normalize.css/).
 * Les zones de contenus alimentées par un CMS doivent maintenir les styles classiques des éléments de base.
 (p, em, strong…) (ex : `em` doit produire de l’italique, `strong` du gras etc...
