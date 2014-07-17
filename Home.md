@@ -24,11 +24,9 @@ observent ces pratiques.
 
 _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou des remarques._
 
-```
-├── [[Fichiers et arborescence]]
-├── [[Guidelines CSS]]
-│   └── [[Guidelines SASS]]
-├── [[Guidelines HTML]]
-├── [[Guidelines JS]]
-└── [[Guidelines Responsive Design]]
-```
+- [[Fichiers et arborescence]]
+- [[Guidelines CSS]]
+- [[Guidelines SASS]]
+- [[Guidelines HTML]]
+- [[Guidelines JS]]
+- [[Guidelines Responsive Design]]
