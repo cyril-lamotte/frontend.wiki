@@ -17,4 +17,9 @@ Fichier ou dossier | Description
 [partials/vendors](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/partials/vendors/) | Mixins tierce partie
 
 
+## Bonnes pratiques
+
+> SASS doit généré un CSS identique à un CSS écrit sans SASS.
+
+* Éviter d'utiliser les styles en cascade si ce n'est pas nécessaire.
 
