@@ -122,9 +122,9 @@ objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour pe
 -list
 -item
 
-// Titles */
-.page-title
-.section-title
+/* Titles */
+-title
+-title
 
 /* Links / buttons */
 -btn
