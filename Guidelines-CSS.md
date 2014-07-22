@@ -103,9 +103,9 @@ font-family: Arial, Helvetica, sans-serif; /* OK */
 
 S'assurer de toujours nommer les classes judicieusement ; garder un nom
 aussi court que possible, mais aussi long que nécessaire. S'assurer que les
-objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour permettre une meilleure réutilisation. Le plus dur est toujours de trouver des noms de classes ! quelques pistes de suffixe :
+objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour permettre une meilleure réutilisation. Le plus dur est toujours de trouver des noms de classes !
 
-### Conteneurs
+### Exemples de suffixes
 
 ```css
 /* Containers */
