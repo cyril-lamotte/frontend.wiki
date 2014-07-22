@@ -108,7 +108,7 @@ objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour pe
 ### Conteneurs
 
 ```css
-// Containers
+/* Containers */
 -wrapper
 -inner
 -header
@@ -118,23 +118,23 @@ objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour pe
 -group
 -controls
 
-// Lists
+/* Lists */
 -list
 -item
 
-// Titles
+// Titles */
 .page-title
 .section-title
 
-// Links / buttons
+/* Links / buttons */
 -btn
 -more
 
-// Datas
+/* Datas */
 -data
 -value
 
-// Styles
+/* Styles */
 -default
 -brand
 -alt
