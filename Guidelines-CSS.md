@@ -126,4 +126,5 @@ objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour pe
 -list
 -data
 -value
+-default
 ```
