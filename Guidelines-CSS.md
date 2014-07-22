@@ -108,23 +108,34 @@ objets soient très vaguement nommés (par exemple `.ui-list`, `.media`) pour pe
 ### Conteneurs
 
 ```css
+// Containers
 -wrapper
+-inner
+-header
 -body
 -content
 -section
 -group
--item
-```
+-controls
 
-### Composants d'UI
-
-```css
--btn
--title
--more
--ui
+// Lists
 -list
+-item
+
+// Titles
+.page-title
+.section-title
+
+// Links / buttons
+-btn
+-more
+
+// Datas
 -data
 -value
+
+// Styles
 -default
+-brand
+-alt
 ```
