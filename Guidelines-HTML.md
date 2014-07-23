@@ -14,18 +14,17 @@ entourées de guillemets doubles.
 ```
 
 
-### Qualité & performances
+### Performances
 
-* La déclaration du type de document (DTD) à utiliser est celle de l’HTML 5 : `<!DOCTYPE html>`
-* Aucune balise de présentation n’est utilisée (_i_, _b_, _u_, _font_ etc.).
 * Utiliser les notations raccourcies d'HTML5 pour les balises `<script>`, `<meta>`, et `<link>` ([exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html))
-* Insérer les .
 * Les balises `<link>` sont insérées [dans l'entête `<head>`](http://developer.yahoo.com/performance/rules.html#css_top) et ont un attribut `media="all"` ou `media="print"`.
 * [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr ou tout script nécessitant une exécution immédiate)
 * [Réduire le nombre d’éléments dans le DOM](http://developer.yahoo.com/performance/rules.html#min_dom)
 
 ### Qualité & Accessibilité
 
+* Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
+* Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
 * Chaque page produite est valide selon la DTD sélectionnée. Le [Validateur w3c](http://validator.w3.org/#validate_by_input)
 est l’outil de contrôle de référence.
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
