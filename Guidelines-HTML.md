@@ -24,13 +24,22 @@ entourées de guillemets doubles.
 ### Qualité & Accessibilité
 
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
+* Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
 * Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
-* Chaque page produite est valide selon la DTD sélectionnée. Le [Validateur w3c](http://validator.w3.org/#validate_by_input)
-est l’outil de contrôle de référence.
+* Aucun attribut de présentation n’est utilisé (_width_, _bgcolor_ etc.).
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
 `ul` pour les listes etc...).
 * La structure des titres est cohérente et pertinente, sans saut de niveau de titre (voir [headings map pour Firefox](https://addons.mozilla.org/fr/firefox/addon/headingsmap/)
-* Aucun attribut de présentation n’est utilisé (_width_, _bgcolor_ etc.).
+* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "En savoir plus" devrait avoir une classe "en-savoir-plus"). Un bloc ne doit pas uniquement être entouré de classes génériques de mise en page (grille). 
+
+```html
+<div class="col-md-6 col-sm-12"><!--Classes de mise en page-->
+  <div class="en-savoir-plus"><!--Classe spécifique nommée par rapport au contenu-->
+    [Contenu "En savoir plus"]
+  </div>
+</div>
+```
+
 
 * Les textes en majuscule doivent être gérés avec `text-transform : uppercase;`
 sous peine de voir les lecteurs d’écran prononcer les lettres une par une (T-E-X-T-E E-N…)
