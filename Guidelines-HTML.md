@@ -30,7 +30,7 @@ entourées de guillemets doubles.
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
 `ul` pour les listes etc...).
 * La structure des titres est cohérente et pertinente, sans saut de niveau de titre (voir [headings map pour Firefox](https://addons.mozilla.org/fr/firefox/addon/headingsmap/)
-* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "En savoir plus" devrait avoir une classe "en-savoir-plus"). Un bloc ne doit pas uniquement être entouré de classes génériques de mise en page (grille). 
+* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "En savoir plus" devrait avoir une classe "en-savoir-plus"). Un bloc ne doit pas uniquement être entouré de classes génériques de mise en page (grille) afin de pouvoir cibler un bloc particulier en vue de l'impression ou d'une modification ultérieure. 
 
 ```html
 <div class="col-md-6 col-sm-12"><!--Classes de mise en page-->
