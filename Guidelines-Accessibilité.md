@@ -10,13 +10,6 @@ Bonnes pratiques d'accessibilité rencontrées sur la liste GTA Accessiweb (Grou
 
 * [[Images accessibles]]
 * [[Tableaux]]
-* Multimedia
- * [[Player vidéo]]
-* Scripts
- * [[Fenêtres modales (popins)]]
- * [[Recommandations d'accessibilité des scripts]]
-* Navigation
- * [[Liens d'évitement]]
 
 ## Outils
 
