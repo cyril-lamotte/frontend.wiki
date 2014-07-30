@@ -4,6 +4,8 @@ Les fichiers doivent être encodés en `UTF-8`.
 
 ## Arborescence
 
+> [Arborescence type](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate)
+
 Fichier ou dossier | Description
 --------|------------
 [index.html](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/index.html) | Listing des pages
