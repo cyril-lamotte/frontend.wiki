@@ -7,7 +7,7 @@
 
 * SASS doit générer un CSS identique à un CSS écrit sans SASS.
 * Éviter d'utiliser les styles en cascade si ce n'est pas nécessaire.
-* Utiliser l'arborescence ci-dessous
+* Utiliser [l'arborescence ci-dessous](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/assets/scss)
 
 ## Arborescence du dossier `SCSS/`
 
@@ -24,5 +24,4 @@ Fichier ou dossier | Description
 [style/modules/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/modules/) | Styles spécifiques à une pages ou un modules
 [style/modules/common/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/modules/common/) | Éléments récurrents (Header, footer...)
 [style/ui/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/) | Éléments d'interface récurrents (Boutons, blocs...)
-
 
