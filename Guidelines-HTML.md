@@ -35,45 +35,17 @@ entourées de guillemets doubles.
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
 * Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
 
-### Structuration
+### Structuration des pages
 
-* Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
-* Aucun attribut de présentation n’est utilisé (_width_, _bgcolor_ etc.).
+* L'entête utilise une balise `header` 
+* La zone de pied-de-page est structurée via une balise footer
+* Les menus principaux et secondaires utlisent des balise `nav`
+* La zone de contenu principal est structurée via une balise main (et unique)
+* La balise `article` est utilisé pour un contenu qui peut être considéré de manière indépendante du reste du document.
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
 `ul` pour les listes etc...).
-* Les [[Images]] ont une alternative et les pictos sans texte ont un attribut title explicite.
-* Les [[Tableaux]] de données sont structurés, et les [[Tableaux]] de mise en page sont linéarisables.
-* La structure des titres est cohérente et pertinente, sans saut de niveau de titre (voir [headings map pour Firefox](https://addons.mozilla.org/fr/firefox/addon/headingsmap/)
-* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "Information de contact" devrait avoir une classe "contact"). _Un bloc ne doit pas être entouré uniquement de classes génériques de mise en page (grille) afin de pouvoir cibler un bloc particulier en vue de l'impression ou d'une modification ultérieure. _
 
-```html
-<div class="col-md-6 col-sm-12"><!--Classes de mise en page-->
-  <div class="contact"><!--Classe spécifique nommée par rapport au contenu-->
-    [Contenu "Contact"]
-  </div>
-</div>
-```
-
-
-* Les textes en majuscule doivent être gérés avec `text-transform : uppercase;`
-sous peine de voir les lecteurs d’écran prononcer les lettres une par une (T-E-X-T-E E-N…)
-au lieu de l’énoncer normalement.
-
-```html
-  <h3>TEXTE EN MAJUSCULES INCORRECT</h3>
-  <h3>Texte en majuscules correct</h3> (+ uppercase en CSS)
-```
-
-> Les sigles sont écris en majuscules mais sont balisés avec `abbr`.
-
-* Les liens vers des fichiers en téléchargement doivent être codés avec un title
-reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenêtre :
-
-> Le mieux étant d'afficher ces informations dans l'intitulé du lien.
-
-```html
-<a href="#" title="Mon document - Format PDF, 42ko, nouvelle fenêtre" target="_blank">Mon document</a>
-```
+> Voir [Structuration](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-2)
 
 ### Formulaires
 
@@ -101,6 +73,57 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 * Les ensembles de cases à cocher / boutons radio sont rassemblés dans une balise `<fieldset>` (accompagnée de la balise `<legend>`).
 * Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou `<button type="submit"` avec une balise image à l'intérieur)
 
+### Structuration du contenu
+
+* Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
+* Aucun attribut de présentation n’est utilisé (_width_, _bgcolor_ etc.).
+* Les [[Tableaux]] de données sont structurés, et les [[Tableaux]] de mise en page sont linéarisables.
+* La structure des titres est cohérente et pertinente, sans saut de niveau de titre
+
+* Les textes en majuscule doivent être gérés avec `text-transform : uppercase;`
+sous peine de voir les lecteurs d’écran prononcer les lettres une par une (T-E-X-T-E E-N…)
+au lieu de l’énoncer normalement.
+
+```html
+  <h3>TEXTE EN MAJUSCULES INCORRECT</h3>
+  <h3>Texte en majuscules correct</h3> (+ uppercase en CSS)
+```
+
+> Les sigles sont écris en majuscules mais sont balisés avec `abbr`.
+
+* Les textes en majuscule doivent être gérés avec `text-transform : uppercase;`
+sous peine de voir les lecteurs d’écran prononcer les lettres une par une (T-E-X-T-E E-N…)
+au lieu de l’énoncer normalement.
+
+```html
+  <h3>TEXTE EN MAJUSCULES INCORRECT</h3>
+  <h3>Texte en majuscules correct</h3> (+ uppercase en CSS)
+```
+
+### Autres recommandations
+
+* Les [[Images]] ont une alternative et les pictos sans texte ont un attribut title explicite.
+* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "Information de contact" devrait avoir une classe "contact"). _Un bloc ne doit pas être entouré uniquement de classes génériques de mise en page (grille) afin de pouvoir cibler un bloc particulier en vue de l'impression ou d'une modification ultérieure. _
+
+
+> Les sigles sont écris en majuscules mais sont balisés avec `abbr`.
+
+```html
+<div class="col-md-6 col-sm-12"><!--Classes de mise en page-->
+  <div class="contact"><!--Classe spécifique nommée par rapport au contenu-->
+    [Contenu "Contact"]
+  </div>
+</div>
+```
+
+* Les liens vers des fichiers en téléchargement doivent être codés avec un title
+reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenêtre :
+
+> Le mieux étant d'afficher ces informations dans l'intitulé du lien.
+
+```html
+<a href="#" title="Mon document - Format PDF, 42ko, nouvelle fenêtre" target="_blank">Mon document</a>
+```
 
 ## Outils
 
