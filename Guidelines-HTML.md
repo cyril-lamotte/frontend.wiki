@@ -13,6 +13,13 @@ entourées de guillemets doubles.
 </div><!--/header-->
 ```
 
+#### Liens dans les maquettes
+
+* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
+* Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
+
+
+
 
 ### Performances
 
@@ -85,10 +92,6 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 * Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou `<button type="submit"` avec une balise image à l'intérieur)
 
 
-### Liens dans les maquettes
-
-* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
-* Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
 
 
 ## Outils
