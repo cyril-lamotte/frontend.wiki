@@ -29,9 +29,14 @@ entourées de guillemets doubles.
 
 ## Qualité & Accessibilité
 
+### Général
+
 * Les référentiels sont respectés : [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (133 critères répartis dans 13 thématiques et un total de 330 tests) / [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite) [http://www.rgaa.net](http://www.rgaa.net)
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
 * Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
+
+### Structuration
+
 * Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
 * Aucun attribut de présentation n’est utilisé (_width_, _bgcolor_ etc.).
 * La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
@@ -39,12 +44,12 @@ entourées de guillemets doubles.
 * Les [[Images]] ont une alternative et les pictos sans texte ont un attribut title explicite.
 * Les [[Tableaux]] de données sont structurés, et les [[Tableaux]] de mise en page sont linéarisables.
 * La structure des titres est cohérente et pertinente, sans saut de niveau de titre (voir [headings map pour Firefox](https://addons.mozilla.org/fr/firefox/addon/headingsmap/)
-* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "En savoir plus" devrait avoir une classe "en-savoir-plus"). Un bloc ne doit pas uniquement être entouré de classes génériques de mise en page (grille) afin de pouvoir cibler un bloc particulier en vue de l'impression ou d'une modification ultérieure. 
+* Chaque bloc de contenu est identifiable par une classe nommée relative à son contenu (Ex: Un bloc "Information de contact" devrait avoir une classe "contact"). _Un bloc ne doit pas être entouré uniquement de classes génériques de mise en page (grille) afin de pouvoir cibler un bloc particulier en vue de l'impression ou d'une modification ultérieure. _
 
 ```html
 <div class="col-md-6 col-sm-12"><!--Classes de mise en page-->
   <div class="contact"><!--Classe spécifique nommée par rapport au contenu-->
-    [Contenu "contact"]
+    [Contenu "Contact"]
   </div>
 </div>
 ```
@@ -70,6 +75,8 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 <a href="#" title="Mon document - Format PDF, 42ko, nouvelle fenêtre" target="_blank">Mon document</a>
 ```
 
+### Formulaires
+
 * Chaque champ de formulaire est associé à une étiquette (qui peut-être masquée de façon accessible).
 
 ```html
@@ -93,8 +100,6 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 * Une balise `<form>` enveloppe chaque formulaire.
 * Les ensembles de cases à cocher / boutons radio sont rassemblés dans une balise `<fieldset>` (accompagnée de la balise `<legend>`).
 * Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou `<button type="submit"` avec une balise image à l'intérieur)
-
-
 
 
 ## Outils
