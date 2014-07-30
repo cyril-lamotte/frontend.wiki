@@ -36,6 +36,5 @@ Un tableau de données accessible répond aux règles suivantes :
 ## Tableaux de mise en forme
 Un tableau de mise en forme accessible répond aux règles suivantes :
 
-* Un attribut _ARIA_ `role="presentation"` est placé sur la balise `<table>`
 * Les balises apportant une information sémantique ne sont pas utilisées.
 * Le contenu linéarisé doit rester compréhensible : le sens de lecture ne peut être vertical.
