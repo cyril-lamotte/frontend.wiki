@@ -15,6 +15,7 @@ Fichier ou dossier | Description
 [style/_layout.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/_layout.scss) | Mise en page
 [style/_theme.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/_theme.scss) | Variables du site (couleurs / polices / breakpoints...)
 [style/modules/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/modules/) | Styles spécifiques à une pages ou un modules
+[style/modules/common/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/modules/common/) | Éléments récurrents (Header, footer...)
 [style/ui/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/) | Éléments d'interface récurrents (Boutons, blocs...)
 
 ## Bonnes pratiques
