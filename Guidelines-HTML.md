@@ -7,7 +7,6 @@ entourées de guillemets doubles.
 * Les `div` fermants sont commentés :
 
 ```html
-<!--Header-->
 <div class="header">
   […]
 </div><!--/header-->
