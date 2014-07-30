@@ -16,7 +16,7 @@ assets/css/ | Feuilles de styles
 assets/css/plugins | Feuilles de styles des plugins
 assets/fonts/ | Polices
 assets/img/ | Images
-assets/img/contents/ | Images de contenu (ex : illustrations d'article)
+assets/img/mockup/ | Images de contenu uniquement présentes pour la maquette (ex : illustrations d'article)
 assets/js/ | Javascripts
 assets/js/[domready.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/domready.js) | Lancement des scripts au chargement de toutes les pages
 assets/js/[home.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/home.js) | Lancement des scripts spécifiques à la page d'accueil
