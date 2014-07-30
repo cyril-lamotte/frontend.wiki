@@ -9,7 +9,6 @@
 Bonnes pratiques d'accessibilité rencontrées sur la liste GTA Accessiweb (Groupe de Travail de l'Accessibilité).
 
 * [[Images accessibles]]
-* [[Liens]]
 * [[Tableaux]]
 * Multimedia
  * [[Player vidéo]]
