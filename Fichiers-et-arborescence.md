@@ -8,7 +8,7 @@ Fichier ou dossier | Description
 --------|------------
 [index.html](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/index.html) | Listing des pages
 *.html | Pages HTML
-README.txt | Notes sur le projet (Particularités, accessibilité, versions de SASS, ou documentations complémentaires)
+README.txt | Notes sur le projet (particularités, accessibilité, périmètre de test, versions de SASS, ou documentations complémentaires)
 assets/ | Contient tous les fichiers actifs (images, css...)
 assets/css/ | Feuilles de styles
 assets/css/plugins | Feuilles de styles des plugins
