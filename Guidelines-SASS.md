@@ -2,6 +2,13 @@
 
 * [[Installation de SASS/Compass]]
 
+
+## Bonnes pratiques
+
+* SASS doit générer un CSS identique à un CSS écrit sans SASS.
+* Éviter d'utiliser les styles en cascade si ce n'est pas nécessaire.
+* Utiliser l'arborescence ci-dessous
+
 ## Arborescence du dossier `SCSS/`
 
 Fichier ou dossier | Description
@@ -18,8 +25,4 @@ Fichier ou dossier | Description
 [style/modules/common/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/modules/common/) | Éléments récurrents (Header, footer...)
 [style/ui/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/) | Éléments d'interface récurrents (Boutons, blocs...)
 
-## Bonnes pratiques
-
-* SASS doit générer un CSS identique à un CSS écrit sans SASS.
-* Éviter d'utiliser les styles en cascade si ce n'est pas nécessaire.
 
