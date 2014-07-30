@@ -14,8 +14,8 @@ Fichier ou dossier | Description
 [style/_form.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/_form.scss) | Style de base des formulaires
 [style/_layout.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/_layout.scss) | Mise en page
 [style/_theme.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/_theme.scss) | Variables du site (couleurs / polices / breakpoints...)
-[style/pages/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/partials/pages/) | Styles spécifiques à une pages ou un modules
-[style/ui/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/partials/ui/) | Éléments d'interface récurrents (Boutons, blocs...)
+[style/pages/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/pages/) | Styles spécifiques à une pages ou un modules
+[style/ui/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/) | Éléments d'interface récurrents (Boutons, blocs...)
 
 ## Bonnes pratiques
 
