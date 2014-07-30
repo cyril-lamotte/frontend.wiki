@@ -25,6 +25,7 @@ observent ces pratiques.
 _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou des remarques._
 
 - [[Fichiers et arborescence]]
+- [[Support navigateurs]]
 - [[Guidelines CSS]]
 - [[Guidelines SASS]]
 - [[Guidelines HTML]]
