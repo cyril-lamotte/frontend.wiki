@@ -43,8 +43,8 @@ entourées de guillemets doubles.
 
 ```html
 <div class="col-md-6 col-sm-12"><!--Classes de mise en page-->
-  <div class="en-savoir-plus"><!--Classe spécifique nommée par rapport au contenu-->
-    [Contenu "En savoir plus"]
+  <div class="contact"><!--Classe spécifique nommée par rapport au contenu-->
+    [Contenu "contact"]
   </div>
 </div>
 ```
