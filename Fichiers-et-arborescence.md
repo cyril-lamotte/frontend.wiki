@@ -19,7 +19,7 @@ assets/img/ | Images
 assets/img/mockup/ | Images de contenu uniquement présentes pour la maquette (ex : illustrations d'article)
 assets/js/ | Javascripts
 assets/js/[domready.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/domready.js) | Lancement des scripts au chargement de toutes les pages
-assets/js/[home.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/home.js) | Lancement des scripts spécifiques à la page d'accueil
+assets/js/[domready-home.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/domready-home.js) | Lancement des scripts spécifiques à la page d'accueil
 assets/js/[functions.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/js/functions.js) | Fonctions
 assets/js/lib/ | Bibliothèques (ex: jQuery, Modernizr...)
 assets/js/plugins/ | Plugins jQuery ou autres...
