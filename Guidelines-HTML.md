@@ -1,4 +1,4 @@
-### Conventions
+## Conventions
 
 * Balises, attributs et valeurs sont notés en minuscules, les valeurs d’attributs sont
 entourées de guillemets doubles.
@@ -13,7 +13,7 @@ entourées de guillemets doubles.
 </div><!--/header-->
 ```
 
-#### Liens dans les maquettes
+### Liens dans les maquettes
 
 * L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
 * Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
@@ -21,22 +21,22 @@ entourées de guillemets doubles.
 
 
 
-### Performances
+## Performances
 
 * Utiliser les notations raccourcies d'HTML5 pour les balises `<script>`, `<meta>`, et `<link>` ([exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html))
 * Les balises `<link>` sont insérées [dans l'entête `<head>`](http://developer.yahoo.com/performance/rules.html#css_top) et ont un attribut `media="all"` ou `media="print"`.
 * [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr ou tout script nécessitant une exécution immédiate)
 * [Réduire le nombre d’éléments dans le DOM](http://developer.yahoo.com/performance/rules.html#min_dom)
 
-### Qualité & Accessibilité
+## Qualité & Accessibilité
 
-#### Référentiels d'accessibilité
+### Référentiels d'accessibilité
 
 * [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (133 critères répartis dans 13 thématiques et un total de 330 tests)
 * [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite)
  * [Version web](http://www.rgaa.net)
 
-#### Recommandations
+### Recommandations
 
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
 * Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
