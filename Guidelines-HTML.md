@@ -73,11 +73,21 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 * Chaque champ de formulaire est associé à une étiquette (qui peut-être masquée de façon accessible).
 
 ```html
-<label for="id" class="is-hidden">Label</label>
+<label for="id" class="visually-hidden">Label</label>
 ```
 
+> Yahoo! method : https://developer.yahoo.com/blogs/ydn/clip-hidden-content-better-accessibility-53456.html
 ```css
-.is-hidden { position: absolute; left: -9999px; top: 0; }
+.visually-hidden {
+  position: absolute !important;
+  clip: rect(1px 1px 1px 1px); // IE6, IE7
+  clip: rect(1px, 1px, 1px, 1px);
+  padding:0 !important;
+  border:0 !important;
+  height: 1px !important;
+  width: 1px !important;
+  overflow: hidden;
+}
 ```
 
 * Une balise `<form>` enveloppe chaque formulaire.
