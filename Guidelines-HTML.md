@@ -30,14 +30,7 @@ entourées de guillemets doubles.
 
 ## Qualité & Accessibilité
 
-### Référentiels d'accessibilité
-
-* [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (133 critères répartis dans 13 thématiques et un total de 330 tests)
-* [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite)
- * [Version web](http://www.rgaa.net)
-
-### Recommandations
-
+* Les référentiels sont respectés : [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (133 critères répartis dans 13 thématiques et un total de 330 tests) / [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite) [http://www.rgaa.net](http://www.rgaa.net)
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
 * Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
 * Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
