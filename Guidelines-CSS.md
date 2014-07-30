@@ -98,8 +98,18 @@ font-family: Arial, Helvetica, sans-serif; /* OK */
 * Le focus des liens n’est jamais supprimé (outline par défaut) ; il peut en revanche être remplacé pas un autre effet graphique.
 * Quand une image de fond est appliquée, une couleur de fond est également présente pour maintenir la lisibilité en cas d’absence de l’image ou d’agrandissement du texte.
 
+## Sprites CSS
 
-## Noms de classes
+> Les *sprites* sont une très bonne pratique pour améliorer les performances 
+
+Leur utilisation peut provoquer des anomalie d'accessibilité :
+
+* Ils doivent être utilisé uniquement pour des images de décorations.
+* Aucun contenu sans alternative dans l'HTML ne doit être présent sur l'image.
+* L'agrandissement des caractères à 200% ne doit pas altérer la lisibilité (Une autre image qui s'afficherait par exemple à cause de leur proximité dans le _sprite_)
+
+
+## Nommage des classes
 
 S'assurer de toujours nommer les classes judicieusement ; garder un nom
 aussi court que possible, mais aussi long que nécessaire. S'assurer que les
