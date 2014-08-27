@@ -1,4 +1,5 @@
 * Télécharger Ruby sur http://rubyinstaller.org
+* Installer le DevKit Ruby ([Procédure d'installation](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit))
 * Installer SASS avec : `gem install sass`
 * Installer Compass avec : `gem install compass`
 
