@@ -1,6 +1,6 @@
 ## Installation
 
-* [[Installation de SASS/Compass]]
+* [[Installation de SASS/Compass]] et des plugins
 
 
 ## Bonnes pratiques
