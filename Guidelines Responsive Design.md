@@ -1,0 +1,33 @@
+## A placer dans le `<head>` HTML
+
+```html
+<meta name="viewport" content="initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
+```
+
+[Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
+
+## Breakpoints
+
+Ci-dessous les _points de ruptures_ principaux. Si nécessaires, des points de ruptures intermédiaires peuvent être ajoutés.
+
+Taille d'écrans | Largeurs en px
+----------------|---------------
+Très petits écrans / Smartphone | < 768px
+Petits écrans / Tablettes | ≥ 768px
+Écrans moyens / Bureaux | ≥ 992px
+Écrans larges / Bureaux | ≥ 1200px
+
+> Les données sont basées sur la référence de bootstrap (http://getbootstrap.com/css/#responsive-utilities)
+
+
+## Internet explorer ≤ 8
+
+Le RWD est compatible à partir d'IE9 (http://caniuse.com/#feat=css-mediaqueries).
+Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, il n'y a pas de tablette/smartphone sous IE8.
+
+
+
+## Mauvaises pratiques
+
+* Utliser `word-break: break-all;` qui coupe les mots au milieu.
