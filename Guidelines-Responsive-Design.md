@@ -41,7 +41,7 @@ La fonction `matchmedia` permet d'exécuter un script en fonction des _mediaquer
 if( window.matchMedia("(min-width:800px)").matches ) {...}
 ```
 
-Son support étant encore un peu limité (IE10+) (http://caniuse.com/#feat=matchmedia), on utilise modernizr pour combler les incompatibilités :
+Son support étant encore un peu limité (IE10+) (http://caniuse.com/#feat=matchmedia), on utilise [Modernizr](http://modernizr.com/) pour combler les incompatibilités :
 
 ```js
 if( Modernizr.mq('only screen and (max-width: 768px)') ) {...}
