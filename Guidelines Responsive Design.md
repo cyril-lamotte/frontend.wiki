@@ -47,4 +47,4 @@ Son support étant encore un peu limité (IE10+) (http://caniuse.com/#feat=match
 if( Modernizr.mq('only screen and (max-width: 768px)') ) {...}
 ```
 
-> *Attention :* Penser à gérer les changement de largeur d'écran (Ex: Changement d'orientation)
+> **Attention :** Penser à gérer les changement de largeur d'écran (Ex: Changement d'orientation)
