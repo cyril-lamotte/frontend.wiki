@@ -31,3 +31,19 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 ## Mauvaises pratiques
 
 * Utliser `word-break: break-all;` qui coupe les mots au milieu.
+
+
+## JavaScript
+
+Pour utiliser les mediaqueries avec JavaScript, on dispose de la fonction `matchmedia`.
+
+```js
+if( window.matchMedia("(min-width:800px)").matches ) {...}
+```
+
+Son support étant encore un peu limité (http://caniuse.com/#feat=matchmedia), on utilise modernizr pour combler les incompatibilités :
+
+```js
+if( Modernizr.mq('only screen and (max-width: 768px)') ) {...}
+```
+
