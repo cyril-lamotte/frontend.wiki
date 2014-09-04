@@ -48,3 +48,12 @@ if( Modernizr.mq('only screen and (max-width: 768px)') ) {...}
 ```
 
 > **Attention :** Penser à gérer les changement de largeur d'écran (Ex: Changement d'orientation)
+> Au _domready_, exécuter la fonction (avec détection matchMedia dans la fonction), ensuite, en cas de changement de largeur d'écran, réexécuter la fonction.
+
+```js
+$(window).resize(function() {
+  activeNavMobile();
+});
+
+activeNavMobile();
+```
