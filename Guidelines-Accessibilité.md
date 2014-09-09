@@ -5,12 +5,12 @@ Les référentiels doivent être respectés :
 * [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (13 thématiques / 133 critères / 330 tests)
 * [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite) [http://www.rgaa.net](http://www.rgaa.net)
 
+Les [[Guidelines-HTML]] indiquent les bonnes pratiques de codage pour un site accessible.
+
 
 ## Email & newsletters
 
 Le codage HTML des emails étant particulièrement difficile à rendre accessible en regard du support des différents clients mail, il est conseillé d'envoyer en option une version texte de l'email et/ou de proposer un contenu équivalent en ligne (Source GTA).
-
-
 
 ## Outils pour tester l'accessibilité
 
