@@ -130,19 +130,3 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 * [[Intégration HTML avec Drupal]]
 * [Validateur W3C](http://validator.w3.org/)
 * [[Contrôle-de-qualité-HTML]]
-
-## Outils pour tester l'accessibilité
-
-* [Support des attributs ARIA par les lecteurs d'écran](http://blog.atalan.fr/support-des-attributs-aria-par-les-lecteurs-decran/)
-* [Contrast Analyser](http://www.paciellogroup.com/resources/contrastAnalyser)
-* Contrôler l'accessibilité du flash : [aDesigner](http://www.eclipse.org/actf/downloads/tools/aDesigner/)
-* Extensions Firefox
- * [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
- * [Wave toolbar](http://wave.webaim.org/toolbar/)
- * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
-* Extension Internet Explorer
- * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
-* Lecteur d'écran
- * [NVDA](http://www.nvda-fr.org/download.php)
- * [Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp)
- * [Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe)
