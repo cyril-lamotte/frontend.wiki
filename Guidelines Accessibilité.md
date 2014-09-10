@@ -5,7 +5,11 @@ Les référentiels doivent être respectés :
 * [Accessiweb HTML5/ARIA](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html) (13 thématiques / 133 critères / 330 tests)
 * [RGAA](http://references.modernisation.gouv.fr/rgaa-accessibilite) [http://www.rgaa.net](http://www.rgaa.net)
 
-Les [[Guidelines-HTML]] indiquent les bonnes pratiques de codage pour un site accessible.
+### Autres ressources
+
+* Les [[Guidelines-HTML]] indiquent les bonnes pratiques de codage pour un site accessible.
+* Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
+
 
 
 ## Email & newsletters
