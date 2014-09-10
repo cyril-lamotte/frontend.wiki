@@ -14,7 +14,7 @@ $(document).ready(function() {
 })(jQuery);
 ```
 
-Les variables contenant un objet jQuery sont préfixées par `$`.
+* Les variables contenant un objet jQuery sont préfixées par `$`.
 
 ```js
 var $foo = $('.bar');
