@@ -1,3 +1,5 @@
+## Principe
+
 Les liens d'évitement sont affichés à la première pression de la touche `tab`.
 
 > Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
