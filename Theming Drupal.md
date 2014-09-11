@@ -16,11 +16,10 @@ modules/system/html.tpl.php | Base des pages (html / head)
 * Page active : Dans un menu de navigation, utiliser la classe « active » pour les liens indiquant la page courante.
 * Pair / Impair : pour appliquer un style une fois sur deux, utiliser les classes « odd » / « even » (Ex : Lignes d'un tableau)
 
-> **Ne pas utiliser** certains noms de classe utilisés par Drupal.
-> Liste non exhaustive par ordre alphabétique :
+> **Ne pas utiliser** certains noms de classe utilisés par Drupal ([Standard Drupal core styles and classes](https://www.drupal.org/node/388372)).
+> Et une liste non exhaustive par ordre alphabétique :
 
 ```html
 home
 logged-in
-menu
 ```
