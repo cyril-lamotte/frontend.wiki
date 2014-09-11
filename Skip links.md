@@ -1,4 +1,9 @@
-* [Tester](http://cyril-lamotte.github.io/framework/components/skip-links/)
+Les liens d'évitement sont affichés à la première pression de la touche `tab`.
+
+> Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
+
+> [Tester les liens d'évitement](http://cyril-lamotte.github.io/framework/components/skip-links/)
+
 
 ## HTML
 
@@ -13,11 +18,11 @@
 </nav>
 ```
 
+## SASS
+
+[_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
+
 ## CSS
-
-> Si les liens ne sont pas affichés directement dans la page, utiliser ce code CSS.
-
-SASS : [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
 
 ```css
 /* -----------------------------------------------------------------------------
