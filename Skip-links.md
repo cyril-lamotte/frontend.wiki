@@ -17,7 +17,7 @@
 
 > Si les liens ne sont pas affichés directement dans la page, utiliser ce code CSS.
 
-> SASS [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
+SASS : [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
 
 ```css
 /* -----------------------------------------------------------------------------
