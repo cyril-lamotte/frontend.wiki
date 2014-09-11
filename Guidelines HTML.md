@@ -127,6 +127,5 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 
 ## Outils
 
-* [[Intégration HTML avec Drupal]]
 * [Validateur W3C](http://validator.w3.org/)
 * [[Contrôle-de-qualité-HTML]]
