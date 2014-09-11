@@ -7,7 +7,7 @@ modules/system/html.tpl.php | Base des pages (html / head)
 
 ## Outils
 
-* [Drush](http://drush.ws/)
+* [Drush](http://drush.ws/) &mdash; Exécuter des commandes pour Drupal (ex: vider les caches)
 
 
 ## A penser
