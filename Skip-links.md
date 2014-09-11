@@ -20,7 +20,7 @@ Les liens d'évitement sont affichés à la première pression de la touche `tab
 
 ## SASS
 
-[_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
+Voir [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
 
 ## CSS
 
