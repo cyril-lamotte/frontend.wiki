@@ -33,6 +33,7 @@ entourées de guillemets doubles.
 * Les référentiels sont respectés (voir [[Guidelines-Accessibilité]])
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
 * Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
+* [[Contrôle-de-qualité-HTML]] minimum à effectuer pour toute intégration.
 
 ### Structuration des pages
 
@@ -124,8 +125,3 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 ```html
 <a href="#" title="Mon document - Format PDF, 42ko, nouvelle fenêtre" target="_blank">Mon document</a>
 ```
-
-## Outils
-
-* [Validateur W3C](http://validator.w3.org/)
-* [[Contrôle-de-qualité-HTML]]
