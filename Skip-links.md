@@ -59,9 +59,9 @@ var skipLinks = function() {
 
   $('#skip-links a').bind('focus blur', function() {
 
-      $( this.hash )
-        .toggleClass('target')
-        .attr('tabindex', '-1');
+    $( this.hash )
+      .toggleClass('target')
+      .attr('tabindex', '-1');
     });
 
 }
