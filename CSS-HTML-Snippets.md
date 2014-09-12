@@ -46,7 +46,6 @@
 * [[Preloader]]
 * [[Carousels Sliders & Galeries photos]]
 * [[jQuery UI - Position()]]
-* [[Plugin jQuery : Collapse]]
 * [[Plugin jQuery : Datepicker]]
 * [Menu responsive](http://responsive-nav.com/)
 * Popins [[Colorbox]]
