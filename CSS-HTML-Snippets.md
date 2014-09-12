@@ -1,10 +1,22 @@
 ## Layout
 
 - [[Bloc]]
+- [[Formulaires]]
+- [[Grille]]
+- [[Liste d'icones]]
+- [[Tableaux]]
+- [[Media]]
 
 ## UI
 
 - [[Breadcrumb]]
+- [[iframe]]
+- [[Image map]]
+- [[Tags]]
+- [[Pagination]]
+- [[Onglets Drupal]] <<<<<<<<< A VOIR
+- [[Skip links]]
+- [[Élément fixe]]
 
 ## Mockup
 
@@ -12,29 +24,13 @@
 - [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png))
 - [Image Placekitten](http://placekitten.com/)
 
+## Theming
 
+- [[favicon]]
+- [[Titres soulignés avec :after]]
+- [[Image overlay]]
+- [CSS Triangles](http://callmenick.com/2014/05/03/css-triangles/)
 
-
- * [[Formulaires]]
- * [[Grille]]
- * [[iframe]]
- * [[Liste d'icones]]
- * [[Tableaux]]
- * [[Tags]]
- * [[Media]]
- * [[Pagination]]
-- Avancé
- * [[favicon]]
- * [[Onglets Drupal]]
- * [[Image map]]
-- Accessibilité
- * [[Skip links]]
-- Design
- * [[Titres soulignés avec :after]]
- * [[Image overlay]]
- * [CSS Triangles](http://callmenick.com/2014/05/03/css-triangles/)
-- Script
- * [[Élément fixe]]
 
 ***
 
