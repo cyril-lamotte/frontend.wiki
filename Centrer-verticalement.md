@@ -1,0 +1,36 @@
+## HTML
+
+```html
+<div class="text-wrapper">
+	<span>Lorem ipsum</span>
+</div>
+```
+
+> Un espace doit être présent autour du span pour IE7
+
+## CSS
+
+```css
+/* -----------------------------------------------------------------------------
+   Verticalement centering
+----------------------------------------------------------------------------- */
+
+.text-wrapper {
+  /* Appliquer une hauteur et une hauteur de ligne égales */
+  line-height: 150px;
+  height: 150px;
+}
+
+.text-wrapper span {
+  /* Rétablir la hauteur de ligne, et passer en inline-block, centré */
+  line-height: 1.5;
+  display: inline-block;
+  vertical-align: middle;
+}
+```
+
+## Plus
+
+> **Exemple :** [Centrage vertical](http://cyril-lamotte.github.io/framework/components/vertical-centering/)
+
+> **Source :** [Comment centrer verticalement sur tous les navigateurs ?](http://www.alsacreations.com/tuto/lire/1032-comment-centrer-verticalement-sur-tous-les-navigateurs.html)
