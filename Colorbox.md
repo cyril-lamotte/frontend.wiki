@@ -21,7 +21,7 @@ Le lien doit pointer vers le contenu de la popin :
 <a href="target.html" class="popin-trigger">Colorbox iframe</a>
 ```
 
-### Mettre en place le _popin inline_ (code déjà dans la page)
+### Mettre en place le _popin inline_
 
 > Insérer le/les popins dans un conteneur avec `display: none` pour les laisser invisibles avant le déclenchement du script.
 
