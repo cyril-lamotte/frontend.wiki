@@ -4,3 +4,4 @@
 - [[Guidelines HTML]]
 - [[Guidelines JS]]
 - [[Guidelines Responsive Design]]
+- [[CSS HTML Snippets]]
