@@ -89,7 +89,6 @@
 ## Workflow
 
 - Graphisme
- * [[Styles des composants d'interface]]
  * [[Polices]]
 
 - [[Logiciels]]
