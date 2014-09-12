@@ -60,3 +60,7 @@ $(window).resize(function() {
 
 activeNavMobile();
 ```
+
+## Outils de test de résolution / pixel ratio
+
+- "mqtest.io":http://mqtest.io/
