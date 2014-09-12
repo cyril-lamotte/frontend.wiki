@@ -1,7 +1,6 @@
 ## Layout
 
 - [[Bloc]]
-- [[Formulaires]]
 - [[Grille]]
 - [[Liste d'icones]]
 - [[Tableaux]]
@@ -17,6 +16,8 @@
 - [[Onglets Drupal]] <<<<<<<<< A VOIR
 - [[Skip links]]
 - [[Élément fixe]]
+- [[Formulaires]]
+ * [[Champ numerique]]
 
 ## Mockup
 
@@ -34,18 +35,24 @@
 - CSS3
  * Syntaxes CSS3 : [css3please](http://css3please.com/)
  * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
- * [[Transitions]]
  * [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
+
+## Performance
+
+- [[Data URI]]
+
+- [Bootstrap](http://getbootstrap.com)
+ * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
+
 
 ***
 
+
+
 ## HTML & CSS
 
- * [[Champ numerique]]
- 
-- [[Data URI]]
-- [Bootstrap](http://getbootstrap.com)
- * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
+
+
 * [[Media queries & Responsive design]]
 * [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 * Snippets
