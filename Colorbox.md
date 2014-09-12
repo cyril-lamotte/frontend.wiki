@@ -79,9 +79,9 @@ var managePopins = function () {
 
   // Popin XXX
   //var popinXXX = $.extend({}, cfgPopinDefault);
-  //popinXXX.title = 'Titre du popin XXXX';
+  //popinXXX.title = 'Titre du popinXXX';
   //popinXXX.innerHeight = '180';
-  //$('.popin-trigger-XXX').colorbox( popinXXX );
+  //$('.popin-trigger-popinXXX').colorbox( popinXXX );
 
 
   // Close inline
