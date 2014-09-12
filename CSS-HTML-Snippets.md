@@ -19,12 +19,6 @@
 - [[Formulaires]]
  * [[Champ numerique]]
 
-## Mockup
-
-- [Lorem Ipsum](http://fr.lipsum.com/feed/html)
-- [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png))
-- [Image Placekitten](http://placekitten.com/)
-
 ## Theming
 
 - [[favicon]]
@@ -36,13 +30,18 @@
  * Syntaxes CSS3 : [css3please](http://css3please.com/)
  * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
  * [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
+- [Bootstrap](http://getbootstrap.com)
+ * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 
 ## Performance
 
 - [[Data URI]]
 
-- [Bootstrap](http://getbootstrap.com)
- * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
+## Mockup
+
+- [Lorem Ipsum](http://fr.lipsum.com/feed/html)
+- [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png))
+- [Image Placekitten](http://placekitten.com/)
 
 
 ***
@@ -50,8 +49,6 @@
 
 
 ## HTML & CSS
-
-
 
 * [[Media queries & Responsive design]]
 * [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
