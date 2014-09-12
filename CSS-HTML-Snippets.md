@@ -99,7 +99,6 @@
  * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
  * [[Éditer le fichier hosts sous Mac]]
  * [[Modifier l'UUID d'une MV VirtualBox]]
- * [[Émulateur Mobile Google Chrome]]
  * [[Debug sur Android avec Google Chrome]]
  * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
  * [Schémas de microdonnées](http://schema.org/docs/full.html)
