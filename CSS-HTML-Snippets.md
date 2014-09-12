@@ -26,6 +26,10 @@
 - [[Image overlay]]
 - [CSS Triangles](http://callmenick.com/2014/05/03/css-triangles/)
 - [[Checkbox & Radio CSS]]
+- [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
+- [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
+- [Émuler position: fixed avec IE6](https://gist.github.com/cyril-lamotte/5444366)
+- [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx)
 - CSS3
  * Syntaxes CSS3 : [css3please](http://css3please.com/)
  * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
@@ -43,27 +47,17 @@
 - [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png))
 - [Image Placekitten](http://placekitten.com/)
 
-
 ***
-
-
 
 ## HTML & CSS
 
-* [[Media queries & Responsive design]]
-* [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 * Snippets
  * [[Bulle]]
  * [[Flip]]
  * [[Flexbox]]
  * [[Overlay]]
- * [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
  * [[Centrer verticalement]]
  * [[Curseur personnalisé]]
- * [Émuler position: fixed avec IE6](https://gist.github.com/cyril-lamotte/5444366)
- * [normalize.css](https://github.com/necolas/normalize.css)
- * [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx)
-
 
 ***
 
