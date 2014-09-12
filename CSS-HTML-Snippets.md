@@ -1,11 +1,17 @@
 ## Layout
 
- * [[Bloc]]
+- [[Bloc]]
 
 ## UI
- * [[Breadcrumb]]
 
- * [[Contenu d'article]] &mdash; Placeholders [Lorem Ipsum](http://fr.lipsum.com/feed/html) / [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)) / [Image Placekitten](http://placekitten.com/)
+- [[Breadcrumb]]
+
+## Mockup
+
+- Placeholders [Lorem Ipsum](http://fr.lipsum.com/feed/html)
+- [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png))
+- [Image Placekitten](http://placekitten.com/)
+
  * [[Formulaires]]
  * [[Grille]]
  * [[iframe]]
