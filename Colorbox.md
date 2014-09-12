@@ -77,11 +77,11 @@ var managePopins = function () {
 
   $('.popin-trigger').colorbox( cfgPopinDefault );
 
-  // Popin X
-  //var popinX = $.extend({}, cfgPopinDefault);
-  //popinXXX.title = 'Titre du popin';
+  // Popin XXX
+  //var popinXXX = $.extend({}, cfgPopinDefault);
+  //popinXXX.title = 'Titre du popin XXXX';
   //popinXXX.innerHeight = '180';
-  //$('.popin-trigger-xxxx').colorbox( popinNomDuPopin );
+  //$('.popin-trigger-XXX').colorbox( popinXXX );
 
 
   // Close inline
