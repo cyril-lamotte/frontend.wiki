@@ -2,7 +2,7 @@
 
 * [Github](https://github.com/jackmoore/colorbox) ( [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js) / [Feuille de style](https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css) )
 
-## HTML
+## Installation
 
 ```html
 <script src="assets/js/plugins/jquery.colorbox-min.js"></script>
@@ -12,7 +12,8 @@
 <link rel="stylesheet" href="assets/css/plugins/colorbox.css" />
 ```
 
-### Mettre en place le déclencheur
+## HTML
+
 Le lien doit pointer vers le contenu de la popin :
 
 ```html
@@ -20,9 +21,9 @@ Le lien doit pointer vers le contenu de la popin :
 <a href="target.html" class="popin-trigger">Colorbox iframe</a>
 ```
 
-### Mettre en place le popin inline
+### Mettre en place le _popin inline_ (code déjà dans la page)
 
-> Pour les popins "inline" (déjà dans la page) : les insérer dans un conteneur avec _display: none_ pour les laisser invisibles avant le déclenchement du script.
+> Insérer le/les popins dans un conteneur avec `display: none` pour les laisser invisibles avant le déclenchement du script.
 
 ```html
 <div class="popins-wrapper">
@@ -37,7 +38,8 @@ Le lien doit pointer vers le contenu de la popin :
 ```
 
 
-### Configuration du plugin
+## Configuration du plugin
+
 On gère les popins dans une fonction _managePopins_
 
 > Options : www.jacklmoore.com/colorbox
