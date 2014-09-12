@@ -42,7 +42,6 @@
 * [scrollTo](https://github.com/flesler/jquery.scrollTo)
 * [Gestion du clavier](https://github.com/marquete/kibo)
 * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
-* [[Infobulles personnalisées]]
 * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
 * [[Preloader]]
 * [[Carousels Sliders & Galeries photos]]
