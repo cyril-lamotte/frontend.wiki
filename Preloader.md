@@ -1,7 +1,6 @@
-<h2>Précharger des images</h2>
+## Précharger des images
 
-<pre><code><script type="text/javascript">
-		<!--//--><![CDATA[//><!--
+```js
 			var images = new Array()
 			function preload() {
 				for (i = 0; i < preload.arguments.length; i++) {
@@ -14,10 +13,4 @@
 				"http://domain.tld/gallery/image-002.jpg",
 				"http://domain.tld/gallery/image-003.jpg"
 			)
-		//--><!]]>
-	</script></code></pre>
-
-
-<h2>Scripts</h2>
-
-* "pxloader":http://thinkpixellab.com/pxloader/
+```
