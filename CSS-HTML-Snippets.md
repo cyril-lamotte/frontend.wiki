@@ -37,6 +37,32 @@
 - [Bootstrap](http://getbootstrap.com)
  * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 
+## Plugins jQuery
+* [Ascenseur](http://manos.malihu.gr/jquery-custom-content-scroller)
+* [scrollTo](https://github.com/flesler/jquery.scrollTo)
+* [Gestion du clavier](https://github.com/marquete/kibo)
+* [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
+* [[Infobulles personnalisées]]
+* [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
+* [[Preloader]]
+* [[Carousels Sliders & Galeries photos]]
+* [[jQuery UI - Position()]]
+* [[Plugin jQuery : Collapse]]
+* [[Plugin jQuery : Datepicker]]
+* [Menu responsive](http://responsive-nav.com/)
+* Popins [[Colorbox]]
+* Polyfills
+ - [[Placeholder]]
+ - [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
+ - [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
+- Snippets
+ * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
+ * [[Récupérer l'ancre dans l'URL]]
+ * [[Récupérer les paramètres dans l'URL]]
+ * [[Tester l'existence d'une fonction]]
+ * [[Récupérer la sélection d'un select]]
+
+
 ## Performance
 
 - [[Data URI]]
@@ -58,38 +84,6 @@
  * [[Overlay]]
  * [[Centrer verticalement]]
  * [[Curseur personnalisé]]
-
-***
-
-## Scripts
-
-- [Se passer de jQuery youmightnotneedjquery.com](http://youmightnotneedjquery.com/)
-- Plugins
- * [Ascenseur](http://manos.malihu.gr/jquery-custom-content-scroller)
- * [scrollTo](https://github.com/flesler/jquery.scrollTo)
- * [Gestion du clavier](https://github.com/marquete/kibo)
- * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
- * [[Infobulles personnalisées]]
- * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
- * [[Preloader]]
- * [[Carousels Sliders & Galeries photos]]
- * [[jQuery UI - Position()]]
- * [[Plugin jQuery : Collapse]]
- * [[Plugin jQuery : Datepicker]]
- * [Menu responsive](http://responsive-nav.com/)
- * Popins [[Colorbox]]
-
-- Polyfills
- * [[Placeholder]]
- * [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
- * [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
-
-- Snippets
- * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
- * [[Récupérer l'ancre dans l'URL]]
- * [[Récupérer les paramètres dans l'URL]]
- * [[Tester l'existence d'une fonction]]
- * [[Récupérer la sélection d'un select]]
 
 ***
 
