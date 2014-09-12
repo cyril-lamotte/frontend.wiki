@@ -30,21 +30,19 @@
 - [[Titres soulignés avec :after]]
 - [[Image overlay]]
 - [CSS Triangles](http://callmenick.com/2014/05/03/css-triangles/)
-
+- [[Checkbox & Radio CSS]]
+- CSS3
+ * Syntaxes CSS3 : [css3please](http://css3please.com/)
+ * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
+ * [[Transitions]]
+ * [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
 
 ***
 
 ## HTML & CSS
-- HTML5
- * [Specs W3C](http://www.w3.org/TR/html5/)
-- CSS3
- * Specs W3C [Animations](http://www.w3.org/TR/css3-animations/), [Transforms](http://www.w3.org/TR/css3-transforms/)
- * Syntaxe des effets CSS3 : [css3please](http://css3please.com/)
- * [[Transitions]]
- * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
- * [[Checkbox & Radio CSS]]
+
  * [[Champ numerique]]
- * [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
+ 
 - [[Data URI]]
 - [Bootstrap](http://getbootstrap.com)
  * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
