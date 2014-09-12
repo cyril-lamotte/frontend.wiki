@@ -1,26 +1,23 @@
 ## Sources & options
 
-* Bower ```bower install colorbox```
 * [Github](https://github.com/jackmoore/colorbox) ( [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js) / [Feuille de style](https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css) )
-* Options : www.jacklmoore.com/colorbox
 
-
-### Joindre le plugin
+## HTML
 
 ```html
 <script src="assets/js/plugins/jquery.colorbox-min.js"></script>
 ```
 
 ```html
-<link rel="stylesheet" media="all" href="assets/css/plugins/colorbox.css" />
+<link rel="stylesheet" href="assets/css/plugins/colorbox.css" />
 ```
 
 ### Mettre en place le déclencheur
-Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.html (iframe)
+Le lien doit pointer vers le contenu de la popin :
 
 ```html
-<a href="#target" class="popin-trigger">Colorbox</a>
-<a href="target.html" class="popin-trigger">Colorbox</a>
+<a href="#target" class="popin-trigger">Colorbox inline</a>
+<a href="target.html" class="popin-trigger">Colorbox iframe</a>
 ```
 
 ### Mettre en place le popin inline
@@ -42,6 +39,8 @@ Le lien doit pointer vers le contenu de la popin : #target (inline) ou  target.h
 
 ### Configuration du plugin
 On gère les popins dans une fonction _managePopins_
+
+> Options : www.jacklmoore.com/colorbox
 
 ```js
 $(document).ready(function() {
