@@ -1,2 +1,2 @@
-
-* [[Skip links]]
+- [[Skip links]]
+- Popins [[Colorbox]]
