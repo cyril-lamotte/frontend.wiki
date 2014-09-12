@@ -30,7 +30,7 @@ entourées de guillemets doubles.
 
 ### Général
 
-* Les référentiels sont respectés (voir [[Guidelines-Accessibilité]])
+* Les référentiels d'accessibilité sont respectés (voir [[Guidelines-Accessibilité]])
 * Utiliser la déclaration du type de document (DTD) HTML 5 : `<!DOCTYPE html>`
 * Chaque page produite est validée par le [Validateur w3c](http://validator.w3.org/#validate_by_input)
 * [[Contrôle-de-qualité-HTML]] minimum à effectuer pour toute intégration.
