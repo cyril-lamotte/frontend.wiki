@@ -11,6 +11,9 @@ Les référentiels doivent être respectés :
 * Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
 
 
+## Documentation
+
+- [[Images accessibles]]
 
 ## Email & newsletters
 
