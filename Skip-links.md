@@ -14,9 +14,8 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 ### Exemples
 
-* Liens texte : "economie.gouv.fr":http://www.economie.gouv.fr
-* Apparition à la tabulation : "BBC.co.uk":http://www.bbc.co.uk, "alsacreations.com":http://www.alsacreations.com
-* Mise en avant des zones : "eafra.eu":http://eafra.eu
+* Apparition à la tabulation : [BBC.co.uk](http://www.bbc.co.uk)
+* Mise en avant des zones : [eafra.eu](http://eafra.eu)
 * [Tester les liens d'évitement](http://cyril-lamotte.github.io/framework/components/skip-links/)
 
 
