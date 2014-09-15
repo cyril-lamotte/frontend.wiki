@@ -14,6 +14,7 @@ Les référentiels doivent être respectés :
 ## Documentation
 
 - [[Images accessibles]]
+- [[Skip-links]]
 
 ## Email & newsletters
 
