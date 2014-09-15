@@ -1,10 +1,23 @@
-## Principe
+## Usage
 
-Les liens d'évitement sont affichés à la première pression de la touche `tab`.
+### Objectif
 
-> Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
+Ils permettent d'accéder rapidement à une zone de contenu et évitent potentiellement un grand nombre de tabulations (les menus en général). Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
 
-> [Tester les liens d'évitement](http://cyril-lamotte.github.io/framework/components/skip-links/)
+### Sont-ils obligatoires ?
+
+Leur présence est obligatoire, cependant, ils peuvent ne pas être affichés par défaut, l'essentiel étant qu'il apparaissent au moment de la première tabulation. Toutefois, il est préférable de les laisser affichés car ils peuvent être utiles aux malvoyants.
+
+### Bonne pratique
+
+A la tabulation sur les liens d'évitement, mettre en évidence la zone de destination
+
+### Exemples
+
+* Liens texte : "economie.gouv.fr":http://www.economie.gouv.fr
+* Apparition à la tabulation : "BBC.co.uk":http://www.bbc.co.uk, "alsacreations.com":http://www.alsacreations.com
+* Mise en avant des zones : "eafra.eu":http://eafra.eu
+* [Tester les liens d'évitement](http://cyril-lamotte.github.io/framework/components/skip-links/)
 
 
 ## HTML
