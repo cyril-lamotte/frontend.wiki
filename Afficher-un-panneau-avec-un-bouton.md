@@ -48,6 +48,10 @@ var togglePanel = function() {
 
   }); // /each
 }
+
+$(document).ready(function() {
+  togglePanel();
+}); // /ready
 ```
 
 ## CSS
