@@ -24,15 +24,19 @@ var togglePanel = function() {
 
     var $widget = $(el);
     var $trigger = $widget.find('button.toggle-panel-trigger');
+    var $panel = $widget.find('.toggle-panel-panel');
+
     var labelHide = $trigger.data('togglepanel-label-hide');
     var labelShow = $trigger.text();
 
     // ARIA
     $trigger.attr('aria-expanded', false);
 
-    $trigger.click(function() {
+    $trigger.click(function (event) {
 
-      if( $(this).attr('aria-expanded') == 'false' )
+      event.stopPropagation();
+
+      if( $trigger.attr('aria-expanded') == 'false' )
       {
         $widget.addClass('toggle-panel-active');
         $trigger.attr('aria-expanded', true);
@@ -46,7 +50,19 @@ var togglePanel = function() {
 
     }); // /click
 
+    $panel.click(function (event) {
+      event.stopPropagation();
+    });
+
+
+    $('body').click(function (event) {
+      $widget.removeClass('toggle-panel-active');
+      $trigger.attr('aria-expanded', false);
+      $trigger.text(labelShow);
+    });
+
   }); // /each
+
 }
 
 $(document).ready(function() {
