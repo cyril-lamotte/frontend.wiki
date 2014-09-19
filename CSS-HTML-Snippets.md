@@ -37,6 +37,11 @@
 - [Bootstrap](http://getbootstrap.com)
  * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 
+
+## JavaScript
+
+* [[Afficher un panneau avec un bouton]]
+
 ## Plugins jQuery
 * [Ascenseur](http://manos.malihu.gr/jquery-custom-content-scroller)
 * [scrollTo](https://github.com/flesler/jquery.scrollTo)
