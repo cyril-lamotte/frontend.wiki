@@ -73,9 +73,14 @@ $(document).ready(function() {
 ## CSS
 
 ```css
+/* -----------------------------------------------------------------------------
+   Toggle panel
+----------------------------------------------------------------------------- */
+
 .toggle-panel {
   position: relative;
   display: inline-block;
+  z-index: 99;
 }
 
   .toggle-panel-trigger {
@@ -100,6 +105,7 @@ $(document).ready(function() {
   .toggle-panel-active .toggle-panel-panel {
     display: block;
   }
+
 ```
 
 
