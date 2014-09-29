@@ -12,13 +12,6 @@ entourées de guillemets doubles.
 </div><!--/header-->
 ```
 
-### Liens dans les maquettes
-
-* L'attribut `href` des liens doit être "#" : `<a href="#">Lien</a>`
-* Pour faciliter la navigation dans les pages, le lien du logo dans le header des pages doit pointer vers `index.html`
-* Si possible, câbler les pages entres elles
-
-
 ## Performances
 
 * Utiliser les notations raccourcies d'HTML5 pour les balises `<script>`, `<meta>`, et `<link>` ([exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html))
