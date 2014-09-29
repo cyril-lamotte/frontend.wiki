@@ -12,8 +12,7 @@ Le périmètre de test navigateurs évolue régulièrement, la base étant la
  * iPhone iOS 6
  * Android 2.3
 
-> Cette liste peut être élargie sur demande (avec surcoût potentiel notamment pour étendre le périmètre vers les versions antérieur d'IE)
-
+> Les navigateur modernes (Firefox, Chrome, IE11) se mettent désormais à jour automatiquement de façon transparente pour l'utilisateur, c'est pourquoi le périmètre ne s’étend qu'à la dernière version stable.
 
 ## Degrés de support des navigateurs
 
