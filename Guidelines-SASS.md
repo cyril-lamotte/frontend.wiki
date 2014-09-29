@@ -16,7 +16,7 @@
 
 ## Arborescence du dossier `scss/`
 
-* Utiliser [l'arborescence ci-dessous](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/assets/scss)
+* Utiliser [cette arborescence de base](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/assets/scss)
 
 Fichier ou dossier | Description
 -------------------|------------
