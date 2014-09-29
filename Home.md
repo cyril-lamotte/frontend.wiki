@@ -36,7 +36,7 @@ _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou d
 
 ## Autres documentations
 
-- [[Guidelines HTML - Maquettes]]
+- [[Spécificité des maquettes HTML]]
 - [[Support navigateurs]]
 - [[Theming Drupal]]
 - [[CSS/HTML Snippets]]
