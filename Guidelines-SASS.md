@@ -5,8 +5,14 @@
 ## Syntaxe
 
 * SASS doit générer un CSS identique à un CSS écrit sans SASS, les [[Guidelines CSS]] s'appliquent également
+* Décomposer en fichiers les plus petits possibles
+* Les fichiers partials sont nommés `_partial.scss`, c'est une convention.
+* Éviter d'utiliser les styles en cascade, et d'avoir une profondeur > 3.
 * Les préfixes (`-webkit`, `-moz` etc...) doivent être insérés via des @mixins.
-* Éviter d'utiliser les styles en cascade, éviter d'avoir une profondeur > 3.
+* Commenter le code. Les commentaire avec la syntaxe `// Commentaire` sont ignorés à la compilation.
+* Utiliser les variables pour toutes les couleurs (Sauf blanc et noir).
+* Intégrer les _media-queries_ dans les règles. La maintenance est facilité car les sélecteur ne sont plus dupliqué à plusieurs endroits dans le code ou dans des fichiers différents.
+
 
 ## Arborescence du dossier `scss/`
 
