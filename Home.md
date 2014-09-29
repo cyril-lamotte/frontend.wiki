@@ -28,7 +28,7 @@ _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou d
 
 - [[Guidelines CSS]]
 - [[Guidelines SASS]]
-- [[Guidelines HTML]]
+- [[Guidelines HTML]] > [[Spécificités des maquettes HTML]]
 - [[Guidelines JS]]
 - [[Guidelines Responsive Design]]
 - [[Fichiers et arborescence]]
@@ -36,7 +36,6 @@ _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou d
 
 ## Autres documentations
 
-- [[Spécificité des maquettes HTML]]
 - [[Support navigateurs]]
 - [[Theming Drupal]]
 - [[CSS/HTML Snippets]]
