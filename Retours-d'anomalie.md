@@ -13,5 +13,5 @@ Pour remonter une anomalie, penser à préciser :
 ```
 1/ Page d'accueil :
 - Le cadre est rouge, il devrait être bleu.
-- IE8 : Au clic sur le bouton x, le panneau d'actualité devrait s'afficher.
+- IE8 : Au clic sur le bouton x, le panneau d'actualité reste masqué, il devrait s'afficher.
 ```
