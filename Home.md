@@ -35,4 +35,4 @@ _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou d
 
 - [[Theming Drupal]]
 - [[CSS/HTML Snippets]]
-- [[Retours client]]
+- [[Retours d'anomalie]]
