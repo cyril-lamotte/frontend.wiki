@@ -20,7 +20,7 @@ Les navigateurs actuels ont des capacités différentes. Le support ne signifie 
 
 Notre stratégie de support est de proposer la meilleur expérience possible selon les capacités du navigateur de l'utilisateur. Dans tous les cas, la disponibilité et l'accessibilité des contenu est la priorité.
 
-2 types d'approche sont utilisés, l'_amélioration progressive_ et la _dégradation élégante_ 
+Deux approches sont utilisées, l'_amélioration progressive_ et la _dégradation élégante_ 
 
 ### Amélioration progressive
 
@@ -32,9 +32,7 @@ L'_Amélioration progressive_ peut permettre d'ajouter des fonctionnalités à u
 La _Dégradation élégante_ au contraire, propose de base une fonctionnalité et permet au navigateur ne la supportant pas d'avoir accès au même contenu avec un rendu visuel dégradé. Par exemple, sur certains anciens navigateurs, un coins arrondi devient carré, un fond en dégradé, devient uni, une animation est remplacée par une image fixe...
 
 
-### Degrés de support
-
-On distingue 3 _degrés de support_ :
+### Les degrés de support
 
 **Degrés A :** Navigateur moderne, il permet d'avoir un rendu visuel poussé, retranscrivant fidèlement le design initial.
 > Ex: Google Chrome, Mozilla Firefox, Safari Mac, Internet Explorer 10...
