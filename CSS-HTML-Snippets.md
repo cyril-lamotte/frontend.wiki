@@ -13,7 +13,7 @@
 - [[Image map]]
 - [[Tags]]
 - [[Pagination]]
-- [[Onglets Drupal]] <<<<<<<<< A VOIR
+- [[Onglets Drupal]]
 - [[Skip links]]
 - [[Élément fixe]]
 - [[Formulaires]]
