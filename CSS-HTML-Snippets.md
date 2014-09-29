@@ -24,7 +24,7 @@
 - [[favicon]]
 - [[Titres soulignés avec :after]]
 - [[Image overlay]]
-- [CSS Triangles](http://callmenick.com/2014/05/03/css-triangles/)
+- [CSS Arrows](http://cssarrowplease.com)
 - [[Checkbox & Radio CSS]]
 - [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 - [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
