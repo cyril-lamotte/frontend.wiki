@@ -2,14 +2,15 @@
 
 * [[Installation de SASS/Compass]] et des plugins
 
+## Syntaxe
 
-## Bonnes pratiques
+* SASS doit générer un CSS identique à un CSS écrit sans SASS, les [[Guidelines CSS]] s'appliquent également
+* Les préfixes (`-webkit`, `-moz` etc...) doivent être insérés via des @mixins.
+* Éviter d'utiliser les styles en cascade, éviter d'avoir une profondeur > 3.
 
-* SASS doit générer un CSS identique à un CSS écrit sans SASS.
-* Éviter d'utiliser les styles en cascade si ce n'est pas nécessaire.
+## Arborescence du dossier `scss/`
+
 * Utiliser [l'arborescence ci-dessous](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/assets/scss)
-
-## Arborescence du dossier `SCSS/`
 
 Fichier ou dossier | Description
 -------------------|------------
@@ -25,3 +26,7 @@ Fichier ou dossier | Description
 [style/modules/common/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/modules/common/) | Éléments récurrents (Header, footer...)
 [style/ui/](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/) | Éléments d'interface récurrents (Boutons, blocs...)
 
+
+## Sources
+
+- http://css-tricks.com/sass-style-guide/
