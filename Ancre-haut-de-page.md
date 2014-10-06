@@ -7,6 +7,7 @@
 ### Lien en bas de page
 
 ```html
+<!--Back to top-->
 <div class="back-to-top">
   <a href="#top">Haut de page</a>
 </div>
