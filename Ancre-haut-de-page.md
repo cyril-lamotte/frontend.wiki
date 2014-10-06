@@ -27,6 +27,24 @@
 }
 
 .back-to-top > a {
+  display: block;
+  padding: 0.5em;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #000;
+  opacity: 0.70;
+  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=70);
 
+  -webkit-transition: 500ms;
+  -moz-transition: 500ms;
+  transition: 500ms;
+}
+
+.back-to-top > a:hover,
+.back-to-top > a:focus,
+.back-to-top > a:active {
+  opacity: 1;
+  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=100);
 }
 ```
