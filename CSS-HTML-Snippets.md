@@ -16,6 +16,7 @@
 - [[Onglets Drupal]]
 - [[Skip links]]
 - [[Élément fixe]]
+- [[Ancre haut de page]]
 - [[Formulaires]]
  * [[Champ numerique]]
 
