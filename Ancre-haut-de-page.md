@@ -26,6 +26,10 @@
   z-index: 10;
 }
 
+.js .back-to-top {
+  display: none;
+}
+
 .back-to-top > a {
   display: block;
   padding: 0.5em;
