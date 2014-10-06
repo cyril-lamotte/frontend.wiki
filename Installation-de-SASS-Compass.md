@@ -4,6 +4,10 @@
 
 > Vérifier le numéro de version installée avec `ruby -v`, `sass -v`, `compass -v`
 
+> Liste des gems installée et leur version `gem list`
+
+> Mettre à jour les gems : `gem update`
+
 ## Plugins
 
 Plugin | Description | Installation
