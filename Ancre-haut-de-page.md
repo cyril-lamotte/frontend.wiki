@@ -8,7 +8,7 @@
 
 ```html
 <!--Back to top button-->
-<div class="back-to-top">
+<div id="back-to-top" class="back-to-top">
   <a href="#top">Haut de page</a>
 </div>
 ```
