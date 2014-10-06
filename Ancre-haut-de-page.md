@@ -28,7 +28,17 @@
 }
 
 .js .back-to-top {
-  display: none;
+  opacity: 0;
+  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=0);
+
+  -webkit-transition: 1s;
+  -moz-transition: 1s;
+  transition: 1s;
+}
+
+.js .back-to-top-is-visible {
+  opacity: 1;
+  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=100);
 }
 
 .back-to-top > a {
