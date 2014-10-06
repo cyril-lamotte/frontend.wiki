@@ -53,3 +53,31 @@
   -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=100);
 }
 ```
+
+## JavaScript
+
+```js
+/* -----------------------------------------------------------------------------
+   Back to top
+----------------------------------------------------------------------------- */
+
+var backToTop = function() {
+
+  // Display "top button" after scrolling
+
+  $(window).scroll(function () {
+
+    var scrollTop = $(window).scrollTop();
+    var $obj = $('#back-to-top');
+
+    if ( scrollTop > 200 ) {
+      $obj.addClass('back-to-top-is-visible');
+    }
+    else {
+      $obj.removeClass('back-to-top-is-visible');
+    }
+
+  });
+
+}
+```
