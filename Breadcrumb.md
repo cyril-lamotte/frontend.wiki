@@ -18,25 +18,22 @@
 ----------------------------------------------------------------------------- */
 
 .breadcrumb {
-  margin: 0 0 1em 0;
-  padding: 0;
+  @include reset-list;
+  margin: 0;
 
   li {
-    list-style: none;
     display: inline;
-    padding: 0;
-  }
 
-  a {
-    font-weight: bold;
-
-    &:after {
+    + li:before {
       display: inline;
       content: ' > ';
       font-weight: normal;
     }
   }
 
+  a {
+    font-weight: bold;
+  }
 }
 
   .breadcrumb-current {
