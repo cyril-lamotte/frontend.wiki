@@ -1,4 +1,3 @@
-
 ## Outils
 
 * [Drush](http://drush.ws/) &mdash; Exécuter des commandes pour Drupal (ex: vider les caches)
@@ -8,4 +7,16 @@
 ## Templating
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
-* **Ne pas utiliser** certains noms de classe utilisés par Drupal ([Standard Drupal core styles and classes](https://www.drupal.org/node/388372)).
+
+
+## JavaScript
+
+```js
+// Déclaration d'une fonction "MA_FONCTION"
+Drupal.theme.prototype.MA_FONCTION = function(arg1, arg2) {
+  ...
+}
+
+// Exécution de "MA_FONCTION"
+Drupal.theme('MA_FONCTION', 10, 'lorem ipsum');
+```
