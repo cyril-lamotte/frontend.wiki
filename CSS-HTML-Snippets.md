@@ -19,6 +19,7 @@
 - [[Ancre haut de page]]
 - [[Formulaires]]
  * [[Champ numerique]]
+ * [[Déplacer le focus]]
 
 ## Theming
 
