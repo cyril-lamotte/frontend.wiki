@@ -17,6 +17,8 @@
 - [[Theming Drupal]]
 - [[CSS/HTML Snippets]]
 - [[Retours d'anomalie]]
+
+
 ## Objectif
 
 L’objectif est de produire des projets web de qualité sur les plans de la
