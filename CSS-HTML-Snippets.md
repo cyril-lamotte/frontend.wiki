@@ -20,6 +20,7 @@
 - [[Formulaires]]
  * [[Champ numerique]]
  * [[Déplacer le focus]]
+ * [[iPad - Styles des champs]]
 
 ## Theming
 
