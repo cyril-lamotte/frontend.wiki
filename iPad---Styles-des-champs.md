@@ -5,7 +5,7 @@ input[type="text"],
 input[type="email"],
 input[type="search"],
 input[type="password"] {
-	-webkit-appearance: caret;
-	-moz-appearance: caret;
+	-webkit-appearance: none;
+	-moz-appearance: none;
 }
 ```
