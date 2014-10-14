@@ -1,5 +1,22 @@
 # Frontend
 
+
+## Guides
+
+- [[Guidelines CSS]]
+- [[Guidelines SASS]]
+- [[Guidelines HTML]] > [[Spécificités des maquettes HTML]]
+- [[Guidelines JS]]
+- [[Guidelines Responsive Design]]
+- [[Fichiers et arborescence]]
+- [[Guidelines Accessibilité]]
+
+## Autres documentations
+
+- [[Support navigateurs]]
+- [[Theming Drupal]]
+- [[CSS/HTML Snippets]]
+- [[Retours d'anomalie]]
 ## Objectif
 
 L’objectif est de produire des projets web de qualité sur les plans de la
@@ -23,20 +40,3 @@ observent ces pratiques.
 
 
 _Ce document n’est pas figé, il sera mis à jour au fil des expériences ou des remarques._
-
-## Guides
-
-- [[Guidelines CSS]]
-- [[Guidelines SASS]]
-- [[Guidelines HTML]] > [[Spécificités des maquettes HTML]]
-- [[Guidelines JS]]
-- [[Guidelines Responsive Design]]
-- [[Fichiers et arborescence]]
-- [[Guidelines Accessibilité]]
-
-## Autres documentations
-
-- [[Support navigateurs]]
-- [[Theming Drupal]]
-- [[CSS/HTML Snippets]]
-- [[Retours d'anomalie]]
