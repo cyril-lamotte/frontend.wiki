@@ -19,7 +19,7 @@ var moveFocusAfter = function() {
       return true;
 
     // Répérer le champ suivant
-    var nextField = field.next('input').eq(0);
+    var nextField = field.nextAll('input').eq(0);
 
     // Une fois la limite atteinte, déplacer le focus
     if(nextField.length && length >= triggerLength)
@@ -28,5 +28,4 @@ var moveFocusAfter = function() {
   });
 
 }
-
 ```
