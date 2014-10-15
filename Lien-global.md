@@ -1,6 +1,6 @@
 ## Activer un lien en cliquant sur un div parent.
 
-Insérer les classes `global-link` sur le parent et `ref-link` sur le lien de référence.
+Insérer la classe `global-link` sur le parent qui deviendra cliquable et `ref-link` sur le lien de référence.
 
 ```html
 <div class="global-link">
