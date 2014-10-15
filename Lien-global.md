@@ -9,9 +9,12 @@ Insérer la classe `global-link` sur le parent qui deviendra cliquable et `ref-l
 ```
 
 ```js
+/* -----------------------------------------------------------------------------
+   Globals links
+----------------------------------------------------------------------------- */
+
 var globalLink = function() {
 
-  // Trigger globals links
   $('div.global-link').click(function(event) {
 
     $(this).find('a.ref-link').trigger('click');
