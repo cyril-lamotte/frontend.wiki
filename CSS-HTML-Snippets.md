@@ -17,6 +17,7 @@
 - [[Skip links]]
 - [[Élément fixe]]
 - [[Ancre haut de page]]
+- [[Lien global]]
 - [[Formulaires]]
  * [[Champ numerique]]
  * [[Déplacer le focus]]
