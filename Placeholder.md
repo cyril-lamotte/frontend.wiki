@@ -11,12 +11,12 @@ $(document).ready(function() {
 
 ```js
 /* -----------------------------------------------------------------------------
-   Chargement des scripts fallback uniquement en cas de besoin
+   Polyfills
 ----------------------------------------------------------------------------- */
 
 var managePolyfills = function () {
 
-	Modernizr.load({
+  Modernizr.load({
 		test: Modernizr.input.placeholder,
 		nope: 'assets/js/plugins/jquery.placeholder.js',
 		complete : function() {
