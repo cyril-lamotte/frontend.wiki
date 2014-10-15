@@ -3,8 +3,8 @@
 ```js
 $(document).ready(function() {
 
-	// Gérer les Polyfills
-	managePolyfills()
+  // Gérer les Polyfills
+  managePolyfills()
 
 }); // /ready
 ```
@@ -17,16 +17,15 @@ $(document).ready(function() {
 var managePolyfills = function () {
 
   Modernizr.load({
-		test: Modernizr.input.placeholder,
-		nope: 'assets/js/plugins/jquery.placeholder.js',
-		complete : function() {
+    test: Modernizr.input.placeholder,
+    nope: 'assets/js/plugins/jquery.placeholder.js',
+    complete : function() {
 
-			// Placeholder
-			if( $.fn.placeholder )
-				$('input[placeholder], textarea[placeholder]').placeholder();
-
-		}
-	});
+      // Placeholder
+      if( $.fn.placeholder )
+        $('input[placeholder], textarea[placeholder]').placeholder();
+      }
+  });
 
 }
 ```
