@@ -1,0 +1,29 @@
+## Activer un lien en cliquant sur un div parent.
+
+Insérer les classes `global-link` sur le parent et `ref-link` sur le lien de référence.
+
+```html
+<div class="global-link">
+  <a href="#" class="ref-link>Lorem ipsum</a>
+</div>
+```
+
+```js
+var globalLink = function() {
+
+  // Trigger globals links
+  $('div.global-link').click(function(event) {
+
+    $(this).find('a.ref-link').trigger('click');
+
+  }).find('a.ref-link').click(function(event) {
+
+    event.stopPropagation();
+    location.href = $(this).attr('href');
+
+  }).bind('focus blur', function() {
+    $(this).parents('div.global-link').toggleClass('global-link-focus');
+  });
+
+}
+```
