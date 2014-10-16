@@ -63,4 +63,4 @@ activeNavMobile();
 
 ## Outils de test de résolution / pixel ratio
 
-- "mqtest.io":http://mqtest.io/
+- [mqtest.io](http://mqtest.io)
