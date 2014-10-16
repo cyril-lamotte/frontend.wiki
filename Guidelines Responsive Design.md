@@ -5,7 +5,7 @@
 <meta name="format-detection" content="telephone=no">
 ```
 
-[Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
+> [Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
 
 ## Breakpoints
 
