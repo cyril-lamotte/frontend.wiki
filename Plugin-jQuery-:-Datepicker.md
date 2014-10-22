@@ -1,8 +1,7 @@
 ## Documentation
 
-* "Exemples":http://jqueryui.com/datepicker/#icon-trigger
-* "API":http://api.jqueryui.com/datepicker/
-
+* [Exemples](http://jqueryui.com/datepicker/#icon-trigger)
+* [API](http://api.jqueryui.com/datepicker/)
 
 ## Implémentation avec localisation
 
