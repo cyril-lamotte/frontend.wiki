@@ -47,7 +47,7 @@
 * [[Afficher un panneau avec un bouton]]
 
 ## Plugins jQuery
-* [Ascenseur](http://manos.malihu.gr/jquery-custom-content-scroller)
+* [Ascenseur / Scroller custom](http://manos.malihu.gr/jquery-custom-content-scroller)
 * [scrollTo](https://github.com/flesler/jquery.scrollTo)
 * [Gestion du clavier](https://github.com/marquete/kibo)
 * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
