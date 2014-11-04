@@ -22,7 +22,7 @@
  * [[Champ numerique]]
  * [[Déplacer le focus]]
  * [[iPad - Styles des champs]]
-- [Responsive tables](http://filamentgroup.github.io/tablesaw/demo/swipe.html)
+- [Responsive tables](https://github.com/filamentgroup/tablesaw)
 
 ## Theming
 
