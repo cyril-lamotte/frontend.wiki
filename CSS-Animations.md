@@ -3,6 +3,8 @@
 - http://www.w3.org/TR/css3-animations/
 - http://www.w3.org/TR/css3-transforms/
 
+### Appel d'une animation
+
 ```css
 .animation-example {
 
@@ -31,7 +33,9 @@
   -webkit-animation-play-state : running;
 
 }
+```
 
+```css
 .animation-example {
   // Notation raccourcie
   -webkit-animation: <single-animation-name> || <time> || <single-animation-timing-function> || <single-animation-iteration-count> || <single-animation-direction> || <single-animation-fill-mode> || <single-animation-play-state>
