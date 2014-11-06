@@ -3,6 +3,8 @@
 - http://www.w3.org/TR/css3-animations/
 - http://www.w3.org/TR/css3-transforms/
 
+> Note : Dans les exemples, uniquement les notations `-webkit` sont notées par soucis de clarté.
+
 ## Appel d'une animation
 
 ```css
@@ -42,3 +44,55 @@
   -webkit-animation: <single-animation-name> || <time> || <single-animation-timing-function> || <single-animation-iteration-count> || <single-animation-direction> || <single-animation-fill-mode> || <single-animation-play-state>
 }
 ```
+
+
+## Helpers
+
+```css
+/* -----------------------------------------------------------------------------
+   Delayed animations
+----------------------------------------------------------------------------- */
+
+.anim-delayed-100ms { -webkit-animation-delay: 100ms; }
+.anim-delayed-200ms { -webkit-animation-delay: 200ms; }
+.anim-delayed-300ms { -webkit-animation-delay: 300ms; }
+.anim-delayed-1s { -webkit-animation-delay: 1s; }
+.anim-delayed-2s { -webkit-animation-delay: 2s; }
+.anim-delayed-3s { -webkit-animation-delay: 3s; }
+.anim-delayed-4s { -webkit-animation-delay: 4s; }
+.anim-delayed-5s { -webkit-animation-delay: 5s; }
+
+
+/* -----------------------------------------------------------------------------
+   Play-state control
+----------------------------------------------------------------------------- */
+
+.anim-run { -webkit-animation-play-state : running !important; }
+.anim-pause { -webkit-animation-play-state : paused !important; }
+```
+
+
+## Exemples
+
+```css
+.stripes {
+  -webkit-transform: rotateZ(-90deg);
+  border: 1px solid #000;
+
+  -webkit-animation-name: stripes;
+  -webkit-animation-duration: 700ms;
+  -webkit-animation-timing-function: ease-out;
+  -webkit-animation-direction: normal;
+  -webkit-animation-iteration-count: 1;
+  -webkit-animation-fill-mode: forwards;
+  -webkit-animation-delay: 0.5s;
+}
+
+@-webkit-keyframes stripes {
+  to { -webkit-transform: rotateZ(-12deg); }
+}
+```
+
+
+
+
