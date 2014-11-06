@@ -4,7 +4,7 @@
 - http://www.w3.org/TR/css3-transforms/
 - [Caniuse CSS3 Animations](http://caniuse.com/#search=css3%20animation)
 
-> Note : Dans les exemples, uniquement les notations `-webkit` sont notées par soucis de clarté.
+> Note : Dans les exemples, uniquement les notations `-webkit` sont utilisées par soucis de clarté.
 
 ## Appel d'une animation
 
