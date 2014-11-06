@@ -3,7 +3,7 @@
 - http://www.w3.org/TR/css3-animations/
 - http://www.w3.org/TR/css3-transforms/
 
-### Appel d'une animation
+## Appel d'une animation
 
 ```css
 .animation-example {
