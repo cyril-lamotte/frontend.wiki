@@ -4,7 +4,7 @@
 - http://www.w3.org/TR/css3-transforms/
 - [Caniuse CSS3 Animations](http://caniuse.com/#search=css3%20animation)
 
-> Note : Dans les exemples, uniquement les notations `-webkit` sont utilisées par soucis de clarté.
+> Note : Dans les exemples, uniquement les notations `-webkit` sont utilisées par soucis de clarté. Aujourd'hui seul le préfixe `-webkit` est encore nécessaire (en plus de la notation officielle)
 
 ## Appel d'une animation
 
@@ -77,9 +77,6 @@
 
 ```css
 .stripes {
-  -webkit-transform: rotateZ(-90deg);
-  border: 1px solid #000;
-
   -webkit-animation-name: stripes;
   -webkit-animation-duration: 700ms;
   -webkit-animation-timing-function: ease-out;
@@ -89,6 +86,7 @@
   -webkit-animation-delay: 0.5s;
 }
 
+/* Animation definition */
 @-webkit-keyframes stripes {
   to { -webkit-transform: rotateZ(-12deg); }
 }
