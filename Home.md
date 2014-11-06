@@ -16,6 +16,7 @@
 - [[Support navigateurs]]
 - [[Theming Drupal]]
 - [[CSS/HTML Snippets]]
+- [[CSS Animations]]
 - [[Retours d'anomalie]]
 - [[Virtualhost]]
 
