@@ -18,6 +18,13 @@
 
 * Utiliser [cette arborescence de base](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/assets/scss)
 
+
+## Désactiver la conversion SVG en augmentant le seuil de l'option à 100%
+
+```scss
+$svg-gradient-shim-threshold: 100;
+```
+
 ## Sources
 
 - http://css-tricks.com/sass-style-guide/
