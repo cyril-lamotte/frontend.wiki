@@ -8,11 +8,11 @@ Positionner un élément par rapport à un autre
 
 ```js
 $('#tooltip' ).position({
-	of: $('.link'),
-	my: 'left top',
-	at: 'left bottom',
-	collision : 'flip',
-	within : '.wrapper'
+  of: $('.link'),
+  my: 'left top',
+  at: 'left bottom',
+  collision : 'flip',
+  within : '.wrapper'
 });
 ```
 
