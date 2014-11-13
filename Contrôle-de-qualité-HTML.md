@@ -40,9 +40,9 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 * Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
 * Les tableaux de données sont structurés (légende / entêtes / résumé)
 * *Accessibilité générale*
-** La langue est définie
-** Liens d'évitement présents
-** Les groupes de liens ont un identifiant
+ * La langue est définie
+ * Liens d'évitement présents
+ * Les groupes de liens ont un identifiant
 
 
 ## 4/ Visuel : Est-ce conforme à la maquette graphique ?
