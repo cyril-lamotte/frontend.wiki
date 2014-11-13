@@ -1,11 +1,11 @@
 > Ce document est une liste des tests minimum à effectuer pour un développement frontend.
 Les critères peuvent être de nature fonctionnelle, d'accessibilité, de performance ou de cohérence visuelle.
 
-**1/ Contenu : Tous les éléments de la page sont-ils présents ?**
+## 1/ Contenu : Tous les éléments de la page sont-ils présents ?
 * Tous les éléments sont présents
 * Les contenus sont corrects
  
-**2/ Fonctionnel : Est-ce utilisable ?**
+## 2/ Fonctionnel : Est-ce utilisable ?
 * Tout est utilisable au clavier et à la souris.
 
 > Utilisation du clavier &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-3
