@@ -7,5 +7,7 @@ npm install -g less
 ## Lancer la compilation
 
 ```
-lessc styles.less > styles.css
+lessc -x style.less > style.min.css
 ```
+
+`-x` pour minifier le CSS
