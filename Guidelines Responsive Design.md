@@ -20,8 +20,7 @@ Petits écrans / Tablettes       | ≥ 768px
 
 > Les données sont basées sur la référence de bootstrap (http://getbootstrap.com/css/#responsive-utilities)
 
-
-> Voir [[media-queries]]
+* Voir la syntaxe des [[media-queries]]
 
 
 ## media-queries avec SASS
