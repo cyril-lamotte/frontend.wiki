@@ -62,7 +62,7 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 
 ## Mauvaises pratiques
 
-* Utliser `word-break: break-all;` qui coupe les mots au milieu.
+* Ne pas utliser `word-break: break-all;` qui coupe les mots au milieu (incorrect en Français).
 
 
 ## Mediaqueries avec JavaScript
