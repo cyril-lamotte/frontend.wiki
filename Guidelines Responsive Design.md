@@ -45,3 +45,7 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 ## Outils de test de résolution / pixel ratio
 
 - [mqtest.io](http://mqtest.io)
+
+## Sources
+
+http://blog.froont.com/9-basic-principles-of-responsive-web-design/
