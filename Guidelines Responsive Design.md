@@ -6,7 +6,7 @@
 ```
 
 > [Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
-`
+
 
 ## Breakpoints
 
