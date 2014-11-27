@@ -37,6 +37,10 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 * Pour du mobile, étirer les images de contenu à 100%.
 * Travailler avec le flow, et éviter le positionnement statique :
 ![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/04_Flow-vs-Static-2.gif)
+* Utiliser des unités relatives
+![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/02_Relative-Units-vs-Static-Units-1.gif)
+* Regrouper les éléments
+![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/05_Nested-vs-Not-Nested-1.gif)
 
 ## Mauvaises pratiques
 
