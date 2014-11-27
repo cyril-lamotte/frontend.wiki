@@ -1,4 +1,4 @@
-## `<meta> dans le `<head>` HTML
+## `<meta>` dans le `<head>` HTML
 
 ```html
 <meta name="viewport" content="initial-scale=1.0">
