@@ -1,4 +1,4 @@
-## A placer dans le `<head>` HTML
+## `<meta> dans le `<head>` HTML
 
 ```html
 <meta name="viewport" content="initial-scale=1.0">
@@ -6,6 +6,7 @@
 ```
 
 > [Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
+`
 
 ## Breakpoints
 
