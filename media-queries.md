@@ -34,7 +34,7 @@
 ```
 
 
-## Mediaqueries avec JavaScript
+## media-queries avec JavaScript
 
 La fonction `matchmedia` permet d'exécuter un script en fonction des _mediaqueries_.
 
