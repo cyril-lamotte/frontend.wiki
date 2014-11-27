@@ -35,6 +35,8 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 ## Bonnes pratiques
 
 * Pour du mobile, étirer les images de contenu à 100%.
+* Travailler avec le flow, et éviter le positionnement statique :
+![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/04_Flow-vs-Static-2.gif)
 
 ## Mauvaises pratiques
 
