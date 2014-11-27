@@ -58,13 +58,6 @@ Petits écrans / Tablettes       | ≥ 768px
 Le RWD est compatible à partir d'IE9 (http://caniuse.com/#feat=css-mediaqueries).
 Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, il n'y a pas de tablette/smartphone sous IE8.
 
-
-
-## Mauvaises pratiques
-
-* Ne pas utliser `word-break: break-all;` qui coupe les mots au milieu (incorrect en Français).
-
-
 ## Mediaqueries avec JavaScript
 
 La fonction `matchmedia` permet d'exécuter un script en fonction des _mediaqueries_.
@@ -92,6 +85,16 @@ $(window).resize(function() {
 
 activeNavMobile();
 ```
+
+
+
+## Bonnes pratiques
+
+* Pour du mobile, étirer les images de contenu à 100%.
+
+## Mauvaises pratiques
+
+* Ne pas utliser `word-break: break-all;` qui coupe les mots au milieu (incorrect en Français).
 
 ## Outils de test de résolution / pixel ratio
 
