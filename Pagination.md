@@ -50,3 +50,41 @@
   font-size: 1.083em;
 }
 ```
+
+## Pagination Drupal
+
+```css
+/* -----------------------------------------------------------------------------
+   Pagination
+----------------------------------------------------------------------------- */
+
+.pager {
+  @include reset-list;
+  text-align: center;
+  margin: 1em 0;
+
+  li {
+    display: inline-block;
+
+    &.pager-current {
+      padding: 5px 8px;
+      font-weight: bold;
+      border: 1px solid $light-grey-3;
+      background-color: $light-grey-2;
+    }
+  }
+
+  a {
+    border: 1px solid $light-grey;
+    background-color: $light-grey-2;
+    display: block;
+    padding: 5px 8px;
+    color: $dark-grey-1;
+
+    @include hover {
+      text-decoration: none;
+      background: $brand;
+      color: #fff;
+    }
+  }
+}
