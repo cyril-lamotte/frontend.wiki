@@ -2,15 +2,18 @@
 
 Le périmètre de test navigateurs évolue régulièrement, la base étant la 
 [Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/). On adapte légèrement ce spectre 
-([Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201401-201410)) :
+([Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201401-201412)) :
 
-* Internet Explorer : 8+
-* Firefox : Dernière version stable
-* Chrome : Dernière version stable
-* Safari (Mac) : Dernière version stable (desktop)
-* Supports tactiles
- * iPhone iOS 6
- * Android 2.3
+Navigateurs       | Version
+------------------|------------------------
+Chrome            | Dernière version stable
+Firefox           | Dernière version stable
+Safari (Mac)      | Dernière version stable
+Internet Explorer | 8+
+------------------|------------------------
+Safari (Mobile)   | iOS 7
+Android           | 2.3
+
 
 > Les navigateur modernes (Firefox, Chrome, IE11) se mettent désormais à jour automatiquement de façon transparente pour l'utilisateur, c'est pourquoi le périmètre ne s’étend qu'à la dernière version stable.
 
