@@ -10,6 +10,7 @@ Chrome            | Dernière version stable
 Firefox           | Dernière version stable
 Safari (Mac)      | Dernière version stable
 Internet Explorer | 8+
+Navigateurs       | Version
 ------------------|------------------------
 Safari (Mobile)   | iOS 7
 Android           | 2.3
