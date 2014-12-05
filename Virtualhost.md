@@ -6,7 +6,7 @@ Ajouter dans `apache/conf/extra/httpd-vhost.conf`
 
 <VirtualHost *:80>
     DocumentRoot "d:\path\to\website"
-    ServerName *website*.local
+    ServerName website.local
     ErrorLog "d:\path\to\apache\logs\website.local-error.log"
     CustomLog "d:\path\to\apache\logs\website.local-access.log" common
     DirectoryIndex index.html index.php
