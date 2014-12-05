@@ -1,18 +1,19 @@
 
 Ajouter dans `apache/conf/extra/httpd-vhost.conf`
 
-```
+```conf
 # Virtualhost
 
 <VirtualHost *:80>
     DocumentRoot "d:\path\to\website"
-    ServerName monaco.local
+    ServerName *website*.local
     ErrorLog "d:\path\to\apache\logs\website.local-error.log"
     CustomLog "d:\path\to\apache\logs\website.local-access.log" common
-    DirectoryIndex index.php
+    DirectoryIndex index.html index.php
+    IndexOptions SuppressHTMLPreamble SuppressIcon FoldersFirst IgnoreCase
 
-    <Directory ""d:\path\to\website">
-      Options FollowSymLinks
+    <Directory "d:\path\to\website">
+      Options Indexes FollowSymLinks MultiViews
       AllowOverride All
       Allow from All
     </Directory>
