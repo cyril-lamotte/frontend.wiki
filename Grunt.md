@@ -11,7 +11,7 @@ npm install -g grunt-cli
 npm install <plugin-name> --save-dev
 ```
 
-```
+```node
 // Installer grunt locallement
 npm install grunt --save-dev
 
