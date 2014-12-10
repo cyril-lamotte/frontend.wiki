@@ -1,6 +1,6 @@
 ## Installation
 
-```grunt
+```coffee
 // Mettre à jour Nodejs
 npm update -g npm
 
