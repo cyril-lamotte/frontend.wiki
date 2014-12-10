@@ -1,6 +1,6 @@
 ## Installation
 
-```bat
+```grunt
 // Mettre à jour Nodejs
 npm update -g npm
 
@@ -11,7 +11,7 @@ npm install -g grunt-cli
 npm install <plugin-name> --save-dev
 ```
 
-```
+```npm
 // Installer grunt locallement
 npm install grunt --save-dev
 
