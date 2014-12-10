@@ -48,6 +48,8 @@
 * [[Afficher un panneau avec un bouton]]
 
 ## Plugins jQuery
+
+* [Trier un tableau coté client](https://github.com/Mottie/tablesorter)
 * [Ascenseur / Scroller custom](http://manos.malihu.gr/jquery-custom-content-scroller)
 * [scrollTo](https://github.com/flesler/jquery.scrollTo)
 * [Gestion du clavier](https://github.com/marquete/kibo)
@@ -63,6 +65,7 @@
  - [[Placeholder]]
  - [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
  - [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
+
 - Snippets
  * [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html)
  * [[Récupérer l'ancre dans l'URL]]
