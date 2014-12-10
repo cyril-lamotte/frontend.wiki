@@ -1,3 +1,5 @@
+> Source : http://gruntjs.com/getting-started
+
 ## Installation
 
 ```node
@@ -36,6 +38,9 @@ grunt-contrib-jshint | Détecter les erreurs JavaScript
 grunt-contrib-watch  | Lancer des taches dès qu'un fichier est modifié / ajouté / supprimé
 
 
-## Sources
+## Lancer une tache
 
-* http://gruntjs.com/getting-started
+```node
+grunt <tache>
+```
+
