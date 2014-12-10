@@ -1,6 +1,6 @@
 ## Installation
 
-```js
+```node
 // Mettre à jour Nodejs
 npm update -g npm
 
