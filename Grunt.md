@@ -1,6 +1,6 @@
 ## Installation
 
-```cmd
+```bat
 // Mettre à jour Nodejs
 npm update -g npm
 
