@@ -14,7 +14,7 @@
 - [[Fichiers et arborescence]]
 
 
-# Autres documentations
+### Autres documentations
 
 - [[Support navigateurs]]
 - [[Theming Drupal]]
