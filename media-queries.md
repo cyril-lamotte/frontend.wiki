@@ -1,3 +1,10 @@
+## Syntaxe de base
+
+```css
+@media only screen and (max-width: 767px) {
+  // Styles mobiles
+}
+```
 
 ## media-queries avec SASS
 
