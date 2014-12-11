@@ -25,8 +25,8 @@ grunt -V
 
 Fichiers     | Description
 -------------|-------------
-package.json | Utilisé par npm pour enegistrer des métadonnées comme les dépendances (Version de grunt / plugins)
-Gruntfile.js | Configurer les tâches à lancer
+[package.json](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/package.json) | Utilisé par npm pour enegistrer des métadonnées comme les dépendances (Version de grunt / plugins)
+[Gruntfile.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/Gruntfile.js) | Configurer les tâches à lancer
 
 
 ## Plugins :
@@ -43,4 +43,3 @@ grunt-contrib-watch  | Lancer des taches dès qu'un fichier est modifié / ajout
 ```node
 grunt <tache>
 ```
-
