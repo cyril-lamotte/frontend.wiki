@@ -3,10 +3,10 @@
 
 ## Guides
 
+- [[Guidelines HTML]]
 - [[Guidelines CSS]]
 - [[Guidelines SASS]]
 - [[Installation de LESS]]
-- [[Guidelines HTML]]
 - [[Guidelines JS]]
 - [[Guidelines Responsive Design]]
 - [[Fichiers et arborescence]]
