@@ -29,7 +29,7 @@ Fichiers     | Description
 [Gruntfile.js](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/Gruntfile.js) | Configurer les tâches à lancer
 
 
-## Plugins :
+## Plugins
 
 Plugins              | Description
 ---------------------|----------------------------------
