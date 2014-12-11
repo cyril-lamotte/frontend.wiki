@@ -6,7 +6,7 @@
 - [[Guidelines CSS]]
 - [[Guidelines SASS]]
 - [[Installation de LESS]]
-- [[Guidelines HTML]] > [[Spécificités des maquettes HTML]]
+- [[Guidelines HTML]]
 - [[Guidelines JS]]
 - [[Guidelines Responsive Design]]
 - [[Fichiers et arborescence]]
