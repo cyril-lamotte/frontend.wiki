@@ -57,8 +57,6 @@ if( Modernizr.mq('only screen and (max-width: 768px)') ) {...}
 ```js
 $(window).resize(function() {
   activeNavMobile();
-});
-
-activeNavMobile();
+}).trigger('resize');
 ```
 
