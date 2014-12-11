@@ -4,7 +4,7 @@
 entourées de guillemets doubles.
 * Indentation du  code avec des `tabulations`.
 * Notation des classes/id en anglais
-* Les `div` fermants sont commentés :
+* Les `<div>` fermants sont commentés :
 
 ```html
 <div class="header">
