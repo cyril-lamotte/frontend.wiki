@@ -1,38 +1,7 @@
 
 ## media-queries avec SASS
 
-```scss
-// -----------------------------------------------------------------------------
-// Media Queries
-// -----------------------------------------------------------------------------
-
-// Until
-@mixin mq-until($width, $orientation: 'landscape') {
-
-  // Add orientation statement for targeting landscape devices
-  @if $width == $breakpoint-md {
-
-    @media only screen and (max-device-width: 1024px) and (orientation : $orientation), only screen and (max-width: $width - 1) {
-      @content;
-    }
-
-  } @else if $width == $breakpoint-sm {
-
-    @media only screen and (max-device-width: 767px) and (orientation : $orientation), only screen and (max-width: $width - 1) {
-      @content;
-    }
-
-  } @else {
-
-    @media only screen and (max-width: $width - 1) {
-     @content;
-    }
-
-  }
-
-}
-```
-
+* [Mixins media-queries](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/helpers/_layout.scss)
 
 ## media-queries avec JavaScript
 
