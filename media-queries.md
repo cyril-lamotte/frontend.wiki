@@ -1,4 +1,4 @@
-## Syntaxe media-queries
+## Syntaxe des media-queries
 
 ```css
 @media only screen and (max-width: 767px) {
