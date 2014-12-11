@@ -4,7 +4,7 @@
 
 ```js
 (function ($) {
-/* Code exécuté au chargement de la page */
+/* Execute code when the DOM is fully loaded */
 $(document).ready(function() {
   // Code
 });
