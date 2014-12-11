@@ -2,7 +2,7 @@
 
 ```css
 @media only screen and (max-width: 767px) {
-  // Styles mobiles
+  /* Styles mobiles */
 }
 ```
 
