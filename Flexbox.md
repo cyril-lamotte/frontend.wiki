@@ -1,7 +1,6 @@
 > [CanIUse : Flexbox](http://caniuse.com/flexbox)
 
-## Mixin
-
+## HTML
 
 ```html
 <div class="flexbox-wrapper">
@@ -11,6 +10,8 @@
   <div data-flexbox-pos-xs="2">4</div>
 </div><!--/flexbox-wrapper-->
 ```
+
+## Mixins
 
 ```scss
 @mixin flex-col {
