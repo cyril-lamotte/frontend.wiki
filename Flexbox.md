@@ -1,4 +1,4 @@
-> [Compatibilité des flexbox](http://caniuse.com/flexbox)
+> [CanIUse : Flexbox](http://caniuse.com/flexbox)
 
 ## Mixin
 
