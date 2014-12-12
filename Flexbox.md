@@ -1,28 +1,46 @@
-* [Compatibilité des flexbox](http://caniuse.com/flexbox)
-* [Tester](http://cyril-lamotte.github.io/framework/components/flexbox/)
+> [Compatibilité des flexbox](http://caniuse.com/flexbox)
+
+## Mixin
+
 
 ```html
 <div class="flexbox-wrapper">
-
-	<div class="fb" data-flexbox-pos-xs="3">
-		<span class="index">1</span>
-	</div>
-
-	<div class="fb" data-flexbox-pos-xs="4">
-		<span class="index">2</span>
-	</div>
-
-	<div class="fb" data-flexbox-pos-xs="1">
-		<span class="index">3</span>
-	</div>
-
-	<div class="fb" data-flexbox-pos-xs="2">
-		<span class="index">4</span>
-	</div>
-
+  <div data-flexbox-pos-xs="3">1</div>
+  <div data-flexbox-pos-xs="4">2</div>
+  <div data-flexbox-pos-xs="1">3</div>
+  <div data-flexbox-pos-xs="2">4</div>
 </div><!--/flexbox-wrapper-->
 ```
 
+```scss
+@mixin flex-col {
+
+  // Flexbox 3 versions
+  // > http://caniuse.com/#feat=flexbox
+  // > Not working on IE9 (but no mobile device on IE9 right ?)
+
+  // Version 1 : Firefox <= 21, Safari <= 6, Safari iOS <= 6.1, Android Browser <= 4.3
+  @include flexbox((
+    display: box,
+    box-orient: vertical
+  ), $version: 1);
+
+
+  // Version 2 : IE10
+  @include flexbox((
+    display: flexbox,
+    flex-direction: column
+  ), $version: 2);
+
+
+  // Version 3 : IE11, Chrome, FF, Safari 6.1, Safari iOS 7.1, Android Browser 4.4
+  @include flexbox((
+    display: flex,
+    flex-direction: column
+  ));
+
+}
+```
 ## CSS
 
 ```css
