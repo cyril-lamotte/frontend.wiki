@@ -1,4 +1,4 @@
-## Existence d'une fonction
+## Fonction
 
 ```js
 if( typeof myFunction == 'function' ) {
@@ -7,7 +7,7 @@ if( typeof myFunction == 'function' ) {
 ```
 
 
-## Existence d'une variable
+## Variable
 
 ```js
 if ( typeof myVar != "undefined" ) {
@@ -16,7 +16,7 @@ if ( typeof myVar != "undefined" ) {
 ```
 
 
-### Existence d'un plugin jQuery
+### Plugin jQuery
 
 ```js
 if( $.fn.myPlugin ) {
