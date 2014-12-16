@@ -1,6 +1,6 @@
 ## Périmètre de test
 
-Le périmètre de test navigateurs évolue régulièrement, le spectre est basé sur les parts de marché :
+Le périmètre de test navigateur est basé sur les parts de marchés, il évolue régulièrement :
 
 Navigateurs       | Version
 ------------------|------------------------
@@ -8,7 +8,7 @@ Chrome            | Dernière version stable
 Firefox           | Dernière version stable
 Safari (Mac)      | Dernière version stable
 Internet Explorer | 8+
-Safari (Mobile)   | iOS 7
+Safari (Mobile)   | iOS 7+
 Android           | 2.3+
 
 * [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201401-201412)
