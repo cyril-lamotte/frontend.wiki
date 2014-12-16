@@ -43,4 +43,4 @@ La _Dégradation élégante_ au contraire, propose de base une fonctionnalité e
 > Ex: Internet Explorer 8
 
 **Degrés C :** Navigateur antique ou rare, le contenu est prioritairement affiché, mais certaines fonctionnalités avancées peuvent être désactivées pour un maintient des performances et de l'accessibilité.
-> Ex: Internet Explorer 6 et 7, navigateurs n'étant plus mis à jour, navigateurs rares.
+> Ex: Internet Explorer 6 et 7, Safari Windows, navigateurs n'étant plus mis à jour, navigateurs rares.
