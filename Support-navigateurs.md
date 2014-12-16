@@ -1,8 +1,6 @@
 ## Périmètre de test
 
-Le périmètre de test navigateurs évolue régulièrement, la base étant la 
-[Référence établie par Yahoo!](http://yuilibrary.com/yui/environments/). On adapte légèrement ce spectre 
-([Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201401-201412)) :
+Le périmètre de test navigateurs évolue régulièrement, le spectre est basé sur les parts de marché :
 
 Navigateurs       | Version
 ------------------|------------------------
@@ -11,8 +9,10 @@ Firefox           | Dernière version stable
 Safari (Mac)      | Dernière version stable
 Internet Explorer | 8+
 Safari (Mobile)   | iOS 7
-Android           | 2.3
+Android           | 2.3+
 
+* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201401-201412)
+* [Part de marché des versions d'android](https://developer.android.com/about/dashboards/index.html)
 
 > Les navigateur modernes (Firefox, Chrome, IE11) se mettent désormais à jour automatiquement de façon transparente pour l'utilisateur, c'est pourquoi le périmètre ne s’étend qu'à la dernière version stable.
 
