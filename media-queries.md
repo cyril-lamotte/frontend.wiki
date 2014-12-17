@@ -7,7 +7,7 @@
 }
 
 /* Screen resolution */
-@media (-webkit-min-device-pixel-ratio: 2), (min--moz-device-pixel-ratio: 2), (min-resolution: 2ddpx), (min-resolution: 192dpi) {
+@media (-webkit-min-device-pixel-ratio: 2) (min-resolution: 2ddpx) {
   /* HD styles */
 }
 ```
