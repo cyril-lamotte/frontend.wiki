@@ -1,6 +1,6 @@
 ## Syntaxe des media-queries
 
-```css
+```scss
 // Screen width
 @media only screen and (max-width: 767px) {
   /* Mobile styles */
