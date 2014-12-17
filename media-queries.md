@@ -1,12 +1,12 @@
 ## Syntaxe des media-queries
 
-```scss
-// Screen width
+```css
+/* Screen width */
 @media only screen and (max-width: 767px) {
   /* Mobile styles */
 }
 
-// Screen resolution
+/* Screen resolution */
 @media (-webkit-min-device-pixel-ratio: 2), (min--moz-device-pixel-ratio: 2), (min-resolution: 2ddpx), (min-resolution: 192dpi) {
   /* HD styles */
 }
