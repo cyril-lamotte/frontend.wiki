@@ -7,7 +7,7 @@
 - [[Guidelines Accessibilité]]
 - [[Guidelines CSS]]
  * [[Guidelines SASS]]
- * [[susy]]
+ * [[Susy]]
  * [[Installation de LESS]]
  * [[CSS Animations]]
 - [[Guidelines JS]]
