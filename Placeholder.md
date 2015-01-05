@@ -3,8 +3,8 @@
 ```js
 $(document).ready(function() {
 
-  // Gérer les Polyfills
-  managePolyfills()
+  // Polyfills
+  managePolyfills();
 
 }); // /ready
 ```
