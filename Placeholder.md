@@ -1,4 +1,4 @@
-[Plugin placeholder de mathiasbynens](https://github.com/mathiasbynens/jquery-placeholder)
+> [Plugin placeholder de mathiasbynens](https://github.com/mathiasbynens/jquery-placeholder)
 
 ```js
 $(document).ready(function() {
