@@ -18,7 +18,7 @@ var managePolyfills = function () {
 
   Modernizr.load({
     test: Modernizr.input.placeholder,
-    nope: 'assets/js/plugins/jquery.placeholder.js',
+    nope: 'assets/js/plugins/jquery.placeholder.min.js',
     complete : function() {
 
       // Placeholder
