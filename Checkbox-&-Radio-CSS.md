@@ -24,7 +24,7 @@ input[type="radio"]:checked {
     padding-left: 18px;
     padding-top: 0;
 
-    // Radio
+    // Box
     &:before {
       content: '';
       position: absolute;
