@@ -72,7 +72,7 @@ var managePopins = function () {
     close: 'Fermer',
     fadeOut: 100,
     closeButton: false
-  }
+  };
 
 
   $('.popin-trigger').colorbox( cfgPopinDefault );
@@ -94,5 +94,5 @@ var managePopins = function () {
     window.parent.$.fn.colorbox.close();
   });
 
-}
+};
 ```
