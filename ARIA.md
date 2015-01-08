@@ -1,0 +1,12 @@
+## Texte descriptif
+
+Avec `aria-describedby`, le lecteur d'écran indiquera le contenu du label puis, le contenu du paragraphe.
+
+```html
+<label for="password">Mot de passe</label>
+<input type="password" id="password" aria-describedby="hint"  …>
+
+<p id="hint">Your password must be at least 10 characters in length. It must contain a mixture of upper and lower case letters, numbers and punctuation marks.</p>
+```
+
+> Source : http://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/
