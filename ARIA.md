@@ -1,6 +1,7 @@
 ## Texte descriptif
 
 Avec `aria-describedby`, le lecteur d'écran indiquera le contenu du label puis, le contenu du paragraphe.
+L'attribut peut contenir plusieurs `id`.
 
 ```html
 <label for="password">Mot de passe</label>
