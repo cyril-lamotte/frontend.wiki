@@ -14,3 +14,13 @@
 ```scss
 @include pie-clearfix;
 ```
+
+## CSS3
+
+```scss
+// Radius / Arrondi
+@include border-radius(3px);
+
+// Ombre
+@include single-box-shadow(0, 2px, 1px, 0, #9f9f9f, outset);
+```
