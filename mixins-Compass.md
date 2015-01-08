@@ -7,7 +7,9 @@
 @include hide-text;
 ```
 
-## Clearfix (avec :after / display: table...)
+## Clearfix
+
+(avec :after / display: table...)
 
 ```scss
 @include pie-clearfix;
