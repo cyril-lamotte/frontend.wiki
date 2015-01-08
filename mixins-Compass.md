@@ -26,4 +26,8 @@
 
 // Border image
 @include border-image(image-url('sprite.png') 2 round);
+
+// Animations / transitions
+@include transform(rotate(42deg));
+@include transition(all 300ms);
 ```
