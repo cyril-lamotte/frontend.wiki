@@ -3,17 +3,13 @@
 
 ## Guides
 
-- [[Guidelines HTML]]
-- [[Guidelines Accessibilité]]
-- [[Guidelines CSS]]
- * [[Guidelines SASS]]
- * [[Susy]]
- * [[Installation de LESS]]
- * [[CSS Animations]]
-- [[Guidelines JS]]
-- [[Guidelines Responsive Design]]
-- [[Fichiers et arborescence]]
-- [[ARIA]]
+Domaine       | Ressources
+--------------|-----------
+HTML          | [[Guidelines HTML]], 
+CSS           | [[Guidelines CSS]], [[Guidelines SASS]], [[Susy]], [[Installation de LESS]], [[CSS Animations]], [[Guidelines Responsive Design]]
+JS            | [[Guidelines JS]]
+Accessibilité | [[Guidelines Accessibilité]], [[ARIA]]
+Projet        | [[Fichiers et arborescence]]
 
 
 ### Autres documentations
