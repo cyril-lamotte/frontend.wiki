@@ -113,4 +113,4 @@
  * [[Debug sur Android avec Google Chrome]]
  * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
  * [Schémas de microdonnées](http://schema.org/docs/full.html)
- * [[Email]]
+ * [[Templating email]]
