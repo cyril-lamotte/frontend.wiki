@@ -30,4 +30,7 @@
 // Animations / transitions
 @include transform(rotate(42deg));
 @include transition(all 300ms);
+
+// Modèle de boite
+@include box-sizing(content-box);
 ```
