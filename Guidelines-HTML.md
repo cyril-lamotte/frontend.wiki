@@ -15,7 +15,7 @@ entourées de guillemets doubles.
 ## Performances
 
 * Utiliser les notations raccourcies d'HTML5 pour les balises `<script>`, `<meta>`, et `<link>` ([exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html))
-* Les balises `<link>` sont insérées [dans l'entête `<head>`](http://developer.yahoo.com/performance/rules.html#css_top) et ont un attribut `media="all"` ou `media="print"`.
+* Les balises `<link>` sont insérées [dans l'entête `<head>`](http://developer.yahoo.com/performance/rules.html#css_top).
 * [Insérer les scripts en bas de page](http://developer.yahoo.com/performance/rules.html#js_bottom)  (exception : modernizr ou tout script nécessitant une exécution immédiate)
 * [Réduire le nombre d’éléments dans le DOM](http://developer.yahoo.com/performance/rules.html#min_dom)
 
