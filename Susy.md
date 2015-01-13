@@ -21,12 +21,12 @@ require 'susy';
 ## Exemple
 
 ```scss
-// Global object
+// Susy conf
 $susy: (
   columns: 12,
   global-box-sizing: border-box,
   gutters: 1/4,
-  last-flow: from
+  last-flow: to
 );
 
 .lorem-row {
