@@ -21,7 +21,7 @@ require 'susy';
 ## Exemple
 
 ```scss
-
+// Global object
 $susy: (
   columns: 12,
   global-box-sizing: border-box,
@@ -29,14 +29,14 @@ $susy: (
   last-flow: from
 );
 
-.home-archives {
+.lorem-row {
   @include container;
 
-  .home-archives-art {
+  .lorem-left {
     @include span(5 of 12);
   }
 
-  .home-archive-text {
+  .lorem-right {
     @include span(7 of 12 last);
   }
 }
