@@ -74,9 +74,10 @@ var skipLinks = function() {
       .attr('tabindex', '-1');
     });
 
-}
+};
+```
 
-
+```js
 /* Execute code when the DOM is fully loaded */
 $(document).ready(function() {
 
