@@ -1,18 +1,16 @@
-## Usage
-
-### Objectif
+## Objectif
 
 Ils permettent d'accéder rapidement à une zone de contenu et évitent potentiellement un grand nombre de tabulations (les menus en général). Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
 
-### Sont-ils obligatoires ?
+## Sont-ils obligatoires ?
 
 Leur présence est obligatoire, cependant, ils peuvent ne pas être affichés par défaut, l'essentiel étant qu'il apparaissent au moment de la première tabulation. Toutefois, il est préférable de les laisser affichés car ils peuvent être utiles aux malvoyants.
 
-### Bonne pratique
+## Bonne pratique
 
 A la tabulation sur les liens d'évitement, mettre en évidence la zone de destination
 
-### Exemples
+## Exemples
 
 * Apparition à la tabulation : [BBC.co.uk](http://www.bbc.co.uk)
 * Mise en avant des zones : [eafra.eu](http://eafra.eu)
@@ -24,11 +22,11 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 ```html
 <!--Quick access menu-->
 <nav id="skip-links" role="navigation">
-	<ul>
-		<li><a href="#a_nav">Aller au menu</a></li>
-		<li><a href="#a_content">Aller au contenu principal</a></li>
-		<li><a href="#a_search">Aller à la recherche</a></li>
-	</ul>
+  <ul>
+    <li><a href="#a_nav">Aller au menu</a></li>
+    <li><a href="#a_content">Aller au contenu principal</a></li>
+    <li><a href="#a_search">Aller à la recherche</a></li>
+  </ul>
 </nav>
 ```
 
