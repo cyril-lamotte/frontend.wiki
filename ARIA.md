@@ -11,3 +11,10 @@ L'attribut peut contenir plusieurs `id`.
 ```
 
 > Source : http://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/
+
+
+## Labelliser un élément
+
+```html
+<button type="button" aria-label="Fermer">X</button>
+```
