@@ -25,7 +25,7 @@ require 'susy';
 $susy: (
   columns: 12,
   global-box-sizing: border-box,
-  gutters: 1,
+  gutters: 1/4,
   last-flow: from
 );
 
