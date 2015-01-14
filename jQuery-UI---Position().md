@@ -18,13 +18,13 @@ $('#tooltip' ).position({
 
 ## Paramètres
 
-Paramètre | Description
-----------|------
-**of** | Élément par rapport auquel se positionner
-**my** | Alignement de l'élément à positionner
-**at** | Alignement par rapport au "of"
+Paramètre     | Description
+--------------|------
+**of**        | Élément par rapport auquel se positionner
+**my**        | Alignement de l'élément à positionner
+**at**        | Alignement par rapport au "of"
 **collision** | Permettre le "flip" si l'élément positionné dépasse de la fenêtre ou d'un div défini dans _within_
-**within** | Par défaut "windows", permet de spécifier un cadre (utile pour collision)
+**within**    | Par défaut `window`, permet de spécifier un cadre (utile pour collision)
 
 
 ## Exemple
