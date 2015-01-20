@@ -13,7 +13,7 @@
 
 * [Favicon cheat-sheet](https://github.com/audreyr/favicon-cheat-sheet)
 
-### Générer un fichier `ico` à partir de `.png` de plusieurs formats
+## Générer un fichier `ico` à partir de `.png` de plusieurs formats
 
 * [imagemagick.org](http://www.imagemagick.org/script/binary-releases.php#windows)
 * Utilisation d'imagemagik : https://blog.fynydd.com/create-a-favicon-using-png-images/
