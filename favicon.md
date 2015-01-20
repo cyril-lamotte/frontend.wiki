@@ -14,3 +14,8 @@ Avec [Imagemagick](http://www.imagemagick.org), on peut générer le fichier ico
 * [imagemagick.org](http://www.imagemagick.org/script/binary-releases.php#windows)
 * Utilisation d'imagemagik : https://blog.fynydd.com/create-a-favicon-using-png-images/
 * [Favicon cheat-sheet](https://github.com/audreyr/favicon-cheat-sheet)
+
+```bat
+D:\ImageMagick-6.8.9-7>convert favicon16.png favicon32.png favicon64.png favicon
+.ico
+```
