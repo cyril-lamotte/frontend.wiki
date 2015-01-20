@@ -12,5 +12,5 @@ favicon.ico contient des png de plusieurs formats 16, 32, 48, 64.
 Avec [Imagemagick](http://www.imagemagick.org), on peut générer le fichier ico à partir des fichier png. 
 
 * [imagemagick.org](http://www.imagemagick.org/script/binary-releases.php#windows)
-* [Commande](http://blog.morzproject.com/convert-multiple-png-images-into-a-single-icon-file/)
+* Utilisation d'imagemagik : https://blog.fynydd.com/create-a-favicon-using-png-images/
 * [Favicon cheat-sheet](https://github.com/audreyr/favicon-cheat-sheet)
