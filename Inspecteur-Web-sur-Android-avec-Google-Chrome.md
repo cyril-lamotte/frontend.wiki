@@ -7,4 +7,6 @@
 ## Procédures
 
 1. Sur Android, aller dans `Paramètres`, puis `Options de développement` et activer `Débogage USB`
-2. Avec Chrome sur le PC, aller à l'URL [chrome://inspect/#devices](chrome://inspect/#devices)
+2. Télécharger et installer le Driver USB sur le site du constructeur (liens dans la page http://developer.android.com/tools/extras/oem-usb.html#Win7)
+3. Avec Chrome sur le PC, aller à l'URL [chrome://inspect/#devices](chrome://inspect/#devices)
+
