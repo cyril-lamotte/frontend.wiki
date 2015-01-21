@@ -3,6 +3,8 @@
 * Chrome 33
 * Tablette Android 4.2
 
-1. Avec la tablette, aller dans l'application "Paramètres", puis _Options de développement_ et activer _Débogage USB_
 
-2. Avec Chrome aller à [chrome://inspect/#devices](chrome://inspect/#devices)
+## Procédures
+
+1. Sur Android, aller dans `Paramètres`, puis `Options de développement` et activer `Débogage USB`
+2. Avec Chrome sur le PC, aller à l'URL [chrome://inspect/#devices](chrome://inspect/#devices)
