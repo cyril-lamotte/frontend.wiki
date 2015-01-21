@@ -1,7 +1,7 @@
 ## Prérequis
 
-* Chrome 33
-* Tablette Android 4.2
+* Chrome 32+
+* Android 4.0+
 
 
 ## Procédures
