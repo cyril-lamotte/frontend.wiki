@@ -1,6 +1,6 @@
 ## Prérequis
 
-* Chrome 32+
+* Chrome Desktop 32+
 * Android 4.0+
 
 
