@@ -17,5 +17,6 @@ Workflow      | [[Inspecteur Web sur Android avec Google Chrome]], [[Virtualhost
 
 Type          | Documentations
 --------------|---------------
-UI            | [[Ancre haut de page]]
+UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]], [[Tags]], [[Pagination]], [[Onglets Drupal]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], [[iPad - Styles des champs]], [Responsive tables](https://github.com/filamentgroup/tablesaw)
+
 
