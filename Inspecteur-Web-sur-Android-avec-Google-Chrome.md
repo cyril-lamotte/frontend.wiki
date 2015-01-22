@@ -1,4 +1,4 @@
-> **Prérequis** : Chrome Desktop 32+ et * Android 4.0+
+> **Prérequis** : Chrome Desktop 32+ et Android 4.0+
 
 ## Procédures
 
