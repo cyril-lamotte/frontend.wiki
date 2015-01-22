@@ -1,10 +1,10 @@
-### Ancre en haut de page
+## Ancre en haut de page
 
 ```html
 <a name="top"></a>
 ```
 
-### Lien en bas de page
+## Lien en bas de page
 
 ```html
 <!--Back to top button-->
@@ -13,7 +13,7 @@
 </div>
 ```
 
-### CSS
+## CSS
 
 ```css
 /* -----------------------------------------------------------------------------
@@ -29,7 +29,7 @@
 
 .js .back-to-top {
   opacity: 0;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=0);
+  filter:alpha(opacity=0);
 
   -webkit-transition: 1s;
   -moz-transition: 1s;
@@ -38,7 +38,7 @@
 
 .js .back-to-top-is-visible {
   opacity: 1;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=100);
+  filter:alpha(opacity=100);
 }
 
 .back-to-top > a {
@@ -49,7 +49,7 @@
   color: #fff;
   background-color: #000;
   opacity: 0.70;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=70);
+  filter:alpha(opacity=70);
 
   -webkit-transition: 500ms;
   -moz-transition: 500ms;
@@ -60,7 +60,7 @@
 .back-to-top > a:focus,
 .back-to-top > a:active {
   opacity: 1;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=100);
+  filter:alpha(opacity=100);
 }
 ```
 
