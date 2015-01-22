@@ -6,24 +6,6 @@
 - [[Tableaux]]
 - [[Media]]
 
-## UI
-
-- [[Breadcrumb]]
-- [[iframe]]
-- [[Image map]]
-- [[Tags]]
-- [[Pagination]]
-- [[Onglets Drupal]]
-- [[Skip links]]
-- [[Élément fixe]]
-- [[Ancre haut de page]]
-- [[Lien global]]
-- [[Formulaires]]
- * [[Champ numerique]]
- * [[Déplacer le focus]]
- * [[iPad - Styles des champs]]
-- [Responsive tables](https://github.com/filamentgroup/tablesaw)
-
 ## Theming
 
 - [[favicon]]
