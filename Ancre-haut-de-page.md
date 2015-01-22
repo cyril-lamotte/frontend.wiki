@@ -1,10 +1,8 @@
-## Ancre en haut de page
+## HTML
 
 ```html
 <a name="top"></a>
 ```
-
-## Lien en bas de page
 
 ```html
 <!--Back to top button-->
