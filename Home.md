@@ -2,7 +2,7 @@
 
 Domaine              | Documentations
 ---------------------|---------------
-Maquettes            | [[Guidelines HTML]], [[Theming Drupal]]
+HTML            | [[Guidelines HTML]], [[Theming Drupal]]
 CSS & Préprocesseurs | [[Guidelines CSS]], [[Guidelines SASS]], [[Susy]], [[CSS Animations]], [[Guidelines Responsive Design]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery UI   Position()]]
