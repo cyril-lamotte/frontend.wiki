@@ -15,9 +15,9 @@ Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 Domaine              | Documentations
 ---------------------|---------------
 Projet               | [[Fichiers et arborescence]], [[Retours d'anomalie]]
-Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 Workflow             | [[Grunt]], [[Checklist]], 
-Test                 | [[Support navigateurs]], [[Inspecteur Web sur Android avec Google Chrome]], [[Virtualhost]],  [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
+Test                 | [[Support navigateurs]], [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]], [[Virtualhost]]
+Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 
 ## Snippets
 
