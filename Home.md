@@ -15,8 +15,8 @@ Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 Domaine              | Documentations
 ---------------------|---------------
 Projet               | [[Fichiers et arborescence]], [[Retours d'anomalie]]
-Workflow             | [[Grunt]], [[Checklist]], 
-Test                 | [[Support navigateurs]], [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]], [[Virtualhost]]
+Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]]
+Test                 | [[Support navigateurs]], [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]], [[Modifier l'UUID d'une MV VirtualBox]]
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 
 ## Snippets
@@ -116,6 +116,5 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 
 - Documentation
  * [Liste des bugs IE6](http://www.virtuosimedia.com/dev/css/ultimate-ie6-cheatsheet-how-to-fix-25-internet-explorer-6-bugs)
- * [[Éditer le fichier hosts sous Mac]]
- * [[Modifier l'UUID d'une MV VirtualBox]]
+ * [[Éditer le fichier hosts sous Mac]] 
  * [[Templating email]]
