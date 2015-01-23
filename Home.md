@@ -8,6 +8,7 @@ JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery UI   Position()]]
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 Projet               | [[Support navigateurs]], [[Retours d'anomalie]]
+Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 Workflow             | [[Inspecteur Web sur Android avec Google Chrome]], [[Virtualhost]], [[Grunt]], [[Installation de LESS]], [[Checklist]], [[Fichiers et arborescence]]
 
 
@@ -112,8 +113,4 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
  * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
  * [[Éditer le fichier hosts sous Mac]]
  * [[Modifier l'UUID d'une MV VirtualBox]]
- * [[Debug sur Android avec Google Chrome]]
- * [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr)
- * [Schémas de microdonnées](http://schema.org/docs/full.html)
  * [[Templating email]]
-
