@@ -1,4 +1,4 @@
-# Frontend
+## Frontend
 
 Domaine              | Documentations
 ---------------------|---------------
@@ -7,6 +7,12 @@ CSS & Préprocesseurs | [[Guidelines CSS]], [[Guidelines SASS]], [[Susy]], [[CSS
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery UI   Position()]]
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
+
+
+## Workflow
+
+Domaine              | Documentations
+---------------------|---------------
 Projet               | [[Support navigateurs]], [[Retours d'anomalie]]
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 Workflow             | [[Inspecteur Web sur Android avec Google Chrome]], [[Virtualhost]], [[Grunt]], [[Installation de LESS]], [[Checklist]], [[Fichiers et arborescence]]
