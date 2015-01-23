@@ -4,7 +4,7 @@ Domaine              | Documentations
 ---------------------|---------------
 HTML                 | [[Guidelines HTML]], [[Theming Drupal]]
 CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]]
-Préprocesseurs       | [[Guidelines SASS]], [[Susy]]
+Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery UI   Position()]]
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
@@ -14,10 +14,10 @@ Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Projet               | [[Support navigateurs]], [[Retours d'anomalie]]
+Projet               | [[Fichiers et arborescence]], [[Retours d'anomalie]]
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
-Workflow             | [[Inspecteur Web sur Android avec Google Chrome]], [[Virtualhost]], [[Grunt]], [[Installation de LESS]], [[Checklist]], [[Fichiers et arborescence]]
-
+Workflow             | [[Grunt]], [[Checklist]], 
+Test                 | [[Support navigateurs]], [[Inspecteur Web sur Android avec Google Chrome]], [[Virtualhost]],  [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
 
 ## Snippets
 
@@ -116,7 +116,6 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 
 - Documentation
  * [Liste des bugs IE6](http://www.virtuosimedia.com/dev/css/ultimate-ie6-cheatsheet-how-to-fix-25-internet-explorer-6-bugs)
- * [[Inspecter-sur-iOS-(iPhone,-iPad-ou-le-simulateur)-avec-Safari]]
  * [[Éditer le fichier hosts sous Mac]]
  * [[Modifier l'UUID d'une MV VirtualBox]]
  * [[Templating email]]
