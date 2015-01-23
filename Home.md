@@ -58,7 +58,6 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 * [Gestion du clavier](https://github.com/marquete/kibo)
 * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
 * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
-* [[Preloader]]
 * [[Carousels Sliders & Galeries photos]]
 * [[jQuery UI - Position()]]
 * [[Plugin jQuery : Datepicker]]
