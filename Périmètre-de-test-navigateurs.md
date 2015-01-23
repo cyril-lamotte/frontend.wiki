@@ -1,5 +1,3 @@
-## Périmètre de test
-
 Le périmètre de test navigateur est basé sur les parts de marché, il évolue régulièrement :
 
 Navigateurs       | Version
