@@ -3,7 +3,8 @@
 Domaine              | Documentations
 ---------------------|---------------
 HTML                 | [[Guidelines HTML]], [[Theming Drupal]]
-CSS & Préprocesseurs | [[Guidelines CSS]], [[Guidelines SASS]], [[Susy]], [[CSS Animations]], [[Guidelines Responsive Design]]
+CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]]
+Préprocesseurs       | [[Guidelines SASS]], [[Susy]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery UI   Position()]]
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
