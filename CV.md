@@ -1,3 +1,8 @@
+## Liens
+
+* [Profil LinkedIn Cyril Lamotte](https://www.linkedin.com/pub/cyril-lamotte/7b/226/597)
+* [Profil Github](https://github.com/cyril-lamotte)
+
 ## Profil
 
 * 30 ans
