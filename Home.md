@@ -14,7 +14,7 @@ Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arborescence]], [[Retours d'anomalie]]
+Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arborescence]], [[Retours d'anomalie]], [[CV]]
 Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]]
 Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]]
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
