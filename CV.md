@@ -12,20 +12,20 @@ Cyril maîtrise aussi les référentiels d’accessibilité qu’il prend en co
 
 ## Compétences
 
-> *T*echnologies :** HTML5 / CSS3 / JavaScript / Responsive Design / jQuery / PHP/MySQL
+> **Technologies :** HTML5 / CSS3 / JavaScript / Responsive Design / jQuery / PHP/MySQL
 
-> **Logiciel :** Dreamweaver, Photoshop, Illustrator
+> **Outils :** Bootstrap / SASS / Compass / Photoshop / Systèmes de versionning SVN
 
 
 ## Références
 
 ### Maquettes Responsive Design
 
-RSI
+CNP Assurances, RSI, ANTS (Agence Nationale des Titres Sécurisés)
 
 ### Projets développés pour être conformes aux référentiels d'accessibilité RGAA :
 
-Météo France, Editions Dalloz, 
+Météo France, Editions Dalloz, Ministère de l'économie, ille-et-vilaine.fr
 
 ### Développement
 
