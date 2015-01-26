@@ -21,7 +21,7 @@ Chez Jouve depuis 2006, Cyril a acquis une expérience significative en dévelop
 
 CNP Assurances, RSI, ANTS (Agence Nationale des Titres Sécurisés)
 
-### Projets développés pour être conformes aux référentiels d'accessibilité RGAA :
+### Projets Accessibiles RGAA :
 
 Météo France, Editions Dalloz, Ministère de l'économie, ille-et-vilaine.fr
 
