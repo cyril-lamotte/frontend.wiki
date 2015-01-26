@@ -12,8 +12,9 @@ Cyril maîtrise aussi les référentiels d’accessibilité qu’il prend en co
 
 ## Compétences
 
-Technologies : HTML5 / CSS3 / JavaScript / Responsive Design / jQuery / PHP/MySQL
-Logiciel : Dreamweaver, Photoshop, Illustrator
+> *T*echnologies :** HTML5 / CSS3 / JavaScript / Responsive Design / jQuery / PHP/MySQL
+
+> **Logiciel :** Dreamweaver, Photoshop, Illustrator
 
 
 ## Références
