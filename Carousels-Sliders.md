@@ -1,5 +1,5 @@
-* 1. [FlexSlider](https://github.com/woothemes/flexslider) &mdash; _jQuery 1.4.2+_
-* 2. [Moodular](https://github.com/gouz/moodular/)
+1. [FlexSlider](https://github.com/woothemes/flexslider) &mdash; _jQuery 1.4.2+_
+2. [Moodular](https://github.com/gouz/moodular/)
 
 ## Galerie photos
 
