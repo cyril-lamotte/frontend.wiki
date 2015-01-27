@@ -6,7 +6,7 @@ HTML                 | [[Guidelines HTML]]
 CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]]
 Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 JS                   | [[Guidelines JS]]
-jQuery               | [[jQuery UI   Position()]]
+jQuery               | [[jQuery UI   Position()]], [[Carousels Sliders]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 
@@ -66,8 +66,6 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 * [Gestion du clavier](https://github.com/marquete/kibo)
 * [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
 * [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
-* [[Carousels Sliders & Galeries photos]]
-* [[jQuery UI - Position()]]
 * [[Plugin jQuery : Datepicker]]
 * [Menu responsive](http://responsive-nav.com/)
 * Popins [[Colorbox]]
