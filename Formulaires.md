@@ -66,7 +66,7 @@
 ### Mention &laquo;&nbsp;Champs obligatoires&nbsp;&raquo;
 
 ```html
-<p class="required-mention"><img src=”asterisk.png” alt="required"> Champ obligatoire</p>
+<p class="required-mention"><img src=”asterisk.png” alt="required">Champ obligatoire</p>
 ```
 
 Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car la plupart des lecteurs d'écrans l'ignore ([Source dboudreau.tumblr.com](http://dboudreau.tumblr.com/post/80455015929/indicate-required-form-controls-using-image-indicators))
