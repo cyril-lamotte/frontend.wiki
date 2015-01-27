@@ -7,49 +7,45 @@
 </ul>
 ```
 
-## CSS
+## SCSS
 
-```css
-/* -----------------------------------------------------------------------------
-   DRUPAL : admin tabs
------------------------------------------------------------------------------ */
+```scss
+/* =============================================================================
+   Admin tabs
+============================================================================= */
 
 .tabs {
   margin: 1em 0;
-}
 
-  .tabs ul {
+  ul {
     margin: 0;
   }
 
-    .tabs li {
-      display: inline;
-      margin: 0 0.1em 0 0;
-      padding: 0;
-      background: none;
+  li {
+    display: inline;
+    margin: 0 0.1em 0 0;
+    padding: 0;
+    background: none;
+  }
+
+  a:link,
+  a:visited {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 0.2em 0.8em;
+    color: #888;
+    text-decoration: none;
+    border-radius: 3px;
+    box-shadow: 0px 0px 3px #888;
+
+    @include hover {
+      background: $brand;
+      border-color: $brand;
+      color: #fff;
+      text-decoration: none;
+      box-shadow: 0px 0px 3px #024582;
     }
+  }
+}
 
-      .tabs li a:link,
-      .tabs li a:visited {
-        background-color: #fff;
-        border: 1px solid #ddd;
-        padding: 0.2em 0.8em;
-        color: #888;
-        text-decoration: none;
-        border-radius: 3px;
-        box-shadow: 0px 0px 3px #888;
-      }
-
-      .tabs li a:hover,
-      .tabs li.active a:focus,
-      .tabs li.active a:active {
-        background: #555;
-        border-color: #86BFF1;
-        color: #fff;
-        text-decoration: none;
-
-        -webkit-box-shadow: 0px 0px 3px #024582;
-           -moz-box-shadow: 0px 0px 3px #024582;
-                box-shadow: 0px 0px 3px #024582;
-      }
 ```
