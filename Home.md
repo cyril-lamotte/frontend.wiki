@@ -6,7 +6,7 @@ HTML                 | [[Guidelines HTML]]
 CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]]
 Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 JS                   | [[Guidelines JS]]
-jQuery               | [[jQuery UI   Position()]], [[Carousels Sliders]]
+jQuery               | [[position()]], [[Carousels Sliders]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 
