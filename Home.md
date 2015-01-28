@@ -27,7 +27,7 @@ UI                   | [[Image overlay]], [[Titres soulignés avec :after]], [[C
 Domaine              | Documentations
 ---------------------|---------------
 Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arborescence]], [[Retours d'anomalie]], [[CV]]
-Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]]
+Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]], [[Logiciels]]
 Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]], [[Éditer le fichier hosts sous Mac]] 
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 
@@ -111,7 +111,5 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 
 - Graphisme
  * [[Polices]]
-
-- [[Logiciels]]
 
  
