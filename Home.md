@@ -32,7 +32,7 @@ Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Insp
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 
 
-## Bug fixes
+## Bug fixes / Polyfills
 
 ### Firefox
 
