@@ -4,7 +4,7 @@ Domaine              | Documentations
 ---------------------|---------------
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]], [Lecteurs d'écrans : Commandes de bases](http://www.paciellogroup.com/blog/2015/01/basic-screen-reader-commands-for-accessibility-testing/)
 Bootstrap            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
-CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]], [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
+CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]], [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/), [[Data URI]]
 CSS3                 | [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
 CSS Préprocesseurs   | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
@@ -81,11 +81,6 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
  * [[Récupérer les paramètres dans l'URL]]
  * [[Tester l'existence d'une fonction ou variable]]
  * [[Récupérer la sélection d'un select]]
-
-
-## Performance
-
-- [[Data URI]]
 
 ## Mockup
 
