@@ -21,7 +21,7 @@ jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 Domaine              | Documentations
 ---------------------|---------------
 UI                   | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]]
-Mockup               | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
+Placeholder          | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
 ## Workflow
