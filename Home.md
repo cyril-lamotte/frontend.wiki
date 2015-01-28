@@ -10,7 +10,7 @@ Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
-[Bootstrap](http://getbootstrap.com)            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
+Bootstrap            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 
 ## Theming
 
