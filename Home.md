@@ -5,12 +5,13 @@ Domaine              | Documentations
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 Bootstrap            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]], [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
-CSS3                 | [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
+CSS3                 | [css3please](http://css3please.com/), [Éditeur de dégradé]
+CSS Préprocesseurs   | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
 HTML                 | [[Guidelines HTML]], [[favicon]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery]], [[position()]], [[Sliders]]
-Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
+
 
 
 
