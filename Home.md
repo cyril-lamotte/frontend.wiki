@@ -34,7 +34,7 @@ Référencement        | [Google et microdonnées](https://support.google.com/we
 
 ## Bug fixes / Polyfills
 
-Navigateur         | 
+Navigateur         | Documentations
 -------------------|--------------------------------
 Firefox            | [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
