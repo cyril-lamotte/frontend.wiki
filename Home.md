@@ -8,7 +8,7 @@ CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Resp
 CSS3                 | [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
 CSS Préprocesseurs   | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
-HTML                 | [[Guidelines HTML]], [[favicon]]
+HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 
@@ -28,23 +28,16 @@ Domaine              | Documentations
 ---------------------|---------------
 Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arborescence]], [[Retours d'anomalie]], [[CV]]
 Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]]
-Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]]
+Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]], [[Éditer le fichier hosts sous Mac]] 
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 
 
 ## Bug fixes / Polyfills
 
-### Firefox
-
-* [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
-
-### IE
-
-* [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx)
-* [Émuler position: fixed avec IE6](https://gist.github.com/cyril-lamotte/5444366)
-* [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
-
-
+Navigateur         | 
+-------------------|--------------------------------
+Firefox            | [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
+Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
 
 ## Snippets
 
@@ -121,7 +114,4 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 
 - [[Logiciels]]
 
-- Documentation
- * [Liste des bugs IE6](http://www.virtuosimedia.com/dev/css/ultimate-ie6-cheatsheet-how-to-fix-25-internet-explorer-6-bugs)
- * [[Éditer le fichier hosts sous Mac]] 
- * [[Templating email]]
+ 
