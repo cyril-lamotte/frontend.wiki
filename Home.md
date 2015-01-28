@@ -2,14 +2,21 @@
 
 Domaine              | Documentations
 ---------------------|---------------
-HTML                 | [[Guidelines HTML]]
-CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]]
+HTML                 | [[Guidelines HTML]], [[favicon]]
+CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]], [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
+CSS3                 | [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
 Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
+Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
 JS                   | [[Guidelines JS]]
 jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
-Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]]
+[Bootstrap](http://getbootstrap.com)            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 
+## Theming
+
+Domaine              | Documentations
+---------------------|---------------
+UI                   | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]]
 
 ## Workflow
 
@@ -19,6 +26,21 @@ Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arbore
 Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]]
 Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]]
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
+
+
+## Bug fixes
+
+### Firefox
+
+* [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
+
+### IE
+
+* [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx)
+* [Émuler position: fixed avec IE6](https://gist.github.com/cyril-lamotte/5444366)
+* [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
+
+
 
 ## Snippets
 
@@ -34,24 +56,6 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 - [[Liste d'icones]]
 - [[Tableaux]]
 - [[Media]]
-
-## Theming
-
-- [[favicon]]
-- [[Titres soulignés avec :after]]
-- [[Image overlay]]
-- [CSS Arrows](http://cssarrowplease.com)
-- [[Checkbox & Radio CSS]]
-- [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
-- [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
-- [Émuler position: fixed avec IE6](https://gist.github.com/cyril-lamotte/5444366)
-- [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx)
-- CSS3
- * Syntaxes CSS3 : [css3please](http://css3please.com/)
- * [Éditeur de dégradé CSS3](http://www.colorzilla.com/gradient-editor/)
- * [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
-- [Bootstrap](http://getbootstrap.com)
- * [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 
 
 ## JavaScript
