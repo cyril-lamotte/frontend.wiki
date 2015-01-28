@@ -21,6 +21,8 @@ jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 Domaine              | Documentations
 ---------------------|---------------
 UI                   | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]]
+Mockup               | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
+
 
 ## Workflow
 
@@ -82,11 +84,6 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
  * [[Tester l'existence d'une fonction ou variable]]
  * [[Récupérer la sélection d'un select]]
 
-## Mockup
-
-- [Lorem Ipsum](http://fr.lipsum.com/feed/html)
-- [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png))
-- [Image Placekitten](http://placekitten.com/)
 
 ***
 
