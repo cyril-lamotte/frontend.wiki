@@ -16,21 +16,13 @@ Champs de formulaire étiquettés                      | http://www.accessiweb.o
 
  
 ## 3/ Répond-on aux critères d'accessibilité ?
-* Structure des titres pertinente.
 
-> http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-1
-
-* Attributs alt / title complétés si nécessaire et pertinents.
-
-> http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-2
-
-* Contenus accessibles sans JS.
-
-> http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-2
-
-* Agrandissement à 200% sans perte de contenu.
-
-> http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-4
+Critère de qualité                                   | Détails
+-----------------------------------------------------|----------------------------------------
+Structure des niveaux de titre pertinente            | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-1
+`alt`/`title` complétés si nécessaire et pertinents  | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-2
+Contenus accessibles sans Javascript                 | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-2
+Agrandissement à 200% sans perte de contenu          | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-4
 
 * Validation W3C.
 * Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
