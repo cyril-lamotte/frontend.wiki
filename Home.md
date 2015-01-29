@@ -10,9 +10,9 @@ CSS Préprocesseurs   | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
 HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]]
-jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 
-## Plugins jQuery
+
+## [[jQuery]]
 
 Domaine              | Documentations
 ---------------------|---------------
@@ -21,7 +21,7 @@ Scrollers            | [Custom scroller](http://manos.malihu.gr/jquery-custom-co
 Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296), [[Plugin jQuery : Datepicker]]
 Interactions         | [Kibo - Gestion du clavier](https://github.com/marquete/kibo), [Hammer.js - Gestion des 'gestures'](http://eightmedia.github.io/hammer.js/)
 Navitation           | [Menu responsive](http://responsive-nav.com/)
-Popins               | [[Colorbox]]
+Pops / Sliders       | [[Colorbox]], [[position()]], [[Sliders]]
 
 
 ## Theming
