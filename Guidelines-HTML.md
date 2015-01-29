@@ -30,12 +30,12 @@ entourées de guillemets doubles.
 
 ### Structuration des pages
 
-* L'entête utilise une balise `header` 
-* La zone de pied-de-page est structurée via une balise footer
-* Les menus principaux et secondaires utlisent des balise `nav`
-* La zone de contenu principal est structurée via une balise main (et unique)
-* La balise `article` est utilisé pour un contenu qui peut être considéré de manière indépendante du reste du document.
-* La structuration du code respecte la sémantique du contenu (Utilisation de `h` pour les titres,
+* L'entête utilise une balise `<header>` 
+* La zone de pied-de-page est structurée via une balise `<footer>`
+* Les menus principaux et secondaires utilisent des balises `<nav>`
+* La zone de contenu principal est structurée via une balise `<main>` (et unique)
+* La balise `<article>` est utilisé pour un contenu qui peut être considéré de manière indépendante du reste du document.
+* La structuration du code respecte la sémantique du contenu (Utilisation de `<hx>` pour les titres,
 `ul` pour les listes etc...).
 
 > Voir [Structuration](http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-2)
