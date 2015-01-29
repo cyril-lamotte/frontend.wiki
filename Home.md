@@ -14,7 +14,7 @@ JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]]
 
 ## jQuery
 
-> Tips [[jQuery]]
+> Pro Tips [[jQuery]]
 
 Domaine              | Documentations
 ---------------------|---------------
