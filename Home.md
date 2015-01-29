@@ -5,7 +5,8 @@
 Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
 Docs                 | [[favicon]], [[Ancre haut de page]], [[iframe]], [[Templating email]], [[ARIA]]
-Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], [[Theming Drupal]], [[Onglets Drupal]]
+Formulaire           | [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]]
+Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], , [[Theming Drupal]], [[Onglets Drupal]]
 Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
