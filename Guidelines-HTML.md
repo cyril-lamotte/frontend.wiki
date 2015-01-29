@@ -2,8 +2,8 @@
 
 * Balises, attributs et valeurs sont notés en minuscules, les valeurs d’attributs sont
 entourées de guillemets doubles.
-* Indentation du  code avec des `tabulations`.
-* Notation des classes/id en anglais
+* Indentation du code avec des `espaces` (2).
+* Notation des classes/id en anglais de préférences (execptions possibles pour les noms "métiers")
 * Les `<div>` fermants sont commentés :
 
 ```html
