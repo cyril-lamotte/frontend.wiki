@@ -15,7 +15,7 @@ JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]]
 Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
 Docs                 | [[favicon]], [[Ancre haut de page]], [[iframe]], [[Templating email]]
-Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html)
+Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]]
 Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
@@ -31,15 +31,6 @@ Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearf
 Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]], [[iPad - Styles des champs]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]]
 Performances         | [[Data URI]]
 Responsive Design    | [Responsive tables](https://github.com/filamentgroup/tablesaw)
-
-
-## Snippets
-
-Type          | Documentations
---------------|---------------
-UI            | [[Tags]], [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], 
-
-
 
 
 
