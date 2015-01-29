@@ -13,11 +13,11 @@ JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]]
 > [[Guidelines HTML]]
 
 Domaine              | Documentations
----------------------|---------------
-Email                | [[Templating email]]
-Docs                 | [[favicon]], [[Ancre haut de page]], [[iframe]]
-Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Block "media"](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html)
+---------------------|-------------------------------------------------------------------------
+Docs                 | [[favicon]], [[Ancre haut de page]], [[iframe]], [[Templating email]]
+Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Block "media"](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html)
 Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
+
 
 ## CSS
 
@@ -37,7 +37,7 @@ Responsive Design    | [Responsive tables](https://github.com/filamentgroup/tabl
 
 Type          | Documentations
 --------------|---------------
-UI            | [[Image map]], [[Tags]], [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], 
+UI            | [[Tags]], [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], 
 
 
 
