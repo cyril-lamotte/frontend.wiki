@@ -5,14 +5,17 @@ Domaine              | Documentations
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]], [Lecteurs d'écrans : Commandes de bases](http://www.paciellogroup.com/blog/2015/01/basic-screen-reader-commands-for-accessibility-testing/)
 Bootstrap            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
-HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]]
 
 
 ## HTML
 
+> [[Guidelines HTML]]
+
 Domaine              | Documentations
 ---------------------|---------------
+Email                | [[Templating email]]
+Favicon              | [[favicon]]
 Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Block "media"](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html)
 
 ## CSS
