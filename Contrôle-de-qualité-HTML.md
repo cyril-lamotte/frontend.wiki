@@ -26,7 +26,7 @@ Champs de formulaire étiquettés                      | http://www.accessiweb.o
 
 
  
-### 4. Répond-on aux critères d'accessibilité ?
+### 4. Est-ce accessible ?
 
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
