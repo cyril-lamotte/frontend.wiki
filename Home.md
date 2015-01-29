@@ -26,7 +26,6 @@ Responsive Design    | [Responsive tables](https://github.com/filamentgroup/tabl
 [[Bloc]]
 [[Grille]]
 [[Liste d'icones]]
-[[Tableaux]]
 [[Media]]
 
 
