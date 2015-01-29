@@ -18,7 +18,7 @@ Champs de formulaire étiquettés                      | http://www.accessiweb.o
 
 
  
-## 3/ Répond-on aux critères d'accessibilité ?
+## 3. Répond-on aux critères d'accessibilité ?
 
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
@@ -36,8 +36,8 @@ Agrandissement à 200% sans perte de contenu          | http://www.accessiweb.or
  * Les groupes de liens ont un identifiant
 
 
-## 4/ Est-ce conforme à la maquette graphique ?
+## 4. Est-ce conforme à la maquette graphique ?
 * Alignements
 * Textes (Polices / couleurs / tailles)
 
-## 5/ Les navigateurs du périmètre de test sont-ils compatibles ?
+## 5. Les navigateurs du périmètre de test sont-ils compatibles ?
