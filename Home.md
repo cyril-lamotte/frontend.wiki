@@ -17,6 +17,7 @@ Domaine              | Documentations
 Email                | [[Templating email]]
 Favicon              | [[favicon]]
 Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Block "media"](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html)
+Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 ## CSS
 
@@ -46,13 +47,6 @@ Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/
 Interactions         | [Kibo - Gestion du clavier](https://github.com/marquete/kibo), [Hammer.js - Gestion des 'gestures'](http://eightmedia.github.io/hammer.js/)
 Navitation           | [Menu responsive](http://responsive-nav.com/)
 Pops / Sliders       | [[Colorbox]], [[position()]], [[Sliders]]
-
-
-## Theming
-
-Domaine              | Documentations
----------------------|---------------
-Placeholder          | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
 ## Workflow
