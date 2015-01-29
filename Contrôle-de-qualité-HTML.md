@@ -20,20 +20,21 @@ Champs de formulaire étiquettés                      | http://www.accessiweb.o
  
 ### 3. Répond-on aux critères d'accessibilité ?
 
+* Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
+* Les tableaux de données sont structurés (légende / entêtes / résumé)
+
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
 Structure des niveaux de titre pertinente            | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-1
 `alt`/`title` complétés si nécessaire et pertinents  | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-2
 Contenus accessibles sans Javascript                 | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-2
 Agrandissement à 200% sans perte de contenu          | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-4
+Validation W3C                                       | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-8-2
+La langue est définie                                | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-8-3
+Liens d'évitement présents                           | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-12-11
+Les groupes de liens ont un identifiant              | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-12-10
+Les tableaux de données sont structurés              | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#tableaux
 
-* Validation W3C.
-* Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
-* Les tableaux de données sont structurés (légende / entêtes / résumé)
-* *Accessibilité générale*
- * La langue est définie
- * Liens d'évitement présents
- * Les groupes de liens ont un identifiant
 
 
 ### 4. Est-ce conforme à la maquette graphique ?
