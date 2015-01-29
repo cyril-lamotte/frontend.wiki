@@ -6,18 +6,13 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 * Les contenus sont corrects
  
 ## 2/ Est-ce fonctionnel ?
-* Tout est utilisable au clavier et à la souris.
 
-> Utilisation du clavier &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-3
-
-> Focus visible  &mdash; http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-7
-
-* Chaque champ de formulaire possède une étiquette connectée.
-
-> http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-11-1
-
-* Chaque formulaire possède un bouton de soumission.
-* Les boutons / liens ont un effet au survol / tabulation.
+Critère de qualité                                   | Détails
+Tout est utilisable au clavier et à la souris        | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-3
+Le focus reste visible                               | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-7
+Chaque champ de formulaire possède une étiquette     | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-11-1
+Chaque formulaire possède un bouton de soumission.   | X
+Les boutons / liens ont un effet au survol / tabulation.  |
  
 ## 3/ Répond-on aux critères d'accessibilité ?
 * Structure des titres pertinente.
