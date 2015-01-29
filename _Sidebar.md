@@ -1,1 +1,1 @@
-(Accueil Frontend)[[Home]]
+[Accueil frontend]([[Home]])`
