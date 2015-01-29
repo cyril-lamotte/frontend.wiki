@@ -118,9 +118,3 @@ reprenant l’intitulé, le format, le poids et l’indication de nouvelle fenê
 ```html
 <a href="#" title="Mon document - Format PDF, 42ko, nouvelle fenêtre" target="_blank">Mon document</a>
 ```
-
-* Les liens de type "En savoir plus" / "Lire la suite" doivent avoir un attribut `aria-label` :
-
-```html
-<a href="#" aria-label="Titre de l'article/rubrique">En savoir plus</a>
-```
