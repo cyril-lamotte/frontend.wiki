@@ -9,6 +9,12 @@ HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]]
 
 
+## HTML
+
+Domaine              | Documentations
+---------------------|---------------
+Snippets             | [[Block]], [[Liste d'icones]], [[Media]]
+
 ## CSS
 
 > [[Guidelines CSS]] / [[Guidelines Responsive Design]]
@@ -22,10 +28,7 @@ Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[C
 Performances         | [[Data URI]]
 Responsive Design    | [Responsive tables](https://github.com/filamentgroup/tablesaw)
 
-[[Bloc]]
-[[Grille]]
-[[Liste d'icones]]
-[[Media]]
+
 
 
 ## jQuery
