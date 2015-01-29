@@ -3,12 +3,12 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 
 ***
 
-## 1/ Tout le contenu attendu est-il présent ?
+## 1. Tout le contenu attendu est-il présent ?
 
 * Tous les éléments sont présents
 * Les contenus sont corrects
  
-## 2/ Est-ce fonctionnel ?
+## 2. Est-ce fonctionnel ?
 
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
