@@ -12,7 +12,9 @@ HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]]
 
 
-## [[jQuery]]
+## jQuery
+
+> Tips [[jQuery]]
 
 Domaine              | Documentations
 ---------------------|---------------
