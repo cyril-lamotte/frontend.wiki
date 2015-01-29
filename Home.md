@@ -33,6 +33,14 @@ Performances         | [[Data URI]]
 Responsive Design    | [Responsive tables](https://github.com/filamentgroup/tablesaw)
 
 
+## Snippets
+
+Type          | Documentations
+--------------|---------------
+UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]], [[Tags]], [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], 
+
+
+
 
 
 ## jQuery
@@ -57,14 +65,6 @@ Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arbore
 Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]], [[Logiciels]]
 Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]], [[Éditer le fichier hosts sous Mac]] 
 Référencement        | [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
-
-
-
-## Snippets
-
-Type          | Documentations
---------------|---------------
-UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]], [[Tags]], [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], [[Formulaires]], [[Champ numerique]], [[Déplacer le focus]], 
 
 
 
