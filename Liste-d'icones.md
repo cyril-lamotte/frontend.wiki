@@ -1,9 +1,0 @@
-```html
-<div class="icons-list">
-	<ul>
-		<li><a href="#"><img src="" title="Icon" alt="Icon"></a></li>
-		<li><a href="#"><img src="" title="Icon" alt="Icon"></a></li>
-		<li><a href="#"><img src="" title="Icon" alt="Icon"></a></li>
-	</ul>
-</div><!--/icons-list-->
-```
