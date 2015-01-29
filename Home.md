@@ -14,22 +14,14 @@ jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 
 ## Plugins jQuery
 
-* [Trier un tableau coté client](https://github.com/Mottie/tablesorter)
-* [Ascenseur / Scroller custom](http://manos.malihu.gr/jquery-custom-content-scroller)
-* [scrollTo](https://github.com/flesler/jquery.scrollTo)
-* [Gestion du clavier](https://github.com/marquete/kibo)
-* [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
-* [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
-* [[Plugin jQuery : Datepicker]]
-* [Menu responsive](http://responsive-nav.com/)
-* Popins [[Colorbox]]
-* Polyfills
- - [[Placeholder]]
- - [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
- - [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
-
-
- 
+Domaine              | Documentations
+---------------------|---------------
+Tableaux             | [Table Sorter](https://github.com/Mottie/tablesorter)
+Scrollers            | [Custom scroller](http://manos.malihu.gr/jquery-custom-content-scroller), [scrollTo](https://github.com/flesler/jquery.scrollTo)
+Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296), [[Plugin jQuery : Datepicker]]
+Interactions         | [Kibo - Gestion du clavier](https://github.com/marquete/kibo), [Hammer.js - Gestion des 'gestures'](http://eightmedia.github.io/hammer.js/)
+Navitation           | [Menu responsive](http://responsive-nav.com/)
+Popins               | [[Colorbox]]
 
 
 ## Theming
@@ -79,5 +71,4 @@ UI            | [[Ancre haut de page]], [[Breadcrumb]], [[iframe]], [[Image map]
 Navigateur         | Documentations
 -------------------|--------------------------------
 Firefox            | [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
-Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
-
+Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer), [[Placeholder]], [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
