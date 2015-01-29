@@ -20,9 +20,6 @@ Champs de formulaire étiquettés                      | http://www.accessiweb.o
  
 ### 3. Répond-on aux critères d'accessibilité ?
 
-* Balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux).
-* Les tableaux de données sont structurés (légende / entêtes / résumé)
-
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
 Structure des niveaux de titre pertinente            | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-9-1
@@ -34,7 +31,7 @@ La langue est définie                                | http://www.accessiweb.or
 Liens d'évitement présents                           | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-12-11
 Les groupes de liens ont un identifiant              | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-12-10
 Les tableaux de données sont structurés              | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#tableaux
-
+Un balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux) | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#structure
 
 
 ### 4. Est-ce conforme à la maquette graphique ?
