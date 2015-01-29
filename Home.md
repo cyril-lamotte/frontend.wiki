@@ -4,12 +4,26 @@ Domaine              | Documentations
 ---------------------|---------------
 Accessibilité        | [[Guidelines Accessibilité]], [[ARIA]], [Lecteurs d'écrans : Commandes de bases](http://www.paciellogroup.com/blog/2015/01/basic-screen-reader-commands-for-accessibility-testing/)
 Bootstrap            | [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
-CSS                  | [[Guidelines CSS]], [[CSS Animations]], [[Guidelines Responsive Design]], [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/), [[Data URI]]
-CSS3                 | [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
-CSS Préprocesseurs   | [[Guidelines SASS]], [[Susy]], [[Installation de LESS]]
 Drupal               | [[Theming Drupal]], [[Onglets Drupal]]
 HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]]
+
+
+## CSS
+
+> [[Guidelines CSS]]
+
+> [[Guidelines Responsive Design]]
+
+Domaine              | Documentations
+---------------------|---------------
+Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[LESS]]
+CSS3                 | [[CSS Animations]], [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
+Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
+Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]]
+Performances         | [[Data URI]]
+
+
 
 
 ## jQuery
@@ -30,7 +44,6 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Sliders]]
 
 Domaine              | Documentations
 ---------------------|---------------
-UI                   | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]]
 Placeholder          | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
