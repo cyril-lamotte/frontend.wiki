@@ -12,8 +12,24 @@ HTML                 | [[Guidelines HTML]], [[favicon]], [[Templating email]]
 JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]]
 jQuery               | [[jQuery]], [[position()]], [[Sliders]]
 
+## Plugins jQuery
+
+* [Trier un tableau coté client](https://github.com/Mottie/tablesorter)
+* [Ascenseur / Scroller custom](http://manos.malihu.gr/jquery-custom-content-scroller)
+* [scrollTo](https://github.com/flesler/jquery.scrollTo)
+* [Gestion du clavier](https://github.com/marquete/kibo)
+* [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
+* [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
+* [[Plugin jQuery : Datepicker]]
+* [Menu responsive](http://responsive-nav.com/)
+* Popins [[Colorbox]]
+* Polyfills
+ - [[Placeholder]]
+ - [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
+ - [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
 
 
+ 
 
 
 ## Theming
@@ -65,21 +81,3 @@ Navigateur         | Documentations
 Firefox            | [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI)
 Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kimili.com/journal/rgba-hsla-css-generator-for-internet-explorer)
 
-## Plugins jQuery
-
-* [Trier un tableau coté client](https://github.com/Mottie/tablesorter)
-* [Ascenseur / Scroller custom](http://manos.malihu.gr/jquery-custom-content-scroller)
-* [scrollTo](https://github.com/flesler/jquery.scrollTo)
-* [Gestion du clavier](https://github.com/marquete/kibo)
-* [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296)
-* [Hammer.js - Gérer les 'gestes'](http://eightmedia.github.io/hammer.js/)
-* [[Plugin jQuery : Datepicker]]
-* [Menu responsive](http://responsive-nav.com/)
-* Popins [[Colorbox]]
-* Polyfills
- - [[Placeholder]]
- - [Modernizr html5 cross-browsers polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-browser-Polyfills)
- - [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/)
-
-
- 
