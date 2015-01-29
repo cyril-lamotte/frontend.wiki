@@ -12,7 +12,7 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 
 * Alignements
 * Textes (Polices / couleurs / tailles)
-* Les navigateurs du périmètre de test sont compatibles
+* Le [[Périmètre de test navigateurs]] est compatible
 
 
 
