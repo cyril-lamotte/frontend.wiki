@@ -1,7 +1,8 @@
 > Ce document est une liste des tests minimum à effectuer pour un développement frontend.
 Les critères peuvent être de nature fonctionnelle, d'accessibilité, de performance ou de cohérence visuelle.
 
-## 1/ Tous les éléments de la page sont-ils présents ?
+## 1/ Tout le contenu est-il présents ?
+
 * Tous les éléments sont présents
 * Les contenus sont corrects
  
