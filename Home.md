@@ -11,8 +11,7 @@ JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]]
 
 ## CSS
 
-> [[Guidelines CSS]]
-> [[Guidelines Responsive Design]]
+> [[Guidelines CSS]] / [[Guidelines Responsive Design]]
 
 Domaine              | Documentations
 ---------------------|---------------
