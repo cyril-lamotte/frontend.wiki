@@ -13,7 +13,7 @@ JavaScript           | [[Guidelines JS]], [[Afficher un panneau avec un bouton]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html)[[Block]], [[Liste d'icones]], [[Media]]
+Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Block "media"](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html),[Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html)
 
 ## CSS
 
