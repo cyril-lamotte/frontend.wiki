@@ -8,6 +8,7 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 ## 2/ Est-ce fonctionnel ?
 
 Critère de qualité                                   | Détails
+-----------------------------------------------------|----------------------------------------
 Tout est utilisable au clavier et à la souris        | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-7-3
 Le focus reste visible                               | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-10-7
 Chaque champ de formulaire possède une étiquette     | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-11-1
