@@ -8,7 +8,15 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
 * Tous les éléments sont présents
 * Les contenus sont corrects
  
-### 2. Est-ce fonctionnel ?
+### 2. Est-ce conforme à la maquette graphique ?
+
+* Alignements
+* Textes (Polices / couleurs / tailles)
+* Les navigateurs du périmètre sont compatibles
+
+
+
+### 3. Est-ce fonctionnel ?
 
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
@@ -18,7 +26,7 @@ Champs de formulaire étiquettés                      | http://www.accessiweb.o
 
 
  
-### 3. Répond-on aux critères d'accessibilité ?
+### 4. Répond-on aux critères d'accessibilité ?
 
 Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
@@ -32,11 +40,4 @@ Liens d'évitement présents                           | http://www.accessiweb.o
 Les groupes de liens ont un identifiant              | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#crit-12-10
 Les tableaux de données sont structurés              | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#tableaux
 Un balisage sémantique approprié utilisé (titres / listes / liens / boutons / tableaux) | http://www.accessiweb.org/index.php/accessiweb-html5aria-liste-deployee.html#structure
-
-
-### 4. Est-ce conforme à la maquette graphique ?
-
-* Alignements
-* Textes (Polices / couleurs / tailles)
-* Les navigateurs du périmètre sont compatibles
 
