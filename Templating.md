@@ -1,0 +1,13 @@
+```php
+// Alter lists classes
+function theme_preprocess_links(&$variables) {
+  $variables['attributes']['class'] = array('lorem-ipsum');
+}
+```
+
+```php
+// Alter links
+function theme_preprocess_link(&$variables) {
+  $variables['options']['attributes']['class'] = array('lorem-ipsum');
+}
+```
