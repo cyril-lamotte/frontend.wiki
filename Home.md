@@ -55,7 +55,7 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Sliders]], [[Afficher un 
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [[Theming Drupal]], [[Onglets Drupal]]
+Theming              | [[Theming Drupal]], [[Onglets Drupal]], [[Templating]]
 
 
 
