@@ -4,16 +4,14 @@
 
 ## Drush
 
-Outils pour éxécuter des commande dans Drupal (sans être connecté)
-
-> [Drush](http://drush.ws/)
+[Drush](http://drush.ws/) est un outil pour exécuter des commande dans Drupal (sans être connecté)
 
 ```
 # Vider le cache des thèmes
 drush cc theme-registry
 ```
 
-> Note : Drush possède sa propre version de php, pour modifier le `memory_limit`, le `php.ini` se trouve dans le répertoire de drush.
+> Drush possède sa propre version de php, pour modifier le `memory_limit`, le `php.ini` se trouve dans le répertoire de drush.
 
 ## JavaScript
 
