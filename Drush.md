@@ -17,6 +17,10 @@ drush cc theme-registry
 # Télécharger un module
 drush dl devel_themer
 
+# Choisir la version à installer
+drush dl --select simplehtmldom
+
+
 # Activer un module
 drush en -y devel_themer
 
