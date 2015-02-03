@@ -10,6 +10,16 @@ drush cc theme-registry
 ```
 
 
+## 
+
+```
+# Mettre à jour Drupal
+drush up
+
+# Configuration de drush
+drush status
+```
+
 
 ## Modules
 
