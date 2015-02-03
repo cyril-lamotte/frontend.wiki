@@ -24,6 +24,9 @@ drush dl --select simplehtmldom
 # Activer un module
 drush en -y devel_themer
 
+# désactiver un module
+drush dis -y devel_themer
+
 # Désinstaller un module
 drush pm-uninstall simplehtmldom
 ```
