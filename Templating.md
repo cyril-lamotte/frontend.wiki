@@ -1,4 +1,6 @@
 
+## l() Afficher un lien
+
 ```php
 // Lien
 print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home', 'title' => 'Accueil')));
