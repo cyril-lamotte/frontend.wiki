@@ -1,5 +1,5 @@
 
-## l() Afficher un lien
+##  Afficher un lien `l()`
 
 ```php
 // Lien
