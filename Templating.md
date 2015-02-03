@@ -1,3 +1,11 @@
+
+```php
+// Lien
+print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home', 'title' => 'Accueil')));
+```
+
+## template.php
+
 ```php
 // Alter lists classes
 function theme_preprocess_links(&$variables) {
