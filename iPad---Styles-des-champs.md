@@ -6,6 +6,6 @@ input[type="email"],
 input[type="search"],
 input[type="password"] {
 	-webkit-appearance: none;
-	-moz-appearance: none;
+	   -moz-appearance: none;
 }
 ```
