@@ -19,7 +19,7 @@ Domaine              | Documentations
 Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[LESS]]
 CSS3                 | [[CSS Animations]], [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
 Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
-Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Checkbox & Radio CSS]], [[iPad - Styles des champs]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]]
+Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Formulaires CSS]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]]
 Performances         | [[Data URI]]
 Responsive Design    | [Responsive tables](https://github.com/filamentgroup/tablesaw)
 
