@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="assets/css/plugins/colorbox.css" />
 ```
 
-## HTML
+## Markup
 
 Le lien doit pointer vers le contenu de la popin :
 
@@ -27,9 +27,9 @@ Le lien doit pointer vers le contenu de la popin :
 
 ```html
 <div class="popins-wrapper">
-	<div id="popin-exemple">
-		[HTML]
-	</div>
+  <div id="popin-exemple">
+    [HTML]
+  </div>
 </div><!--/popins-wrapper-->
 ```
 
@@ -38,7 +38,7 @@ Le lien doit pointer vers le contenu de la popin :
 ```
 
 
-## Configuration du plugin
+## Configuration
 
 On gère les popins dans une fonction _managePopins_
 
@@ -47,8 +47,8 @@ On gère les popins dans une fonction _managePopins_
 ```js
 $(document).ready(function() {
 
-	// Popins settings
-	managePopins();
+  // Popins settings
+  managePopins();
 
 }); // /ready
 
