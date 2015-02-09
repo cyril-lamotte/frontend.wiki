@@ -99,7 +99,7 @@ var managePopins = function () {
 
 
 
-## Redimensionner le popin iframe par rapport à son contenu
+## Redimensionner par rapport au contenu
 
 ```js
 /* -----------------------------------------------------------------------------
