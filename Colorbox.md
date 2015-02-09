@@ -96,3 +96,26 @@ var managePopins = function () {
 
 };
 ```
+
+
+
+## Redimensionner le popin iframe par rapport à son contenu
+
+```js
+/* -----------------------------------------------------------------------------
+   refreshPopinHeight
+----------------------------------------------------------------------------- */
+
+function refreshPopinHeight() {
+
+  // Get popin height
+  var popinHeight = $('body').outerHeight();
+  var popinMaxHeight = $(parent.window).height() * 0.75;
+
+  // Call parent's colorbox resize function
+
+  parent.$.fn.colorbox.resize({
+    innerHeight: Math.min(popinMaxHeight, popinHeight) + "px"
+  });
+}
+```
