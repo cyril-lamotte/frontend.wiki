@@ -1,3 +1,19 @@
+## Chemin mysql
+
+```bat
+cd D:\wamp\bin\mysql\mysql5.6.17\bin
+```
+
+## Créer une base
+
+```bat
+// Log in
+mysql -h localhost -u root
+```
+
+```mysql
+create database IF NOT EXISTS fp2015;
+```
 
 ## Générer un dump
 
@@ -9,7 +25,6 @@ mysqldump -uroot [bdd_name] > [dump.sql]
 ## Intégrer un dump
 
 ```bat
-cd D:\wamp\bin\mysql\mysql5.6.17\bin
 mysql.exe -uroot -p [bdd_name] < [dump.sql]
 ```
 
