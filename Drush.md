@@ -10,7 +10,7 @@ drush cc theme-registry
 ```
 
 
-## 
+## Mettre à jour Drupal
 
 ```
 # Mettre à jour Drupal
@@ -18,6 +18,9 @@ drush up
 
 # Configuration de drush
 drush status
+
+# Changer un mot de passe
+drush upwd [login] --password='password'
 ```
 
 
@@ -40,3 +43,6 @@ drush dis -y devel_themer
 # Désinstaller un module
 drush pm-uninstall simplehtmldom
 ```
+
+
+##
