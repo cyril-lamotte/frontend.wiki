@@ -12,7 +12,7 @@ mysql -h localhost -u root
 ```
 
 ```mysql
-create database IF NOT EXISTS fp2015;
+create database IF NOT EXISTS [bdd_name];
 ```
 
 ## Générer un dump
