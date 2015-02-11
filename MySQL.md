@@ -25,6 +25,6 @@ mysqldump -uroot [bdd_name] > [dump.sql]
 ## Intégrer un dump
 
 ```bat
-mysql.exe -uroot -p [bdd_name] < [dump.sql]
+mysql.exe -uroot -p  [bdd_name] --default-character-set=utf8 < [dump.sql]
 ```
 
