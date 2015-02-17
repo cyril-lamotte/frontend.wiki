@@ -100,3 +100,17 @@ var backToTop = function(options) {
 
 };
 ```
+
+```js
+/* Execute code when the DOM is fully loaded */
+$(document).ready(function() {
+
+  // Back to top link
+  backToTop({
+    target: $('a.top'),
+    threshold: 200
+  });
+
+});
+
+```
