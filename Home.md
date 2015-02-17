@@ -21,7 +21,7 @@ CSS3                 | [[CSS Animations]], [css3please](http://css3please.com/),
 Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]]
 Performances         | [[Data URI]]
-Responsive Design    | [[Passer un tableaux de mise en page sur 1 colonne]], [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps)
+Responsive Design    | [[Passer un tableau de mise en page sur 1 colonne]], [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps)
 
 
 
