@@ -1,3 +1,6 @@
+> Afficher un bouton "Retour vers le haut de page" dès que l’utilisateur a fait défilé la fenêtre sur une distance donnée.
+
+
 ## HTML
 
 ```html
