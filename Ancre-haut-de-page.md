@@ -72,19 +72,28 @@
    Back to top
 ----------------------------------------------------------------------------- */
 
-var backToTop = function() {
+var backToTop = function(options) {
 
-  // Display "top button" after scrolling
+  // Defaults options
+  var defaults = {
+    target: $('#back-to-top'),
+    threshold: 200
+  };
+
+  // Merge user's options
+  var settings = $.extend({}, defaults, options);
+
+
+  // Display "top button" after scrolling until threshold
   $(window).scroll(function () {
 
     var scrollTop = $(window).scrollTop();
-    var $obj = $('#back-to-top');
 
-    if ( scrollTop > 200 ) {
-      $obj.addClass('back-to-top-is-visible');
+    if ( scrollTop > settings.threshold ) {
+      settings.target.addClass('back-to-top-is-visible');
     }
     else {
-      $obj.removeClass('back-to-top-is-visible');
+      settings.target.removeClass('back-to-top-is-visible');
     }
 
   });
