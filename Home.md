@@ -4,7 +4,7 @@
 
 Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
-Docs                 | [[favicon]], [[Ancre haut de page]], [[iframe]], [[Templating email]], [[ARIA]]
+Docs                 | [[favicon]], [[iframe]], [[Templating email]], [[ARIA]]
 Formulaire           | [[Formulaires]], [[Champ numerique]]
 Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]]
 Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
@@ -33,6 +33,12 @@ Domaine              | Documentations
 ---------------------|---------------
 Scripts              | [[Récupérer l'ancre dans l'URL]], [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]]
 
+
+## Composants UI
+
+Domaine              | Documentations
+---------------------|---------------
+Composants           | [[Ancre haut de page]]
 
 
 
