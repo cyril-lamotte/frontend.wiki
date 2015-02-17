@@ -1,3 +1,7 @@
+## Qu'est-ce que le _Responsive Web Design_ ?
+
+[[Le Responsive Design, c'est quoi ?]]
+
 > Source : http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
 ## `<meta>` dans le `<head>` HTML
@@ -29,11 +33,6 @@ Petits écrans / Tablettes       | ≥ 768px
 
 
 ## Pratiques
-
-Le _Responsive Design_ est une adaptation de la mise en page selon différents paramètres, la largeur de l'écran est celui le plus couramment utilisé.
-
-![Principe du Responsive Design](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/responsive-design.png)
-
 
 * Pour du mobile, étirer les images de contenu à 100%.
 * Travailler avec le flow, et éviter le positionnement statique :
