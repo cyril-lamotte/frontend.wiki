@@ -28,13 +28,12 @@ Petits écrans / Tablettes       | ≥ 768px
 * Syntaxe des [[media-queries]]
 
 
-## Internet explorer ≤ 8
+## Pratiques
 
-Le RWD est compatible à partir d'IE9 (http://caniuse.com/#feat=css-mediaqueries).
-Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, il n'y a pas de tablette/smartphone sous IE8.
+Le _Responsive Design_ est une adaptation de la mise en page selon différents paramètres, la largeur de l'écran est celui le plus couramment utilisé.
 
+![Principe du Responsive Design](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/responsive-design.png)
 
-## Bonnes pratiques
 
 * Pour du mobile, étirer les images de contenu à 100%.
 * Travailler avec le flow, et éviter le positionnement statique :
@@ -47,6 +46,12 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 ## Mauvaises pratiques
 
 * Ne pas utliser `word-break: break-all;` qui coupe les mots au milieu (incorrect en Français).
+
+
+## Internet explorer ≤ 8
+
+Le RWD est compatible à partir d'IE9 (http://caniuse.com/#feat=css-mediaqueries).
+Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, il n'y a pas de tablette/smartphone sous IE8.
 
 ## Outils de test de résolution / pixel ratio
 
