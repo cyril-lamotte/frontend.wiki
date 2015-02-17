@@ -12,4 +12,4 @@ Si le menu est assez conséquent, il peut être affiché après un _tap_ sur le 
 
 ![Principe du Responsive Design](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/mobile-nav.png)
 
-La navigation peut être affichée par-dessus le site ou même avec un effet de "poussé".
+> La navigation peut être affichée par-dessus le site ou même avec un effet de "poussé".
