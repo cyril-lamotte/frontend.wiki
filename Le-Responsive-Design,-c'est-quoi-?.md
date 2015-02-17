@@ -7,7 +7,7 @@ Le _Responsive Design_ est une adaptation de la mise en page selon différents p
 
 ## Adaptation de la mise en page
 
-### Pour les très petits écrans (Smartphone < 768px)
+### Très petits écrans / Smartphones (Largeur < 768px)
 
 - La mise en page passe sur 1 colonne
 - Un menu adapté au tactile est créé (sans action au survol) 
@@ -15,7 +15,14 @@ Le _Responsive Design_ est une adaptation de la mise en page selon différents p
 - Les contenus non-pertinents ou non-essentiels sont masqués
 - La largeur du site s'adapte à toute les dimensions de smartphone :
 
-> Entre 320px (résolution des premiers iPhone) et 767px (768px étant la résolution des petites tablettes =  _ex: iPad_)
+
+### Petits écrans / Tablettes (768px <= Largeur <= 992px)
+
+- La mise en page peut être adaptée selon les cas, en général 2 colonnes maximum
+- Un menu adapté au tactile est créé (sans action au survol)
+- La largeur du site s'adapte à toute les dimensions de tablettes
+
+
 
 
 ## Navigation
