@@ -72,7 +72,6 @@
 var backToTop = function() {
 
   // Display "top button" after scrolling
-
   $(window).scroll(function () {
 
     var scrollTop = $(window).scrollTop();
@@ -87,5 +86,5 @@ var backToTop = function() {
 
   });
 
-}
+};
 ```
