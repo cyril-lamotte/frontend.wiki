@@ -53,9 +53,9 @@ function theme_preprocess_link(&$variables) {
     // Display a <button> instead of an <input>
     unset($form['actions']['submit']);
     $form['actions']['button'] = array('#type' => 'item',
-      '#prefix' => '<button type="submit" id="form-search-submit" name="op" class="form-submit"><span>',
-      '#suffix' => '</span></button>',
-      '#markup' => 'Ok'
+      '#prefix' => '<button type="submit" id="form-search-submit" name="op" class="form-submit">',
+      '#suffix' => '</button>',
+      '#markup' => '<span>'. t('Ok') .'</span>'
     );
 
   }
