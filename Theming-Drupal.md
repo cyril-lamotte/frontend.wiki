@@ -1,7 +1,3 @@
-## Templating
-
-* Afficher une variable php avec `kpr($var);` (nécessite devel)
-
 ## JavaScript
 
 ```js
@@ -22,6 +18,4 @@ Drupal.theme('MA_FONCTION', 10, 'lorem ipsum');
     window.themePath = Drupal.settings.basePath + Drupal.settings.pathToTheme;
 ```
 
-## Ressources
 
-* [Tools, best practices and conventions](https://www.drupal.org/node/341707)
