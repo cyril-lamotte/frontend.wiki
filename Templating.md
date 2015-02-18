@@ -19,6 +19,12 @@ print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home',
 // Display block 
 $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
+
+
+// Display search form
+$block = module_invoke('search', 'block_view', 'search');
+print render($block['content']);
+
 ```
 
 
