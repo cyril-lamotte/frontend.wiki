@@ -1,4 +1,4 @@
-## Syntaxe des media-queries
+## Syntaxe
 
 ```css
 /* Screen width */
