@@ -2,7 +2,6 @@
 
 [[Le Responsive Design, c'est quoi ?]]
 
-> Source : http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
 ## `<meta>` dans le `<head>` HTML
 
@@ -55,3 +54,7 @@ Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site 
 ## Outils de test de résolution / pixel ratio
 
 - [mqtest.io](http://mqtest.io)
+
+
+
+> Source des gif : http://blog.froont.com/9-basic-principles-of-responsive-web-design/
