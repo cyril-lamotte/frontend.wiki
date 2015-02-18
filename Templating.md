@@ -1,4 +1,3 @@
-
 ##  Afficher un lien `l()`
 
 ```php
@@ -31,3 +30,7 @@ function theme_preprocess_link(&$variables) {
   $variables['options']['attributes']['class'] = array('lorem-ipsum');
 }
 ```
+
+## Debug
+
+* Afficher une variable php avec `kpr($var);` (nécessite devel)
