@@ -44,6 +44,24 @@ function theme_preprocess_link(&$variables) {
 }
 ```
 
+### Afficher un `<button>` à la place d'un `input`
+
+```php
+
+  // Search form Block
+  if ($form_id == 'search_block_form') {
+
+    // Display a <button> instead of an <input>
+    unset($form['actions']['submit']);
+    $form['actions']['button'] = array('#type' => 'item',
+      '#prefix' => '<button type="submit" id="form-search-submit" name="op" class="form-submit"><span>',
+      '#suffix' => '</span></button>',
+      '#markup' => 'Ok'
+    );
+
+  }
+```
+
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
