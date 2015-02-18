@@ -4,6 +4,7 @@
 * [Community Documentation](https://www.drupal.org/documentation/theme)
 * [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
 
+
 ##  Afficher un lien `l()`
 
 ```php
