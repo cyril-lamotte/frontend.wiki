@@ -22,7 +22,7 @@ print render($block['content']);
 
 
 // Display search form
-$block = module_invoke('search', 'block_view', 'search');
+$block = module_invoke('search', 'block_view');
 print render($block['content']);
 
 ```
