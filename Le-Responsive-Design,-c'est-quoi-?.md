@@ -7,6 +7,8 @@ Le _Responsive Design_ est une adaptation de la mise en page selon différents p
 
 ## Adaptation de la mise en page
 
+> Les limites exprimées en pixel sont appelées des _breakpoints_ (Points de rupture)
+
 ### Très petits écrans / Smartphones (Largeur < 768px)
 
 - La mise en page passe sur 1 colonne
@@ -21,6 +23,8 @@ Le _Responsive Design_ est une adaptation de la mise en page selon différents p
 - La mise en page peut être adaptée selon les cas, en général 2 colonnes maximum
 - Un menu adapté au tactile est créé (sans action au survol)
 - La largeur du site s'adapte à toute les dimensions de tablettes
+
+
 
 
 
