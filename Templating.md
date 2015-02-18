@@ -47,7 +47,6 @@ function theme_preprocess_link(&$variables) {
 ### Afficher un `<button>` à la place d'un `input`
 
 ```php
-
   // Search form Block
   if ($form_id == 'search_block_form') {
 
