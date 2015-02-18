@@ -6,6 +6,16 @@
 print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home', 'title' => 'Accueil')));
 ```
 
+
+## Afficher un block
+
+```php
+  // Display block 
+  $block = module_invoke('views', 'block_view', '[block-name]');
+  print render($block['content']);
+```
+
+
 ## template.php
 
 ```php
