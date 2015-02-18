@@ -2,6 +2,11 @@
 
 [[Le Responsive Design, c'est quoi ?]]
 
+### Compatibilité
+
+Tous les navigateurs modernes sont compatibles. Pour Internet Explorer, le _RWD_ est compatible à partir d'_IE9_ (http://caniuse.com/#feat=css-mediaqueries).
+
+> Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, *il n'y a pas de tablette/smartphone sous IE8*.
 
 ## `<meta>` dans le `<head>` HTML
 
@@ -45,11 +50,6 @@ Petits écrans / Tablettes       | ≥ 768px
 
 * Ne pas utliser `word-break: break-all;` qui coupe les mots au milieu (incorrect en Français).
 
-
-## Internet explorer ≤ 8
-
-Le RWD est compatible à partir d'IE9 (http://caniuse.com/#feat=css-mediaqueries).
-Pour les anciennes version d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes version avec des scripts comme Respond.js, il n'y a pas de tablette/smartphone sous IE8.
 
 ## Outils de détection de résolution / pixel ratio
 
