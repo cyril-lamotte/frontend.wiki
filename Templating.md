@@ -51,7 +51,8 @@ function theme_preprocess_link(&$variables) {
   if ($form_id == 'search_block_form') {
 
     // Display a <button> instead of an <input>
-    unset($form['actions']['submit']);
+    // Initial submit must be in the code to work, hide it with CSS
+    $form['actions']['submit']['#attributes']['class'][] = 'display-none';
     $form['actions']['button'] = array('#type' => 'item',
       '#prefix' => '<button type="submit" id="form-search-submit" name="op" class="form-submit">',
       '#suffix' => '</button>',
