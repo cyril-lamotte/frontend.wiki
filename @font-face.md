@@ -1,3 +1,15 @@
+## Font stacks
+
+```css
+/* Sans-serif */
+font-family: Arial, Helvetica, sans-serif;
+
+/* Serif */
+font-family: 'Times New Roman', Times, Georgia, serif;
+```
+
+## @font-face declaration
+
 ```css
 @font-face {
   font-family: "lorem";
