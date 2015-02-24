@@ -12,7 +12,7 @@
 > Actuellement (02/2015), 3 formats sont nécessaires : woff, woff2, et eot (IE8+)
 
 
-## Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices
+> Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices :
 
 * Firefox 3.6
 * IE8 + WinXP (Cleartype)
