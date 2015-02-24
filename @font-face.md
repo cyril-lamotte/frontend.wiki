@@ -12,19 +12,21 @@
 > Actuellement (02/2015), 3 formats sont nécessaires : woff, woff2, et eot (IE8+)
 
 
-## Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices possibles
+## Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices
 
-* FF3.6
+* Firefox 3.6
 * IE8 + WinXP (Cleartype)
 * IE9 + Win7 (DirectDraw + Cleartype)
 * Mac
 
 
-## Ajouter un contour sur les polices (A pour effet de lisser - Webkit uniquement)
+## Ajouter un contour sur les polices
 
 ```css
 -webkit-text-stroke-width: 0.5px;
 ```
+
+> A pour effet de lisser - _Webkit uniquement_
 
 ## Générateurs de fonts
 
