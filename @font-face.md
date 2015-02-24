@@ -35,6 +35,7 @@
 * [Font squirrel](http://www.fontsquirrel.com/tools/webfont-generator)
 * [freefontconverter](http://www.freefontconverter.com)
 * [ttf 2 eot](http://www.kirsle.net/wizards/ttf2eot.cgi)
+* [woff to woff2](https://everythingfonts.com/woff-to-woff2)
 
 
 ## Pourquoi la police de la maquette HTML est différente de la maquette graphique ?
