@@ -20,7 +20,7 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 ## HTML
 
 ```html
-<!--Quick access menu-->
+<!--Skip links-->
 <nav id="skip-links" role="navigation">
   <ul>
     <li><a href="#a_nav">Aller au menu</a></li>
