@@ -1,0 +1,25 @@
+## Récupérer l'ancre dans l'URL
+
+```js
+// Get URL anchor
+var anchor = window.location.hash;
+anchor = anchor.substring(1, anchor.length);
+```
+
+## 
+
+```js
+// Scroll toward anchor with fixed header
+// targetID = "#anchor"
+function scrollToTarget(targetId)
+{
+  var headerHeight = $('header').outerHeight();
+  var $target = $(targetId);
+
+  if( ! $target.length )
+    return;
+
+  var scrollDestination = $target.offset().top - headerHeight;
+  $('body, html').animate({ scrollTop: scrollDestination }, 500);
+}
+```
