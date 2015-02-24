@@ -1,5 +1,3 @@
-## @font-face
-
 ```css
 @font-face {
   font-family: "lorem";
@@ -28,10 +26,22 @@
 -webkit-text-stroke-width: 0.5px;
 ```
 
-
 ## Générateurs de fonts
 
 * [Font squirrel](http://www.fontsquirrel.com/tools/webfont-generator)
 * [freefontconverter](http://www.freefontconverter.com)
 * [ttf 2 eot](http://www.kirsle.net/wizards/ttf2eot.cgi)
 * [otf 2 woff](http://orionevent.comxa.com/otf2woff.html)
+
+
+## Pourquoi la police de la maquette HTML est différente de la maquette graphique ?
+
+La police utilisée est identique au PSD.
+Un lissage des polices, qui offre un aspect différent, est appliqué sur les maquettes graphiques avec **Photoshop**. C'est juste un réglage sur le logiciel mais cet effet n'est pas reproductible dans un navigateur.
+
+Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
+* Type et version du système d'exploitation
+* Paramétrage du système d'exploitation
+* Navigateur
+
+> En savoir plus : [About Text Rendering in Windows Internet Explorer 9](http://msdn.microsoft.com/en-us/library/hh237264(v=vs.85).aspx)
