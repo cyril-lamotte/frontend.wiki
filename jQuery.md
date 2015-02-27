@@ -6,7 +6,7 @@ $.fn.jquery
 ```
 
 
-## Check checkbox
+## "Check all" checkbox
 
 ```js
 // Select all
