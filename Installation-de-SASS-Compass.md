@@ -10,7 +10,6 @@
 
 ## Plugins
 
-Plugin | Description | Installation
--------|-------------|-------------
-[Globbing](https://github.com/chriseppstein/sass-globbing) | Importer un dossier en un seul '@import' | `gem install sass-globbing`
-[Bundler](http://bundler.io/) | Gestion des dépendances [[Configuration de Bundler]] | `gem install bundler`
+Plugin                        | Description
+------------------------------|-------------
+[Bundler](http://bundler.io/) | Gestion des dépendances [[Configuration de Bundler]]
