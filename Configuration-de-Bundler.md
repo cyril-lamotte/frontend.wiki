@@ -1,14 +1,12 @@
 > Bundler permet d'exécuter des version de gem différentes pour chaque projet
 
-Utilisation : Se placer dans le dossier du projet, et créer le fichier de dépendance "Gemfile" avec :
-
 ## Créer le Gemfile
 
-```
-bundler init
-```
+
 
 ## Gemfile
+
+Le Gemfile est le fichier qui référence les versions des gems. Utiliser `bundler init` pour le générer.
 
 ```
 # A sample Gemfile
