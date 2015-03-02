@@ -1,9 +1,5 @@
 > Bundler permet d'exécuter des version de gem différentes pour chaque projet
 
-## Créer le Gemfile
-
-
-
 ## Gemfile
 
 Le Gemfile est le fichier qui référence les versions des gems. Utiliser `bundler init` pour le générer.
