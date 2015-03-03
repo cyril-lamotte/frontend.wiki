@@ -3,23 +3,15 @@
 ## Gemfile
 
 Le Gemfile est le fichier qui référence les versions des gems. Utiliser `bundler init` pour le générer.
+[Exemple de Gemfile](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/Gemfile)
 
-```
-# A sample Gemfile
-source "https://rubygems.org"
-
-gem "sass", "~> 3.2.14" # 3.2.X
-gem "compass", "~> 0.12.2" # 0.12.X
-```
-
-Installer les versions correspondants au projet avec la commande suivante (Plusieurs version de gem peuvent cohabiter).
-Un fichier Gemfile.lock sera créé, *ne pas le supprimer*
-
-## Installer ou mettre à jour les gem du projet
+## Installer ou mettre à jour les gem du projet (plusieurs versions de gem peuvent cohabiter)
 
 ```
 bundler install
 ```
+
+> Un fichier Gemfile.lock sera créé, *ne pas le supprimer*
 
 ```
 bundler update
