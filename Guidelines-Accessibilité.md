@@ -13,6 +13,7 @@ Les référentiels doivent être respectés :
 ## Lecteurs d'écrans
 
 Lecteur                                       | Description
+----------------------------------------------|---------------------------------
 [NVDA](http://www.nvda-fr.org/download.php)   | Gratuit
 [Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp) | Payant
 [Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe) |
