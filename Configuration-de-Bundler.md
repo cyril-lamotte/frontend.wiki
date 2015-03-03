@@ -19,7 +19,7 @@ bundler install
 bundler update
 ```
 
-## Lancer compass
+## Lancer la bonne version de compass
 
 ```
 bundler exec compass watch
