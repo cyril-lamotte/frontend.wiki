@@ -1,4 +1,4 @@
-> Bundler permet d'exécuter des version de gem différentes pour chaque projet
+`Bundler` permet d'exécuter des version de gem différentes pour chaque projet
 
 ## Gemfile
 
