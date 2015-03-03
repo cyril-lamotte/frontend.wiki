@@ -1,15 +1,14 @@
-* Télécharger Ruby sur http://rubyinstaller.org
-* Installer le DevKit Ruby ([Procédure d'installation](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit))
-* Installer SASS et Compass avec : `gem install compass`
+1. Télécharger Ruby sur http://rubyinstaller.org
+2. Installer [Bundler](http://bundler.io/) : `gem install bundler` [[Configuration de Bundler]]
+3. Aller dans le dossier du projet (qui doit contenir un fichier Gemfile) et exécuter `bundler install` / ou `bundler update`. Toutes les dépendances seront installées.
 
-> Vérifier le numéro de version installée avec `ruby -v`, `sass -v`, `compass -v`
+> Installer le DevKit Ruby ([Procédure d'installation](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit)) [Pas certain que ça soit nécessaire]
 
-> Liste des gems installée et leur version `gem list`
+## Commandes
 
-> Mettre à jour les gems : `gem update`
-
-## Plugins
-
-Plugin                        | Description
-------------------------------|-------------
-[Bundler](http://bundler.io/) | Gestion des dépendances [[Configuration de Bundler]]
+Description                   | Commande
+------------------------------|-----------------------------------
+Versions installée            | `ruby -v`, `sass -v`, `compass -v`
+Liste des gems installées     | `gem list`
+Mettre à jour les gems        | `gem update`
+Installer une gem             | `gem install compass`
