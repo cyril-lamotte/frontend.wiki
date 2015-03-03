@@ -5,7 +5,9 @@
 Le Gemfile est le fichier qui référence les versions des gems. Utiliser `bundler init` pour le générer.
 [Exemple de Gemfile](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/Gemfile)
 
-## Installer ou mettre à jour les gem du projet (plusieurs versions de gem peuvent cohabiter)
+## Installer ou mettre à jour les gem du projet
+
+> Plusieurs versions de gem peuvent cohabiter
 
 ```
 bundler install
