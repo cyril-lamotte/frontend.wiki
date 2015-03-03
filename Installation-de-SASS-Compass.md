@@ -8,7 +8,7 @@
 
 Description                   | Commande
 ------------------------------|-----------------------------------
-Versions installée            | `ruby -v`, `sass -v`, `compass -v`
-Liste des gems installées     | `gem list`
-Mettre à jour les gems        | `gem update`
 Installer une gem             | `gem install compass`
+Mettre à jour les gems        | `gem update`
+Liste des gems installées     | `gem list`
+Versions installée            | `ruby -v`, `sass -v`, `compass -v`
