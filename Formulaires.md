@@ -126,17 +126,17 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 
 ```html
 <fieldset class="form-options">
-	<legend>Options &ndash; Cases à cocher</legend>
+  <legend>Options &ndash; Cases à cocher</legend>
 
-	<div class="options-row">
-		<input type="checkbox" value="" name="cb-1" id="cb-1" />
-		<label for="cb-1">Case à cocher 1</label>
-	</div>
+  <div class="options-row">
+    <input type="checkbox" value="" name="cb-1" id="cb-1" />
+    <label for="cb-1">Option 1</label>
+  </div>
 
-	<div class="options-row">
-		<input type="checkbox" value="" name="cb-2" id="cb-2" />
-		<label for="cb-2">Case à cocher 2</label>
-	</div>
+  <div class="options-row">
+    <input type="checkbox" value="" name="cb-2" id="cb-2" />
+    <label for="cb-2">option 2</label>
+  </div>
 
 </fieldset>
 ```
@@ -145,7 +145,7 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 
 ```html
 <fieldset class="form-options">
-	<legend>Date</legend>
+  <legend>Date</legend>
 
 	<span class="label label-inline">Date</span>
 	<label for="fname-date-dd" class="is-hidden">Jour</label>
