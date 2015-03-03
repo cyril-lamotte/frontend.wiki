@@ -10,6 +10,12 @@ Les référentiels doivent être respectés :
 * Les [[Guidelines-HTML]] indiquent les bonnes pratiques de codage pour un site accessible.
 * Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
 
+## Lecteurs d'écrans
+
+Lecteur                                       | Description
+[NVDA](http://www.nvda-fr.org/download.php)   | Gratuit
+[Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp) | Payant
+[Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe) |
 
 ## Documentation
 
@@ -31,7 +37,3 @@ Le codage HTML des emails étant particulièrement difficile à rendre accessibl
  * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
 * Extension Internet Explorer
  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
-* Lecteur d'écran
- * [NVDA](http://www.nvda-fr.org/download.php)
- * [Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp)
- * [Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe)
