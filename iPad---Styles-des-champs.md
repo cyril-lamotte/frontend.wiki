@@ -1,6 +1,6 @@
-## Supprimer les ombres par défaut des champs de saisie
-
-```js
+```css
+/* Cancel iOS default style */
+input[type="submit"],
 input[type="text"],
 input[type="email"],
 input[type="search"],
