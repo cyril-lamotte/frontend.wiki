@@ -6,7 +6,7 @@ Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
 Docs                 | [[favicon]], [[iframe]], [[Templating email]], [[ARIA]]
 Formulaire           | [[Formulaires]], [[Champ numerique]]
-Snippets             | [[Pagination]], [[Skip links]]
+Snippets             | [[Pagination]]
 Templates            | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Lexique A-Z](https://github.com/cyril-lamotte/frontend/blob/master/snippets/lexicon.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [Filtres](https://github.com/cyril-lamotte/frontend/blob/master/snippets/filters.html)
 Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
@@ -39,7 +39,7 @@ Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères 
 
 Domaine              | Documentations
 ---------------------|---------------
-Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe]], [[Lien global]]
+Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe]], [[Lien global]], [[Skip links]]
 
 
 
