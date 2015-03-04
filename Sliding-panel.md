@@ -12,6 +12,7 @@
 ## JavaScript
 
 ```js
+
 /* -----------------------------------------------------------------------------
    slidingPanel
 ----------------------------------------------------------------------------- */
@@ -37,7 +38,12 @@ var slidingPanel = function(options) {
   o.wrapper.addClass( o.prefix +'-wrapper' );
 
   // Create overlay
-  $('body').append('<div class="'+ o.prefix +'-overlay"></div>');
+  $('body').append('<div id="'+ o.prefix +'-overlay" class="'+ o.prefix +'-overlay"></div>');
+
+  $('#'+ o.prefix +'-overlay').bind('touchstart', function(event) {
+    event.preventDefault();
+    closeNav();
+  });
 
   o.trigger.click(function (event) {
 
