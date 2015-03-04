@@ -39,7 +39,7 @@ Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères 
 
 Domaine              | Documentations
 ---------------------|---------------
-Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe]], [[Lien global]], [[Skip links]], [[Sliding panel]]]
+Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe]], [[Lien global]], [[Skip links]], [[Sliding panel]]
 
 
 
