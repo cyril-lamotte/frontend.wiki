@@ -1,8 +1,6 @@
 ## CSS
 
 * [[Checkbox & Radio CSS]]
-* [[iPad - Styles des champs]]
-
 
 ## Formulaire de connexion
 
