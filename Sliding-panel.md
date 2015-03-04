@@ -1,10 +1,14 @@
 
-## Trigger
+## HTML
 
 ```html
 <button type="button" id="sliding-panel-trigger">Menu</button>
 ```
 
+```html
+<div class="sliding-panel">
+</div><!--/sliding-panel-->
+```
 ## JavaScript
 
 ```
