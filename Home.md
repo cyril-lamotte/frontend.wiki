@@ -6,7 +6,8 @@ Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
 Docs                 | [[favicon]], [[iframe]], [[Templating email]], [[ARIA]]
 Formulaire           | [[Formulaires]], [[Champ numerique]]
-Snippets             | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Lexique A-Z](https://github.com/cyril-lamotte/frontend/blob/master/snippets/lexicon.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]]
+Snippets             | [[Pagination]], [[Skip links]], [[Élément fixe]], [[Lien global]], 
+Templates            | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Lexique A-Z](https://github.com/cyril-lamotte/frontend/blob/master/snippets/lexicon.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [Filtres](https://github.com/cyril-lamotte/frontend/blob/master/snippets/filters.html)
 Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
