@@ -20,7 +20,7 @@ Domaine              | Documentations
 Préprocesseurs       | [[Guidelines SASS]], [[PostCSS]], [[Susy]], [[LESS]]
 CSS3                 | [[CSS Animations]], [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com)
 Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
-Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]]
+Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]], [[Checkbox & Radio CSS]]
 Performances         | [[Data URI]]
 Responsive Design    | [[Passer un tableau de mise en page sur 1 colonne]], [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps)
 
