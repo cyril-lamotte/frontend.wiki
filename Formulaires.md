@@ -1,7 +1,3 @@
-## CSS
-
-* [[Checkbox & Radio CSS]]
-
 ## Formulaire de connexion
 
 ```html
