@@ -84,11 +84,11 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 ### Select
 
 ```html
-<label for="fname-select">Liste déroulante</label>
-<select name="fname-select" id="fname-select">
-	<option value="o1">Option 1</option>
-	<option value="o2">Option 2</option>
-	<option value="o3">Option 3</option>
+<label for="select-1">Liste déroulante</label>
+<select name="select-1" id="select-1">
+  <option value="o1">Option 1</option>
+  <option value="o2">Option 2</option>
+  <option value="o3">Option 3</option>
 </select>
 ```
 
