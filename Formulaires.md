@@ -1,4 +1,4 @@
-## Formulaire de connexion
+## Template "connexion"
 
 ```html
 <div class="form-sign-in">
@@ -34,7 +34,7 @@
 
 ***
 
-## Formulaire de recherche
+## Template "recherche"
 
 ```html
 <div class="form-search" role="search">
