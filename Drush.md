@@ -20,7 +20,7 @@ drush up
 drush status
 
 # Changer un mot de passe
-drush upwd [login] --password='password'
+drush upwd [login] --password=[password]
 
 # Désactiver l'aggrégation CSS / JS
 drush vset preprocess_css 0 --yes
