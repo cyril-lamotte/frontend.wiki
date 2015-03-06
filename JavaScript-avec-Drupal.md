@@ -19,7 +19,7 @@ Drupal.theme('MA_FONCTION', 10, 'lorem ipsum');
 ```
 
 
-## Erreur admin_menu.js
+## Erreur _admin_menu.js_
 
 Une erreur JS se présente avec les version de jQuery n'incluant pas `$.browser`, remplacer la ligne par la suivante :
 
