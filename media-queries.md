@@ -21,13 +21,13 @@
 La fonction `matchmedia` permet d'exécuter un script en fonction des _mediaqueries_.
 
 ```js
-if( window.matchMedia("(min-width:800px)").matches ) {...}
+if( window.matchMedia("(max-width:767px)").matches ) {...}
 ```
 
 Son support étant encore un peu limité (IE10+) (http://caniuse.com/#feat=matchmedia), on utilise [Modernizr](http://modernizr.com/) pour combler les incompatibilités :
 
 ```js
-if( Modernizr.mq('only screen and (max-width: 768px)') ) {...}
+if( Modernizr.mq('only screen and (max-width: 767px)') ) {...}
 ```
 
 > **Attention :** Penser à gérer les changement de largeur d'écran (Ex: Changement d'orientation).
