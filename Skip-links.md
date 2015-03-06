@@ -21,7 +21,7 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 ```html
 <!--Skip links-->
-<nav id="skip-links" role="navigation">
+<nav id="skip-links">
   <ul>
     <li><a href="#a_nav">Aller au menu</a></li>
     <li><a href="#a_content">Aller au contenu principal</a></li>
