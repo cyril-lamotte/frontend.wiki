@@ -141,13 +141,19 @@ slidingPanel({
   .sliding-panel {
     position: fixed;
     top: 0;
-    right: 0;
     bottom: 0;
     padding: 0;
     width: 170px !important; // = panelOffset setting * -1
-    margin-right: -170px; // = panelOffset setting * -1
     z-index: 9999;
     overflow: auto;
+
+    // Right panel
+    right: 0;
+    margin-right: -170px; // = panelOffset setting * -1
+
+    // Left panel
+    //left: 0;
+    //margin-left: -170px; // = panelOffset setting * -1
   }
 
 }
