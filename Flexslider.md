@@ -33,101 +33,21 @@
 </div>
 ```
 
-### Mettre en place le _popin inline_
-
-> Insérer le/les popins dans un conteneur avec `display: none` pour les laisser invisibles avant le déclenchement du script.
-
-```html
-<div class="popins-wrapper">
-  <div id="popin-exemple">
-    [HTML]
-  </div>
-</div><!--/popins-wrapper-->
-```
-
-```css
-.popins-wrapper { display: none; }
-```
-
-
-## Configuration
-
-On gère les popins dans une fonction _managePopins_
-
-> Options : www.jacklmoore.com/colorbox
-
-```js
-$(document).ready(function() {
-
-  // Popins settings
-  managePopins();
-
-}); // /ready
-
-/* -----------------------------------------------------------------------------
-   Manage popins
------------------------------------------------------------------------------ */
-
-var managePopins = function () {
-
-  // Avoid error if colorbox is not defined
-  if ( ! $.fn.colorbox )
-    return false;
-
-  // Default inline-popin config
-  var cfgPopinDefault = {
-    iframe: true,
-    innerWidth: '60%',
-    innerHeight: '80%',
-    opacity: 0.8,
-    overlayClose: true,
-    close: 'Fermer',
-    fadeOut: 100,
-    closeButton: false
-  };
-
-
-  $('.popin-trigger').colorbox( cfgPopinDefault );
-
-  // Popin XXX
-  //var popinXXX = $.extend({}, cfgPopinDefault);
-  //popinXXX.title = 'Titre du popinXXX';
-  //popinXXX.innerHeight = '180';
-  //$('.popin-trigger-popinXXX').colorbox( popinXXX );
-
-
-  // Close inline
-  $('.close-popin').click(function() {
-    $.fn.colorbox.close();
-  });
-
-  // Close iframe
-  $('.close-popin-iframe').click(function() {
-    window.parent.$.fn.colorbox.close();
-  });
-
-};
-```
-
+> Des `div` aussi peuvent être utilisés à la place d'un `ul li`
 
 
 ## Redimensionner par rapport au contenu
 
 ```js
-/* -----------------------------------------------------------------------------
-   refreshPopinHeight
------------------------------------------------------------------------------ */
+$('.flexslider').flexslider({
+  animation: 'slide',
+  animationLoop: false,
+  smoothHeight: true,
+  slideshow: false,
+  animationSpeed: 500,
+  controlNav: true,
+  prevText: 'Précédent',
+  nextText: 'Suivant'
+});
 
-function refreshPopinHeight() {
-
-  // Get popin height
-  var popinHeight = $('body').outerHeight();
-  var popinMaxHeight = $(parent.window).height() * 0.75;
-
-  // Call parent's colorbox resize function
-
-  parent.$.fn.colorbox.resize({
-    innerHeight: Math.min(popinMaxHeight, popinHeight) + "px"
-  });
-}
 ```
