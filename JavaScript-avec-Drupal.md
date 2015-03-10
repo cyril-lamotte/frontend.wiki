@@ -10,6 +10,8 @@ Drupal.theme.prototype.MA_FONCTION = function(arg1, arg2) {
 Drupal.theme('MA_FONCTION', 10, 'lorem ipsum');
 ```
 
+## Path du thème
+
 ```js
   // Récupérer le chemin du thème
   window.themePath = '';
