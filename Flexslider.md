@@ -17,11 +17,20 @@
 
 ## Markup
 
-Le lien doit pointer vers le contenu de la popin :
-
 ```html
-<a href="#target" class="popin-trigger">Colorbox inline</a>
-<a href="target.html" class="popin-trigger">Colorbox iframe</a>
+<div class="flexslider>
+  <ul class="slides">
+    <li>
+      <img src="slide1.jpg" />
+    </li>
+    <li>
+      <img src="slide2.jpg" />
+    </li>
+    <li>
+      <img src="slide3.jpg" />
+    </li>
+  </ul>
+</div>
 ```
 
 ### Mettre en place le _popin inline_
