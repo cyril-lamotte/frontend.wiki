@@ -51,4 +51,4 @@ $('.flexslider').flexslider({
 });
 ```
 
-> Plus d'option : http://www.woothemes.com/flexslider/
+> Plus d'options : http://www.woothemes.com/flexslider/
