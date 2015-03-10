@@ -36,7 +36,7 @@
 > Des `div` aussi peuvent être utilisés à la place d'un `ul li`
 
 
-## Redimensionner par rapport au contenu
+## JavaScript
 
 ```js
 $('.flexslider').flexslider({
@@ -49,5 +49,6 @@ $('.flexslider').flexslider({
   prevText: 'Précédent',
   nextText: 'Suivant'
 });
-
 ```
+
+> Plus d'option : http://www.woothemes.com/flexslider/
