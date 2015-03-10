@@ -39,6 +39,8 @@
 ## JavaScript
 
 ```js
+// Carousel
+// http://www.woothemes.com/flexslider/
 $('.flexslider').flexslider({
   animation: 'slide',
   animationLoop: false,
