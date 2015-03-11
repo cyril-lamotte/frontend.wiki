@@ -21,6 +21,36 @@ $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
 ```
 
+
+## Afficher un block
+
+```php
+// Display block 
+$block = module_invoke('views', 'block_view', '[block-name]');
+print render($block['content']);
+```
+
+
+## Afficher une image
+
+```php
+// Display logo
+$logoImg = theme_image(array(
+  'path' => path_to_theme() .'/assets/img/snct.png',
+  'alt'  => t('SNCT Publications, back to homepage'),
+  'title'  => t('SNCT Publications, back to homepage')
+));
+
+print l($logoImg, $base_url,
+  array(
+    'html' => true,
+    'attributes' => array(
+      'class' => 'nav-home'
+    )
+  )
+);
+```
+
 ## Afficher le formulaire de recherche
 
 > Note : Tous les utilisateurs doivent avoir la permission "Utiliser la recherche" /fr#overlay=fr/admin/people/permissions
