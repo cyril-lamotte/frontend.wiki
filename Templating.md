@@ -76,7 +76,7 @@ function theme_preprocess_link(&$variables) {
    Block Locale
 ----------------------------------------------------------------------------- */
 
-function snct_links__locale_block(&$vars) {
+function theme_links__locale_block(&$vars) {
 
   // Add <abbr> tag
   foreach($vars['links'] as $language => $langInfo) {
