@@ -19,8 +19,13 @@ print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home',
 // Display block 
 $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
+```
 
+### Afficher le formulaire de recherche
 
+> Note : Tous les utilisateurs doivent avoir la permission "Utiliser la recherche" /fr#overlay=fr/admin/people/permissions
+
+```php
 // Display search form
 $block = module_invoke('search', 'block_view');
 print render($block['content']);
