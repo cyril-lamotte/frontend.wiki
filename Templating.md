@@ -21,7 +21,7 @@ $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
 ```
 
-### Afficher le formulaire de recherche
+## Afficher le formulaire de recherche
 
 > Note : Tous les utilisateurs doivent avoir la permission "Utiliser la recherche" /fr#overlay=fr/admin/people/permissions
 
