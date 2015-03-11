@@ -20,6 +20,13 @@ $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
 ```
 
+## Afficher un menu
+
+```php
+// Display menu
+$menu = menu_navigation_links('user-menu');
+print theme('links__user_menu', array('links' => $menu, 'attributes' => array('class' => 'menu')));
+```
 
 ## Afficher une image
 
