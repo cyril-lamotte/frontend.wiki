@@ -116,7 +116,7 @@ function snct_links__locale_block(&$vars) {
 
 ## Pages d'erreur 404 / 403
 
-> Créer page--404.tpl.php
+> Créer page--404.tpl.php puis dans _template.php_
 
 ```php
 function theme_preprocess_page(&$vars) {
