@@ -62,7 +62,7 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Sliders]], [[Afficher un 
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [[Drush]], [[Templating]], [[JavaScript avec Drupal]], [[Onglets Drupal]], 
+Theming              | [[Drush]], [[Templating]], [[JavaScript avec Drupal]]
 
 
 ## MySQl
