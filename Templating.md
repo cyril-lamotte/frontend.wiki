@@ -62,6 +62,8 @@ function theme_preprocess_links(&$variables) {
 }
 ```
 
+
+
 ```php
 // Alter links
 function theme_preprocess_link(&$variables) {
@@ -111,6 +113,27 @@ function snct_links__locale_block(&$vars) {
 
 > [_admin-tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/drupal/_admin-tabs.scss)
 
+
+## Pages d'erreur 404 / 403
+
+> Créer page--404.tpl.php
+
+```php
+function theme_preprocess_page(&$vars) {
+
+  // 404
+  $header = drupal_get_http_header("status");
+  if( $header == "404 Not Found" ) {
+    $vars['theme_hook_suggestions'][] = 'page__404';
+  }
+
+  // 403
+  if($header == "403 Forbidden") {
+    $vars['theme_hook_suggestions'][] = 'page__403';
+  }
+
+}
+```
 
 ## Debug
 
