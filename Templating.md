@@ -24,11 +24,11 @@ print render($block['content']);
 ## Afficher une image
 
 ```php
-// Display logo
+// Display image
 $logoImg = theme_image(array(
-  'path' => path_to_theme() .'/assets/img/snct.png',
-  'alt'  => t('SNCT Publications, back to homepage'),
-  'title'  => t('SNCT Publications, back to homepage')
+  'path' => path_to_theme() .'/assets/img/image.png',
+  'alt'  => t('Lorem ipsum'),
+  'title'  => t('Lorem ipsum')
 ));
 
 print l($logoImg, $base_url,
