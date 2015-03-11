@@ -81,6 +81,12 @@ function snct_links__locale_block(&$vars) {
   }
 ```
 
+
+## Style des onglets
+
+> [_admin-tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/drupal/_admin-tabs.scss)
+
+
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
