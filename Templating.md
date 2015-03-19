@@ -1,3 +1,21 @@
+* [[Drupal Générer une liste de lien]]
+
+
+## Hooks
+
+```php
+// Alter Form user login block
+theme_form_user_login_block_alter(&$form, &$form_state, $form_id) {}
+```
+
+```php
+// Alter locale links
+snct_links__locale_block {}
+```
+
+
+
+
 ## Ressources
 
 * [Tools, best practices and conventions](https://www.drupal.org/node/341707)
