@@ -10,7 +10,7 @@ theme_form_user_login_block_alter(&$form, &$form_state, $form_id) {}
 
 ```php
 // Alter locale links
-theme_links__locale_block {}
+theme_links__locale_block(&$vars) {}
 ```
 
 
