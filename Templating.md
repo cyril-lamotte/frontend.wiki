@@ -1,4 +1,4 @@
-* [Générer une liste de liens]([[Drupal   Générer une liste de liens]])
+* [Générer une liste de liens]([Drupal   Générer une liste de liens])
 
 ## Hooks
 
