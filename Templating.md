@@ -1,4 +1,5 @@
 * [Générer une liste de liens](Drupal   Générer une liste de liens)
+* [Page 404](Drupal   Page 404)
 
 ## Hooks
 
@@ -138,26 +139,6 @@ function theme_links__locale_block(&$vars) {
 > [_admin-tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/drupal/_admin-tabs.scss)
 
 
-## Pages d'erreur 404 / 403
-
-> Créer page--404.tpl.php puis dans _template.php_
-
-```php
-function theme_preprocess_page(&$vars) {
-
-  // 404
-  $header = drupal_get_http_header("status");
-  if( $header == "404 Not Found" ) {
-    $vars['theme_hook_suggestions'][] = 'page__404';
-  }
-
-  // 403
-  if($header == "403 Forbidden") {
-    $vars['theme_hook_suggestions'][] = 'page__403';
-  }
-
-}
-```
 
 ## Debug
 
