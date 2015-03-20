@@ -46,6 +46,14 @@ $menu = menu_navigation_links('user-menu');
 print theme('links__user_menu', array('links' => $menu, 'attributes' => array('class' => 'menu')));
 ```
 
+ou 
+
+```php
+// Display menu
+$menu_tree = menu_tree_output( menu_tree_all_data('menu-espace-personnel') );
+print drupal_render($menu_tree);
+```
+
 ## Afficher une image
 
 ```php
