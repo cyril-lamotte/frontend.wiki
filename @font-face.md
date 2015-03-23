@@ -21,6 +21,11 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 }
 ```
 
+```scss
+// Compass syntax
+@include font-face("Open Sans", font-files("OpenSans/opensans-bold-webfont.woff2", "OpenSans/opensans-bold-webfont.woff", "OpenSans/opensans-bold-webfont.ttf"), "OpenSans/opensans-bold-webfont.eot", bold, normal);
+```
+
 ### Périmètre de test pour les polices
 
 * Firefox 3.6
