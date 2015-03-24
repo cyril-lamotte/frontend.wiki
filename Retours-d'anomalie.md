@@ -1,6 +1,4 @@
-En cas de bug/anomalie sur des maquettes HTML, une bonne indication de l'erreur permet de corriger plus rapidement.
-
-Pour remonter une anomalie, penser à préciser :
+En cas d'anomalie(s) sur les maquettes HTML, les précisions suivantes sont essentielles :
 
 - La/les pages concernées
 - Le(s) navigateurs utilisés pour reproduire, si nécessaire.
