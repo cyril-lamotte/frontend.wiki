@@ -18,7 +18,7 @@
 ## Markup
 
 ```html
-<div class="flexslider>
+<div class="flexslider">
   <ul class="slides">
     <li>
       [...]
