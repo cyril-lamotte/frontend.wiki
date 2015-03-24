@@ -22,10 +22,10 @@
   <div class="slides">
     <div class="slide>
       [...]
-    </div >
-    <div class="slide>
+    </div>
+    <div class="slide">
       [...]
-    </div >
+    </div>
   </div>
 </div>
 ```
