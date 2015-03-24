@@ -1,4 +1,4 @@
-En cas d'anomalie(s) sur les maquettes HTML, les précisions suivantes sont essentielles :
+En cas d'anomalie(s), pour être efficace, les précisions suivantes sont essentielles :
 
 - La/les pages concernées
 - Le(s) navigateurs utilisés pour reproduire, si nécessaire.
