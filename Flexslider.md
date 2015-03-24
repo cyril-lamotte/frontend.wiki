@@ -39,17 +39,21 @@
 ## JavaScript
 
 ```js
-// Carousel
-// http://www.woothemes.com/flexslider/
-$('.flexslider').flexslider({
-  animation: 'slide',
-  animationLoop: false,
-  smoothHeight: true,
-  slideshow: false,
-  animationSpeed: 500,
-  controlNav: true,
-  prevText: 'Précédent',
-  nextText: 'Suivant'
+$(window).load(function() {
+
+  // Carousel
+  // http://www.woothemes.com/flexslider/
+  $('.flexslider').flexslider({
+    animation: 'slide',
+    animationLoop: false,
+    smoothHeight: true,
+    slideshow: false,
+    animationSpeed: 500,
+    controlNav: true,
+    prevText: 'Précédent',
+    nextText: 'Suivant'
+  });
+
 });
 ```
 
