@@ -54,7 +54,7 @@ Scrollers            | [Custom scroller](http://manos.malihu.gr/jquery-custom-co
 Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296), [[Plugin jQuery : Datepicker]], [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 Interactions         | [Kibo - Gestion du clavier](https://github.com/marquete/kibo), [Hammer.js - Gestion des 'gestures'](http://eightmedia.github.io/hammer.js/)
 Navitation           | [Menu responsive](http://responsive-nav.com/)
-Pops / Sliders       | [[Colorbox]], [[position()]], [[Sliders]], [[Afficher un panneau avec un bouton]]
+Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]], [[Afficher un panneau avec un bouton]]
 
 
 
