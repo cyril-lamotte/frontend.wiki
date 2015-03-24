@@ -20,7 +20,7 @@
 ```html
 <div class="flexslider">
   <div class="slides">
-    <div class="slide>
+    <div class="slide">
       [...]
     </div>
     <div class="slide">
