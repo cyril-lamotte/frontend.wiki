@@ -19,17 +19,14 @@
 
 ```html
 <div class="flexslider">
-  <ul class="slides">
-    <li>
+  <div class="slides">
+    <div class="slide>
       [...]
-    </li>
-    <li>
+    </div >
+    <div class="slide>
       [...]
-    </li>
-    <li>
-      [...]
-    </li>
-  </ul>
+    </div >
+  </div>
 </div>
 ```
 
@@ -44,12 +41,16 @@ $(window).load(function() {
   // Carousel
   // http://www.woothemes.com/flexslider/
   $('.flexslider').flexslider({
+    selector: ".slides > div",
     animation: 'slide',
     animationLoop: false,
     smoothHeight: true,
     slideshow: false,
     animationSpeed: 500,
     controlNav: true,
+    directionNav: true,
+    itemWidth: 280,
+    itemMargin: 15,
     prevText: 'Précédent',
     nextText: 'Suivant'
   });
