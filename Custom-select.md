@@ -4,30 +4,15 @@
 <script src="assets/js/plugins/jquery.customselect.js"></script>
 ```
 
-```html
-<select [...] class="custom">[...]</select>
-```
-
-> SCSS : _form-custom-select.scss
+> [SCSS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/common/_form-custom-select.scss)
 
 
 
 ## Markup
 
 ```html
-<div class="flexslider">
-  <div class="slides">
-    <div class="slide">
-      [...]
-    </div>
-    <div class="slide">
-      [...]
-    </div>
-  </div>
-</div>
+<select [...] class="custom">[...]</select>
 ```
-
-> Des `div` aussi peuvent être utilisés à la place d'un `ul li`
 
 
 ## JavaScript
