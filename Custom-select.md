@@ -21,7 +21,7 @@
 $(document).ready(function() {
 
   // Custom select
-  $('select.custom').customSelect();
+  $('select:not([multiple])').customSelect();
 
 });
 ```
