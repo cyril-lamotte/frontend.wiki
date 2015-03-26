@@ -141,6 +141,21 @@ function theme_links__locale_block(&$vars) {
   }
 ```
 
+## Insérer un CSS ou un JS
+
+```php
+drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700', array('type' => 'external'));
+```
+
+```php
+  // Add JS for frontpage
+  if( ($is_front) ) {
+    drupal_add_js( path_to_theme() .'/assets/js/domready-home.js', array(
+      'scope' => 'footer',
+      'group' => '100'
+    ));
+  }
+```
 
 ## Style des onglets
 
