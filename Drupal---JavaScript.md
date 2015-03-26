@@ -1,3 +1,5 @@
+## JavaScript inclusion order
+
 ```php
 function template_js_alter(&$javascript) {
 
@@ -10,4 +12,16 @@ function template_js_alter(&$javascript) {
   $javascript[path_to_theme() .'/assets/js/domready.js']['scope'] = 'footer';
 
 }
+```
+
+## Insert JavaScript
+
+```php
+  // Add JS for frontpage
+  if( ($is_front) ) {
+    drupal_add_js( path_to_theme() .'/assets/js/domready-home.js', array(
+      'scope' => 'footer',
+      'group' => '100'
+    ));
+  }
 ```
