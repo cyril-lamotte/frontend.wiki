@@ -157,6 +157,25 @@ drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700
   }
 ```
 
+
+## Ordre des JS
+
+```php
+function snct_js_alter(&$javascript) {
+
+  // Modernizr should be the first loaded script
+  $javascript[path_to_theme() .'/assets/js/lib/modernizr.js']['group'] = -500;
+
+  // Move JS to bottom for frontend performances
+  $javascript[path_to_theme() .'/assets/js/plugins/jquery.flexslider-min.js']['scope'] = 'footer';
+  $javascript[path_to_theme() .'/assets/js/functions.js']['scope'] = 'footer';
+  $javascript[path_to_theme() .'/assets/js/domready.js']['scope'] = 'footer';
+
+}
+```
+
+
+
 ## Style des onglets
 
 > [_admin-tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/drupal/_admin-tabs.scss)
@@ -166,3 +185,5 @@ drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
+
+
