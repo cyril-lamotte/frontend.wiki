@@ -161,7 +161,7 @@ drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700
 ## Ordre des JS
 
 ```php
-function snct_js_alter(&$javascript) {
+function template_js_alter(&$javascript) {
 
   // Modernizr should be the first loaded script
   $javascript[path_to_theme() .'/assets/js/lib/modernizr.js']['group'] = -500;
