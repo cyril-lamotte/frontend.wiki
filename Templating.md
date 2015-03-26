@@ -1,6 +1,6 @@
 * [Générer une liste de liens](Drupal   Générer une liste de liens)
 * [Page 404](Drupal   Page 404)
-* [JavaScript](Drupal - JavaScript)
+* [JavaScript](Drupal---JavaScript)
 
 ## Hooks
 
