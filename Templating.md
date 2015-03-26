@@ -1,5 +1,6 @@
 * [Générer une liste de liens](Drupal   Générer une liste de liens)
 * [Page 404](Drupal   Page 404)
+* [JavaScript](Drupal - JavaScript)
 
 ## Hooks
 
@@ -82,7 +83,6 @@ print l($logoImg, $base_url,
 // Display search form
 $block = module_invoke('search', 'block_view');
 print render($block['content']);
-
 ```
 
 
@@ -141,39 +141,11 @@ function theme_links__locale_block(&$vars) {
   }
 ```
 
-## Insérer un CSS ou un JS
+## Insert CSS
 
 ```php
 drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700', array('type' => 'external'));
 ```
-
-```php
-  // Add JS for frontpage
-  if( ($is_front) ) {
-    drupal_add_js( path_to_theme() .'/assets/js/domready-home.js', array(
-      'scope' => 'footer',
-      'group' => '100'
-    ));
-  }
-```
-
-
-## Ordre des JS
-
-```php
-function template_js_alter(&$javascript) {
-
-  // Modernizr should be the first loaded script
-  $javascript[path_to_theme() .'/assets/js/lib/modernizr.js']['group'] = -500;
-
-  // Move JS to bottom for frontend performances
-  $javascript[path_to_theme() .'/assets/js/plugins/jquery.flexslider-min.js']['scope'] = 'footer';
-  $javascript[path_to_theme() .'/assets/js/functions.js']['scope'] = 'footer';
-  $javascript[path_to_theme() .'/assets/js/domready.js']['scope'] = 'footer';
-
-}
-```
-
 
 
 ## Style des onglets
