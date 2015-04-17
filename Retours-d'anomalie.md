@@ -1,10 +1,11 @@
-En cas d'anomalie(s), pour être efficace, les précisions suivantes sont essentielles :
+**En cas d'anomalie(s)**, indiquez les informations suivantes :
 
 - La/les pages concernées
 - Le(s) navigateurs utilisés pour reproduire, si nécessaire.
 - Scénario pour reproduire l'anomalie, si nécessaire.
 - Indiquer le constat, puis l'action corrective
 - Joindre une copie d'écran si possible
+
 
 **Exemple :**
 
