@@ -1,4 +1,4 @@
-**En cas d'anomalie(s)**, indiquez les informations suivantes :
+**En cas d'anomalie(s)**, indiquer les informations suivantes :
 
 - La/les pages concernées
 - Le(s) navigateurs utilisés pour reproduire, si nécessaire.
