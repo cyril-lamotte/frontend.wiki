@@ -1,4 +1,4 @@
-# Taches
+## Taches
 
 - Mettre en place le versionning
 - Mettre à jour le README.md
@@ -9,7 +9,7 @@
 - Produire le layout de base
 - Produire un [[favicon]]
 
-# Contrôles
+## Contrôles
 
 - Controle W3C
 - Controler affichage de l'impression
