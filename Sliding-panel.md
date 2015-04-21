@@ -16,7 +16,6 @@
    slidingPanel
 ----------------------------------------------------------------------------- */
 
-/*
 var slidingPanel = function(options) {
 
   // Default options
