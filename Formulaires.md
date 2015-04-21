@@ -1,23 +1,3 @@
-
-## Template "recherche"
-
-```html
-<div class="form-search" role="search">
-  <form action="#" method="post">
-
-    <div class="form-row">
-      <label for="search">Rechercher</label>
-      <input type="text" name="search" id="search" placeholder="Mots-clés" value="" />
-      <input type="submit" class="btn" title="Lancer la recherche" value="Ok" />
-    </div>
-
-  </form>
-</div><!--/form-search-->
-```
-
-
-***
-
 ## Types de champs
 
 ### Text
