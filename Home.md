@@ -31,7 +31,7 @@ Responsive Design    | [[Passer un tableau de mise en page sur 1 colonne]], [Plu
 
 Domaine              | Documentations
 ---------------------|---------------
-Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]]
+Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]], [[Cocher toutes les checkbox]]
 
 
 ## Composants UI
