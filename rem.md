@@ -15,4 +15,4 @@ p {
 }
 ```
 
-> Compatibilité : IE9+
+> Compatibilité : IE9+ http://caniuse.com/#search=rem
