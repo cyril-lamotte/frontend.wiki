@@ -35,6 +35,11 @@ $.fn.movingLabel = function() {
     var $label = $(this);
     var $input = $label.next();
 
+    // Move focus on load if the field isn't empty
+    if( $input.val() ) {
+      $label.addClass('moving-label-focus');
+    }
+
     // Focus on input
     $input.focus(function (event) {
       $label.addClass('moving-label-focus');
