@@ -151,12 +151,11 @@ drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700
 
 ## Style des onglets
 
-> [_admin-tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/drupal/_admin-tabs.scss)
+> [_admin-tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/drupal/_tabs.scss)
 
 
 
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
-
 
