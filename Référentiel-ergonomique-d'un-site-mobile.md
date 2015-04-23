@@ -1,12 +1,12 @@
 
 ## Liens
 
-### Chaque élément cliquable a-t-il une dimension suffisante ?
+### Chaque élément cliquable a-t-il une largeur suffisante ?
 
 Tests :
 - La largeur de l'élément est d'au moins 72px (1 inch).
 
-> Source : [Finger friendly design](http://www.smashingmagazine.com/2012/02/21/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/)
+> Idéalement, les éléments cliquable devrait avoir une largeur supérieure à celle d'un pouce. Source : [Finger friendly design](http://www.smashingmagazine.com/2012/02/21/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/)
 
 
 ## Présentation
