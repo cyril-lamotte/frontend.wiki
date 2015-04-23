@@ -14,8 +14,8 @@ Tests :
 ### L'interface est-elle légère ?
 
 Tests :
-- Le nombre d'image affichées est limité
-- Les contenus non-essentiels sont masqués
+- Le nombre d'images affichées est limité.
+- Les contenus non-essentiels sont masqués.
 
 
 ### Les contrastes de couleurs sont-ils suffisants ?
@@ -31,8 +31,8 @@ Test :
 ### Un menu de navigation est-il présent en haut de la page ?
 
 Tests :
-- Un menu de navigation est directement visible en haut de la page
-- Un menu de navigation est activable via un bouton visible en haut de la page
+- Un menu de navigation est directement visible en haut de la page.
+- Un menu de navigation est activable via un bouton visible en haut de la page.
 
 ### Un champ de recherche est-il présent en haut de la page ?
 
