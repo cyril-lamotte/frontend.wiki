@@ -1,6 +1,6 @@
 ## HTML
 
-> [[Guidelines HTML]] / [[Guidelines Accessibilité]]
+> [[Guidelines HTML]] / :wheelchair: [[Guidelines Accessibilité]]
 
 Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
@@ -12,7 +12,7 @@ Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://p
 
 ## CSS
 
-> [[Guidelines CSS]] / :wheelchair: [[Guidelines Responsive Design]]
+> [[Guidelines CSS]] / [[Guidelines Responsive Design]]
 
 Domaine              | Documentations
 ---------------------|---------------
