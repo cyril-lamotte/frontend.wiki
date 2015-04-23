@@ -1,4 +1,4 @@
-// Faire un plugin
+:soon: Faire un plugin
 
 ```html
 <button id="pop-trigger" data-pop-panel="pop-panel-alerts">
