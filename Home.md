@@ -91,10 +91,8 @@ Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.co
 
 ## Ergonomie
 
+* [[Ergonomie d'un site mobile]]
 * [[CRUD]]
 * [[Carousel et alternatives]]
 * [[Formulaire de contact]]
 * [[Filtres]]
-
-
-* [Finger friendly design](http://www.smashingmagazine.com/2012/02/21/finger-friendly-design-ideal-mobile-touchscreen-target-sizes/)
