@@ -12,7 +12,7 @@ Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://p
 
 ## CSS
 
-> [[Guidelines CSS]] / [[Guidelines Responsive Design]]
+> [[Guidelines CSS]] / :wheelchair: [[Guidelines Responsive Design]]
 
 Domaine              | Documentations
 ---------------------|---------------
