@@ -32,7 +32,7 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 ## SASS
 
-Voir [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/ui/_skip-links.scss)
+Voir [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/components/_skip-links.scss)
 
 ## CSS
 
