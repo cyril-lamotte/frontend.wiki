@@ -9,10 +9,13 @@ Internet Explorer | 8+
 Safari (Mobile)   | iOS 7+
 Android           | 2.3+
 
-* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201401-201412)
+* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201501-201505)
 * [Part de marché des versions d'android](https://developer.android.com/about/dashboards/index.html)
 
+
 > Les navigateur modernes (Firefox, Chrome, IE11) se mettent désormais à jour automatiquement de façon transparente pour l'utilisateur, c'est pourquoi le périmètre ne s’étend qu'à la dernière version stable.
+
+> Politique de support de Microsoft pour Internet Explorer : https://support.microsoft.com/fr-fr/gp/microsoft-internet-explorer
 
 ## Degrés de support des navigateurs
 
