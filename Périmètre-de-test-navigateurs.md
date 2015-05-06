@@ -6,7 +6,7 @@ Chrome            | Dernière version stable
 Firefox           | Dernière version stable
 Safari (Mac)      | Dernière version stable
 Internet Explorer | 8+
-Safari (Mobile)   | iOS 7+
+Safari (Mobile)   | iOS 8+
 Android           | 2.3+
 
 * [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201501-201505)
