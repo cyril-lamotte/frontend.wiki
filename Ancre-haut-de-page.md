@@ -4,8 +4,11 @@
 ## HTML
 
 ```html
-<a name="top"></a>
+<a name="top">&nbsp;</a>
 ```
+
+> L'ancre vide ne fonctionne pas sur iPad
+
 
 ```html
 <!--Back to top button-->
