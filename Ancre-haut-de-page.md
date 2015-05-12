@@ -25,10 +25,12 @@
 ## JavaScript
 
 ```js
-/* -----------------------------------------------------------------------------
-   Back to top
------------------------------------------------------------------------------ */
-
+/**
+ * Display "Back to top" button when scrolling
+ * @param {object} options - Settings
+ * @param {jQuery object} target - Trigger
+ * @param {int} threshold - Scrolltop before showing
+ */
 var backToTop = function(options) {
 
   // Defaults options
@@ -64,10 +66,9 @@ $(document).ready(function() {
 
   // Back to top link
   backToTop({
-    target: $('a.top'),
+    target: $('#back-to-top'),
     threshold: 200
   });
 
 });
-
 ```
