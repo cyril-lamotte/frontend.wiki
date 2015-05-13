@@ -8,7 +8,7 @@
 * [jQuery](#jquery)
 * [Drupal](#drupal)
 * [Ergonomie](#ergonomie)
-* [Bug fixes / Polyfills](#bug-fixes-polyfills)
+* [Bug fixes / Polyfills](#bug-fixes--polyfills)
 * [Workflow](#workflow)
 
 
