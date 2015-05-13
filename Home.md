@@ -1,8 +1,16 @@
 
+## Sommaire
+
 * [HTML](#html)
 * [CSS](#css)
 * [JavaScript](#javascript)
 * [Composants UI](#composants-ui)
+* [jQuery](#jquery)
+* [Drupal](#drupal)
+* [Ergonomie](#ergonomie)
+* [Bug fixes / Polyfills](#bug-fixes-polyfills)
+* [Workflow](#workflow)
+
 
 ## HTML
 
@@ -67,12 +75,8 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [[Drush]], [[Templating]], [[JavaScript avec Drupal]]
+Theming              | [[Drush]], [[Templating]], [[JavaScript avec Drupal]], [[MySQL]]
 
-
-## MySQl
-
-* [[MySQL]]
 
 ## Workflow
 
