@@ -1,6 +1,8 @@
 
-* [HTML](#HTML)
-* [CSS](#CSS)
+* [HTML](#html)
+* [CSS](#css)
+* [JavaScript](#javascript)
+* [Composants UI](#composants-ui)
 
 ## HTML
 
