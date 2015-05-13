@@ -8,7 +8,7 @@ input::-webkit-inner-spin-button {
 }
 
 input[type='number'] {
-  -moz-appearance:textfield;
+  -moz-appearance: textfield;
 }
 
 input::-webkit-outer-spin-button,
