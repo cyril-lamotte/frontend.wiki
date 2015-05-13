@@ -1,4 +1,4 @@
 
 ```js
-npm install jsdoc
+npm install -g jsdoc
 ```
