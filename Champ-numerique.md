@@ -17,5 +17,4 @@ input::-webkit-inner-spin-button {
 }
 ```
 
-En cas de problème,
-L'utilisation de `<input type="tel">` ne provoque pas l'affichage de flèche.
+> En cas de problème, l'utilisation de `<input type="tel">` ne provoque pas l'affichage de flèche.
