@@ -12,10 +12,18 @@
 ## JavaScript
 
 ```js
-/* -----------------------------------------------------------------------------
-   slidingPanel
------------------------------------------------------------------------------ */
-
+/**
+ * Toggle side panel for mobile navigation
+ * @param {object} options - Settings
+ * @param {string} options.prefix='sliding-panel-' - Classes prefix
+ * @param {int} options.duration=300 - Slide effect duration
+ * @param {object} options.trigger=$('#sliding-panel-trigger') - Trigger's jQuery object
+ * @param {object} options.panel=$('.sliding-panel') - Panel's jQuery object
+ * @param {object} options.wrapper=$('.wrapper') - Site wrapper's jQuery object
+ * @param {bool} options.overlay=false - If true, adds an overlay when panel is opened
+ * @param {string} options.position='right' - Position of the panel
+ * @param {bool} options.wrapperSlide=true - If true, wrapper will slide too
+ */
 var slidingPanel = function(options) {
 
   // Default options
@@ -174,9 +182,14 @@ var slidingPanel = function(options) {
 
     // Slide Menu
     o.panel
-      .animate( o.cssPanelPositionClosed, o.duration)
-      .removeClass(o.prefix +'-is-expanded')
-      .attr('aria-hidden', 'true');
+      .animate( o.cssPanelPositionClosed, o.duration, function() {
+
+        o.panel.removeClass(o.prefix +'-is-expanded');
+        o.panel.attr('aria-hidden', 'true');
+
+      });
+
+
 
     // Slide Site
     if( o.wrapperSlide ) {
@@ -208,10 +221,7 @@ var slidingPanel = function(options) {
 
 ```js
 // Sliding Panel
-slidingPanel({
-  wrapper: $('#pagecontent'),
-  panelOffset: 170,
-});
+slidingPanel();
 ```
 
 ```css
@@ -234,7 +244,7 @@ slidingPanel({
     top: 0;
     bottom: 0;
     padding: 0;
-    width: 170px !important; // = panelOffset setting * -1
+    width: 170px !important; // = panelOffset setting * 1
     z-index: 9999;
     overflow: auto;
 
