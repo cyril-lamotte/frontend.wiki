@@ -48,7 +48,7 @@ $.fn.fixedElement = function (options) {
 $(document).ready(function() {
   $('.exemple').fixedElement({
     yOffset: 0,
-   follow: $('.content')
+    follow: $('.content')
   });
 });
 ```
