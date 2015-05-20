@@ -22,6 +22,17 @@ $.fn.fixedElement = function (options) {
       $fixed.removeClass('fixed-element');
     }
 
+
+    // Fixed offset limit
+    offsetLimit = options.hideOnSameScroll.offset().top + options.hideOnSameScroll[0].getBoundingClientRect().height;
+    fixedOffsetBottom = $fixed.offset().top + $fixed[0].getBoundingClientRect().height;
+
+    if( fixedOffsetBottom > offsetLimit )
+    {
+      $fixed.removeClass('fixed-element');
+    }
+
+
   });
 
 };
@@ -32,7 +43,8 @@ $.fn.fixedElement = function (options) {
 ```js
 $(document).ready(function() {
   $('.exemple').fixedElement({
-    yOffset: -39
+    yOffset: 0,
+   hideOnSameScroll: $('.content')
   });
 });
 ```
