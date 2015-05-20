@@ -1,15 +1,19 @@
 ## Plugin
 
 ```js
-/* -----------------------------------------------------------------------------
-   Fixed element
------------------------------------------------------------------------------ */
-
+/**
+ * Targeted element will be fixed while scrolling
+ * @param {object} options
+ * @param {object} options.yOffset - Vertical offset
+ * @param {object} options.follow - jQuery Object to follow
+ */
 $.fn.fixedElement = function (options) {
 
   var $fixed = $(this);
   if (!$fixed.length) return;
   var fixedOffset = $fixed.offset().top;
+  var followOffset = 0;
+  var fixedOffsetBottom = 0;
 
   $(window).scroll(function () {
 
@@ -24,10 +28,10 @@ $.fn.fixedElement = function (options) {
 
 
     // Fixed offset limit
-    offsetLimit = options.hideOnSameScroll.offset().top + options.hideOnSameScroll[0].getBoundingClientRect().height;
-    fixedOffsetBottom = $fixed.offset().top + $fixed[0].getBoundingClientRect().height;
+    followOffset = options.follow .offset().top + options.follow [0].getBoundingClientRect().height;
+    fixedOffsetBottom = fixedOffset + $fixed[0].getBoundingClientRect().height;
 
-    if( fixedOffsetBottom > offsetLimit )
+    if( fixedOffsetBottom > followOffset )
     {
       $fixed.removeClass('fixed-element');
     }
@@ -44,7 +48,7 @@ $.fn.fixedElement = function (options) {
 $(document).ready(function() {
   $('.exemple').fixedElement({
     yOffset: 0,
-   hideOnSameScroll: $('.content')
+   follow: $('.content')
   });
 });
 ```
