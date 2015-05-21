@@ -9,7 +9,7 @@
 
 ## Clearfix
 
-(avec :after / display: table...)
+> avec :after / display: table...
 
 ```scss
 @include pie-clearfix;
