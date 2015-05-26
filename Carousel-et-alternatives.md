@@ -1,4 +1,4 @@
-### Inconvénients des carousels
+### Inconvénients du carousel
 
 - Ralentis l'interface (Mauvais pour le SEO)
 - Le taux de clic est très faible, et essentiellement le premier slide.
