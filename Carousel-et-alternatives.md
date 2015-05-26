@@ -1,7 +1,7 @@
 
-![Grille de contenu 1](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/carousel-alternative--grid)
+![Grille de contenu 1](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/carousel-alternative--grid.png)
 
-![Grille de contenu 2](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/carousel-alternative--grid-2)
+![Grille de contenu 2](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/carousel-alternative--grid-2.png)
 
 
 ### Inconvénients
