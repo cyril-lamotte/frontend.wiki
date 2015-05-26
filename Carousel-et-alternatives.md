@@ -1,5 +1,11 @@
 
+Les grilles de contenus sont de bonnes alternatives; légères, toute l'information est visible dans le même écran sans attente.
+
+Exemple 1 :
+
 ![Grille de contenu 1](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/carousel-alternative--grid.png)
+
+Exemple 1 :
 
 ![Grille de contenu 2](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/mockups/carousel-alternative--grid-2.png)
 
