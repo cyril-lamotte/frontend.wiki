@@ -1,4 +1,6 @@
 
+### Grille de contenus
+
 Les grilles de contenus sont de bonnes alternatives; légères, toute l'information est visible dans le même écran sans attente.
 
 Exemple 1 :
