@@ -2,6 +2,7 @@
 
 - Définir le [[Périmètre de test navigateurs]]
 - Définir le périmètre de production
+- Définir les outils (SASS...)
 - Estimer la charge
 
 ## Taches
