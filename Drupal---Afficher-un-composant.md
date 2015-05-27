@@ -35,7 +35,7 @@ print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home',
 
 
 
-## Afficher une image
+## Image
 
 ```php
 // Display image
