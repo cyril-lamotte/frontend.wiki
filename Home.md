@@ -7,9 +7,9 @@
 * [Composants UI](#composants-ui)
 * [jQuery](#jquery)
 * [Drupal](#drupal)
-* [Ergonomie](#ergonomie)
-* [Bug fixes / Polyfills](#bug-fixes--polyfills)
 * [Workflow](#workflow)
+* [Bug fixes / Polyfills](#bug-fixes--polyfills)
+* [Ergonomie](#ergonomie)
 
 
 ## HTML
