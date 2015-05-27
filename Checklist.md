@@ -1,6 +1,6 @@
 ## Avant
 
-- Définir le [[Périmètre-de-test-navigateurs]]
+- Définir le [[Périmètre de test navigateurs]]
 - Définir le périmètre de production
 - Estimer la charge
 
