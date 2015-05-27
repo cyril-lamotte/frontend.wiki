@@ -2,6 +2,8 @@
 * [Page 404](Drupal   Page 404)
 * [JavaScript](Drupal---JavaScript)
 
+
+
 ## Hooks
 
 ```php
@@ -32,6 +34,16 @@ theme_links__locale_block(&$vars) {}
 print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home', 'title' => 'Accueil')));
 ```
 
+
+## Afficher une région
+
+```php
+<?php
+  // Display "top" region
+  print render($page['top']);
+?>
+```
+
 ## Afficher un block
 
 ```php
@@ -40,15 +52,13 @@ $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
 ```
 
-## Afficher un menu
+## Afficher un block
 
 ```php
-// Display menu
-$menu = menu_navigation_links('user-menu');
-print theme('links__user_menu', array('links' => $menu, 'attributes' => array('class' => 'menu')));
+// Display block 
+$block = module_invoke('views', 'block_view', '[block-name]');
+print render($block['content']);
 ```
-
-ou 
 
 ```php
 // Display menu
@@ -158,4 +168,3 @@ drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
-
