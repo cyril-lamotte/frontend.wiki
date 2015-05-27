@@ -1,7 +1,7 @@
 * [Générer une liste de liens](Drupal   Générer une liste de liens)
 * [Page 404](Drupal   Page 404)
 * [JavaScript](Drupal---JavaScript)
-
+* [[Drupal - Afficher un composant]]
 
 
 ## Hooks
@@ -26,75 +26,6 @@ theme_links__locale_block(&$vars) {}
 * [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
 * [Styleguide](https://www.drupal.org/documentation/modules/styleguide)
 
-
-##  Afficher un lien `l()`
-
-```php
-// Lien
-print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home', 'title' => 'Accueil')));
-```
-
-
-## Afficher une région
-
-```php
-<?php
-  // Display "top" region
-  print render($page['top']);
-?>
-```
-
-## Afficher un block
-
-```php
-// Display block 
-$block = module_invoke('views', 'block_view', '[block-name]');
-print render($block['content']);
-```
-
-## Afficher un block
-
-```php
-// Display block 
-$block = module_invoke('views', 'block_view', '[block-name]');
-print render($block['content']);
-```
-
-```php
-// Display menu
-$menu_tree = menu_tree_output( menu_tree_all_data('menu-espace-personnel') );
-print drupal_render($menu_tree);
-```
-
-## Afficher une image
-
-```php
-// Display image
-$logoImg = theme_image(array(
-  'path' => path_to_theme() .'/assets/img/image.png',
-  'alt'  => t('Lorem ipsum'),
-  'title'  => t('Lorem ipsum')
-));
-
-print l($logoImg, $base_url,
-  array(
-    'html' => true,
-    'attributes' => array(
-      'class' => 'nav-home'
-    )
-  )
-);
-```
-
-## Afficher le formulaire de recherche
-
-> Note : Tous les utilisateurs doivent avoir la permission "Utiliser la recherche" /fr#overlay=fr/admin/people/permissions
-
-```php
-// Display search form
-$block = module_invoke('search', 'block_view');
-print render($block['content']);
-```
 
 
 ## template.php
@@ -133,6 +64,17 @@ function theme_links__locale_block(&$vars) {
   return $content;
 }
 ```
+
+## Afficher le formulaire de recherche
+
+> Note : Tous les utilisateurs doivent avoir la permission "Utiliser la recherche" /fr#overlay=fr/admin/people/permissions
+
+```php
+// Display search form
+$block = module_invoke('search', 'block_view');
+print render($block['content']);
+```
+
 
 ### Afficher un `<button>` à la place d'un `input`
 
