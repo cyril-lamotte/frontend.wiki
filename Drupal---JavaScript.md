@@ -19,7 +19,7 @@ function template_js_alter(&$javascript) {
 }
 ```
 
-## Insert JavaScript
+## Insérer un JavaScript à partir d'un template
 
 ```php
   // Add JS for frontpage
