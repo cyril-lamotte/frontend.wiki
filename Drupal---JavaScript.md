@@ -1,6 +1,10 @@
 ## Ordre d'inclusion
 
 ```php
+/**
+ * Implements hook_js_alter().
+ * Change JS inclusion order
+ */
 function template_js_alter(&$javascript) {
 
   // Modernizr should be the first loaded script
