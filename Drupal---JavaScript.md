@@ -22,11 +22,11 @@ function template_js_alter(&$javascript) {
 ## Insérer un JavaScript à partir d'un template
 
 ```php
-  // Add JS for frontpage
-  if( ($is_front) ) {
-    drupal_add_js( path_to_theme() .'/assets/js/domready-home.js', array(
-      'scope' => 'footer',
-      'group' => '100'
-    ));
-  }
+// Add JS for frontpage
+if( ($is_front) ) {
+  drupal_add_js( path_to_theme() .'/assets/js/domready-home.js', array(
+    'scope' => 'footer',
+    'group' => '100'
+  ));
+}
 ```
