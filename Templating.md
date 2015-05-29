@@ -1,7 +1,15 @@
+## Snippets
+
 * [Générer une liste de liens](Drupal---Générer une liste de liens)
 * [Page 404](Drupal---Page 404)
 * [JavaScript](Drupal---JavaScript)
 * [Afficher un composant](Drupal---Afficher un composant)
+
+## Récupérer le chemin du sous-thème
+
+```php
+drupal_get_path('theme', 'my_theme')
+```
 
 
 ## Hooks
@@ -15,16 +23,6 @@ theme_form_user_login_block_alter(&$form, &$form_state, $form_id) {}
 // Alter locale links
 theme_links__locale_block(&$vars) {}
 ```
-
-
-
-
-## Ressources
-
-* [Tools, best practices and conventions](https://www.drupal.org/node/341707)
-* [Community Documentation](https://www.drupal.org/documentation/theme)
-* [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
-* [Styleguide](https://www.drupal.org/documentation/modules/styleguide)
 
 
 
@@ -110,3 +108,10 @@ drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
+
+## Ressources
+
+* [Tools, best practices and conventions](https://www.drupal.org/node/341707)
+* [Community Documentation](https://www.drupal.org/documentation/theme)
+* [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
+* [Styleguide](https://www.drupal.org/documentation/modules/styleguide)
