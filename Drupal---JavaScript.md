@@ -1,4 +1,4 @@
-## JavaScript inclusion order
+## Ordre d'inclusion
 
 ```php
 function template_js_alter(&$javascript) {
@@ -7,8 +7,9 @@ function template_js_alter(&$javascript) {
   $javascript[path_to_theme() .'/assets/js/lib/modernizr.js']['group'] = -500;
 
   // Move JS to bottom for frontend performances
-  $javascript[path_to_theme() .'/assets/js/plugins/jquery.flexslider-min.js']['scope'] = 'footer';
-  $javascript[path_to_theme() .'/assets/js/functions.js']['scope'] = 'footer';
+  $javascript['//netdna.bootstrapcdn.com/bootstrap/3.0.2/js/bootstrap.js']['scope'] = 'footer';
+  $javascript[path_to_theme() .'/assets/js/app.js']['scope'] = 'footer';
+  $javascript[path_to_theme() .'/assets/js/app.ui.js']['scope'] = 'footer';
   $javascript[path_to_theme() .'/assets/js/domready.js']['scope'] = 'footer';
 
 }
