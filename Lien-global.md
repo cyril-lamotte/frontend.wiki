@@ -9,24 +9,25 @@ Insérer la classe `global-link` sur le parent qui deviendra cliquable et `ref-l
 ```
 
 ```js
-/* -----------------------------------------------------------------------------
-   Globals links
------------------------------------------------------------------------------ */
+/**
+ * Makes parent clickable
+ * @param {object} $parent - Cliquable parent
+ */
+app.ui.blockLink = function($parent) {
 
-var globalLink = function() {
+  // Active link on clic on the parent
+  $parent.addClass('block-link').click(function(event) {
 
-  $('div.global-link').click(function(event) {
+    $(this).find('a').first().trigger('click');
 
-    $(this).find('a.ref-link').trigger('click');
-
-  }).find('a.ref-link').click(function(event) {
+  }).find('a').click(function(event) {
 
     event.stopPropagation();
     location.href = $(this).attr('href');
 
   }).bind('focus blur', function() {
-    $(this).parents('div.global-link').toggleClass('global-link-focus');
+    $(this).parents('div.block-link').toggleClass('block-link-focus');
   });
 
-}
+};
 ```
