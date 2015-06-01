@@ -1,10 +1,8 @@
 ## Activer un lien en cliquant sur un div parent.
 
-Insérer la classe `global-link` sur le parent qui deviendra cliquable et `ref-link` sur le lien de référence.
-
 ```html
-<div class="global-link">
-  <a href="#" class="ref-link>Lorem ipsum</a>
+<div>
+  <a href="#">Lorem ipsum</a>
 </div>
 ```
 
@@ -30,4 +28,8 @@ app.ui.blockLink = function($parent) {
   });
 
 };
+```
+
+```js
+app.ui.blockLink( $('div.news-inner') );
 ```
