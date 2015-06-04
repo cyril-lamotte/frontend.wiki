@@ -92,6 +92,15 @@
 }
 ```
 
-
+```sass
+a {
+  @include animation-name('anchor-arrow');
+  @include animation-duration(600ms);
+  @include animation-timing-function(ease-out);
+  @include animation-direction(alternate);
+  @include animation-iteration-count(infinite);
+  @include animation-fill-mode(backwards);
+}
+```
 
 
