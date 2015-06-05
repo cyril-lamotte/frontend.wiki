@@ -4,4 +4,5 @@ Ce procédé **n'est pas non-conforme** au yeux du RGAA, mais est assez désastr
 
 > Dans certains cas précis, il peut être justifié. Ex: Sur google ou le champ de recherche est le contenu principal de la page.
 
+
 > Source : Jean-Pierre Vilain, Liste GTA
