@@ -14,7 +14,6 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 * Apparition à la tabulation : [BBC.co.uk](http://www.bbc.co.uk)
 * Mise en avant des zones : [eafra.eu](http://eafra.eu)
-* [Tester les liens d'évitement](http://cyril-lamotte.github.io/framework/components/skip-links/)
 
 
 ## HTML
