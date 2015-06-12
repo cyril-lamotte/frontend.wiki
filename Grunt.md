@@ -14,6 +14,9 @@ npm install <plugin-name> --save-dev
 ```
 
 ```node
+// Installer les plugins
+npm install
+
 // Installer grunt localement
 npm install grunt --save-dev
 
