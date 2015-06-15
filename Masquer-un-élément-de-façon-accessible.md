@@ -1,3 +1,4 @@
+Utiliser cette technique pour laisser un contenu accessible aux lecteurs d'écran mais invisible à l'écran (Exemple: Label masqué).
 
 > Yahoo! method : https://developer.yahoo.com/blogs/ydn/clip-hidden-content-better-accessibility-53456.html
 
