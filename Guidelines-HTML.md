@@ -42,26 +42,7 @@ entourées de guillemets doubles.
 
 ### Formulaires
 
-* Chaque champ de formulaire est associé à une étiquette (qui peut-être masquée de façon accessible).
-
-```html
-<label for="id" class="visually-hidden">Label</label>
-```
-
-> Yahoo! method : https://developer.yahoo.com/blogs/ydn/clip-hidden-content-better-accessibility-53456.html
-```css
-.visually-hidden {
-  position: absolute !important;
-  clip: rect(1px 1px 1px 1px); // IE6, IE7
-  clip: rect(1px, 1px, 1px, 1px);
-  padding:0 !important;
-  border:0 !important;
-  height: 1px !important;
-  width: 1px !important;
-  overflow: hidden;
-}
-```
-
+* Chaque champ de formulaire est associé à une étiquette (qui peut-être [masquée de façon accessible](Masquer un élément de façon accessible)).
 * Une balise `<form>` enveloppe chaque formulaire.
 * Les ensembles de cases à cocher / boutons radio sont rassemblés dans une balise `<fieldset>` (accompagnée de la balise `<legend>`).
 * Si un picto est utilisé comme bouton de validation, l'input type image doit être utilisé (ou `<button type="submit"` avec une balise image à l'intérieur)
