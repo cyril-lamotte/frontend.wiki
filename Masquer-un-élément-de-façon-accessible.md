@@ -1,9 +1,4 @@
 
-```html
-<label for="id" class="visually-hidden">Label</label>
-```
-
-
 > Yahoo! method : https://developer.yahoo.com/blogs/ydn/clip-hidden-content-better-accessibility-53456.html
 
 ```scss
@@ -19,4 +14,9 @@
   width: 1px !important;
   overflow: hidden;
 }
+```
+
+
+```html
+<label for="id" class="visually-hidden">Label</label>
 ```
