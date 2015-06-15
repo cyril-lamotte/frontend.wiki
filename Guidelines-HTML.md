@@ -51,7 +51,7 @@ entourées de guillemets doubles.
 
 * Aucune balise de présentation n’est utilisée (`i`, `b`, `u`, `font` etc.).
 * Aucun attribut de présentation n’est utilisé (_width_, _bgcolor_ etc.).
-* Les [[Tableaux]] de données sont structurés, et les [[Tableaux]] de mise en page sont linéarisables.
+* Les [[Tableaux de données]] sont structurés, et les tableaux de mise en page sont linéarisables.
 * La structure des titres est cohérente et pertinente, sans saut de niveau de titre
 
 * Les textes en majuscule doivent être gérés avec `text-transform : uppercase;`
