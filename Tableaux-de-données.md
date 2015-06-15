@@ -7,6 +7,7 @@ Le résumé (Un passage de texte) peut être lié avec `aria-describedby`.
 
 ```html
 <p id="table-summary-1">Lorem ipsum</p>
+
 <table [...] aria-describedby="table-summary-1">[...]</table>
 ```
 ### Un tableau possède une légende
