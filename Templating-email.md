@@ -1,6 +1,7 @@
 > Template de base : https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/email.html
 
 * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
+* [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
 * Les marges CSS en ligne `style="margin:..."` sont filtrées par _Outlook.com_ 
 * Responsive Email Framework : http://zurb.com/ink/
 
