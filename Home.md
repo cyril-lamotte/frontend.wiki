@@ -1,15 +1,9 @@
 
 ## Sommaire
 
-* [HTML](#html)
-* [CSS](#css)
-* [JavaScript](#javascript)
-* [Composants UI](#composants-ui)
-* [jQuery](#jquery)
-* [Drupal](#drupal)
-* [Workflow](#workflow)
-* [Bug fixes / Polyfills](#bug-fixes--polyfills)
-* [Ergonomie](#ergonomie)
+[HTML](#html) | [CSS](#css) |  | [Composants UI](#composants-ui) | [Drupal](#drupal)
+[JavaScript](#javascript) | [jQuery](#jquery) | [Bug fixes / Polyfills](#bug-fixes--polyfills)
+[Workflow](#workflow) | [Ergonomie](#ergonomie)
 
 
 ## HTML
