@@ -3,6 +3,7 @@
 - http://www.w3.org/TR/css3-animations/
 - http://www.w3.org/TR/css3-transforms/
 - [Caniuse CSS3 Animations](http://caniuse.com/#search=css3%20animation)
+- [CSS Animation Generator](https://coveloping.com/tools/css-animation-generator)
 
 > Note : Dans les exemples, uniquement les notations `-webkit` sont utilisées par soucis de clarté. Aujourd'hui seul le préfixe `-webkit` est encore nécessaire (en plus de la notation officielle)
 
