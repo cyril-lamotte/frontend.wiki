@@ -37,6 +37,7 @@ Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearf
 Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]], [[Checkbox & Radio CSS]]
 Performances         | [[Data URI]]
 Responsive Design    | [[Passer un tableau de mise en page sur 1 colonne]], [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps)
+Outils               | [Aspect Ratio Calculator](https://coveloping.com/tools/aspect-ratio-calculator)
 
 
 
