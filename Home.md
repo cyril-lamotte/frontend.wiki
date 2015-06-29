@@ -20,8 +20,7 @@ Domaine              | Documentations
 Docs                 | [[favicon]], [[iframe]], [[Templating email]], [[ARIA]], [[SVG]]
 Formulaire           | [[Formulaires]], [[Champ numerique]]
 Templates            | [Block](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block.html), [Lexique A-Z](https://github.com/cyril-lamotte/frontend/blob/master/snippets/lexicon.html), [Media](https://github.com/cyril-lamotte/frontend/blob/master/snippets/block--media.html), [Toolbar](https://github.com/cyril-lamotte/frontend/blob/master/snippets/toolbar.html), [Breadcrumb](https://github.com/cyril-lamotte/frontend/blob/master/snippets/breadcrumb.html), [Image map](https://github.com/cyril-lamotte/frontend/blob/master/snippets/image-map-france.html), [Filtres](https://github.com/cyril-lamotte/frontend/blob/master/snippets/filters.html), [[Pagination]], [Google Maps Generator](https://coveloping.com/tools/google-maps-generator)
-Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), 
-[Image Placekitten](http://placekitten.com/)
+Placeholders         | [Image placehold.it](http://placehold.it/) ([ex](http://placehold.it/350x150/CCCCCC.png)), [Image Placekitten](http://placekitten.com/)
 
 
 ## CSS
