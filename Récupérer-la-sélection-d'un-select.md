@@ -7,7 +7,7 @@ select.options[select.selectedIndex].text;
 select.options[select.selectedIndex].value;
 ```
 
-## Avec jQuery
+## jQuery
 
 ```js
 $('#lang-switcher').change(function() {
