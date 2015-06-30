@@ -1,5 +1,7 @@
 ## Chemin mysql
 
+> Se placer dans le répertoire de _mysql_ pour l'utiliser
+
 ```bat
 cd D:\wamp\bin\mysql\mysql5.6.17\bin
 ```
