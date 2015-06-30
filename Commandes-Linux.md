@@ -1,9 +1,4 @@
 
-## .tar des fichiers modifiés lors des dernières 24h
-```
-tar cvf xxx.tar `find ./ -type f -mtime -1 -print`
-```
-
 ## Éditer un fichier
 
 Commande | Description
@@ -29,4 +24,9 @@ find . -type f -exec chmod 664 {} \;
 ## Changer les droits de répertoires en masse
 ```
 find . -type d -exec chmod 775 {} \;
+```
+
+## .tar des fichiers modifiés lors des dernières 24h
+```
+tar cvf xxx.tar `find ./ -type f -mtime -1 -print`
 ```
