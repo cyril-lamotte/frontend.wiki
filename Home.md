@@ -1,13 +1,13 @@
 
 ## Sommaire
 
-**Intégration :** [HTML](#html) | [CSS](#css) | [Composants UI](#composants-ui)
+**Intégration :** [HTML](#html) | [CSS](#css) | [Composants UI](#composants-ui) | [Bug fixes / Polyfills](#bug-fixes--polyfills)
 
 **JavaScript :** [JavaScript](#javascript) | [jQuery](#jquery)
 
 **Développement :** [Drupal](#drupal)
 
-**Autre :** [Bug fixes / Polyfills](#bug-fixes--polyfills) | [Workflow](#workflow) | [Ergonomie](#ergonomie)
+**Autre :** [[Commandes Linux]] | [Workflow](#workflow) | [Ergonomie](#ergonomie)
 
 ***
 
