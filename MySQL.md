@@ -1,10 +1,18 @@
-## Chemin mysql
+## Chemin MySql
 
-> Se placer dans le répertoire de _mysql_ pour l'utiliser
+> Se placer dans le répertoire de _MySql_ pour l'utiliser
 
 ```bat
 cd D:\wamp\bin\mysql\mysql5.6.17\bin
 ```
+
+
+## Intégrer un dump
+
+```bat
+mysql.exe -uroot -p  [bdd_name] --default-character-set=utf8 < [dump.sql]
+```
+
 
 ## Créer une base
 
@@ -23,10 +31,4 @@ create database IF NOT EXISTS [bdd_name];
 mysqldump -uroot [bdd_name] > [dump.sql]
 ```
 
-
-## Intégrer un dump
-
-```bat
-mysql.exe -uroot -p  [bdd_name] --default-character-set=utf8 < [dump.sql]
-```
 
