@@ -1,10 +1,10 @@
 
-# Tarrer les fichiers modifiés lors des dernières 24h :
+## Tarrer les fichiers modifiés lors des dernières 24h :
 ```
 tar cvf xxx.tar `find ./ -type f -mtime -1 -print`
 ```
 
-# Éditer un fichier
+## Éditer un fichier
 
 Commande | Description
 ---------|-----------------------------------
@@ -16,17 +16,17 @@ dd       | Supprimer une ligne
 :q       | Quitter l'éditeur.
 :q!      | Forcer à quitter sans sauvegarder.
 
-# Executer un fichier sql
+## Executer un fichier sql
 ```
 system("mysql -u root -p pass mabase< c:/mabase.sql")
 ```
 
-# Changer les droits de fichiers en masse
+## Changer les droits de fichiers en masse
 ```
 find . -type f -exec chmod 664 {} \;
 ```
 
-# Changer les droits de répertoires en masse
+## Changer les droits de répertoires en masse
 ```
 find . -type d -exec chmod 775 {} \;
 ```
