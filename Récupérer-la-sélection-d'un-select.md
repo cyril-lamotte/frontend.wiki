@@ -10,6 +10,10 @@ select.options[select.selectedIndex].value;
 ## jQuery
 
 ```js
+$('select').val();
+```
+
+```js
 $('#lang-switcher').change(function() {
 
   switch( $(this).val() ) {
