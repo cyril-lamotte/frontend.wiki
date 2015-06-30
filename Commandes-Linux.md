@@ -1,5 +1,5 @@
 
-## Tarrer les fichiers modifiés lors des dernières 24h :
+## .tar des fichiers modifiés lors des dernières 24h
 ```
 tar cvf xxx.tar `find ./ -type f -mtime -1 -print`
 ```
