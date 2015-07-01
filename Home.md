@@ -45,7 +45,7 @@ Outils               | [Aspect Ratio Calculator](https://coveloping.com/tools/as
 
 Domaine              | Documentations
 ---------------------|---------------
-Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]], [selectAll](https://github.com/cyril-lamotte/frontend/tree/master/plugins/jquery.selectAll), [[Récupérer la hauteur du parent]], [[Print button]], [[RegExp - Chiffre dans une chaine]], [[Tableau sortable]]
+Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]], [selectAll](https://github.com/cyril-lamotte/frontend/tree/master/plugins/jquery.selectAll), [[Récupérer la hauteur du parent]], [[Print button]], [[RegExp - Chiffre dans une chaine]]
 Qualité              | [JSdoc](http://usejsdoc.org)
 
 
@@ -63,7 +63,7 @@ Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe
 
 Domaine              | Documentations
 ---------------------|---------------
-Tableaux             | [Table Sorter](https://github.com/Mottie/tablesorter)
+Tableaux             | [Table Sorter](https://github.com/Mottie/tablesorter), [[Tableau sortable]]
 Scrollers            | [Custom scroller](http://manos.malihu.gr/jquery-custom-content-scroller), [scrollTo](https://github.com/flesler/jquery.scrollTo)
 Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296), [[Plugin jQuery : Datepicker]], [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 Interactions         | [Kibo - Gestion du clavier](https://github.com/marquete/kibo), [Hammer.js - Gestion des 'gestures'](http://eightmedia.github.io/hammer.js/)
