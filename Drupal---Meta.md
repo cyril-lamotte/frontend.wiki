@@ -2,7 +2,7 @@
 /*
  * implements hook_preprocess_html
  */
-function actionpublique_preprocess_html(&$vars) {
+function hook_preprocess_html(&$vars) {
 
   // Add viewport metatag
   $meta = array(
