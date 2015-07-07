@@ -3,7 +3,7 @@
 
 **Intégration :** [HTML](#html) | [CSS](#css) | [Composants UI](#composants-ui) | [Bug fixes / Polyfills](#bug-fixes--polyfills)
 
-**Specs :** [[Objectif maquette]]
+**Specs :** [[Fenêtres modales ou popin]]
 
 **JavaScript :** [JavaScript](#javascript) | [jQuery](#jquery)
 
