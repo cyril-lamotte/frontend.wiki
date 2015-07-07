@@ -1,5 +1,5 @@
 
-a/ Les fenêtres modales [intégrées dans Bootstrap](http://getbootstrap.com/javascript/#modals)
+a/ Les fenêtres modales [intégrées dans Bootstrap](http://getbootstrap.com/javascript/#modals) sont utilisées.
 
 b/ Le plugin [Colorbox](https://github.com/jackmoore/colorbox) est utilisé pour afficher les fenêtres modales.
 
