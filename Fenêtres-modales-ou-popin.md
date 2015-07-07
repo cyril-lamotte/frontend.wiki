@@ -1,6 +1,7 @@
 ## Fenêtres modales (popins)
 
 a/ Les fenêtres modales sont créées avec celles intégrées dans Bootstrap (http://getbootstrap.com/javascript/#modals )
+
 b/ Le plugin [Colorbox](https://github.com/jackmoore/colorbox) est utilisé pour afficher les fenêtres modales.
 
 ### Apparition
