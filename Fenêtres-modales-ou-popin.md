@@ -1,4 +1,3 @@
-## Fenêtres modales (popins)
 
 a/ Les fenêtres modales sont créées avec celles intégrées dans Bootstrap (http://getbootstrap.com/javascript/#modals )
 
