@@ -3,6 +3,8 @@
 
 **Intégration :** [HTML](#html) | [CSS](#css) | [Composants UI](#composants-ui) | [Bug fixes / Polyfills](#bug-fixes--polyfills)
 
+**Specs :** [[Objectif maquette]]
+
 **JavaScript :** [JavaScript](#javascript) | [jQuery](#jquery)
 
 **Développement :** [Drupal](#drupal)
