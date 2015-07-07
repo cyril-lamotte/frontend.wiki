@@ -1,5 +1,5 @@
 
-## Plugin
+### Plugin
 
 a/ Les fenêtres modales [intégrées dans Bootstrap](http://getbootstrap.com/javascript/#modals) sont utilisées.
 
