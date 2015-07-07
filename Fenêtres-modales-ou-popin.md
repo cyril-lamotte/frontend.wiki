@@ -7,8 +7,8 @@ b/ Le plugin [Colorbox](https://github.com/jackmoore/colorbox) est utilisé pour
 
 ### Ouverture
 
-* Le fond de la page s’obscurcit
-* Positionnement central
+* Le fond de la page s’obscurcit.
+* Positionnement central.
 
 
 ### Fermeture
