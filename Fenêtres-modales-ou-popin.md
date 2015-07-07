@@ -5,7 +5,7 @@ a/ Les fenêtres modales [intégrées dans Bootstrap](http://getbootstrap.com/ja
 
 b/ Le plugin [Colorbox](https://github.com/jackmoore/colorbox) est utilisé pour afficher les fenêtres modales.
 
-### Apparition
+### Ouverture
 
 * Le fond de la page s’obscurcit
 * Positionnement central
