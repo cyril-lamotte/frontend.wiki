@@ -9,8 +9,9 @@ anchor = anchor.substring(1, anchor.length);
 ## Scroll vers une ancre avec un header fixe
 
 ```js
-// Scroll toward anchor with fixed header
-// targetID = "#anchor"
+/* Scroll toward anchor with fixed header
+ * targetID = "#anchor"
+ */
 function scrollToTarget(targetId)
 {
   var headerHeight = $('header').outerHeight();
