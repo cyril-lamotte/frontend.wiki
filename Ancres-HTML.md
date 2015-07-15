@@ -9,7 +9,8 @@ anchor = anchor.substring(1, anchor.length);
 ## Scroll vers une ancre avec un header fixe
 
 ```js
-/* Scroll toward anchor with fixed header
+/**
+ * Scroll toward anchor with fixed header
  * targetID = "#anchor"
  */
 function scrollToTarget(targetId)
@@ -23,4 +24,20 @@ function scrollToTarget(targetId)
   var scrollDestination = $target.offset().top - headerHeight;
   $('body, html').animate({ scrollTop: scrollDestination }, 500);
 }
+
+
+/**
+ * Scroll toward anchor
+ * targetID = "#anchor"
+ */
+app.ui.scrollToTarget = function(targetId)
+{
+  var $target = $(targetId);
+
+  if( ! $target.length )
+    return;
+
+  var scrollDestination = $target.offset().top;
+  $('body, html').animate({ scrollTop: scrollDestination }, 500);
+};
 ```
