@@ -14,6 +14,7 @@
 * Utiliser les variables pour toutes les couleurs, les font-stack.
 * Intégrer les _media-queries_ dans les règles. La maintenance est facilité car les sélecteur ne sont plus dupliqué à plusieurs endroits dans le code ou dans des fichiers différents.
 
+Source http://css-tricks.com/sass-style-guide/
 
 ## Arborescence du dossier `scss/`
 
@@ -26,6 +27,8 @@
 $svg-gradient-shim-threshold: 100;
 ```
 
-## Sources
 
-- http://css-tricks.com/sass-style-guide/
+## Snippets
+
+* [[SASS Boucle each]]
+* [[mixins Compass]]
