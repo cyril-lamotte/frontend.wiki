@@ -7,7 +7,7 @@
 * SASS doit générer un CSS identique à un CSS écrit sans SASS, les [[Guidelines CSS]] s'appliquent également.
 * Décomposer en plusieurs fichiers les plus petits possibles.
 * Les fichiers partials sont nommés `_partial.scss`, c'est une convention.
-* Éviter d'utiliser les styles en cascade, et d'avoir une profondeur > 3.
+* Éviter d'utiliser les styles en cascade, et d'avoir une profondeur importante.
 * Les préfixes (`-webkit`, `-moz` etc...) doivent être insérés via des @mixins.
 * Utiliser les [[mixins Compass]]
 * Commenter le code. Les commentaire avec la syntaxe `// Commentaire` sont ignorés à la compilation.
