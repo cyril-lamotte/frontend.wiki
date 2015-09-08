@@ -9,7 +9,7 @@ Internet Explorer | 8+
 Safari (Mobile)   | iOS 8+
 Android           | 2.3+
 
-* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201501-201505)
+* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201501-201510)
 * [Part de marché des versions d'android](https://developer.android.com/about/dashboards/index.html)
 
 
