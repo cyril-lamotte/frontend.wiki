@@ -49,10 +49,12 @@ $.fn.fixedElement = function (options) {
 
 ```js
 $(document).ready(function() {
+
   $('.exemple').fixedElement({
     yOffset: 0,
     follow: $('.content')
   });
+
 });
 ```
 
