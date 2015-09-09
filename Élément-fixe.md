@@ -28,14 +28,17 @@ $.fn.fixedElement = function (options) {
 
 
     // Fixed offset limit
-    followOffset = options.follow .offset().top + options.follow [0].getBoundingClientRect().height;
-    fixedOffsetBottom = fixedOffset + $fixed[0].getBoundingClientRect().height;
+    if( options.follow ) {
 
-    if( fixedOffsetBottom > followOffset )
-    {
-      $fixed.removeClass('fixed-element');
+      followOffset = options.follow.offset().top + options.follow[0].getBoundingClientRect().height;
+      fixedOffsetBottom = fixedOffset + $fixed[0].getBoundingClientRect().height;
+
+      if( fixedOffsetBottom > followOffset )
+      {
+        $fixed.removeClass('fixed-element');
+      }
+
     }
-
 
   });
 
@@ -60,6 +63,9 @@ $(document).ready(function() {
 .fixed-element {
   position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
 }
 ```
 
