@@ -41,3 +41,19 @@ app.ui.scrollToTarget = function(targetId)
   $('body, html').animate({ scrollTop: scrollDestination }, 500);
 };
 ```
+
+```js
+/**
+ * smoothScroll
+ */
+app.ui.smoothScroll = function() {
+
+  $('#a_nav a').click(function (event) {
+
+    event.preventDefault();
+    app.ui.scrollToTarget( $(this).attr('href') );
+
+  });
+
+};
+```
