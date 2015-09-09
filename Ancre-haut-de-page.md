@@ -32,7 +32,7 @@
  * @param {jQuery object} target - Trigger
  * @param {int} threshold - Scrolltop before showing
  */
-var backToTop = function(options) {
+app.ui.backToTop = function(options) {
 
   // Defaults options
   var defaults = {
@@ -58,6 +58,17 @@ var backToTop = function(options) {
 
   });
 
+
+  settings.target.click(function (event) {
+
+    event.preventDefault();
+
+    app.ui.scrollToTarget( settings.target.find('a').attr('href') );
+
+
+  });
+
+
 };
 ```
 
@@ -66,7 +77,7 @@ var backToTop = function(options) {
 $(document).ready(function() {
 
   // Back to top link
-  backToTop({
+  app.ui.backToTop({
     target: $('#back-to-top'),
     threshold: 200
   });
