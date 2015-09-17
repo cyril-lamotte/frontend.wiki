@@ -3,7 +3,6 @@
 * [Générer une liste de liens](Drupal---Générer une liste de liens)
 * [Page 404](Drupal---Page 404)
 * [JavaScript](Drupal---JavaScript)
-* [Afficher un composant](Drupal---Afficher un composant)
 * [Meta](Drupal---Meta)
 
 ## Récupérer le chemin du sous-thème
