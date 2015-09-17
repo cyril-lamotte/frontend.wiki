@@ -77,6 +77,8 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 ## Drupal
 
+> Pro Tips [[Drupal]]
+
 Domaine              | Documentations
 ---------------------|---------------
 Theming              | [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta)
