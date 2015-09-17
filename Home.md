@@ -79,8 +79,9 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [template.php](Drupal---Template), [[Templating]], [Générer une liste de liens] (Drupal---Générer une liste de liens), [Page 404](Drupal---Page 404), [JavaScript](Drupal---JavaScript), [Meta](Drupal---Meta)
-Workflow             | [[Drush]], [[JavaScript avec Drupal]], [[MySQL]], [[Installer un site Drupal existant]]
+Theming              | [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta)
+JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
+Workflow             | [[Drush]], [[MySQL]], [[Installer un site Drupal existant]]
 
 
 ## Workflow
