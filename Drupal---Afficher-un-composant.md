@@ -17,14 +17,6 @@ $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
 ```
 
-## Menu
-
-```php
-// Display menu
-$menu_tree = menu_tree_output( menu_tree_all_data('menu-espace-personnel') );
-print drupal_render($menu_tree);
-```
-
 
 ##  Afficher un lien `l()`
 
