@@ -5,6 +5,6 @@
 
 ```php
 // Display menu
-$menu_tree = menu_tree_output( menu_tree_all_data('menu-nom-technique') );
+$menu_tree = menu_tree_output( menu_tree_all_data('menu-nom-systeme') );
 print drupal_render($menu_tree);
 ```
