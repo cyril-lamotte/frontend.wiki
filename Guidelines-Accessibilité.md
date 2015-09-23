@@ -39,3 +39,8 @@ Le codage HTML des emails étant particulièrement difficile à rendre accessibl
  * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
 * Extension Internet Explorer
  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
+
+
+## Exemples
+
+* [service-public.fr](https://www.service-public.fr/)
