@@ -19,12 +19,12 @@ $(document).ready(function() {
 var $foo = $('.bar');
 ```
 
-### Bibliothèques
+## Bibliothèques
 
 * [jQuery](http://jquery.com) pour ajouter des comportements sur les pages. (Si possible tout de même, utiliser du [Vanilla JS](http://vanilla-js.com/).)
 * [Modernizr](http://modernizr.com/) pour détecter les capacités des navigateurs.
 
-### Qualité & performances
+## Qualité & performances
 
 Avec jQuery, utiliser des sélecteurs les plus spécifique possibles pour gagner en performance. ([Optimiser les sélecteurs jQuery](http://learn.jquery.com/performance/optimize-selectors/))
 
@@ -33,7 +33,7 @@ $('.bar'); // Correct mais lent
 $('div.bar'); // Plus rapide
 ```
 
-### Accessibilité
+## Accessibilité
 
 * Les éléments non-fonctionnel quand JavaScript est désactivé ne doivent pas être
 affichés (Ex : Bouton de défilement « Suivant » / « Précédent » d’une galerie photo).
