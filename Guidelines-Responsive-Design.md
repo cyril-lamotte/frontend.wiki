@@ -33,6 +33,8 @@ Petits écrans / Tablettes       | ≥ 768px
 
 > Les données sont basées sur la référence de bootstrap (http://getbootstrap.com/css/#responsive-utilities)
 
+> [Listing des résolutions par appareil](http://mydevice.io/devices/)
+
 ## media-queries
 
 * Syntaxe des [[media-queries]]
