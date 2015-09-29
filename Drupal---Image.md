@@ -12,7 +12,7 @@ $img = theme_image(array(
 print $img;
 ```
 
-## Image avec un style d'image
+## Appliquer un style d'image
 
 ```php
 // Image style "medium"
@@ -23,6 +23,7 @@ $image = theme('image_style', array( 'path' =>  $img_uri, 'style_name' => 'mediu
 // Get image styled's path
 print image_style_url('medium', $img_uri_);
 ```
+
 
 ## Image + lien
 
