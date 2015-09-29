@@ -20,7 +20,6 @@ $image = theme('image_style', array( 'path' =>  $img_uri, 'style_name' => 'mediu
 ```
 
 ```php
-
 // Get image styled's path
 print image_style_url('medium', $img_uri_);
 ```
