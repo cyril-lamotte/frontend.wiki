@@ -1,4 +1,6 @@
 
+## Créer des régions
+
 ```
 ; ------------------------------------------------------------------------------
 ; Regions
@@ -8,6 +10,7 @@ regions[menu]                = 'Menu'
 regions[navigation]          = 'Navigation'
 ```
 
+## Attacher des CSS
 
 ```
 ; ------------------------------------------------------------------------------
@@ -16,6 +19,8 @@ regions[navigation]          = 'Navigation'
 
 stylesheets[all][] = assets/css/style.css
 ```
+
+## Attacher des JavaScript
 
 ```
 ; ------------------------------------------------------------------------------
