@@ -20,7 +20,7 @@ regions[navigation]          = 'Navigation'
 stylesheets[all][] = assets/css/style.css
 ```
 
-## Attacher des JavaScript
+## Attacher des JavaScripts
 
 ```
 ; ------------------------------------------------------------------------------
