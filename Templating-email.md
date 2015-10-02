@@ -16,3 +16,4 @@ Le codage HTML des emails étant particulièrement difficile à rendre accessibl
 ## Design
 
 * Ne pas superposer du texte éditable et une image de fond.
+* Largeur de 600px maximum
