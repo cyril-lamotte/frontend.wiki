@@ -1,5 +1,4 @@
-
-> [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/templates/email.html)
+## Techniques
 
 * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
@@ -7,6 +6,9 @@
 * Responsive Email Framework : http://zurb.com/ink/
 
 > Le moteur de rendu d'Outlook est _Word_
+
+> [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/templates/email.html)
+
 
 ## :wheelchair: Accessibilité
 
