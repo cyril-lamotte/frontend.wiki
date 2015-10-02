@@ -6,7 +6,8 @@
 $img = theme_image(array(
   'path' => path_to_theme() .'/assets/img/image.png',
   'alt'  => t('Lorem ipsum'),
-  'title'  => t('Lorem ipsum')
+  'title'  => t('Lorem ipsum'),
+  'attributes'  => array()
 ));
 
 print $img;
