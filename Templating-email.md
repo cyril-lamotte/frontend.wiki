@@ -7,6 +7,7 @@
 
 > Le moteur de rendu d'Outlook est _Word_
 
+
 > [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/templates/email.html)
 
 
