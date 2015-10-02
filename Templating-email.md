@@ -1,14 +1,23 @@
-## Techniques
+## Ressources
+
+> Le moteur de rendu d'Outlook est _Word_
 
 * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
 * Les marges CSS en ligne `style="margin:..."` sont filtrées par _Outlook.com_ 
 * Responsive Email Framework : http://zurb.com/ink/
 
-> Le moteur de rendu d'Outlook est _Word_
-
-
 > [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/templates/email.html)
+
+## Périmètre de test
+
+Type            | Exemple
+----------------|-----------------------------------
+Webmails        | Gmail, Outlook.com, Yahoo, Zimbra
+Clients lourds  | Outlook, Thunderbird
+Apps            | Apple Mail (iOS) / App Gmail*
+
+* Ne gère pas le responsive design
 
 
 ## :wheelchair: Accessibilité
