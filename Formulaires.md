@@ -44,6 +44,9 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 <input type="file" id="fname-file" name="fname-file" />
 ```
 
+> [Styler un input file](http://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/)
+
+
 ### Radio
 
 ```html
