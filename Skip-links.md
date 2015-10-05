@@ -2,19 +2,6 @@
 
 Ils permettent d'accéder rapidement à une zone de contenu et **évitent potentiellement un grand nombre de tabulations** (les menus en général). Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
 
-## Sont-ils obligatoires ?
-
-Leur présence est obligatoire, cependant, ils peuvent ne pas être affichés par défaut, l'essentiel étant qu'il apparaissent au moment de la première tabulation. Toutefois, il est préférable de les laisser affichés car ils peuvent être utiles aux malvoyants.
-
-## Bonne pratique
-
-A la tabulation sur les liens d'évitement, mettre en évidence la zone de destination
-
-## Exemples
-
-* Apparition à la tabulation : [BBC.co.uk](http://www.bbc.co.uk)
-* Mise en avant des zones : [eafra.eu](http://eafra.eu)
-
 
 ## Code
 
@@ -31,3 +18,16 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 * [SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/_skip-links.scss)
 * [JavaScript](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/skip-links.js)
+## Sont-ils obligatoires ?
+
+Leur présence est obligatoire, cependant, ils peuvent ne pas être affichés par défaut, l'essentiel étant qu'il apparaissent au moment de la première tabulation. Toutefois, il est préférable de les laisser affichés car ils peuvent être utiles aux malvoyants.
+
+## Bonne pratique
+
+A la tabulation sur les liens d'évitement, mettre en évidence la zone de destination
+
+## Exemples
+
+* Apparition à la tabulation : [BBC.co.uk](http://www.bbc.co.uk)
+* Mise en avant des zones : [eafra.eu](http://eafra.eu)
+
