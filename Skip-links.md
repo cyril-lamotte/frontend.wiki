@@ -31,31 +31,8 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 ## SASS
 
-Voir [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/components/_skip-links.scss)
+Voir [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/sass/_skip-links.scss)
 
-## CSS
-
-```css
-/* -----------------------------------------------------------------------------
-   Skip links
------------------------------------------------------------------------------ */
-
-#skip-links { margin: 0; padding: 0; position: absolute; top: 0;  left: 0; }
-#skip-links li { display: inline; background: none; padding: 0; margin-right: 0.5em; }
-#skip-links a:link,
-#skip-links a:visited {
-	position: absolute; top: 0; left: -9999em;
-	background-color: #fff;
-	padding: 0.5em;
-}
-
-#skip-links a:focus,
-#skip-links a:active {
-	left: 0;
-}
-
-.target { outline: 2px dashed red; overflow: hidden; }
-```
 
 ## JavaScript
 
