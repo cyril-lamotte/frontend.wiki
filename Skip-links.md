@@ -16,7 +16,7 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 * Mise en avant des zones : [eafra.eu](http://eafra.eu)
 
 
-## HTML
+## Code
 
 ```html
 <!--Skip links-->
@@ -28,8 +28,6 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
   </ul>
 </nav>
 ```
-
-## CSS & JavaScript
 
 * [SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/_skip-links.scss)
 * [JavaScript](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/skip-links.js)
