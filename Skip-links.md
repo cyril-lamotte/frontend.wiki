@@ -18,6 +18,7 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 
 * [SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/_skip-links.scss)
 * [JavaScript](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/skip-links.js)
+
 ## Sont-ils obligatoires ?
 
 Leur présence est obligatoire, cependant, ils peuvent ne pas être affichés par défaut, l'essentiel étant qu'il apparaissent au moment de la première tabulation. Toutefois, il est préférable de les laisser affichés car ils peuvent être utiles aux malvoyants.
