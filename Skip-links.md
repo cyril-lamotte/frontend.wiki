@@ -20,7 +20,7 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 ```html
 <!--Skip links-->
-<nav id="skip-links">
+<nav id="skip-links" class="skip-links">
   <ul>
     <li><a href="#a_nav">Aller au menu</a></li>
     <li><a href="#a_content">Aller au contenu principal</a></li>
@@ -29,36 +29,7 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 </nav>
 ```
 
-## SASS
+## CSS & JavaScript
 
-Voir [_skip-links.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/sass/_skip-links.scss)
-
-
-## JavaScript
-
-```js
-/**
- * Shows skiplinks on focus and add an outline on the target area
- */
-app.ui.skipLinks = function() {
-
-  $('#skip-links a').bind('focus blur', function() {
-
-    // tabindex="-1" for Chrome anchors fix
-    $( this.hash )
-      .toggleClass('target')
-      .attr('tabindex', '-1');
-
-  });
-
-};
-```
-
-```js
-/* Execute code when the DOM is fully loaded */
-$(document).ready(function() {
-
-  app.ui.skipLinks();
-
-});
-```
+* [SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/_skip-links.scss)
+* [JavaScript](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/skip-links.js)
