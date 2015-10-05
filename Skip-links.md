@@ -1,7 +1,5 @@
 > Ou "liens d'évitement"
 
-## Objectif
-
 Ils permettent d'accéder rapidement à une zone de contenu et évitent potentiellement un grand nombre de tabulations (les menus en général). Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
 
 ## Sont-ils obligatoires ?
