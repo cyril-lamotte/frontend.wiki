@@ -40,62 +40,9 @@ Le lien doit pointer vers le contenu de la popin :
 
 ## Configuration
 
-On gère les popins dans une fonction _managePopins_
+[Gestion de popins](https://github.com/cyril-lamotte/frontend/blob/master/modules/colorbox/popins.js)
 
 > Options : www.jacklmoore.com/colorbox
-
-```js
-$(document).ready(function() {
-
-  // Popins settings
-  managePopins();
-
-}); // /ready
-
-/* -----------------------------------------------------------------------------
-   Manage popins
------------------------------------------------------------------------------ */
-
-var managePopins = function () {
-
-  // Avoid error if colorbox is not defined
-  if ( ! $.fn.colorbox )
-    return false;
-
-  // Default inline-popin config
-  var cfgPopinDefault = {
-    iframe: true,
-    innerWidth: '60%',
-    innerHeight: '80%',
-    opacity: 0.8,
-    overlayClose: true,
-    close: 'Fermer',
-    fadeOut: 100,
-    closeButton: false
-  };
-
-
-  $('.popin-trigger').colorbox( cfgPopinDefault );
-
-  // Popin XXX
-  //var popinXXX = $.extend({}, cfgPopinDefault);
-  //popinXXX.title = 'Titre du popinXXX';
-  //popinXXX.innerHeight = '180';
-  //$('.popin-trigger-popinXXX').colorbox( popinXXX );
-
-
-  // Close inline
-  $('.close-popin').click(function() {
-    $.fn.colorbox.close();
-  });
-
-  // Close iframe
-  $('.close-popin-iframe').click(function() {
-    window.parent.$.fn.colorbox.close();
-  });
-
-};
-```
 
 
 
