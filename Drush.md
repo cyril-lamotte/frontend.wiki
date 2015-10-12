@@ -28,6 +28,9 @@ drush vset preprocess_js 0 --yes
 
 # Set default theme
 drush vset theme_default theme
+
+# Restaurer une base de donnée
+drush archive-restore ./base.tar.gz
 ```
 
 
