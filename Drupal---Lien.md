@@ -2,7 +2,12 @@
 
 ```php
 // Lien
-print l('Accueil', $base_url, array('attributes' => array('class' => 'nav-home', 'title' => 'Accueil')));
+print l('Accueil', $base_url, array(
+  'attributes' => array(
+    'class' => 'nav-home',
+    'title' => 'Accueil')
+  )
+);
 ```
 
 > [Lien image](https://github.com/cyril-lamotte/frontend/wiki/Drupal---Image#image--lien)
