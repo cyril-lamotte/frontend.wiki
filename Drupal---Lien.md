@@ -5,7 +5,8 @@
 print l('Accueil', $base_url, array(
   'attributes' => array(
     'class' => 'nav-home',
-    'title' => 'Accueil')
+    'title' => 'Accueil'
+    )
   )
 );
 ```
