@@ -6,8 +6,9 @@
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
 * Les marges CSS en ligne `style="margin:..."` sont filtrées par _Outlook.com_ 
 * Responsive Email Framework : http://zurb.com/ink/
+* Outlook ne gère pas les padding sur les `<p>` ou les `<hx>`
 
-> [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/templates/email.html)
+> [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/email/email.html)
 
 ## Périmètre de test
 
