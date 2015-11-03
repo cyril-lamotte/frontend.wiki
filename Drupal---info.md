@@ -14,7 +14,7 @@ regions[sidebar_second] = 'Sous-contenu'
 regions[footer]         = 'Pied de page'
 ```
 
-## Attacher des CSS
+## Attacher des feuilles de styles
 
 ```
 ; ------------------------------------------------------------------------------
