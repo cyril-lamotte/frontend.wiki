@@ -9,7 +9,7 @@
 
 **Développement :** [Drupal](#drupal)
 
-**Autre :** [[Commandes Linux]] | [Workflow](#workflow) | [Ergonomie](#ergonomie)
+**Autre :** [[Commandes Linux]] | [Workflow](#workflow) | [Ergonomie](#ergonomie) | [[Photoshop]]
 
 ***
 
