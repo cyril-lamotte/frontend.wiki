@@ -6,12 +6,15 @@
 ; Regions
 ; ------------------------------------------------------------------------------
 
-regions[navigation]     = 'Navigation'
-regions[header]         = 'Entête'
-regions[content]        = 'Contenu'
-regions[sidebar_first]  = 'Barre latérale'
-regions[sidebar_second] = 'Sous-contenu'
-regions[footer]         = 'Pied de page'
+regions[page_top]       = haut de page
+regions[header]         = Entête
+regions[highlighted]    = Mise en avant
+regions[help]           = Aide
+regions[content]        = Contenu
+regions[sidebar_first]  = Barre latérale 1
+regions[sidebar_second] = Barre latérale 2
+regions[footer]         = Pied de page
+regions[page_bottom]    = Bas de page
 ```
 
 ## Attacher des feuilles de styles
