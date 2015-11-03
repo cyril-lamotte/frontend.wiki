@@ -64,19 +64,52 @@ print render($block['content']);
 ### Afficher un `<button>` à la place d'un `input`
 
 ```php
-  // Search form Block
-  if ($form_id == 'search_block_form') {
+
+/**
+ * Implements hook_form_alter().
+ */
+function cdc_form_alter(array &$form, array &$form_state = array(), $form_id = NULL) {
+
+  if ($form_id) {
+
+    switch ($form_id) {
+
+      case 'user_login':
+      case 'user_login_block':
+        $form['name']['#attributes']['placeholder'] = t( 'Username' );
+        $form['pass']['#attributes']['placeholder'] = t( 'Password' );
+        break;
+
+      case 'search_block_form':
 
     // Display a <button> instead of an <input>
-    // Initial submit must be in the code to work, hide it with CSS
-    $form['actions']['submit']['#attributes']['class'][] = 'display-none';
-    $form['actions']['button'] = array('#type' => 'item',
-      '#prefix' => '<button type="submit" id="form-search-submit" name="op" class="form-submit">',
-      '#suffix' => '</button>',
-      '#markup' => '<span>'. t('Ok') .'</span>'
-    );
 
+        // Search image
+        $searchImg = theme_image(array(
+          'path' => drupal_get_path('theme', 'theme-name') . '/assets/images/icons/search.png',
+          'alt' => t('Search'),
+          'title' => t('Search'),
+          'attributes' => array(),
+        ));
+
+        // Insert <img> into the button
+        $form['actions']['submit']['#value'] = $searchImg;
+
+        // Initial submit must be in the code to work, hide it with CSS
+        $form['actions']['submit']['#attributes']['class'][] = 'display-none';
+
+
+        $form['actions']['button'] = array('#type' => 'item',
+          '#prefix' => '<button type="submit" id="form-search-submit" name="op" class="form-submit">',
+          '#suffix' => '</button>',
+          '#markup' => '<span>'. t('Ok') .'</span>'
+        );
+
+    }
   }
+}
+
+
 ```
 
 ## Insert CSS
