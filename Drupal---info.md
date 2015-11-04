@@ -29,8 +29,6 @@ regions_hidden[] = highlighted
 
 stylesheets[all][] = assets/css/style.css
 
-; Exclude CSS
-;exclude[css][] = 'modules/menu/menu.css'
 ```
 
 ## Attacher des JavaScripts
