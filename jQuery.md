@@ -2,7 +2,7 @@
 
 ```js
 // Get jQuery current version
-$.fn.jquery
+jQuery.fn.jquery
 ```
 
 
