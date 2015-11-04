@@ -81,3 +81,40 @@ $(document).ready(function() {
 
 });
 ```
+
+> Nécessite cette fonction pour activer le scroll doux.
+
+```js
+/**
+ * Scroll toward anchor with fixed header
+ * targetID = "#anchor"
+ */
+app.ui.scrollToTarget = function(options) {
+
+  var defaults = {
+    'targetID': null,
+    'offset': 0,
+    'duration': 500
+  };
+
+  settings = {};
+
+  // Merge user's options
+  settings = $.extend({}, defaults, options);
+
+  if( ! settings.targetID )
+    throw new Error('No target defined.');
+
+  var $target = $(settings.targetID);
+
+  if( ! $target.length )
+    throw new Error('Target ID not exists.');
+
+  var scrollDestination = $target.offset().top;
+
+  if( settings.offset )
+    scrollDestination -= offset;
+
+  $('body, html').animate({ scrollTop: scrollDestination }, settings.duration);
+};
+```
