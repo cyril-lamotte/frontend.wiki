@@ -18,7 +18,7 @@ Webmails        | Gmail, Outlook.com, Yahoo, Zimbra
 Clients lourds  | Outlook, Thunderbird
 Apps            | Apple Mail (iOS) / App Gmail*
 
-* Ne gère pas le responsive design
+(*) Ne gère pas le responsive design
 
 
 ## :wheelchair: Accessibilité
