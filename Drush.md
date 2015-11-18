@@ -31,6 +31,9 @@ drush vset theme_default theme
 
 # Restaurer une base de donnée
 drush archive-restore ./base.tar.gz
+
+# Feature revert all
+drush -y fra
 ```
 
 
@@ -53,6 +56,5 @@ drush dis -y devel_themer
 # Désinstaller un module
 drush pm-uninstall simplehtmldom
 ```
-
 
 ##
