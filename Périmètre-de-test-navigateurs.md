@@ -4,10 +4,11 @@ Navigateurs       | Version
 ------------------|------------------------
 Chrome            | Dernière version stable
 Firefox           | Dernière version stable
+Edge              | Dernière version stable
 Safari (Mac)      | Dernière version stable
-Internet Explorer | 9+
-Safari (Mobile)   | iOS 8+
-Android           | 2.3+
+Internet Explorer | 11
+Safari (Mobile)   | iOS 9+
+Android           | 4+
 
 * [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201501-201510)
 * [Part de marché des versions d'android](https://developer.android.com/about/dashboards/index.html)
