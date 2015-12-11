@@ -13,10 +13,27 @@ $(document).ready(function() {
 })(jQuery);
 ```
 
+
 * Les variables contenant un objet jQuery sont préfixées par `$`.
 
 ```js
 var $foo = $('.bar');
+```
+
+### Documentation
+
+Les fonctions sont commentées avec les conventions JSdoc - http://usejsdoc.org/
+
+```js
+/**
+ * Targeted element will be fixed while scrolling
+ * @param {object} options
+ * @param {object} options.yOffset - Vertical offset
+ * @param {object} options.follow - jQuery Object to follow
+ */
+$.fn.function = function (options) {
+...
+}
 ```
 
 ## Bibliothèques
