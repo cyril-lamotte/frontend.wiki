@@ -9,4 +9,4 @@ select {
 }
 ```
 
-> 50px d'aprés les recherche, mais 16px fait l'affaire !
+> 50px d'aprés les recherche, mais 16px fait l'affaire d’après les tests !
