@@ -5,6 +5,8 @@
 
 ```css
 select {
-  font-size: 50px;
+  font-size: 16px;
 }
 ```
+
+> 50px d'aprés les recherche, mais 16px fait l'affaire !
