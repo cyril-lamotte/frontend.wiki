@@ -1,6 +1,11 @@
 ## Afficher un _block_
 
 ```php
+// Get block infos (like title)
+$blockInfos = block_load('block', 1);
+```
+
+```php
 // Bloc drupal "1"
 $block = module_invoke('block', 'block_view', 1);
 print render($block['content']);
