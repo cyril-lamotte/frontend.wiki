@@ -1,6 +1,12 @@
 ## Afficher un _block_
 
 ```php
+// Bloc drupal "1"
+$block = module_invoke('block', 'block_view', 1);
+print render($block['content']);
+```
+
+```php
 // Display block 
 $block = module_invoke('views', 'block_view', '[block-name]');
 print render($block['content']);
