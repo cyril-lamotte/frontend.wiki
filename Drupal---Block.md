@@ -3,6 +3,7 @@
 ```php
 // Get block infos (like title)
 $blockInfos = block_load('block', 1);
+print $blockInfos->title;
 ```
 
 ```php
