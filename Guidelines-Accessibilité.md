@@ -23,7 +23,7 @@ Lecteur                                       | Test
 
 ## Documentation
 
-- [[Page type Accessibilité]]
+- [[Page-type Accessibilité]]
 - [[Images accessibles]]
 - [[Skip-links]]
 
