@@ -27,7 +27,7 @@ Le menu est découpé en 3 sections :
 
 ### Logo
 
-Cliquer sur le logo dans l'entête de la page permet de revenir au menu principal.
+Cliquer sur le logo dans l'entête de la page permet de revenir à la page d'accueil.
 
 ### Le moteur de recherche
 
