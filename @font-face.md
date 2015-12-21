@@ -66,3 +66,12 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * Navigateur
 
 > En savoir plus : [About Text Rendering in Windows Internet Explorer 9](http://msdn.microsoft.com/en-us/library/hh237264(v=vs.85).aspx)
+
+
+## Polices websafe
+
+* Font websafe - Ne nécessitent pas de téléchargement (performance++) : http://www.w3schools.com/cssref/css_websafe_fonts.asp
+
+* Sinon, police libre https://www.google.com/fonts en s'assurant d'avoir les caractères latin, ne pas utiliser plus de 3 versions de polices grand max [ex: regular / bold / light]. (sinon performances --).
+
+* Éviter plus de 3 polices différentes à télécharger (version comprises) sinon performances --.
