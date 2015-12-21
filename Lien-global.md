@@ -13,7 +13,7 @@
  */
 app.ui.blockLink = function($parent) {
 
-  // Active link on clic on the parent
+  // Active link on click on the block
   $parent.addClass('block-link').click(function(event) {
 
     $(this).find('a').first().trigger('click');
@@ -21,7 +21,14 @@ app.ui.blockLink = function($parent) {
   }).find('a').click(function(event) {
 
     event.stopPropagation();
-    location.href = $(this).attr('href');
+
+    // Don't follow the links if event is triggered by the middle button
+    if(event.which != 2 && $(this).attr('target') != "_blank")
+      location.href = $(this).attr('href');
+
+    if ($(this).attr('target') == "_blank") {
+      window.open($(this).attr('href'), '_blank');
+    }
 
   }).bind('focus blur', function() {
     $(this).parents('div.block-link').toggleClass('block-link-focus');
