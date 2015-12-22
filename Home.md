@@ -85,7 +85,7 @@ Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Bl
 JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
 Workflow             | [[Drush]], [[MySQL]], [[Installer un site Drupal existant]]
 
-### Étapes :
+### Étapes theming :
 
 - Créer le theme (logo / screenshot / .info)
 - S'assurer d'avoir une version récente de jQuery et pas d'erreur JS.
