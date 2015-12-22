@@ -12,6 +12,8 @@ print l('Accueil', $base_url, array(
 );
 ```
 
+### Ancre
+
 ```php
 // Anchor
 l('link', 'path',  array('fragment' => 'named-anchor', 'external' => true));
