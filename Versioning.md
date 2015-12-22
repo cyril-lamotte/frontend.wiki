@@ -10,6 +10,7 @@ Description longue si nécessaire
 
 Code    | Usage
 --------|-------------------- 
+FIX     | Correction de bug
 FEAT    | Ajout/modification/suppression d'une fonctionnalité
 CSS     | Theming
 MAQ     | Maquette
