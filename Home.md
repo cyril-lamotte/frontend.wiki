@@ -85,6 +85,14 @@ Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Bl
 JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
 Workflow             | [[Drush]], [[MySQL]], [[Installer un site Drupal existant]]
 
+### Étapes :
+
+- Créer le theme (logo / screenshot / .info)
+- S'assurer d'avoir une version récente de jQuery et pas d'erreur JS.
+- Insérer les fonctions de template de base.
+- Insérer les blocs dans les régions.
+- Créer les features si nécessaire + les ajouter dans le master.
+
 
 ## Workflow
 
