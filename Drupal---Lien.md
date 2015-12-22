@@ -1,10 +1,10 @@
 ##  Afficher un lien `l()`
 
 ```php
-// Lien
+// Link
 print l('Accueil', $base_url, array(
   'attributes' => array(
-    'class' => 'nav-home',
+    'class' => array('class-name'),
     'title' => 'Accueil',
     'target'=>'_blank'
     )
@@ -12,7 +12,14 @@ print l('Accueil', $base_url, array(
 );
 ```
 
+```php
+// Anchor
+l('link', 'path',  array('fragment' => 'named-anchor', 'external' => true));
+```
+
 > [Lien image](https://github.com/cyril-lamotte/frontend/wiki/Drupal---Image#image--lien)
+
+
 
 ## Liste de liens
 
