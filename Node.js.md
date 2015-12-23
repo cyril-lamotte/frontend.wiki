@@ -1,15 +1,7 @@
 
 * [Installer nodejs](https://nodejs.org/en/)
 
-
-## SASS
-
-* node-sass
-* gulp
-* gulp-util
-
-
-
+## Installation de packages
 
 ```js
 // Installer globalement
@@ -20,3 +12,12 @@ npm install -g jsdoc
 // Installer localement
 npm install
 ```
+## SASS
+
+* node-sass
+* gulp
+* gulp-util
+
+
+
+
