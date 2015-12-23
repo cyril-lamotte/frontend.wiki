@@ -1,7 +1,7 @@
 
 ## Sommaire
 
-**Intégration :** [HTML](#html) | [CSS](#css) | [Composants UI](#composants-ui) | [Bug fixes / Polyfills](#bug-fixes--polyfills)
+**Intégration :** [HTML](#html) | [CSS](#css) | [Composants UI](#composants-ui) | [Bug fixes / Polyfills](#bug-fixes--polyfills) | [[Conventions de codage]]
 
 **Specs :** [[Fenêtres modales ou popin]]
 
