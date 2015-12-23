@@ -9,6 +9,14 @@
 * gulp-util
 
 
+
+
 ```js
+// Installer globalement
 npm install -g jsdoc
+```
+
+```js
+// Installer localement
+npm install
 ```
