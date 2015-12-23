@@ -4,7 +4,7 @@
 ## HTML
 
 ```html
-<a name="top">&nbsp;</a>
+<a id="top" name="top">&nbsp;</a>
 ```
 
 > L'ancre vide ne fonctionne pas sur iPad
