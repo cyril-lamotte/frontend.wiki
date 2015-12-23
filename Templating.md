@@ -1,5 +1,7 @@
 ## Theme function
 
+> Créer une fonction `hook_theme()` dans `template.php`, puis créer les fichiers `*.tpl.php` associés.
+
 ```php
 /**
   * Themes listing
