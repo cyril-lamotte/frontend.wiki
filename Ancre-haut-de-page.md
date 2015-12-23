@@ -62,7 +62,9 @@ app.ui.backToTop = function(options) {
   settings.target.click(function (event) {
 
     event.preventDefault();
-    app.ui.scrollToTarget( settings.target.find('a').attr('href') );
+    app.ui.scrollToTarget({
+      'targetID': settings.target.find('a').attr('href')
+    });
 
   });
 
