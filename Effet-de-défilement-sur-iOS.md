@@ -1,4 +1,4 @@
-
+> Avec `overflow-scrolling: touch`, le scrolling ne s'arrête plus dès que le doigt est levé, il continue de façon dégressive pour un effet plus naturel.
 
 ```css
 .overflow {
