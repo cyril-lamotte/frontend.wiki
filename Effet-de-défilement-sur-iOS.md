@@ -9,6 +9,11 @@
 
 > Flèches (alternative au mouvement)
 
+```html
+<button type="button" class="index-move index-move-right" id="move-to-right"></button>
+<button type="button" class="index-move index-move-left" id="move-to-left"></button>
+```
+
 ```js
 $('button.index-move').click(function (event) {
 
