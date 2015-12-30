@@ -5,13 +5,14 @@
 
 ```js
 // Installer globalement
-npm install -g jsdoc
+npm install -g extension-name
 ```
 
 ```js
 // Installer localement
 npm install
 ```
+
 ## SASS
 
 *Extension à installer*
@@ -20,7 +21,12 @@ npm install
 * gulp
 * gulp-util
 
+```js
+npm install --global gulp
 
+// Ajouter dans les dépendances
+npm install --save-dev gulp
+```
 
 ## Gulp
 
