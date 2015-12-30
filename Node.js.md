@@ -22,4 +22,11 @@ npm install
 
 
 
+## Gulp
+
+```js
+// Lancer le processus par défaut
+gulp
+```
+
 
