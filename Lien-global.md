@@ -13,6 +13,10 @@
  */
 app.ui.blockLink = function($parent) {
 
+  // Do nothing if there is no link
+  if( ! $parent.find('a').length )
+    return;
+
   // Active link on click on the block
   $parent.addClass('block-link').click(function(event) {
 
