@@ -1,7 +1,9 @@
 ## Installation
 
+* Via [[Node.js]] & libsass
 * [[Installation de SASS/Compass]] et des plugins (déprécié)
-* [[Installation de SASS/Compass]] et des plugins (déprécié)
+
+> Libsass est beaucoup plus rapide que la version ruby de sass
 
 ## Syntaxe
 
