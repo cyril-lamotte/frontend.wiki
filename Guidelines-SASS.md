@@ -14,7 +14,7 @@
 * Intégrer les _media-queries_ dans les règles. La maintenance est facilité car les sélecteur ne sont plus dupliqué à plusieurs endroits dans le code ou dans des fichiers différents.
 
 > Source http://css-tricks.com/sass-style-guide/
-
+> [sass-guidelin.es](http://sass-guidelin.es/)
 
 ## Arborescence du dossier `scss/`
 
