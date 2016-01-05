@@ -29,6 +29,7 @@ Lecteur                                       | Test
 
 ## Outils pour tester l'accessibilité
 
+* [pa11y test automatiques d'accessibilité](https://github.com/nature/pa11y) (Sur linux)
 * [Support des attributs ARIA par les lecteurs d'écran](http://blog.atalan.fr/support-des-attributs-aria-par-les-lecteurs-decran/)
 * [Contrast Analyser](http://www.paciellogroup.com/resources/contrastAnalyser)
 * Contrôler l'accessibilité du flash : [aDesigner](http://www.eclipse.org/actf/downloads/tools/aDesigner/)
