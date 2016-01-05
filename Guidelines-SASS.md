@@ -1,6 +1,7 @@
 ## Installation
 
-* [[Installation de SASS/Compass]] et des plugins
+* [[Installation de SASS/Compass]] et des plugins (déprécié)
+* [[Installation de SASS/Compass]] et des plugins (déprécié)
 
 ## Syntaxe
 
