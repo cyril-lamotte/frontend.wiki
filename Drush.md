@@ -32,10 +32,17 @@ drush vset theme_default theme
 # Restaurer une base de donnée
 drush archive-restore ./base.tar.gz
 
-# Feature revert all
-drush -y fra
 ```
 
+## Features
+
+```
+# Revert all features (code >> db)
+drush -y fra
+
+# Update features (db >> code)
+drush features-update
+```
 
 ## Modules
 
