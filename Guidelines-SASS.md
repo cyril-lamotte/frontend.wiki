@@ -27,5 +27,5 @@
 ## Snippets
 
 * [[SASS - Boucle each]]
-* [[mixins Compass]]
 * [[SASS - Bootstrap]]
+* [[mixins Compass]]
