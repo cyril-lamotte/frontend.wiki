@@ -26,10 +26,3 @@
 * [[SASS - Boucle each]]
 * [[mixins Compass]]
 * [[SASS - Bootstrap]]
-
-
-## Désactiver la conversion SVG en augmentant le seuil de l'option à 100%
-
-```scss
-$svg-gradient-shim-threshold: 100;
-```
