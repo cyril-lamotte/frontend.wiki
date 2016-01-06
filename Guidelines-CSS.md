@@ -89,7 +89,7 @@ font-family: Arial; /* KO */
 font-family: Arial, Helvetica, sans-serif; /* OK */
 ```
 
-* Utiliser `box-sizing` quand le périmètre navigateur le permet (>= IE8)
+* Utiliser `box-sizing: border-box;` quand le périmètre navigateur le permet (>= IE8)
 * Utiliser les sélecteurs CSS3 &mdash; [W3C : les sélecteurs](http://www.w3.org/TR/css3-selectors/#selectors)
 * Ne pas utiliser d'unité pour la propriété _line-height_ `line-height: 1.4`
 
