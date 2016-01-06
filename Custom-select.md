@@ -8,12 +8,6 @@
 
 
 
-## Markup
-
-```html
-<select [...] class="custom">[...]</select>
-```
-
 
 ## JavaScript
 
