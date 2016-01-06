@@ -1,3 +1,7 @@
+## Ressources
+
+* [cssguidelin.es](http://cssguidelin.es)
+
 ## Formatage d'une règle
 
 * Indentation avec des espaces (pas de tabulation)
