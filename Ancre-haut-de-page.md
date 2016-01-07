@@ -115,7 +115,7 @@ app.ui.scrollToTarget = function(options) {
   var scrollDestination = $target.offset().top;
 
   if( settings.offset )
-    scrollDestination -= offset;
+    scrollDestination -= settings.offset;
 
   $('body, html').animate({ scrollTop: scrollDestination }, settings.duration);
 };
