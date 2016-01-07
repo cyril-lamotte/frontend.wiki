@@ -9,8 +9,7 @@
 
 - Mettre en place le versionning
 - Mettre à jour le README.md
-- Workflow
- * Configurer & mettre à jour les packages (`gem` ou `npm`)
+- Configurer & mettre à jour les packages (`gem` ou `npm`)
 - Récupérer les couleurs (2h)
 - Découper les images (0.5j)
 - Produire un [[favicon]]
