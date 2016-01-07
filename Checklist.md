@@ -9,9 +9,9 @@
 
 - Mettre en place le versionning
 - Mettre à jour le README.md
-- SASS/Compass
- * Configurer & mettre à jour les gems
- * Récupérer les couleurs (2h)
+- Workflow
+ * Configurer & mettre à jour les packages (`gem` ou `npm`)
+- Récupérer les couleurs (2h)
 - Découper les images (0.5j)
 - Produire un [[favicon]]
 - Isoler les motifs CSS et établir la base du _styleguide_ (1j)
