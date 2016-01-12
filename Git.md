@@ -1,5 +1,6 @@
+## Ignorer des fichiers
 
-Pour ignorer des fichier, créer un fichier à la racine : `.gitignore`
+> Créer un fichier à la racine : `.gitignore`
 
 ```
 .DS_Store
