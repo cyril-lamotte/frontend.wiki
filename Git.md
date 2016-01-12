@@ -8,6 +8,12 @@ Pour ignorer des fichier, créer un fichier à la racine : `.gitignore`
 node_modules/
 ```
 
+## Commit
+
+```
+git commit -m "Message"
+```
+
 ## Annuler un `git add`
 
 ```
