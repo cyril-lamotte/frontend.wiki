@@ -7,3 +7,9 @@ Pour ignorer des fichier, créer un fichier à la racine : `.gitignore`
 .svn
 node_modules/
 ```
+
+## Annuler un `git add`
+
+```
+git reset HEAD <file>
+```
