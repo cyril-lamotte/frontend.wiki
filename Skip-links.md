@@ -72,7 +72,7 @@ $(document).ready(function() {
     position: absolute;
     top: -50px;
     left: 0;
-    background-color: $red;
+    background-color: $brand;
     color: #fff;
     padding: 0.5em;
     white-space: nowrap;
