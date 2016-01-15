@@ -47,7 +47,47 @@ $(document).ready(function() {
 });
 ```
 
-* [SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/_skip-links.scss)
+
+```sass
+/* =============================================================================
+   Skip links
+============================================================================= */
+
+.skip-links {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  height: 0;
+
+  li {
+     display: inline;
+     background: none;
+     padding: 0;
+     margin-right: 0.5em;
+  }
+
+  a {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    background-color: #fff;
+    padding: 0.5em;
+    white-space: nowrap;
+    @include transition(all 300ms);
+
+    @include focus {
+      top: 0;
+    }
+  }
+}
+
+// Highlight skip links destinations
+.skip-links__target {
+  outline: 2px dashed $brand;
+  overflow: hidden;
+}
+```
 
 ## Sont-ils obligatoires ?
 
