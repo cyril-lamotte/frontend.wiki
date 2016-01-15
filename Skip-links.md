@@ -47,6 +47,7 @@ $(document).ready(function() {
 });
 ```
 
+## SASS
 
 ```sass
 /* =============================================================================
@@ -61,26 +62,29 @@ $(document).ready(function() {
   height: 0;
 
   li {
-     display: inline;
-     background: none;
-     padding: 0;
-     margin-right: 0.5em;
+    display: inline;
+    background: none;
+    padding: 0;
+    margin-right: 0.5em;
   }
 
   a {
     position: absolute;
     top: -50px;
     left: 0;
-    background-color: #fff;
+    background-color: $red;
+    color: #fff;
     padding: 0.5em;
     white-space: nowrap;
-    @include transition(all 300ms);
+    transition: all 300ms;
+    text-decoration: none;
 
     @include focus {
       top: 0;
     }
   }
 }
+
 
 // Highlight skip links destinations
 .skip-links__target {
