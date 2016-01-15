@@ -31,7 +31,7 @@ app.ui.skipLinks = function() {
 
     // tabindex="-1" for Chrome anchors fix
     $( this.hash )
-      .toggleClass('target')
+      .toggleClass('skip-links__target')
       .attr('tabindex', '-1');
 
   });
