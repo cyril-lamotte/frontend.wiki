@@ -23,7 +23,7 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 ```js
 
 /**
- * Shows skiplinks on focus and add an outline on the target area
+ * Shows skiplinks on focus and add an outline on the targeted element
  */
 app.ui.skipLinks = function() {
 
