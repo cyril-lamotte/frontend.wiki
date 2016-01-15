@@ -50,10 +50,10 @@ app.ui.backToTop = function(options) {
     var scrollTop = $(window).scrollTop();
 
     if ( scrollTop > settings.threshold ) {
-      settings.target.addClass('back-to-top-is-visible');
+      settings.target.addClass('back-to-top--is-visible');
     }
     else {
-      settings.target.removeClass('back-to-top-is-visible');
+      settings.target.removeClass('back-to-top--is-visible');
     }
 
   });
