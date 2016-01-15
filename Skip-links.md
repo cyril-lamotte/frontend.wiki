@@ -3,7 +3,7 @@
 Ils permettent d'accéder rapidement à une zone de contenu et **évitent potentiellement un grand nombre de tabulations** (les menus en général). Les utilisateurs ne pouvant pas utiliser de souris bénéficient de cette technique.
 
 
-## Code
+## HTML
 
 > Balisage à insérer au début du code HTML dans le `<body>`.
 
@@ -18,8 +18,36 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 </nav>
 ```
 
+## Javascript
+
+```js
+
+/**
+ * Shows skiplinks on focus and add an outline on the target area
+ */
+app.ui.skipLinks = function() {
+
+  $('#skip-links a').bind('focus blur', function() {
+
+    // tabindex="-1" for Chrome anchors fix
+    $( this.hash )
+      .toggleClass('target')
+      .attr('tabindex', '-1');
+
+  });
+
+};
+```
+
+```js
+$(document).ready(function() {
+
+  app.ui.skipLinks();
+
+});
+```
+
 * [SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/_skip-links.scss)
-* [JavaScript](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/modules/skip-links/skip-links.js)
 
 ## Sont-ils obligatoires ?
 
@@ -33,4 +61,3 @@ A la tabulation sur les liens d'évitement, mettre en évidence la zone de desti
 
 * Apparition à la tabulation : [BBC.co.uk](http://www.bbc.co.uk)
 * Mise en avant des zones : [eafra.eu](http://eafra.eu)
-
