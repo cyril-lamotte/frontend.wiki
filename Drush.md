@@ -38,7 +38,7 @@ drush archive-restore ./base.tar.gz
 
 ```
 # Revert all features (code >> db)
-drush -y fra
+drush fra -y
 
 # Update features (db >> code)
 drush features-update -y
@@ -55,10 +55,10 @@ drush dl --select simplehtmldom
 
 
 # Activer un module
-drush en -y devel_themer
+drush en devel_themer -y
 
 # désactiver un module
-drush dis -y devel_themer
+drush dis devel_themer -y
 
 # Désinstaller un module
 drush pm-uninstall simplehtmldom
