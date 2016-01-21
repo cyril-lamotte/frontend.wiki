@@ -41,7 +41,7 @@ drush archive-restore ./base.tar.gz
 drush -y fra
 
 # Update features (db >> code)
-drush features-update
+drush features-update -y
 ```
 
 ## Modules
