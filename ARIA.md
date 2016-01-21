@@ -1,3 +1,9 @@
+## Titre
+
+```html
+<div role="heading" aria-level="2">Lorem ipsum</div>
+```
+
 ## Texte descriptif
 
 Avec `aria-describedby`, le lecteur d'écran indiquera le contenu du label puis, le contenu du paragraphe.
