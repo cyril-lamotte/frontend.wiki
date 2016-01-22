@@ -6,7 +6,6 @@
 ; Regions
 ; ------------------------------------------------------------------------------
 
-regions[page_top]       = haut de page
 regions[header]         = Entête
 regions[highlighted]    = Mise en avant
 regions[help]           = Aide
@@ -14,7 +13,6 @@ regions[content]        = Contenu
 regions[sidebar_first]  = Barre latérale 1
 regions[sidebar_second] = Barre latérale 2
 regions[footer]         = Pied de page
-regions[page_bottom]    = Bas de page
 
 regions_hidden[] = help
 regions_hidden[] = highlighted
