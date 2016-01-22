@@ -82,6 +82,23 @@ function theme_preprocess_link(&$variables) {
 }
 ```
 
+
+### Supprimer des balises dans le `head`
+
+```php
+/*
+ * implements hook_html_head_ater
+ */
+function iprse_html_head_alter(&$head_elements) {
+
+  // Supprimer tag meta generator
+  unset($head_elements['system_meta_generator']); // Tag généré par Drupal
+  unset($head_elements['metatag_generator_0']);   // Tag généré par le module metatag
+
+}
+
+```
+
 ```php
 /* -----------------------------------------------------------------------------
    Block Locale
