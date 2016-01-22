@@ -1,3 +1,11 @@
+## Informations du thème
+
+```
+name = Institut Pasteur - RSE
+description = Theme graphique pour le site Institut Pasteur RSE.
+base theme = bootstrap
+core = "7.x"
+```
 
 ## Créer des régions
 
