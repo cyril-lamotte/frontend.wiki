@@ -81,18 +81,9 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta)
+Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Theming]], [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta)
 JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
 Workflow             | [[Drush]], [[MySQL]], [[PostgreSQL]], [[Installer un site Drupal existant]]
-
-### Étapes theming :
-
-- Créer le theme (logo / screenshot / .info)
-- S'assurer d'avoir une version récente de jQuery et pas d'erreur JS.
-- Insérer les fonctions de template de base.
-- Insérer les blocs dans les régions.
-- Créer les features si nécessaire + les ajouter dans le master.
-
 
 ## Workflow
 
