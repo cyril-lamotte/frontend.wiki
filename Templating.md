@@ -63,9 +63,6 @@ theme_links__locale_block(&$vars) {}
 ```
 
 
-
-## template.php
-
 ```php
 // Alter lists classes
 function theme_preprocess_links(&$variables) {
@@ -82,6 +79,21 @@ function theme_preprocess_link(&$variables) {
 }
 ```
 
+### Modifier la liste des CSS
+
+```php
+/**
+ * Implements hook_css_alter().
+ * Remove CSS
+ */
+function theme_css_alter(&$css) {
+
+  unset($css['sites/all/modules/contrib/ctools/css/modal.css']);
+  unset($css['sites/all/modules/custom/distrib/modal_forms/css/modal_forms_popup.css']);
+
+}
+```
+
 
 ### Supprimer des balises dans le `head`
 
@@ -89,7 +101,7 @@ function theme_preprocess_link(&$variables) {
 /*
  * implements hook_html_head_ater
  */
-function iprse_html_head_alter(&$head_elements) {
+function theme_html_head_alter(&$head_elements) {
 
   // Supprimer tag meta generator
   unset($head_elements['system_meta_generator']); // Tag généré par Drupal
