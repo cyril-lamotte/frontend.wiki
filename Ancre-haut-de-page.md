@@ -17,9 +17,6 @@
 
 ## CSS / SCSS
 
-- [CSS](https://github.com/cyril-lamotte/frontend/blob/master/snippets/back-to-top.css)
-- [SCSS](https://github.com/cyril-lamotte/frontend/blob/master/snippets/back-to-top.scss)
-
 
 ## JavaScript
 
