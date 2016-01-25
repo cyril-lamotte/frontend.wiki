@@ -3,13 +3,7 @@
 
 ## HTML
 
-```html
-<a id="top" name="top">&nbsp;</a>
-```
-ou
-```html
-<div id="top">[...]</div>
-```
+`<a id="top" name="top">&nbsp;</a>` ou `<div id="top">[...]</div>`
 
 > L'ancre vide ne fonctionne pas sur iPad
 
