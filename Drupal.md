@@ -6,6 +6,14 @@ drupal_get_path('theme', 'my_theme')
 ```
 
 
+## Éviter les crash avec node_modules
+
+Ajouter `|node_modules` dans file.inc dans l'attribut nomast (ligne 2109)
+
+```php
+'nomask' => '/(\.\.?|CVS|node_modules)$/',
+```
+
 ## Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
