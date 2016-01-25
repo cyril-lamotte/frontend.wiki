@@ -1,9 +1,8 @@
 
 
-1. Installer vagrant
+1. Installer [Vagrant](https://www.vagrantup.com/)
 2. [Installer les plugins](http://cops.wiki.jv-its/index.php/Vagrant_plugins) (vagrant-hostmanager & vagrant-auto_network)
 3. Placer le Vagrantfile dans le répertoire
-
 
 ## Metter en marche la machine virtuelle
 
