@@ -7,7 +7,7 @@
 
 **JavaScript :** [JavaScript](#javascript) | [jQuery](#jquery)
 
-**Développement :** [Drupal](#drupal)
+**Développement :** [Drupal](#drupal), [[Vagrant]]
 
 **Autre :** [[Commandes Linux]] | [Workflow](#workflow) | [Ergonomie](#ergonomie) | [[Photoshop]]
 
