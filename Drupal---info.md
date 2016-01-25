@@ -44,11 +44,14 @@ stylesheets[all][] = assets/css/style.css
 ; JavaScripts
 ; ------------------------------------------------------------------------------
 
+; Librairies or plugins
 scripts[] = assets/js/lib/modernizr.js
 scripts[] = assets/js/plugins/jquery.equalize.js
 scripts[] = assets/js/plugins/position.min.js
-scripts[] = assets/js/app.js
+
+; App
+scripts[] = assets/js/app.init.js
 scripts[] = assets/js/app.ui.js
-scripts[] = assets/js/app.ui.home.js
+scripts[] = assets/js/app.responsive.js
 scripts[] = assets/js/app.domready.js
 ```
