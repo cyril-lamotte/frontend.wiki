@@ -7,6 +7,10 @@
 <a id="top" name="top">&nbsp;</a>
 ```
 
+```html
+<div id="top">[...]</div>
+```
+
 > L'ancre vide ne fonctionne pas sur iPad
 
 
