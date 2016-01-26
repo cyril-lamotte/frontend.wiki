@@ -1,5 +1,5 @@
-
 * [Installer nodejs](https://nodejs.org/en/)
+
 
 ## Installation de packages
 
@@ -8,24 +8,30 @@
 npm install -g extension-name
 ```
 
-```js
+## Update de `npm` 
+
+```
+npm install -g npm
+```
+
+```
 // Installer localement
 npm install
 ```
+
+Ajouter dans les dépendances
+```
+npm install --save-dev gulp
+```
+
+
 
 ## SASS
 
 *Extension à installer*
 
-* node-sass
-* gulp
-* gulp-util
-
-```js
+```
 npm install --global gulp
-
-// Ajouter dans les dépendances
-npm install --save-dev gulp
 ```
 
 ## Gulp
@@ -34,5 +40,4 @@ npm install --save-dev gulp
 // Lancer le processus par défaut
 gulp
 ```
-
 
