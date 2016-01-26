@@ -54,5 +54,5 @@ app.ui.ratioWrap = function($el) {
 ```
 
 ```js
-app.ui.ratioWrap( $('.field-content iframe) );
+app.ui.ratioWrap( $('.field-content iframe') );
 ```
