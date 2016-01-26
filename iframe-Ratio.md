@@ -1,5 +1,7 @@
 Conserver le ratio d'une `iframe` ou d'un `object` en responsive design.
 
+## SASS
+
 ```scss
 /// Maintain ratio of iframes / objects...
 ///
@@ -26,6 +28,8 @@ Conserver le ratio d'une `iframe` ou d'un `object` en responsive design.
 }
 ```
 
+## JavaScript
+
 ```js
 /**
  * Maintain ratio of iframes / objects...
@@ -48,7 +52,6 @@ app.ui.ratioWrap = function($el) {
 
 };
 ```
-
 
 ```js
 app.ui.ratioWrap( $('.field-content iframe) );
