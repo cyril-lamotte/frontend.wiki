@@ -1,6 +1,6 @@
 Conserver le ratio d'une `iframe` ou d'un `object` en responsive design.
 
-```css
+```scss
 /// Maintain ratio of iframes / objects...
 ///
 /// @param {Int} $ratio [9/16] - Ratio 16/9
