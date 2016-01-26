@@ -1,43 +1,24 @@
-* [Installer nodejs](https://nodejs.org/en/)
+## Installation d'un environnement `nodejs / gulp`
+
+* [nodejs](https://nodejs.org/en/)
+* `gulp` installé en global `npm install --global gulp`
+* `npm` > 3 (mise à jour: `npm install -g npm`)
 
 
-## Installation de packages
+### Installation de packages
 
 ```js
-// Installer globalement
-npm install -g extension-name
+npm install package-name
 ```
 
-## Update de `npm` 
+> --save-dev : Ajouter dans la liste des dépendance (`gulpfile.js`)
 
-```
-npm install -g npm
-```
-
-```
-// Installer localement
-npm install
-```
-
-Ajouter dans les dépendances
-```
-npm install --save-dev gulp
-```
-
-
-
-## SASS
-
-*Extension à installer*
-
-```
-npm install --global gulp
-```
 
 ## Gulp
 
+> Lancer la tâche par défaut
+
 ```js
-// Lancer le processus par défaut
 gulp
 ```
 
