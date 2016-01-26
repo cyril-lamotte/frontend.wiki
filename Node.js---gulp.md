@@ -22,3 +22,6 @@ npm install package-name
 gulp
 ```
 
+### Générer des sprites
+
+* https://github.com/twolfson/gulp.spritesmith
