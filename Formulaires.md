@@ -161,9 +161,9 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 ### Boutons
 
 ```html
-<div class="btn-group btn-center">
+<div class="btn-wrap">
 
-	<a href="#" class="btn btn-cancel">Bouton lien</a>
+	<a href="#" class="btn btn--cancel">Bouton lien</a>
 	<input type="submit" name="valider" value="Input submit" class="btn" />
 	<button type="submit" name="valider" class="btn">Button</button>
 
