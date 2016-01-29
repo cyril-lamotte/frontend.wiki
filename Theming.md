@@ -8,3 +8,18 @@
 - Insérer les blocs dans les régions.
 - Créer les features si nécessaire + les ajouter dans le master.
 
+
+## Hook - Liste des CSS
+
+```php
+/**
+ * Implements hook_css_alter().
+ * Remove CSS
+ */
+function theme_css_alter(&$css) {
+
+  unset($css['sites/all/modules/contrib/ctools/css/modal.css']);
+  unset($css['sites/all/modules/custom/distrib/modal_forms/css/modal_forms_popup.css']);
+
+}
+```
