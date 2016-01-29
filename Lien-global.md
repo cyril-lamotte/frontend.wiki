@@ -7,11 +7,12 @@
 ```
 
 ```js
+
 /**
  * Makes parent clickable
  * @param {object} $parent - Cliquable parent
  */
-app.ui.blockLink = function($parent) {
+var blockLink = function($parent) {
 
   // Do nothing if there is no link
   if( ! $parent.find('a').length )
@@ -24,11 +25,17 @@ app.ui.blockLink = function($parent) {
 
   }).find('a').click(function(event) {
 
+    event.preventDefault();
     event.stopPropagation();
 
     // Don't follow the links if event is triggered by the middle button
-    if(event.which != 2 && $(this).attr('target') != "_blank")
+    if(event.which != 2 && $(this).attr('target') != "_blank") {
+
+      if( $(this).attr('href').indexOf('#') != -1 )
+        return false;
+
       location.href = $(this).attr('href');
+    }
 
     if ($(this).attr('target') == "_blank") {
       window.open($(this).attr('href'), '_blank');
