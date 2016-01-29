@@ -56,7 +56,7 @@ Se passer de jQuery  | [[Vanilla JS]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe]], [[Lien global]], [[Skip links]], [[Custom select]], [[Moving label]]
+Composants           | [[Ancres HTML]], [[Ancre haut de page]], [[Élément fixe]], [[Block link]], [[Skip links]], [[Custom select]], [[Moving label]]
 
 
 
