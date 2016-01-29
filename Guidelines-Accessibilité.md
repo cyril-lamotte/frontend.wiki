@@ -12,6 +12,7 @@
 * [Méthodologie de test RGAA 3](http://disic.github.io/rgaa_methodologie)
 * Les [[Guidelines-HTML]] indiquent les bonnes pratiques de codage pour un site accessible.
 * Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
+* [Guide du contributeur](http://disic.github.io/guide-contribuer_accessible/index.html)
 
 ## Lecteurs d'écrans
 
