@@ -1,4 +1,4 @@
-[Drush](http://drush.ws/) est un outil pour exécuter des commande dans Drupal (sans être connecté)
+[Drush](http://drush.ws/) permet d'exécuter des commande pour Drupal en ligne de commande.
 
 > Drush possède sa propre version de php, pour modifier le `memory_limit`, le `php.ini` se trouve dans le répertoire de drush.
 
