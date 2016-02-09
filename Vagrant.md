@@ -6,7 +6,7 @@
 
 > La virtualisation au niveau du processeur doit être activée dans le BIOS
 
-## Metter en marche la machine virtuelle
+## Lancer la machine virtuelle
 
 ```
 vagrant up
