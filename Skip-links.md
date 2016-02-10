@@ -21,18 +21,23 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 ## Javascript
 
 ```js
-
 /**
  * Shows skiplinks on focus and add an outline on the targeted element
  */
 app.ui.skipLinks = function() {
 
-  $('#skip-links a').bind('focus blur', function() {
+  $('#skip-links a').bind('focus', function() {
 
     // tabindex="-1" for Chrome anchors fix
     $( this.hash )
-      .toggleClass('skip-links__target')
+      .addClass('skip-links__target')
       .attr('tabindex', '-1');
+
+  }).bind('blur', function() {
+
+    $( this.hash )
+      .removeClass('skip-links__target')
+      .removeAttr('tabindex');
 
   });
 
