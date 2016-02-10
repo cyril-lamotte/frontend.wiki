@@ -64,4 +64,27 @@ drush dis devel_themer -y
 drush pm-uninstall simplehtmldom
 ```
 
-##
+## Script de récupération
+
+```sh
+#!/bin/bash
+
+echo ""
+echo "Activation des modules..."
+drush en master -y
+
+echo ""
+echo "Application des features..."
+drush fra -y
+
+echo ""
+echo "Configuration performances..."
+
+# Do not group CSS & JS
+drush vset preprocess_css 0 --yes
+drush vset preprocess_js 0 --yes
+
+echo ""
+echo "Vider les caches..."
+drush cc all
+```
