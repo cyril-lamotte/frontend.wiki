@@ -26,15 +26,15 @@ Le lien doit pointer vers le contenu de la popin :
 > Insérer le/les popins dans un conteneur avec `display: none` pour les laisser invisibles avant le déclenchement du script.
 
 ```html
-<div class="popins-wrapper">
+<div class="popins-wrap">
   <div id="popin-exemple">
     [HTML]
   </div>
-</div><!--/popins-wrapper-->
+</div><!--/popins-wrap-->
 ```
 
 ```css
-.popins-wrapper { display: none; }
+.popins-wrap { display: none; }
 ```
 
 
