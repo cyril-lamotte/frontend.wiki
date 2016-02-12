@@ -44,33 +44,41 @@ Le lien doit pointer vers le contenu de la popin :
 /**
  * Defines popins
  */
-app.ui.popins = function () {
+app.ui.popin = function (options) {
 
   // Avoid error if colorbox is not defined
   if ( ! $.fn.colorbox )
     return false;
 
+
   // Default inline-popin config
-  var cfgPopinDefault = {
-    iframe: true,
+  var defaults = {
+    trigger: '.popin-trigger',
+    inline: true,
     innerWidth: '80%',
     innerHeight: '90%',
-    opacity: 0.8,
+    maxWidth: '80%',
+    maxHeight: '95%',
+    opacity: 0.5,
     overlayClose: true,
-    close: 'Fermer',
+    close: '<img src="assets/img/buttons/close.png" alt="Fermer la fenêtre" title="Fermer la fenêtre">',
     fadeOut: 100,
     closeButton: true
   };
 
+  var settings = {};
 
-  $('.popin-trigger').colorbox( cfgPopinDefault );
+  // Merge user's options
+  settings = $.extend({}, defaults, options);
 
-  // Popin XXX
-  //var popinXXX = $.extend({}, cfgPopinDefault);
-  //popinXXX.title = 'Titre du popinXXX';
-  //popinXXX.innerHeight = '180';
-  //$('.popin-trigger-popinXXX').colorbox( popinXXX );
+  $(settings.trigger).colorbox( settings );
 
+};
+
+
+
+
+app.ui.popinsDefault = function() {
 
   // Close inline
   $('.close-popin').click(function() {
@@ -82,8 +90,31 @@ app.ui.popins = function () {
     window.parent.$.fn.colorbox.close();
   });
 
+
 };
 ```
+
+```js
+  // Popins
+  app.ui.popinsDefault();
+
+  app.ui.popin({
+    trigger: 'a.trigger--login',
+    innerWidth: '400',
+    innerHeight: 'auto',
+  });
+
+  $('#a_search').popPanel({
+    closeTrigger: 'button.pop-panel--close-trigger',
+    autoFocus: false,
+    position: {
+      my: 'left top',
+      at: 'left bottom+10',
+      collision : 'flip'
+    }
+  });
+```
+
 
 > Options : www.jacklmoore.com/colorbox
 
