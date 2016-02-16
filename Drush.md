@@ -47,6 +47,9 @@ drush features-update -y
 ## Modules
 
 ```
+# Liste des modules activés
+drush pm-list --type=Module --status=enabled
+
 # Télécharger un module
 drush dl devel_themer
 
