@@ -37,6 +37,9 @@ drush archive-restore ./base.tar.gz
 ## Features
 
 ```
+# Features status
+drush features
+
 # Revert all features (code >> db)
 drush fra -y
 
