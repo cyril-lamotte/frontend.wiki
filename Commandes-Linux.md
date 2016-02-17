@@ -4,7 +4,7 @@ Commande   | Description
 -----------|-----------------------------------
 `history`  | Voir l'historique des dernières commandes
 `!175`     | Executer la commande n°175 dans l'historique
-`pwd`      | Affiche le dossier courant
+`pwd`      | Affiche le dossier courant (print working directory)
 
 
 ## Éditer un fichier
