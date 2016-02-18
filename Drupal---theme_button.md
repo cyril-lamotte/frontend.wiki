@@ -1,6 +1,6 @@
 Ajouter le type `<button>` aux formulaires
 
-```
+```php
 /*
  * Implements hook_button
  */
