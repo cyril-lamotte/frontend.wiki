@@ -8,7 +8,8 @@
 - Insérer les blocs dans les régions.
 - Créer les features si nécessaire + les ajouter dans le master.
 
-[[Drupal - Theme function]]
+
+* [[Drupal - Theme function]]
 
 ## Hook - Liste des CSS
 
