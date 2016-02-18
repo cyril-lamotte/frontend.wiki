@@ -10,6 +10,7 @@
 
 
 * [[Drupal - Theme function]]
+* [[Drupal - theme_button]]
 
 ## Hook - Liste des CSS
 
