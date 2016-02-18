@@ -4,7 +4,7 @@ Ajouter le type `<button>` aux formulaires
 /*
  * Implements hook_button
  */
-function iprse_button($variables) {
+function theme_button($variables) {
 
   $element = $variables['element'];
   $element['#attributes']['type'] = 'submit';
