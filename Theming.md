@@ -8,6 +8,9 @@
 - Insérer les blocs dans les régions.
 - Créer les features si nécessaire + les ajouter dans le master.
 
+## Ressources
+* [Community Documentation](https://www.drupal.org/documentation/theme)
+* [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
 
 ## Hooks
 
