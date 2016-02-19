@@ -12,6 +12,8 @@
 
 * [[Drupal - Theme function]]
 * [[Drupal - theme_button]]
+* [[Drupal - theme_css_alter]]
+* [[Drupal - theme_js_alter]]
 
 ## Hook - Liste des CSS
 
