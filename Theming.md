@@ -1,4 +1,4 @@
-## Étapes de theming :
+## Créer un thème
 
 - Créer le dossier du theme dans `sites\all\themes`
 - Créer un logo (`logo.png`) & un screenshot (`screenshot.png` 294x219)  à la racine du thème
