@@ -49,9 +49,3 @@ print render($block['content']);
 drupal_add_css('http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700', array('type' => 'external'));
 ```
 
-
-## Style des onglets
-
-> [_tabs.scss](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/drupal/_tabs.scss)
-
-
