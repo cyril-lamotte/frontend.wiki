@@ -11,7 +11,7 @@
 
 ## Hooks
 
-* [[Drupal - Theme function]]
-* [[Drupal - theme_button]]
-* [[Drupal - theme_css_alter]]
-* [[Drupal - theme_js_alter]]
+* [[Drupal - Theme function]] - Créer et utiliser des templates
+* [[Drupal - theme_button]] - Ajouter le type `button`
+* [[Drupal - theme_css_alter]] - Retirer les css par défaut
+* [[Drupal - theme_js_alter]] - Ordonner les JavaScripts
