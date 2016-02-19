@@ -22,5 +22,3 @@ Ajouter `|node_modules` dans `website\drupal\includes\file.inc` dans l'attribut 
 ## Ressources
 
 * [Tools, best practices and conventions](https://www.drupal.org/node/341707)
-* [Community Documentation](https://www.drupal.org/documentation/theme)
-* [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
