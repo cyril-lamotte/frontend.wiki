@@ -15,3 +15,4 @@
 * [[Drupal - theme_button]] - Ajouter le type `button`
 * [[Drupal - theme_css_alter]] - Retirer les css par défaut
 * [[Drupal - theme_js_alter]] - Ordonner les JavaScripts
+* [[Drupal - hook_html_head_ater]] - Supprimer des balises dans le `head`
