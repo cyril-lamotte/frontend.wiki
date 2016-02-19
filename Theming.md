@@ -9,23 +9,9 @@
 - Créer les features si nécessaire + les ajouter dans le master.
 
 
+## Hooks
 
 * [[Drupal - Theme function]]
 * [[Drupal - theme_button]]
 * [[Drupal - theme_css_alter]]
 * [[Drupal - theme_js_alter]]
-
-## Hook - Liste des CSS
-
-```php
-/**
- * Implements hook_css_alter().
- * Remove CSS
- */
-function theme_css_alter(&$css) {
-
-  unset($css['sites/all/modules/contrib/ctools/css/modal.css']);
-  unset($css['sites/all/modules/custom/distrib/modal_forms/css/modal_forms_popup.css']);
-
-}
-```
