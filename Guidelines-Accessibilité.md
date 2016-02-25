@@ -28,6 +28,16 @@ Lecteur                                       | Test
 - [[Images accessibles]]
 - [[Skip-links]]
 
+## Points globaux
+
+* La zone d'en-tête de la page possède un rôle ARIA banner
+* Le menu de navigation principal possède un rôle ARIA navigation
+* La zone de contenu principal possède un rôle ARIA main
+* La zone de pied de page possède un rôle ARIA contentinfo
+* Le moteur de recherche sur le site possède un rôle ARIA search
+* Les rôles ARIA banner, main, contentinfo et search sont uniques dans la page.
+
+
 ## Outils pour tester l'accessibilité
 
 * [pa11y test automatiques d'accessibilité](https://github.com/nature/pa11y) (Sur linux)
