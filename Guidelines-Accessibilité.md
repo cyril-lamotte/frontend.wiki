@@ -30,12 +30,11 @@ Lecteur                                       | Test
 
 ## Points globaux
 
-* La zone d'en-tête de la page possède un rôle ARIA banner
-* Le menu de navigation principal possède un rôle ARIA navigation
-* La zone de contenu principal possède un rôle ARIA main
-* La zone de pied de page possède un rôle ARIA contentinfo
-* Le moteur de recherche sur le site possède un rôle ARIA search
-* Les rôles ARIA banner, main, contentinfo et search sont uniques dans la page.
+* La zone d'en-tête de la page possède un rôle ARIA `banner`
+* Le menu de navigation principal possède un rôle ARIA `navigation`
+* La zone de contenu principal possède un rôle ARIA `main`
+* La zone de pied de page possède un rôle ARIA `contentinfo`
+* Le moteur de recherche sur le site possède un rôle ARIA `search`
 
 
 ## Outils pour tester l'accessibilité
