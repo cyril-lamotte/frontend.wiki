@@ -40,7 +40,6 @@ Lecteur                                       | Test
 * [pa11y test automatiques d'accessibilité](https://github.com/nature/pa11y) (Sur linux)
 * [Support des attributs ARIA par les lecteurs d'écran](http://blog.atalan.fr/support-des-attributs-aria-par-les-lecteurs-decran/)
 * [Contrast Analyser](http://www.paciellogroup.com/resources/contrastAnalyser)
-* Contrôler l'accessibilité du flash : [aDesigner](http://www.eclipse.org/actf/downloads/tools/aDesigner/)
 * Extensions Firefox
  * [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
  * [Wave toolbar](http://wave.webaim.org/toolbar/)
