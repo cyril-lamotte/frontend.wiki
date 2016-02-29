@@ -157,6 +157,16 @@ $(document).ready(function() {
   right: 0;
   z-index: 10;
 }
+
+
+.fixed-element__placeholder {
+  display: none;
+}
+
+.fixed-element__placeholder--is-active {
+  display: block;
+}
+
 ```
 
 > Note : Sans définir de `left` ou `right`, l'élément sera position en par rapport à son parent.
