@@ -83,7 +83,7 @@ $.fn.fixedElement = function (options) {
       return;
 
     // Give placeholder height
-    var fixedHeight = $fixed[0].getBoundingClientRect().height;
+    var fixedHeight = $fixed[0].getBoundingClientRect().height + parseInt($fixed.css('marginTop')) + parseInt($fixed.css('marginBottom'));
     settings.$placeholder.height(fixedHeight);
 
     $fixed.addClass( settings.fixedClass );
