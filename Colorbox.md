@@ -95,24 +95,14 @@ app.ui.popinsDefault = function() {
 ```
 
 ```js
-  // Popins
-  app.ui.popinsDefault();
+// Popins
+app.ui.popinsDefault();
 
-  app.ui.popin({
-    trigger: 'a.trigger--login',
-    innerWidth: '400',
-    innerHeight: 'auto',
-  });
-
-  $('#a_search').popPanel({
-    closeTrigger: 'button.pop-panel--close-trigger',
-    autoFocus: false,
-    position: {
-      my: 'left top',
-      at: 'left bottom+10',
-      collision : 'flip'
-    }
-  });
+app.ui.popin({
+  trigger: 'a.trigger--login',
+  innerWidth: '400',
+  innerHeight: 'auto',
+});
 ```
 
 
