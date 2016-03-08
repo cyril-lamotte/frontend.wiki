@@ -5,10 +5,10 @@
 - Définir les outils (SASS, gulp...)
 - Estimer la charge
 
-## Taches
+## Tâches
 
-- Mettre en place le versionning
-- Mettre à jour le README.md
+- Mettre en place le versionning (SVN | Git)
+- Mettre à jour le `README.md`
 - Configurer & mettre à jour les packages (`gem` ou `npm`)
 - Récupérer les couleurs (2h)
 - Découper les images (0.5j)
