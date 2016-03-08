@@ -1,8 +1,8 @@
 ## Avant
 
 - Définir le [[Périmètre de test navigateurs]]
-- Définir le périmètre de production
-- Définir les outils (SASS...)
+- Définir le périmètre de production (Volume / tâhes)
+- Définir les outils (SASS, gulp...)
 - Estimer la charge
 
 ## Taches
