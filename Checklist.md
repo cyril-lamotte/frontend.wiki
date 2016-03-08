@@ -20,6 +20,6 @@
 
 - [Contrôle W3C](http://validator.w3.org/#validate_by_input)
 - Contrôle de l'affichage de l'impression
-- [[Contrôle de qualité HTML]]
+- [[Contrôle de qualité frontend]]
 - Contrôle du [[Périmètre de test navigateurs]]
 
