@@ -10,7 +10,7 @@ Les critères peuvent être de nature fonctionnelle, d'accessibilité, de perfor
  
 ### 2. Est-ce conforme à la maquette graphique ?
 
-* Alignements
+* Alignements de éléments
 * Textes (Polices / couleurs / tailles)
 * Le [[Périmètre de test navigateurs]] est compatible
 
