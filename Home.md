@@ -2,11 +2,11 @@
 
 Domaine             | Pages
 --------------------|-------------------------------------------------------
-**Intégration :**   | [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills), [[Conventions de codage]]
-**Specs :**         | [[Fenêtres modales ou popin]]
-**JavaScript :**    | [JavaScript](#javascript), [jQuery](#jquery)
-**Développement :** | [Drupal](#drupal), [[Vagrant]]
-**Autre :**         | [[Commandes Linux]], [Workflow](#workflow), [Ergonomie](#ergonomie), [[Photoshop]]
+**Intégration**   | [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills), [[Conventions de codage]]
+**Specs**         | [[Fenêtres modales ou popin]]
+**JavaScript**    | [JavaScript](#javascript), [jQuery](#jquery)
+**Développement** | [Drupal](#drupal), [[Vagrant]]
+**Autre**         | [[Commandes Linux]], [Workflow](#workflow), [Ergonomie](#ergonomie), [[Photoshop]]
 
 ***
 
