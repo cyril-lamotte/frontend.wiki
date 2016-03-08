@@ -15,7 +15,7 @@
 
 ## HTML
 
-> [[Guidelines HTML]] / :wheelchair: [[Guidelines Accessibilité]]
+> :wheelchair: [[Guidelines Accessibilité]]
 
 Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
