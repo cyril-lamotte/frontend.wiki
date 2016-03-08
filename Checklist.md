@@ -1,7 +1,7 @@
 ## Avant
 
 - Définir le [[Périmètre de test navigateurs]]
-- Définir le périmètre de production (Volume / tâhes)
+- Définir le périmètre de production (Volume / tâches)
 - Définir les outils (SASS, gulp...)
 - Estimer la charge
 
@@ -20,4 +20,6 @@
 
 - [Contrôle W3C](http://validator.w3.org/#validate_by_input)
 - Contrôle de l'affichage de l'impression
-- Contrôle global sur Chrome / Firefox / IE (min) / Safari, Mobiles iOS & Android
+- [[Contrôle-de-qualité-HTML]]
+- Contrôle du [[Périmètre de test navigateurs]]
+
