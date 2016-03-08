@@ -1,10 +1,16 @@
 
 > Le `repainting` peut causer des problème de performances.
 
+## Exemple correct
+![Better](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/repainting-better.gif)
 
+> Peu de `repaint` même sur les éléments fixes avec la propriété `will-change: transform;`
+
+## Problème de performances
 ![Bad](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/repainting-bad.gif)
 
-![Better](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/repainting-better.gif)
+> Beaucoup de `repaint` qui engendrent des lenteurs
+
 
 
 ## Outils de mesure dans Google Chrome :
