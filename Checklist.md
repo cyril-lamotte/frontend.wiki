@@ -18,6 +18,6 @@
 
 ## Contrôles
 
-- Contrôle W3C
+- [Contrôle W3C](http://validator.w3.org/#validate_by_input)
 - Contrôle de l'affichage de l'impression
-- Contrôle global sur Chrome / Firefox / IE (min) / Safari
+- Contrôle global sur Chrome / Firefox / IE (min) / Safari, Mobiles iOS & Android
