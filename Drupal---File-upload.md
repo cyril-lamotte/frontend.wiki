@@ -1,8 +1,14 @@
+Pour thémer les champs d'upload dans Drupal :
+
+* Ajouter un bouton de le champ puis le thémer
+* Masquer l'input initial
+* Ajouter le javascript
+
 ```php
 /**
  * Theme inputs file
  */
-function darty_file($variables) {
+function mytheme_file($variables) {
   $element = $variables['element'];
   $element['#attributes']['type'] = 'file';
   element_set_attributes($element, array('id', 'name', 'size'));
