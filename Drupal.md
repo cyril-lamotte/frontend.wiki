@@ -8,7 +8,7 @@ drupal_get_path('theme', 'my_theme')
 
 ## Éviter les crash avec `node_modules`
 
-Ajouter `|node_modules` dans `website\drupal\includes\file.inc` dans l'attribut nomask (ligne 2109)
+Ajouter `|node_modules` dans `drupal\includes\file.inc` dans l'attribut nomask (ligne 2109)
 
 ```php
 'nomask' => '/(\.\.?|CVS|node_modules)$/',
