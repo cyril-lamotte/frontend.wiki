@@ -6,7 +6,7 @@
 - S'assurer d'avoir une version récente de jQuery et pas d'erreur JS.
 - Insérer les fonctions de template de base.
 - Insérer les blocs dans les régions.
-- Créer les features si nécessaire + les ajouter dans le master.
+- Ajouter les modules dans le `master`.
 
 ## Ressources
 * [Community Documentation](https://www.drupal.org/documentation/theme)
