@@ -75,7 +75,7 @@ $(document).ready(function() {
 
   a {
     position: absolute;
-    top: -50px;
+    top: -100px;
     left: 0;
     background-color: $brand;
     color: #fff;
