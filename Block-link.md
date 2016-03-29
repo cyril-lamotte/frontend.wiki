@@ -13,7 +13,6 @@
  */
 app.ui.blockLink = function(parent) {
 
-
   $('body').on('click.bl', parent +' a', function(event) {
 
     event.stopPropagation();
