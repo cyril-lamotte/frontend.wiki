@@ -24,7 +24,7 @@ http://tympanus.net/Development/LineMenuStyles/
     right: 100%;
     height: 1px;
     background: $color;
-    @include transition(all 300ms);
+    transition: all 300ms;
   }
 
   @include hover {
