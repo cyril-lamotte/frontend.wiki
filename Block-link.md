@@ -7,47 +7,56 @@
 ```
 
 ```js
-
 /**
  * Makes parent clickable
  * @param {object} $parent - Cliquable parent
  */
-var blockLink = function($parent) {
+app.ui.blockLink = function(parent) {
 
-  // Do nothing if there is no link
-  if( ! $parent.find('a').length )
-    return;
 
-  // Active link on click on the block
-  $parent.addClass('block-link').click(function(event) {
+  $('body').on('click.bl', parent +' a', function(event) {
 
-    $(this).find('a').first().trigger('click');
-
-  }).find('a').click(function(event) {
-
-    event.preventDefault();
     event.stopPropagation();
 
     // Don't follow the links if event is triggered by the middle button
-    if(event.which != 2 && $(this).attr('target') != "_blank") {
-
-      if( $(this).attr('href').indexOf('#') != -1 )
-        return false;
-
+    if(event.which != 2 && $(this).attr('target') != "_blank")
       location.href = $(this).attr('href');
-    }
 
     if ($(this).attr('target') == "_blank") {
       window.open($(this).attr('href'), '_blank');
     }
 
-  }).bind('focus blur', function() {
+  }).on('focus.bl blur.bl', parent +' a', function(event) {
+
     $(this).parents('div.block-link').toggleClass('block-link-focus');
+
+  });
+
+
+  // Active link on click on the block
+  $('body').on('click.bl', parent, function(event) {
+
+    // Do nothing if there is no link
+    if( ! $(this).find('a').length )
+      return;
+
+    $(this).find('a').first().trigger('click.bl');
+
+    event.stopPropagation();
+
+  }).on('mouseenter.bl', parent, function(event) {
+    
+    // Do nothing if there is no link
+    if( ! $(this).find('a').length )
+      return;
+
+    $(this).addClass('block-link');
+
   });
 
 };
 ```
 
 ```js
-app.ui.blockLink( $('div.news-inner') );
+app.ui.blockLink( 'div.content-block' );
 ```
