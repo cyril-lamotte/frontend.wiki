@@ -6,7 +6,7 @@ Google Chrome     | Dernière version stable
 Mozilla Firefox   | Dernière version stable
 Microsoft Edge    | Dernière version stable
 Safari (Mac)      | Dernière version stable
-Internet Explorer | 11
+Internet Explorer | 11+
 Safari (iOS)      | iOS 9+
 Android           | 4+
 
