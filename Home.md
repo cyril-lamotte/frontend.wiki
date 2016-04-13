@@ -80,7 +80,7 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Theming]], [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta), [[Drupal---Forms]], [Views](Drupal---Views)
+Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Theming]], [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta), [Forms](Drupal---Forms), [Views](Drupal---Views)
 JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
 Workflow             | [[Drush]], [[MySQL]], [[PostgreSQL]], [[Installer un site Drupal existant]]
 
