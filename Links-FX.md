@@ -10,7 +10,7 @@ http://tympanus.net/Development/LineMenuStyles/
 /// @param {Color} $color - Underline color
 ///
 /// @example scss - Usage
-/// .foo {
+/// a {
 ///   @include underlineFX(#000);
 /// }
 @mixin underlineFX($color: #fff) {
