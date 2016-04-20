@@ -1,4 +1,7 @@
+## Ressources
 
+* https://codex.wordpress.org/Theme_Development
+* https://developer.wordpress.org/themes/basics/template-hierarchy/
 
 ## URL du thème enfant
 
