@@ -23,7 +23,7 @@
 * [[Drupal - Forms]] - Thèmer les formulaires
 
 
-## Functions
+## Fonctions
 
 ### Récupérer le chemin du thème
 
