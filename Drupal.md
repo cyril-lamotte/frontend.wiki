@@ -14,9 +14,7 @@ Ajouter `|node_modules` dans `drupal\includes\file.inc` dans l'attribut nomask (
 'nomask' => '/(\.\.?|CVS|node_modules)$/',
 ```
 
-:page_facing_up: Patch
-
-[Patch file.inc.patch](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/tools/Drupal/patches/file.inc.patch)
+:page_facing_up: [Patch file.inc.patch](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/tools/Drupal/patches/file.inc.patch)
 
 ## Debug
 
