@@ -20,7 +20,7 @@ Tous les navigateurs modernes sont compatibles. Pour Internet Explorer, le _RWD_
   <meta name="format-detection" content="telephone=no">
 ```
 
-> :page_facing_up: [Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/www/_layout.html)
+> :page_facing_up: [Template basic](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/www/_layout.html)
 
 
 ## Breakpoints
