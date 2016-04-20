@@ -37,3 +37,8 @@ drupal_get_path('theme', 'my_theme')
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
 * `admin/reports/dblog` pour visualiser les messages
+
+
+## Protips
+
+* [Crash avec node_modules](Drupal---Crash-node_modules)
