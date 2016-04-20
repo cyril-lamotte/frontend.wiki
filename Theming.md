@@ -21,3 +21,12 @@
 * [[Drupal - hook_html_head_ater]] - Supprimer des balises dans le `head`
 * [[Drupal - theme_links__locale_block]] - Modifier le bloc de langue par défaut
 * [[Drupal - Forms]] - Thèmer les formulaires
+
+
+## Functions
+
+### Récupérer le chemin du thème
+
+```php
+drupal_get_path('theme', 'my_theme')
+```
