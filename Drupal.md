@@ -1,5 +1,5 @@
 
-## Récupérer le chemin du sous-thème
+## Récupérer le chemin du thème
 
 ```php
 drupal_get_path('theme', 'my_theme')
