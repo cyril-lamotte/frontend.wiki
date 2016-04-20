@@ -13,11 +13,14 @@ Tous les navigateurs modernes sont compatibles. Pour Internet Explorer, le _RWD_
 ## `<meta>` dans le `<head>` HTML
 
 ```html
-<meta name="viewport" content="initial-scale=1.0">
-<meta name="format-detection" content="telephone=no">
+  <!-- Définir le niveau de zoom -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Ne pas autoriser la détection des numéro de téléphone -->
+  <meta name="format-detection" content="telephone=no">
 ```
 
-> [Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/layout.html)
+> [Voir l'exemple](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/_layout.html)
 
 
 ## Breakpoints
