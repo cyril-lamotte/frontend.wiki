@@ -26,10 +26,11 @@ Ci-dessous les _points de ruptures_ principaux. Si nécessaires, des points de r
 
 Taille d'écrans                 | Largeurs en px
 --------------------------------|---------------
-Très petits écrans / Smartphone | < 768px
+Très petits écrans / Smartphone en orientation portrait | < 480px
+Grands Smartphones ou en orientation paysage | < 768px
 Petits écrans / Tablettes       | ≥ 768px
 Écrans moyens / Bureaux         | ≥ 992px
-Écrans larges / Grand bureaux   | ≥ 1200px
+Écrans larges / Grand bureaux   | ≥ 1200px (variable selon créa graphique)
 
 > Les données sont basées sur la référence de bootstrap (http://getbootstrap.com/css/#responsive-utilities)
 
