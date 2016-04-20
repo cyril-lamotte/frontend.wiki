@@ -76,7 +76,7 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 ## Drupal
 
-> Pro Tips [[Drupal]], [Liens d'administration utiles](Drupal---Admin)
+> [Liens d'administration utiles](Drupal---Admin)
 
 Domaine              | Documentations
 ---------------------|---------------
