@@ -76,8 +76,6 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 ## Drupal
 
-> [Liens d'administration utiles](Drupal---Admin)
-
 Domaine              | Documentations
 ---------------------|---------------
 Theming              | [Fichier info](Drupal---info), [Menu](Drupal---Menu), [Block](Drupal---Block), [Image](Drupal---Image), [Lien](Drupal---Lien), [Region](Drupal---Region), [[Theming]], [[Templating]], [Page 404](Drupal---Page 404), [Meta](Drupal---Meta), [Forms](Drupal---Forms), [Views](Drupal---Views)
