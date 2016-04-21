@@ -8,7 +8,7 @@
  *   An associative array containing:
  *   - breadcrumb: An array containing the breadcrumb links.
  */
-function pasteur_breadcrumb($variables) {
+function mytheme_breadcrumb($variables) {
   $breadcrumb = $variables['breadcrumb'];
 
   if (!empty($breadcrumb)) {
