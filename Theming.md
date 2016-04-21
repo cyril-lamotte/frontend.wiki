@@ -23,6 +23,7 @@
 * [[Drupal - hook_html_head_ater]] - Supprimer des balises dans le `head`
 * [[Drupal - theme_links__locale_block]] - Modifier le bloc de langue par défaut
 * [[Drupal - Forms]] - Thèmer les formulaires
+* [Thèmer le breadcrumb](Drupal - Breadcrumb)
 
 
 ## Fonctions
