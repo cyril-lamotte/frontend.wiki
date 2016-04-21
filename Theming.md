@@ -31,11 +31,16 @@
 
 * [Thèmer le breadcrumb](Drupal - Breadcrumb)
 
+### Templates
+
+* [Créer et utiliser des templates](Drupal - Theme function)
+* [field.tpl.php simplifié](Drupal - field.tpl.php simplifié) 
+* [Avoir une classe type de contenu + view mode](Drupal - Classe type de contenu + view mode)
+
 ### Autres
 
-* [Créer et utiliser des templates](Drupal - Theme function) 
 * [Modifier le bloc de langue par défaut](Drupal - theme_links__locale_block)
-* [Avoir une classe type de contenu + view mode](Drupal - Classe type de contenu + view mode)
+
 
 
 
