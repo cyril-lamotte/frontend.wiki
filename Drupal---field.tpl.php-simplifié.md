@@ -22,7 +22,7 @@
   * Adress-field theme
   * Show the field value with a wrapper and his label if exists
   */
-function pasteur_field__addressfield($variables) {
+function mytheme_field__addressfield($variables) {
   $variables['tag'] = 'address';
   return field_value($variables);
 }
