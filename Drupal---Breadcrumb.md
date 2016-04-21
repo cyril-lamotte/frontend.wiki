@@ -14,7 +14,7 @@ function mytheme_breadcrumb($variables) {
   if (!empty($breadcrumb)) {
 
   	// Nav tag width role for RGAAV3
-    $output  = '<nav role="navigation" class="breadcrumb">';
+    $output  = '<div class="breadcrumb">';
 
     // Provide a navigational heading to give context for breadcrumb links to
     // screen-reader users. Make the heading invisible with .visually-hidden.
@@ -29,7 +29,7 @@ function mytheme_breadcrumb($variables) {
     // NOTE : Separators are managed directly in CSS width :after / :before pseudo elements
 
     $output .= '<div aria-labelledby="breadcrumb-label">'. $links .'</div>';
-    $output .= '</nav>';
+    $output .= '</div>';
     return $output;
   }
 }
