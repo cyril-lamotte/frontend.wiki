@@ -16,14 +16,27 @@
 
 ## Hooks
 
-* [[Drupal - Theme function]] - Créer et utiliser des templates
-* [[Drupal - theme_button]] - Ajouter le type `button`
-* [[Drupal - theme_css_alter]] - Retirer les css par défaut
-* [[Drupal - theme_js_alter]] - Ordonner les JavaScripts
-* [[Drupal - hook_html_head_ater]] - Supprimer des balises dans le `head`
-* [[Drupal - theme_links__locale_block]] - Modifier le bloc de langue par défaut
-* [[Drupal - Forms]] - Thèmer les formulaires
+### HTML
+
+* [Gérer et ordonner les css](Drupal - theme_css_alter)
+* [Gérer et ordonner les JavaScripts](Drupal - theme_js_alter)
+* [Supprimer des balises du `head`](Drupal - hook_html_head_ater)
+
+### Formulaires
+
+* [Thèmer les formulaires](Drupal - Forms)
+* [Ajouter le type `button`](Drupal - theme_button])
+
+### Menus / navigation
+
 * [Thèmer le breadcrumb](Drupal - Breadcrumb)
+
+### Autres
+
+* [Créer et utiliser des templates](Drupal - Theme function]) 
+* [Modifier le bloc de langue par défaut](Drupal - theme_links__locale_block)
+
+
 
 
 ## Fonctions
