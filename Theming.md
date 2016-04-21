@@ -25,7 +25,7 @@
 ### Formulaires
 
 * [Thèmer les formulaires](Drupal - Forms)
-* [Ajouter le type `button`](Drupal - theme_button])
+* [Ajouter le type `button`](Drupal - theme_button)
 
 ### Menus / navigation
 
@@ -33,7 +33,7 @@
 
 ### Autres
 
-* [Créer et utiliser des templates](Drupal - Theme function]) 
+* [Créer et utiliser des templates](Drupal - Theme function) 
 * [Modifier le bloc de langue par défaut](Drupal - theme_links__locale_block)
 
 
