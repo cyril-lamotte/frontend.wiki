@@ -1,11 +1,11 @@
 ```php
 /**
  * Implements hook_js_alter().
- * Change JS inclusion order & position
+ * Change JS inclusion order & positions
  */
-function theme_pad_js_alter(&$javascript) {
+function mytheme_js_alter(&$javascript) {
 
-  $theme_path = drupal_get_path('theme', 'ademe_pad');
+  $theme_path = drupal_get_path('theme', 'mytheme');
 
 
   // Modernizr should be the first loaded script
