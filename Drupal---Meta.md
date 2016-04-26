@@ -1,6 +1,6 @@
 ```php
 /*
- * implements mytheme_preprocess_html
+ * Implements mytheme_preprocess_html
  */
 function hook_preprocess_html(&$vars) {
 
