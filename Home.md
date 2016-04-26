@@ -111,3 +111,4 @@ Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.co
 * [[Carousel et alternatives]]
 * [[Formulaire de contact]]
 * [[Filtres]]
+* [[Menus]]
