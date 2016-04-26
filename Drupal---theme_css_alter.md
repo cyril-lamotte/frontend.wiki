@@ -8,7 +8,6 @@ function mytheme_css_alter(&$css) {
   $unset = array(
     'modules/system/system.menus.css',
     'modules/system/system.theme.css',
-    'sites/all/modules/contrib/asset/css/assets.css'
   );
 
 
