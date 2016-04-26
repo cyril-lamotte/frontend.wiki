@@ -1,2 +1,2 @@
-[Accueil frontend](Home)
-[Theming Drupal](Theming)
+- [Accueil frontend](Home)
+- [Theming Drupal](Theming)
