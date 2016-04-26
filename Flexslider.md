@@ -1,7 +1,6 @@
 ## Installation
 
-> Sources : [Github](https://github.com/woothemes/flexslider)
-
+[ [Sources Github](https://github.com/woothemes/flexslider), [Documentation](http://www.woothemes.com/flexslider/) ]
 
 ```html
 <script src="assets/js/plugins/jquery.flexslider-min.js"></script>
@@ -58,4 +57,8 @@ $(window).load(function() {
 });
 ```
 
-> Plus d'options : http://www.woothemes.com/flexslider/
+> Pour avoir des contrôles personnalisés (Une liste de titres par exemple), utiliser cette option. Le nombre d'éléments doit correspondre au nombre de slides.
+
+```js
+manualControls: '.slider__nav button'
+```
