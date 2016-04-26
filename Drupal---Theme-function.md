@@ -25,20 +25,6 @@ function theme_theme($existing, $type, $theme, $path) {
       'variables' => array()
     ),
 
-    'logo' => array(
-      'template'  => 'templates/components/logo',
-      'variables' => array('logo' => theme_get_setting('logo') )
-    ),
-
-    'text-tools' => array(
-      'template'  => 'templates/components/text-tools',
-      'variables' => array()
-    ),
-
-    'skip-links' => array(
-      'template'  => 'templates/components/skip-links',
-      'variables' => array()
-    ),
   );
 
 }
