@@ -21,27 +21,41 @@
 * [Gérer et ordonner les CSS](Drupal - theme_css_alter)
 * [Gérer et ordonner les JavaScripts](Drupal - theme_js_alter)
 * [Supprimer des balises du `head`](Drupal - hook_html_head_ater)
+* [Meta](Drupal---Meta)
 
 ### Formulaires
 
 * [Thèmer les formulaires](Drupal - Forms)
 * [Ajouter le type `button`](Drupal - theme_button)
 
+
 ### Menus / navigation
 
 * [Thèmer le breadcrumb](Drupal - Breadcrumb)
+* [Menu](Drupal---Menu)
 
 ### Templates
 
 * [Créer et utiliser des templates](Drupal - Theme function)
 * [field.tpl.php simplifié](Drupal - field.tpl.php simplifié) 
 * [Avoir une classe type de contenu + view mode](Drupal - Classe type de contenu + view mode)
+* [Page 404](Drupal---Page 404)
+* [Block](Drupal---Block)
+* [Views](Drupal---Views)
+* [Region](Drupal---Region)
+
+### Composants de base
+
+* [Image](Drupal---Image)
+* [Lien](Drupal---Lien)
 
 ### Autres
 
 * [Modifier le bloc de langue par défaut](Drupal - theme_links__locale_block)
 
+## A trier
 
+[[Templating]]
 
 
 ## Fonctions
@@ -57,3 +71,5 @@ drupal_get_path('theme', 'my_theme')
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
 * `admin/reports/dblog` pour visualiser les messages
 * [Crash avec node_modules](Drupal---Crash-node_modules)
+
+
