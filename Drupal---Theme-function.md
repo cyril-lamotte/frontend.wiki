@@ -25,6 +25,11 @@ function theme_theme($existing, $type, $theme, $path) {
       'variables' => array()
     ),
 
+    'print' => array(
+      'template'  => 'templates/components/print',
+      'variables' => array()
+    ),
+
   );
 
 }
