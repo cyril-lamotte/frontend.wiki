@@ -2,7 +2,7 @@
 /*
  * Implements mytheme_preprocess_html
  */
-function hook_preprocess_html(&$vars) {
+function mytheme_preprocess_html(&$vars) {
 
   // Add viewport metatag
   $meta = array(
