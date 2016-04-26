@@ -6,7 +6,7 @@
 - S'assurer d'avoir une version récente de jQuery et pas d'erreur JS.
 - Insérer les fonctions de template de base.
 - Insérer les blocs dans les régions.
-- Ajouter les modules dans le `master`.
+- Ajouter les modules & `features` dans le `master`.
 
 ## Ressources
 
