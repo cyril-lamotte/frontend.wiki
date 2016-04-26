@@ -3,7 +3,7 @@
  * Implements hook_css_alter().
  * Remove CSS
  */
-function ademe_pad_css_alter(&$css) {
+function mytheme_css_alter(&$css) {
 
   $unset = array(
     'modules/system/system.menus.css',
