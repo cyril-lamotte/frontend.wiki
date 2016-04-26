@@ -10,9 +10,19 @@ function theme_theme($existing, $type, $theme, $path) {
 
   return array(
 
+    'skip-links' => array(
+      'template'  => 'templates/components/skip-links',
+      'variables' => array()
+    ),
+
     'header' => array(
       'template'  => 'templates/components/header',
       'variables' => array('home')
+    ),
+
+    'logo' => array(
+      'template'  => 'templates/components/logo',
+      'variables' => array()
     ),
 
     'footer' => array(
