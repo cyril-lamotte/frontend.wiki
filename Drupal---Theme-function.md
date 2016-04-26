@@ -1,4 +1,4 @@
-> 1. Créer une fonction `hook_theme()` dans `template.php`
+> 1. Créer une fonction `mytheme_theme()` dans `template.php`
 2. créer les fichiers `*.tpl.php` associés
 3. Afficher avec `<?php print theme('template-name'); ?>`
 
