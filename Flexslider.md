@@ -1,6 +1,6 @@
 ## Installation
 
-[ [Sources Github](https://github.com/woothemes/flexslider), [Documentation](http://www.woothemes.com/flexslider/) ]
+[ [Sources Github](https://github.com/woothemes/flexslider) | [Documentation](http://www.woothemes.com/flexslider/) ]
 
 ```html
 <script src="assets/js/plugins/jquery.flexslider-min.js"></script>
