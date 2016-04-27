@@ -10,7 +10,7 @@ cd D:\wamp\bin\mysql\mysql5.6.17\bin
 ## Intégrer un dump
 
 ```bat
-mysql.exe -uroot -p  [bdd_name] --default-character-set=utf8 < [dump.sql]
+mysql.exe -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
 ```
 
 
