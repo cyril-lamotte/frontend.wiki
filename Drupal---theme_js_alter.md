@@ -6,7 +6,7 @@
 function mytheme_js_alter(&$javascript) {
 
   $theme_path = drupal_get_path('theme', 'mytheme');
-
+  // $parent_theme_path = drupal_get_path('theme', 'parent_theme'); // If there is a parent theme
 
   // Modernizr should be the first loaded script
   $javascript[$theme_path .'/assets/js/lib/modernizr.js']['group'] = -500;
@@ -16,10 +16,6 @@ function mytheme_js_alter(&$javascript) {
   $scriptsFooter = array(
     $theme_path .'/assets/js/plugins/dev/jquery.equalize.js',
     $theme_path .'/assets/js/plugins/contrib/position.min.js',
-    $theme_path .'/assets/js/plugins/contrib/jquery.colorbox-min.js',
-    $theme_path .'/assets/js/plugins/dev/jquery.dropDownNav.js',
-    $theme_path .'/assets/js/plugins/dev/jquery.popPanel.js',
-    $theme_path .'/assets/js/plugins/dev/jquery.togglePanel.js',
     $theme_path .'/assets/js/app.init.js',
     $theme_path .'/assets/js/app.responsive.js',
     $theme_path .'/assets/js/app.ui.js',
@@ -30,6 +26,18 @@ function mytheme_js_alter(&$javascript) {
   foreach ($scriptsFooter as $path) {
     if (isset($javascript[$path])) {
       $javascript[$path]['scope'] = 'footer';
+    }
+  }
+
+
+  // Do not link unused JS in this theme
+  $unset = array(
+    $parent_theme_path .'/assets/js/plugins/dev/jquery.dropDownNav.js',
+  );
+
+  foreach ($unset as $path) {
+    if (isset($javascript[$path])) {
+      unset( $javascript[$path] );
     }
   }
 
