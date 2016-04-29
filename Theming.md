@@ -60,10 +60,23 @@
 
 ## Fonctions
 
-### Récupérer le chemin du thème
+### Récupérer le chemin du thème en php & JavaScript
 
 ```php
 drupal_get_path('theme', 'my_theme')
+```
+
+```php
+function mytheme_preprocess_page(&$vars) {
+
+  // Send theme path to JS
+  drupal_add_js('jQuery.extend(Drupal.settings, { "pathToTheme": "' . path_to_theme() . '" });', 'inline');
+}
+```
+
+```js
+// Theme path
+Drupal.settings.basePath + Drupal.settings.pathToTheme
 ```
 
 ### Debug
