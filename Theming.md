@@ -40,6 +40,7 @@
 * [field.tpl.php simplifié](Drupal - field.tpl.php simplifié) 
 * [Avoir une classe type de contenu + view mode](Drupal - Classe type de contenu + view mode)
 * [Ajouter une variable dans page.tpl.php](Drupal - Ajouter une variable dans page.tpl.php)
+* [Ajouter une classe pour les pages d'erreur](Drupal - Pages d'erreur)
 * [Page 404](Drupal---Page 404)
 * [Block](Drupal---Block)
 * [Views](Drupal---Views)
