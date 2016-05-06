@@ -150,6 +150,10 @@ $(document).ready(function() {
 ## CSS
 
 ```css
+/* -----------------------------------------------------------------------------
+   Fixed Element
+----------------------------------------------------------------------------- */
+
 .fixed-element {
   position: fixed;
   top: 0;
@@ -157,7 +161,6 @@ $(document).ready(function() {
   right: 0;
   z-index: 10;
 }
-
 
 .fixed-element__placeholder {
   display: none;
