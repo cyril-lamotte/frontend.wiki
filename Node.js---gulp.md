@@ -11,7 +11,14 @@
 npm install package-name
 ```
 
-> --save-dev : Ajouter dans la liste des dépendance (`gulpfile.js`)
+> --save-dev : Ajouter dans la liste des dépendances (`gulpfile.js`)
+
+
+```js
+// Vérifier si des packages sont dépassés
+npm outdated
+```
+
 
 
 ## Gulp
