@@ -22,9 +22,8 @@ npm outdated
 
 ## Gulp
 
-> Lancer la tâche par défaut
-
 ```js
+Lancer la tâche gulp par défaut
 gulp
 ```
 
