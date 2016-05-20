@@ -5,9 +5,8 @@
 * `npm` > 3 (mise à jour: `npm install -g npm`)
 
 
-### Installation de packages
-
 ```js
+// Installation de packages
 npm install package-name
 ```
 
