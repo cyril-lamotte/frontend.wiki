@@ -5,6 +5,14 @@
 - [Caniuse CSS3 Animations](http://caniuse.com/#search=css3%20animation)
 - [CSS Animation Generator](https://coveloping.com/tools/css-animation-generator)
 
+## Bibliothèques d'effets
+
+- http://daneden.github.io/animate.css/
+- http://ianlunn.github.io/Hover/
+- http://h5bp.github.io/Effeckt.css/
+
+
+
 > Note : Dans les exemples, uniquement les notations `-webkit` sont utilisées par soucis de clarté. Aujourd'hui seul le préfixe `-webkit` est encore nécessaire (en plus de la notation officielle)
 
 ## Appel d'une animation
