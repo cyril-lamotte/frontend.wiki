@@ -1,6 +1,6 @@
 ## Standards de codage
 
-### Php
+### PHP
 
 * [Drupal coding standards](https://www.drupal.org/coding-standards)
 * [API documentation and comment standards](https://www.drupal.org/node/1354)
