@@ -10,6 +10,8 @@
 
 ## Ressources
 
+* [Drupal coding standards](https://www.drupal.org/coding-standards)
+* [API documentation and comment standards](https://www.drupal.org/node/1354)
 * [Tools, best practices and conventions](https://www.drupal.org/node/341707)
 * [Community Documentation](https://www.drupal.org/documentation/theme)
 * [The Definitive Guide to Drupal 7](http://themery.com/dgd7)
