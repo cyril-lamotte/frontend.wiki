@@ -11,6 +11,7 @@ git config --global -e
   editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
 ```
 
+## Commandes de base
 
 ```
 git status
