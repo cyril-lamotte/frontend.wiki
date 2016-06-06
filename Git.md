@@ -1,12 +1,10 @@
 ## Config
 
-Modifier l'éditeur de texte
+### Modifier l'éditeur de texte
 
 ```
 git config --global -e
 ```
-
-Puis ajouter :
 
 ```
 [core]
