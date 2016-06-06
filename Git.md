@@ -1,3 +1,19 @@
+## Config
+
+Modifier l'éditeur de texte
+
+```
+git config --global -e
+```
+
+Puis ajouter :
+
+```
+[core]
+  editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
+```
+
+
 ```
 git status
 ```
