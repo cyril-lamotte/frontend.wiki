@@ -34,7 +34,7 @@ Domaine              | Documentations
 Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[LESS]]
 CSS3                 | [[rem]], [[CSS Animations]], [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com), [box-shadow](https://coveloping.com/tools/css-box-shadow-generator), [[Box-sizing]], [HEX To RGB Converter](https://coveloping.com/tools/hex-rgb-converter), [[Links FX]], [[Effet de défilement sur iOS]]
 Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
-Styles               | [[Image overlay]], [[Titres soulignés avec :after]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]], [[Checkbox & Radio CSS]], [[Text-overflow]]
+Styles               | [[Image overlay]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Bulle]],  [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]], [[Checkbox & Radio CSS]], [[Text-overflow]]
 Performances         | [[Data URI]]
 Responsive Design    | [[Passer un tableau de mise en page sur 1 colonne]], [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps), [[iframe Ratio]]
 Outils               | [Aspect Ratio Calculator](https://coveloping.com/tools/aspect-ratio-calculator), [css2sass](http://css2sass.herokuapp.com/)
