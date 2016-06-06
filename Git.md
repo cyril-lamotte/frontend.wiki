@@ -1,4 +1,4 @@
-## Config
+# Config
 
 ### Modifier l'éditeur de texte
 
@@ -11,10 +11,12 @@ git config --global -e
   editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
 ```
 
-## Commandes de base
+
+# Commandes de base
 
 ```
 git status
+git add
 ```
 
 ## Commit
@@ -29,6 +31,7 @@ git commit -m "Message"
 git reset HEAD <file>
 ```
 
+
 ## Tags
 
 ```
@@ -36,10 +39,10 @@ git reset HEAD <file>
 git tag
 
 # Créer un tag (local)
-git tag -a v1.0.0 -m "tag version 1.0.0"
+git tag -a 1.0.0 -m "tag version 1.0.0"
 
 # Publier le tag
-git push origin v1.0.0
+git push origin 1.0.0
 ```
 
 
