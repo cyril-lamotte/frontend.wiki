@@ -1,4 +1,4 @@
-## Standard de codage
+## Standards de codage
 
 ### Php
 
