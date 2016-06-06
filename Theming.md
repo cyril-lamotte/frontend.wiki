@@ -1,8 +1,15 @@
 ## Standard de codage
 
+### Php
+
 * [Drupal coding standards](https://www.drupal.org/coding-standards)
-* [Drupal JavaScript coding standards](https://www.drupal.org/node/172169)
 * [API documentation and comment standards](https://www.drupal.org/node/1354)
+
+### JavaSctript
+
+* [Drupal JavaScript coding standards](https://www.drupal.org/node/172169)
+* [JavaScript API documentation and comment standards](https://www.drupal.org/node/2183405)
+
 
 ## Créer un thème
 
