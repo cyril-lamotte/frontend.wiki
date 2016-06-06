@@ -5,7 +5,7 @@
 * [Drupal coding standards](https://www.drupal.org/coding-standards)
 * [API documentation and comment standards](https://www.drupal.org/node/1354)
 
-### JavaSctript
+### JavaScript
 
 * [Drupal JavaScript coding standards](https://www.drupal.org/node/172169)
 * [JavaScript API documentation and comment standards](https://www.drupal.org/node/2183405)
