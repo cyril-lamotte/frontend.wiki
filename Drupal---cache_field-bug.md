@@ -1,10 +1,10 @@
 > Si la table `cache_field` disparaît
 
-```
+```sql
 drop TABLE `cache_field`;
 ```
 
-```
+```sql
 CREATE TABLE IF NOT EXISTS `cache_field` (
     `cid` varchar(255) NOT NULL DEFAULT '' COMMENT 'Primary Key: Unique cache ID.',
     `data` longblob COMMENT 'A collection of data to cache.',
