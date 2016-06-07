@@ -98,5 +98,5 @@ Drupal.settings.basePath + Drupal.settings.pathToTheme
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
 * `admin/reports/dblog` pour visualiser les messages
 * [Crash avec node_modules](Drupal---Crash-node_modules)
-
+* `cache_field` bug
 
