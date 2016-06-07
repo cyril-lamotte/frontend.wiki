@@ -2,44 +2,40 @@
 
 * [cssguidelin.es](http://cssguidelin.es)
 
-## Formatage d'une règle
+## Convention de nommage
 
-* Indentation avec des espaces (pas de tabulation)
- - Les règles-enfants sont indentées
- - Un espace après le sélecteur, et après les `:` (deux points)
-* Utiliser des `-` (tirets) pour délimiter les mots des noms de classe
-* Saut de ligne entre chaque règle, après les accolades et après chaque propriété
-* Ne pas insérer les unités lorsque c'est inutile (`margin: 0;`)
-* Sélecteurs d'attribut entre guillemets
+> La méthodologie BEM est utilisée, dans sa version "Harry Roberts' style" (avec "--" pour les modifiers)
+
+* https://en.bem.info/methodology/naming-convention/
+* https://en.bem.info/methodology/naming-convention/#alternative-naming-schemes
+
+
+## Formatage
+
+> Le plugin `stylelint` est utilisé pour assurer un codage homogène ([fichiers de configuration](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/tools/Gulp)).
 
 ```css
 /* -----------------------------------------------------------------------------
-   Un commentaire pour chaque groupe de règles
+   Comment
 ----------------------------------------------------------------------------- */
 
-.footer-list {
+.block-name {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-  .footer-list > li {
-    display: inline;
-    padding: 0 8px;
-    border-left: 1px solid #017a97;
-  }
+.block-name__element {
+  display: inline;
+  padding: 0 8px;
+  border-left: 1px solid #017a97;
+}
 
-    .footer-list input[type="text"] {
-      border: 1px solid #000;
-    }
+.block-name__element--active {
+  color: red;
+}
 ```
 
-
-Ne pas faire :
-
-```css
-div.conteniar.bleu .conteniarbody .block.open .blockbody ul.droptrue li{clear: both;width: 96%;height: 28px;font-family: 'Open Sans', sans-serif;  font-weight:600;font-size: 13px;color: #303030;line-height: 23px;padding: 6px 0px 0px 30px;margin: 0px 0px 2px 0px;}
-```
 
 ## Recommandations
 
