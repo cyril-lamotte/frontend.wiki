@@ -1,6 +1,6 @@
 
 
-```
+```js
 var context = '.results__list';
 
 // Select all
