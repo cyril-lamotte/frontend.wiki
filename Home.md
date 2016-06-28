@@ -67,7 +67,7 @@ Domaine              | Documentations
 ---------------------|---------------
 Tableaux             | [Table Sorter](https://github.com/Mottie/tablesorter), [[Tableau sortable]]
 Scrollers            | [Custom scroller](http://manos.malihu.gr/jquery-custom-content-scroller), [scrollTo](https://github.com/flesler/jquery.scrollTo)
-Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296), [[Plugin jQuery : Datepicker]], [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
+Formulaires          | [Autocomplétion avec jQuery UI](https://gist.github.com/cyril-lamotte/5480296), [[jQuery datepicker]], [Datepicker pour Bootstrap](http://www.malot.fr/bootstrap-datetimepicker/index.php)
 Interactions         | [Kibo - Gestion du clavier](https://github.com/marquete/kibo), [Hammer.js - Gestion des 'gestures'](http://eightmedia.github.io/hammer.js/)
 Navitation           | [Menu responsive](http://responsive-nav.com/)
 Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]], [Pop panel](https://github.com/cyril-lamotte/frontend/tree/master/plugins/jquery.popPanel)
