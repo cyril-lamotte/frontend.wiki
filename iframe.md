@@ -14,6 +14,31 @@ $(window).load(function(){
 });
 ```
 
+Vanilla JS ( `<iframe onload="calculateIFrameHeight(this)" ...>` )
+
+```js
+<script>
+
+  // Adapter la hauteur de l'iframe à son contenu (Au chargement)
+  var calculateIFrameHeight = function(iframe) {
+
+    iframe.style.width = '100%';
+    iframeContent = iframe.contentDocument.body.scrollHeight;
+    iframe.style.height = iframeContent + 10 + 'px';
+
+    // Ajuster pour IE
+    window.setTimeout(function() {
+
+      iframeContent = iframe.contentDocument.body.scrollHeight;
+      iframe.style.height = iframeContent + 10 + 'px';
+
+    }, 1);
+
+  };
+
+</script>
+```
+
 ## Responsive avec iframe
 
 * [Responsive avec iframe](http://mobile.smashingmagazine.com/2014/02/27/making-embedded-content-work-in-responsive-design/)
