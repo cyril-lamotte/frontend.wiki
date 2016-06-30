@@ -1,30 +1,45 @@
 # Formule à utiliser
 
-> "Bonjour [Prénom],"
+## Créer de la proximité
 
-Créer une proximité
+Appeler la personne par son prénom
 
-- "Pouvez-vous m'indiquer.."
-> Inverser sujet et verbe. Mieux que "Indiquez-moi..." qui est plus directif
+> Bonjour [Prénom],
 
-- Se baser sur les faits & suggérer
-> Rappeler les faits, faire 1 ou plusieurs suggestions et argumenter.
 
-- Lister les points négatifs de la solution que vous ne voulez pas faire.
+## Ne pas donner d'ordre, suggérer
 
-- Éviter "Je ne peux pas...", préférer "Il n'est pas possible de...
+Inverser sujet et verbe. Mieux que `Indiquez-moi...` qui est plus directif
 
-- Qu'en pensez-vous ?
-> Laisse l'impression au client qu'il est en contrôle, si l'argumentaire est bon, il n'a plus qu'a dire "Ok".
+> Pouvez-vous m'indiquer...
 
-- "Bien cordialement,"
-> Formule rapide à écrire sans abréviation (Cdtl) : On ne raccourcis pas une formule de politesse !
 
-- Ne pas utiliser "Merci de faire ..."
-> C'est comme un ordre, très mal perçu à l'écris
+## Convaincre
+
+* Rappeler les faits, faire une ou plusieurs suggestions et argumenter.
+* Lister les points négatifs de la solution que vous ne voulez pas faire.
+* Éviter `Je ne peux pas...`, préférer `Il n'est pas possible de...`
+
+Laisser l'impression au client qu'il est en contrôle, si l'argumentaire est bon, il n'a plus qu'a dire "Ok".
+
+> Qu'en pensez-vous ?
+
+
+## A bannir
+
+* Ne pas utiliser `Merci de faire...` très directif quand le ton n'est pas donné, c'est comme un ordre, très mal perçu à l'écris
+
+## Fin du message
+
+Formule rapide à écrire sans abréviation (Cdtl) : On ne raccourcis pas une formule de politesse ! Ni mettre un pompeux `Je vous souhaite une excellente journée` dans chaque mail.
+
+> Bien cordialement,
+
+## Pour résumer
 
 - /!\ Le ton n'est pas présent à l'écris
 - Les smiley peuvent être envisagés
+- Étre entousiaste avec des `!`
 - Être précis
 - Être honnête
 - Se relire
