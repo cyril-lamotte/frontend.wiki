@@ -1,7 +1,8 @@
 # Formule à utiliser
 
-- "Bonjour [Prénom],"
-> Créer une proximité
+> "Bonjour [Prénom],"
+
+Créer une proximité
 
 - "Pouvez-vous m'indiquer.."
 > Inverser sujet et verbe. Mieux que "Indiquez-moi..." qui est plus directif
