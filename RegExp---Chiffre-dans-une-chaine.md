@@ -1,5 +1,6 @@
 
 > Exemple `RegExp` http://www.sitepoint.com/jquery-basic-regex-selector-examples/
+> https://www.sitepoint.com/expressions-javascript/
 
 ```js
 // Get number
