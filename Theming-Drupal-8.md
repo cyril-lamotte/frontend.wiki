@@ -7,5 +7,6 @@ $variables['page']['foo'] = 'bar';
 ```
 
 ```twig
+// page.html.twig
 {{ foo }}
 ```
