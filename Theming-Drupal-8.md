@@ -1,3 +1,13 @@
+* [[twig]]
+
+
+## Obtenir le chemin vers le thème
+
+```
+drupal_get_path('theme','theme-name')
+```
+
+
 ## Debug twig
 
 ```
@@ -23,3 +33,4 @@ $variables['page']['foo'] = 'bar';
 ```
 {{ 'Translate this'|t }}
 ```
+
