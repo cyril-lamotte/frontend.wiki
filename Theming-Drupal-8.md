@@ -1,3 +1,10 @@
+## Debug
+
+```
+{{ dump() }}
+{{ kint() }} // Si devel est activé
+```
+
 
 ## Variable dans un template twig
 
@@ -9,4 +16,10 @@ $variables['page']['foo'] = 'bar';
 ```html
 // page.html.twig
 {{ foo }}
+```
+
+## Traduction
+
+```
+{{ 'Translate this'|t }}
 ```
