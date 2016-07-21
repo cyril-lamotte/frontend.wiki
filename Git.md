@@ -1,3 +1,6 @@
+
+(Configuration)[Configuration git]
+
 # Config
 
 ### Modifier l'éditeur de texte
