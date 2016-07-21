@@ -1,5 +1,5 @@
 
-(Configuration)[Configuration git]
+[Configuration](Configuration git)
 
 # Config
 
