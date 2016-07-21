@@ -10,7 +10,7 @@ git config --global -e
   editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
 ```
 
-## Modifier l'outils de merging
+## Modifier l'outil de merge
 
 ```
 [mergetool]
