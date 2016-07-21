@@ -1,7 +1,8 @@
 
-## Envoyer une variable et y accéder dans un template twig
+## Variable dans un template twig
 
 ```php
+// hook_preprocess_page
 $variables['page']['foo'] = 'bar';
 ```
 
