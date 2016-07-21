@@ -21,10 +21,11 @@ git add <files>
 > `git add .` pour ajouter tous les fichiers
 
 
-## Commit
+## Commit & push
 
 ```
 git commit -m "Message"
+git push
 ```
 
 > alias `ci`
