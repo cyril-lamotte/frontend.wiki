@@ -22,14 +22,22 @@ $variables['page']['foo'] = 'bar';
 
 
 ## Masquer un champ
+
+```
 {{ content|without('field_image') }}
+```
 
 ## Afficher un champ
+
+```
 {{ content.field_image }}
+```
 
 ## Afficher le résumé d'un node
-content.body['#object'].body.summary
 
+```
+content.body['#object'].body.summary
+```
 
 ## Traduction
 
