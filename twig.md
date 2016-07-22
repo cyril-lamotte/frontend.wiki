@@ -1,4 +1,4 @@
-> [Désactiver les cache twig](https://www.drupal.org/node/2598914)
+> [Désactiver le cache twig](https://www.drupal.org/node/2598914)
 
 ## Debug twig
 
@@ -19,6 +19,17 @@ $variables['page']['foo'] = 'bar';
 // page.html.twig
 {{ foo }}
 ```
+
+
+## Masquer un champ
+{{ content|without('field_image') }}
+
+## Afficher un champ
+{{ content.field_image }}
+
+## Afficher le résumé d'un node
+content.body['#object'].body.summary
+
 
 ## Traduction
 
