@@ -1,12 +1,14 @@
 > [Désactiver le cache twig](https://www.drupal.org/node/2598914)
 
-## Debug twig
+# Debug twig
 
 ```
 {{ dump() }}
 {{ kint() }} // Si devel est activé
 ```
 
+
+# Utilisation
 
 ## Variable dans un template twig
 
