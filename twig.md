@@ -53,7 +53,7 @@ content.body['#object'].body.summary
 {{ base_path ~ directory }}/image.jpg
 ```
 
-> base_patch peut ne pas exister, passer alors la variable via un preprocess :+1: 
+> base_path peut ne pas exister, passer alors la variable via un preprocess :
 
 ```php
 function theme_preprocess(&$variables, $hook) {
