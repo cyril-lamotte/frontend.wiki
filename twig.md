@@ -53,7 +53,7 @@ content.body['#object'].body.summary
 
 > base_patch peut ne pas exister, passer alors la variable via un preprocess :+1: 
 
-```
+```php
 function theme_preprocess(&$variables, $hook) {
   $variables['base_path'] = base_path();
 }
