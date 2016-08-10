@@ -51,3 +51,4 @@ Lecteur                                       | Test
 ## Exemples
 
 * [service-public.fr](https://www.service-public.fr/)
+* [Danger! ARIA tabs](ttp://simplyaccessible.com/article/danger-aria-tabs/)
