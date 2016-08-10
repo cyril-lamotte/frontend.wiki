@@ -33,7 +33,7 @@ Lecteur                                       | Test
 * La zone de contenu principal possède un rôle ARIA `main`
 * La zone de pied de page possède un rôle ARIA `contentinfo`
 * Le moteur de recherche sur le site possède un rôle ARIA `search`
-
+* [Danger! ARIA tabs](http://simplyaccessible.com/article/danger-aria-tabs/)
 
 ## Outils pour tester l'accessibilité
 
@@ -51,4 +51,3 @@ Lecteur                                       | Test
 ## Exemples
 
 * [service-public.fr](https://www.service-public.fr/)
-* [Danger! ARIA tabs](http://simplyaccessible.com/article/danger-aria-tabs/)
