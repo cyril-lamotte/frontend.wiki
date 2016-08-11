@@ -13,6 +13,12 @@ cd D:\wamp\bin\mysql\mysql5.6.17\bin
 mysql.exe -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
 ```
 
+## Générer un dump
+
+```bat
+mysqldump -uroot [bdd_name] > [dump.sql]
+```
+
 
 ## Créer une base
 
@@ -25,10 +31,5 @@ mysql -h localhost -u root
 create database IF NOT EXISTS [bdd_name];
 ```
 
-## Générer un dump
-
-```bat
-mysqldump -uroot [bdd_name] > [dump.sql]
-```
 
 
