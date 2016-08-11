@@ -3,9 +3,11 @@
 
 ## Configuration d'Apache
 
-\apache\conf\httpd.conf
+wamp\apachex.x.x\conf\httpd.conf
 
+## Configuration de PHP
 
+wamp\bin\php\phpx.x.x\phpForApache.ini
 
 ## Virtualhost
 
