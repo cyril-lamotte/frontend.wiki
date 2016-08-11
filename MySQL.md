@@ -2,14 +2,14 @@
 
 > Se placer dans le répertoire de _MySql_ pour l'utiliser (ou avoir `mysql` en variable d'environnement)
 
-```shell
+```bash
 cd D:\wamp\bin\mysql\mysql5.6.17\bin
 ```
 
 
 ## Intégrer un dump
 
-```shell
+```bash
 mysql.exe -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
 ```
 
