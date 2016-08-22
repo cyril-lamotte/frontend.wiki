@@ -20,9 +20,11 @@ mysql.exe -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
 mysqldump -uroot [bdd_name] > [dump.sql]
 ```
 
-## Lister les bases
+## Utiliser une base et lister les bases / tables
 
 ```
+show databases;
+use x;
 show tables;
 ```
 
