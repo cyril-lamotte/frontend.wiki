@@ -1,5 +1,17 @@
+## Restart apache
 
-Ajouter dans `apache/conf/extra/httpd-vhost.conf`
+```
+sudo httpd -k restart
+```
+
+## Modifier les configurations des `virtualhosts`
+
+```
+/etc/httpd/conf.d
+```
+
+
+A ajouter dans `apache/conf/extra/httpd-vhost.conf`
 
 ```conf
 # Virtualhost
@@ -20,3 +32,4 @@ Ajouter dans `apache/conf/extra/httpd-vhost.conf`
 
 </VirtualHost>
 ```
+
