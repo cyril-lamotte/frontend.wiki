@@ -15,8 +15,6 @@ apache/conf/extra/httpd-vhost.conf
 ## Virtualhost
 
 ```conf
-# Virtualhost
-
 <VirtualHost *:80>
     DocumentRoot "d:\path\to\website"
     ServerName website.local
