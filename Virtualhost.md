@@ -8,10 +8,11 @@ sudo httpd -k restart
 
 ```
 /etc/httpd/conf.d
+ou
+apache/conf/extra/httpd-vhost.conf
 ```
 
-
-A ajouter dans `apache/conf/extra/httpd-vhost.conf`
+## Virtualhost
 
 ```conf
 # Virtualhost
