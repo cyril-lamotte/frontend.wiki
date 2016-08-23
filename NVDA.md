@@ -1,6 +1,6 @@
 ## Configuration
 
-Préférences / Paramètres du clavier > [ X ] Écho clavier par mot
+Préférences / Paramètres du clavier > - [X] Écho clavier par mot
 
 ## Bug
 
