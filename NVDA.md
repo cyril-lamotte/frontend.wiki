@@ -1,6 +1,6 @@
 ## Configuration
 
-Préférences / Paramètres du clavier > :heavy_check_mark: Écho clavier par mot
+Préférences / Paramètres du clavier > :ballot_box_with_check: Écho clavier par mot 
 
 ## Bug
 
