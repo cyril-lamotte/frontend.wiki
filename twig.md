@@ -1,5 +1,7 @@
 > [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
 
+> Vider les caches pour que les modifications soient prisent en compte.
+
 # Debug twig
 
 ```
