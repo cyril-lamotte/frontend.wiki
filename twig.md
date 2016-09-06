@@ -1,4 +1,4 @@
-> [Désactiver le cache twig](https://www.drupal.org/node/2598914)
+> [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
 
 # Debug twig
 
