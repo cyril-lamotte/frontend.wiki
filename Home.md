@@ -27,7 +27,7 @@ Outils              | [Imagemap generator](http://imagemap-generator.dariodomi.d
 
 ## CSS
 
-> [[Guidelines Responsive Design]]
+> [[Guidelines Responsive Design]], [[Guidelines Intégration]]
 
 Domaine              | Documentations
 ---------------------|---------------
