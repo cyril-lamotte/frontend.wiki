@@ -47,7 +47,7 @@ Outils               | [Aspect Ratio Calculator](https://coveloping.com/tools/as
 
 Domaine              | Documentations
 ---------------------|---------------
-Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]], [selectAll](https://github.com/cyril-lamotte/frontend/tree/master/plugins/jquery.selectAll), [[Récupérer la hauteur du parent]], [[Print button]], [[RegExp - Chiffre dans une chaine]]
+Scripts              | [[Récupérer les paramètres dans l'URL]], [Caractères spéciaux en octal](http://www.pjb.com.au/comp/diacritics.html), [[Tester l'existence d'une fonction ou variable]], [[Récupérer la sélection d'un select]], [[Déplacer le focus]], [selectAll](https://github.com/cyril-lamotte/frontend/tree/master/plugins/jquery.selectAll), [[Récupérer la hauteur du parent]], [[Print button]], [[RegExp - Chiffre dans une chaine]], [Graphiques : ChartJS](http://www.chartjs.org)
 Qualité              | [JSdoc](http://usejsdoc.org)
 Se passer de jQuery  | [[Vanilla JS]]
 
