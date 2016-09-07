@@ -41,6 +41,7 @@ mysql -h localhost -u root
 
 ```mysql
 create database IF NOT EXISTS [bdd_name];
+DROP DATABASE bdd_name;
 ```
 
 
