@@ -30,7 +30,11 @@ show tables;
 
 ## Créer une base
 
-```bat
+```shell
+sudo mysql
+```
+
+```shell
 // Log in
 mysql -h localhost -u root
 ```
