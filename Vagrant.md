@@ -24,3 +24,8 @@ vagrant alt
 vagrant ssh
 ```
 
+## Repackager une box
+
+```
+vagrant package --output mynew.box
+```
