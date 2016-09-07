@@ -37,6 +37,11 @@ git push
 git reset HEAD <file>
 ```
 
+## Récupérer une ancienne version
+
+```shell
+git checkout 'master@{7 days ago}' -- path/to/file.txt
+```
 
 ## Tags
 
