@@ -6,8 +6,8 @@ sudo httpd -k restart
 
 ## Modifier les configurations des `virtualhosts`
 
-```
-/etc/httpd/conf.d
+```shell
+/etc/httpd/conf.d/
 ou
 apache/conf/extra/httpd-vhost.conf
 ```
