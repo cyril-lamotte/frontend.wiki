@@ -4,7 +4,16 @@ Commande   | Description
 -----------|-----------------------------------
 `history`  | Voir l'historique des dernières commandes
 `!175`     | Executer la commande n°175 dans l'historique
+`cd`       | Se déplacer dans le répertoire de l'utilisateur
+`cd -`     | Revenir au répertoire précédent
 `pwd`      | Affiche le dossier courant (print working directory)
+
+## Autres commandes
+
+Commande   | Description
+-----------|-----------------------------------
+`alias lorem="ipsum"`  | Créer un alias (`alias` pour lister les existant)
+
 
 
 ## Éditer un fichier
@@ -22,19 +31,4 @@ dd       | Supprimer une ligne
 ## Executer un fichier sql
 ```
 system("mysql -u root -p pass mabase< c:/mabase.sql")
-```
-
-## Changer les droits de fichiers en masse
-```
-find . -type f -exec chmod 664 {} \;
-```
-
-## Changer les droits de répertoires en masse
-```
-find . -type d -exec chmod 775 {} \;
-```
-
-## .tar des fichiers modifiés lors des dernières 24h
-```
-tar cvf xxx.tar `find ./ -type f -mtime -1 -print`
 ```
