@@ -28,7 +28,3 @@ dd       | Supprimer une ligne
 :q       | Quitter l'éditeur.
 :q!      | Forcer à quitter sans sauvegarder.
 
-## Executer un fichier sql
-```
-system("mysql -u root -p pass mabase< c:/mabase.sql")
-```
