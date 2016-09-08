@@ -11,7 +11,7 @@ cd D:\wamp64\bin\mysql\mysql5.7.11\bin
 ## Intégrer un dump
 
 ```bash
-mysql.exe -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
+mysql -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
 ```
 
 ## Générer un dump
