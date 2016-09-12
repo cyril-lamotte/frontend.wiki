@@ -16,7 +16,7 @@ Commande   | Description
 
 
 
-## Éditer un fichier
+## VIM Éditer un fichier
 
 Commande | Description
 ---------|-----------------------------------
@@ -27,4 +27,8 @@ dd       | Supprimer une ligne
 :w       | Sauvegarder les modifications.
 :q       | Quitter l'éditeur.
 :q!      | Forcer à quitter sans sauvegarder.
+:color slate | Changer le thème de couleurs (`CTRL+d` pour voir la liste)
+
+Éditer `.vimrc` pour paramétrer les réglages par défaut
+
 
