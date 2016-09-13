@@ -32,3 +32,8 @@ apache/conf/extra/httpd-vhost.conf
 </VirtualHost>
 ```
 
+## Fichier hosts
+
+```
+/etc/hosts
+```
