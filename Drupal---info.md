@@ -1,9 +1,10 @@
 ## Informations du thème
 
 ```
-name = Institut Pasteur - RSE
-description = Theme graphique pour le site Institut Pasteur RSE.
-base theme = bootstrap
+name = Nom du thème
+description = Description du thème
+package = Core
+version = 1.0
 core = "7.x"
 ```
 
