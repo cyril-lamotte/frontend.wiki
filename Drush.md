@@ -54,7 +54,7 @@ drush features-update -y
 drush pm-list --type=Module --status=enabled
 
 # Télécharger un module
-drush dl devel_themer
+drush dl devel --destination=sites/all/modules/custom/contrib
 
 # Choisir la version à installer
 drush dl --select simplehtmldom
