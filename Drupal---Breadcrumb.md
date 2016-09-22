@@ -8,13 +8,14 @@
  *   An associative array containing:
  *   - breadcrumb: An array containing the breadcrumb links.
  */
-function mytheme_breadcrumb($variables) {
+function pasteur_breadcrumb($variables) {
+
   $breadcrumb = $variables['breadcrumb'];
 
   if (!empty($breadcrumb)) {
 
-  	// Nav tag width role for RGAAV3
-    $output  = '<div class="breadcrumb">';
+    // Nav tag width role for RGAAV3
+    $output = '<nav role="navigation" class="breadcrumb">';
 
     // Provide a navigational heading to give context for breadcrumb links to
     // screen-reader users. Make the heading invisible with .visually-hidden.
@@ -22,14 +23,14 @@ function mytheme_breadcrumb($variables) {
 
 
     $links = '';
-    foreach($breadcrumb as $link) {
-			$links .= sprintf('<span>%s</span>', $link);
+    foreach ($breadcrumb as $link) {
+      $links .= sprintf('<span>%s</span>', $link);
     }
 
     // NOTE : Separators are managed directly in CSS width :after / :before pseudo elements
 
-    $output .= '<div aria-labelledby="breadcrumb-label">'. $links .'</div>';
-    $output .= '</div>';
+    $output .= '<div aria-labelledby="breadcrumb-label">' . $links . '</div>';
+    $output .= '</nav>';
     return $output;
   }
 }
