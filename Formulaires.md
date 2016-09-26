@@ -77,7 +77,7 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 
   <div class="options-row">
     <input type="checkbox" value="" name="cb-2" id="cb-2" />
-    <label for="cb-2">option 2</label>
+    <label for="cb-2">Option 2</label>
   </div>
 
 </fieldset>
