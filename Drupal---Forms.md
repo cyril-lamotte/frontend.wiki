@@ -7,7 +7,7 @@
 function mytheme_form_alter(&$form, &$form_state, $form_id){
 
   // Add class to all forms
-  $form['#attributes']['class'][] = 'form--'. $form['#form_id'];
+  $form['#attributes']['class'][] = 'form--'. drupal_html_class($form['#form_id']);
 
 }
 ```
