@@ -21,28 +21,28 @@
 .animation-example {
 
   /* Noms des animations */
-  -webkit-animation-name: <single-animation-name>, <single-animation-name>;
+  animation-name: <single-animation-name>, <single-animation-name>;
 
   /* Durée */
-  -webkit-animation-duration: 8s, 10s;
+  animation-duration: 8s, 10s;
 
-  /* Méthode d'interpolation */
-  -webkit-animation-timing-function: ease;
+  /* Méthode d'interpolation : linear|ease|ease-in|ease-out|ease-in-out|step-start|step-end|steps(int,start|end)|cubic-bezier(n,n,n,n)|initial|inherit */
+  animation-timing-function: ease;
 
   /* Sens : normal | reverse | alternate | alternate-reverse; */
-  -webkit-animation-direction: normal;
+  animation-direction: normal;
 
   /* Nombre d'itération : infinite | number; */
-  -webkit-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
 
   /* Retard */
-  -webkit-animation-delay: 0s;
+  animation-delay: 0s;
 
   /* Comportement après les itérations : none | forwards | backwards | both */
-  -webkit-animation-fill-mode: none;
+  animation-fill-mode: none;
 
   /* Lecture de l'animation: running | paused */
-  -webkit-animation-play-state : running;
+  animation-play-state : running;
 
 }
 ```
@@ -51,7 +51,7 @@
 
 ```css
 .animation-example {
-  -webkit-animation: <single-animation-name> || <time> || <single-animation-timing-function> || <single-animation-iteration-count> || <single-animation-direction> || <single-animation-fill-mode> || <single-animation-play-state>
+  animation: <single-animation-name> || <time> || <single-animation-timing-function> || <single-animation-iteration-count> || <single-animation-direction> || <single-animation-fill-mode> || <single-animation-play-state>
 }
 ```
 
@@ -63,22 +63,22 @@
    Delayed animations
 ----------------------------------------------------------------------------- */
 
-.anim-delayed-100ms { -webkit-animation-delay: 100ms; }
-.anim-delayed-200ms { -webkit-animation-delay: 200ms; }
-.anim-delayed-300ms { -webkit-animation-delay: 300ms; }
-.anim-delayed-1s { -webkit-animation-delay: 1s; }
-.anim-delayed-2s { -webkit-animation-delay: 2s; }
-.anim-delayed-3s { -webkit-animation-delay: 3s; }
-.anim-delayed-4s { -webkit-animation-delay: 4s; }
-.anim-delayed-5s { -webkit-animation-delay: 5s; }
+.anim-delayed-100ms { animation-delay: 100ms; }
+.anim-delayed-200ms { animation-delay: 200ms; }
+.anim-delayed-300ms { animation-delay: 300ms; }
+.anim-delayed-1s { animation-delay: 1s; }
+.anim-delayed-2s { animation-delay: 2s; }
+.anim-delayed-3s { animation-delay: 3s; }
+.anim-delayed-4s { animation-delay: 4s; }
+.anim-delayed-5s { animation-delay: 5s; }
 
 
 /* -----------------------------------------------------------------------------
    Play-state control
 ----------------------------------------------------------------------------- */
 
-.anim-run { -webkit-animation-play-state : running !important; }
-.anim-pause { -webkit-animation-play-state : paused !important; }
+.anim-run { animation-play-state : running !important; }
+.anim-pause { animation-play-state : paused !important; }
 ```
 
 
@@ -86,18 +86,18 @@
 
 ```css
 .stripes {
-  -webkit-animation-name: stripes;
-  -webkit-animation-duration: 700ms;
-  -webkit-animation-timing-function: ease-out;
-  -webkit-animation-direction: normal;
-  -webkit-animation-iteration-count: 1;
-  -webkit-animation-fill-mode: forwards;
-  -webkit-animation-delay: 0.5s;
+  animation-name: stripes;
+  animation-duration: 700ms;
+  animation-timing-function: ease-out;
+  animation-direction: normal;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  animation-delay: 0.5s;
 }
 
 /* Animation definition */
-@-webkit-keyframes stripes {
-  to { -webkit-transform: rotateZ(-12deg); }
+@keyframes stripes {
+  to { transform: rotateZ(-12deg); }
 }
 ```
 
