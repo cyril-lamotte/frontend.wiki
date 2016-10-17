@@ -24,7 +24,7 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 /**
  * Shows skiplinks on focus and add an outline on the targeted element
  */
-app.ui.skipLinks = function() {
+app.skipLinks = function() {
 
   $('#skip-links a').bind('focus', function() {
 
@@ -45,11 +45,8 @@ app.ui.skipLinks = function() {
 ```
 
 ```js
-$(document).ready(function() {
-
-  app.ui.skipLinks();
-
-});
+// Skip links
+app.skipLinks();
 ```
 
 ## SASS
