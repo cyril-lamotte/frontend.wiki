@@ -9,7 +9,7 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 
 ```html
 <!--Skip links-->
-<nav id="skip-links" class="skip-links">
+<nav id="skip-links" class="skip-links" role="navigation">
   <ul>
     <li><a href="#a_nav">Aller au menu</a></li>
     <li><a href="#a_content">Aller au contenu principal</a></li>
