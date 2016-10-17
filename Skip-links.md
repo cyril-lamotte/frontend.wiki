@@ -26,14 +26,7 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
  */
 app.skipLinks = function() {
 
-  $('#skip-links a').bind('focus', function() {
-
-    // tabindex="-1" for Chrome anchors fix
-    $( this.hash )
-      .addClass('skip-links__target')
-      .attr('tabindex', '-1');
-
-  }).bind('blur', function() {
+  $('#skip-links a').bind('blur', function() {
 
     $( this.hash )
       .removeClass('skip-links__target')
