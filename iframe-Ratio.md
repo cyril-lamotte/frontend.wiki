@@ -37,7 +37,7 @@ Conserver le ratio d'une `iframe` ou d'un `object` en responsive design.
  *
  * @link https://css-tricks.com/NetMag/FluidWidthVideo/Article-FluidWidthVideo.php
  */
-app.ui.ratioWrap = function($el) {
+app.ratioWrap = function($el) {
 
   // Calculate ratio
   $el.attr('data-aspect-ratio', ($el.height() / $el.width()).toFixed(4)  );
@@ -54,5 +54,5 @@ app.ui.ratioWrap = function($el) {
 ```
 
 ```js
-app.ui.ratioWrap( $('iframe') );
+app.ratioWrap( $('iframe') );
 ```
