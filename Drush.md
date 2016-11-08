@@ -5,12 +5,15 @@
 ## Cache
 
 ```
+# Vider tous les caches
+drush cc all
+
 # Vider le cache des thèmes
 drush cc theme-registry
 ```
 
 
-## Mettre à jour Drupal
+## Mettre à jour la configuration de Drupal
 
 ```
 # Mettre à jour Drupal
@@ -18,6 +21,9 @@ drush up
 
 # Configuration de drush
 drush status
+
+# Obtenir un lien de connexion admin
+drush uli
 
 # Changer un mot de passe
 drush upwd [login] --password=[password]
