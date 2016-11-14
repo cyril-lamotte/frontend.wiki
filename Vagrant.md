@@ -6,16 +6,12 @@
 
 > La virtualisation au niveau du processeur doit être activée dans le BIOS
 
-## Lancer la machine virtuelle
+## Lancer / arrêter
 
 ```
-vagrant up
-```
-
-## Arrêter la machine virtuelle
-
-```
-vagrant alt
+vagrant up // Lancer la machine virtuelle.
+vagrant halt // Arrêter la machine virtuelle.
+vagrant reload // Redémarrer
 ```
 
 ## Se connecter sur la machine
