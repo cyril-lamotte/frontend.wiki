@@ -6,9 +6,11 @@
 
 > La virtualisation au niveau du processeur doit être activée dans le BIOS
 
-## Cache de vagrant dans `httpd.conf`
+## Éviter le cache de vagrant 
+
 
 ```bash
+# httpd.conf
 EnableSendfile Off
 ```
 
