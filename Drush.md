@@ -107,8 +107,8 @@ drush fra -y
 
 
 echo ""
-echo "Configuration performances..."
-echo "-----------------------------"
+echo "Performances..."
+echo "----------------"
 echo ""
 
 # Do not group CSS & JS
