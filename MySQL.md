@@ -1,4 +1,4 @@
-## Gérer les dumps :page_facing_up:
+## Gérer les dumps
 
 ```bash
 # Intégrer un dump <
