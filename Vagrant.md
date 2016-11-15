@@ -1,4 +1,4 @@
-
+## Installation
 
 1. Installer [Vagrant](https://www.vagrantup.com/)
 2. [Installer les plugins](http://cops.wiki.jv-its/index.php/Vagrant_plugins) (vagrant-hostmanager & vagrant-auto_network)
@@ -6,18 +6,19 @@
 
 > La virtualisation au niveau du processeur doit être activée dans le BIOS
 
-## Lancer / arrêter
+## Cache de vagrant dans `httpd.conf`
+
+```bash
+EnableSendfile Off
+```
+
+## Commandes de base
 
 ```bash
 vagrant up # Lancer la machine virtuelle.
-vagrant halt // Arrêter la machine virtuelle.
-vagrant reload // Redémarrer
-```
-
-## Se connecter sur la machine
-
-```
-vagrant ssh
+vagrant halt # Arrêter la machine virtuelle.
+vagrant reload # Redémarrer.
+vagrant ssh # Se connecter sur la machine.
 ```
 
 ## Repackager une box
