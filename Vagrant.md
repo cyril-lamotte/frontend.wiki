@@ -8,7 +8,7 @@
 
 ## Lancer / arrêter
 
-```
+```bash
 vagrant up // Lancer la machine virtuelle.
 vagrant halt // Arrêter la machine virtuelle.
 vagrant reload // Redémarrer
