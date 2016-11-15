@@ -12,21 +12,19 @@ mysqldump -uroot [bdd_name] > [dump.sql]
 
 ```shell
 sudo mysql
-```
 
-## Gérer les bases de données
-
-```mysql
+# Afficher les bases.
 show databases;
-drop database [bdd_name];
-create database IF NOT EXISTS [bdd_name];
-```
 
-```
+# Supprimer une base.
+drop database [bdd_name];
+
+# Nouvelle base.
+create database IF NOT EXISTS [bdd_name];
+
+# Utiliser une base.
 use [bdd_name];
+
+# Afficher les tables
 show tables;
 ```
-
-
-
-
