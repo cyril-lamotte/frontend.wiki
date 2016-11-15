@@ -1,13 +1,3 @@
-## Chemin MySql
-
-> Se placer dans le répertoire de _MySql_ pour l'utiliser (ou avoir `mysql` en variable d'environnement)
-
-```bash
-cd D:\wamp\bin\mysql\mysql5.6.17\bin
-cd D:\wamp64\bin\mysql\mysql5.7.11\bin
-```
-
-
 ## Intégrer un dump
 
 ```bash
