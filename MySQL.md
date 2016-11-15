@@ -12,27 +12,23 @@ mysqldump -uroot [bdd_name] > [dump.sql]
 
 ## Utiliser une base et lister les bases / tables
 
-```
-show databases;
-use x;
-show tables;
-```
-
-## Créer une base
-
 ```shell
 sudo mysql
 ```
 
-```shell
-// Log in
-mysql -h localhost -u root
-```
+## Gérer les bases de données
 
 ```mysql
+show databases;
+drop database [bdd_name];
 create database IF NOT EXISTS [bdd_name];
-DROP DATABASE bdd_name;
 ```
+
+```
+use [bdd_name];
+show tables;
+```
+
 
 
 
