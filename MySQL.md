@@ -1,16 +1,14 @@
-## Intégrer un dump
+## Gérer les dumps
 
 ```bash
+# Intégrer un dump <
 mysql -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
-```
 
-## Générer un dump
-
-```bat
+# Générer un dump >
 mysqldump -uroot [bdd_name] > [dump.sql]
 ```
 
-## Utiliser une base et lister les bases / tables
+## Exécuter des requêtes
 
 ```shell
 sudo mysql
