@@ -2,7 +2,7 @@
 
 ```bash
 # Intégrer un dump <
-mysql -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
+mysql -uroot -p[password] [bdd_name] --default-character-set=utf8 < [dump.sql]
 
 # Générer un dump >
 mysqldump -uroot [bdd_name] > [dump.sql]
