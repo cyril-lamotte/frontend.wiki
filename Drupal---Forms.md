@@ -15,5 +15,5 @@ function mytheme_form_alter(&$form, &$form_state, $form_id){
 ## Ajouter une zone HTML
 
 ```html
-$form['title_coords']['#markup'] = '<h2 class="coords-title">' . t('Coordonnées et adresse de livraison') . '</h2>';
+$form['some_text']['#markup'] = '<h2>Some text</h2>';
 ```
