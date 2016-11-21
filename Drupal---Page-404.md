@@ -1,7 +1,4 @@
-
-> Template possible : `page--404.tpl.php`
-
-Dans `theme_preprocess_html` ou `theme_preprocess_node` :
+Personnaliser les templates avec `page--404.tpl.php` et/ou avec une fonction (ex: `theme_preprocess_html` ou `theme_preprocess_node`)
 
 ```php
   // 404 & 403
