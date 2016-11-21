@@ -1,7 +1,7 @@
 
 > Créer page--404.tpl.php puis dans _template.php_
 
-Dans `my_theme_preprocess_html`
+Dans `theme_preprocess_html` ou `theme_preprocess_node` :
 
 ```php
   // 404 & 403
@@ -10,3 +10,5 @@ Dans `my_theme_preprocess_html`
     $vars['classes_array'][] = 'page-error';
   }
 ```
+
+> Attention au `$var` ou `$variable` selon le contexte.
