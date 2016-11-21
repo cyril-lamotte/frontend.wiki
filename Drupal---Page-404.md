@@ -1,5 +1,5 @@
 
-> Créer page--404.tpl.php puis dans _template.php_
+> Template possible : `page--404.tpl.php`
 
 Dans `theme_preprocess_html` ou `theme_preprocess_node` :
 
