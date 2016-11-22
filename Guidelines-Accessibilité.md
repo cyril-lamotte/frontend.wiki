@@ -51,3 +51,11 @@ Lecteur                                       | Test
 ## Exemples
 
 * [service-public.fr](https://www.service-public.fr/)
+
+## Changement de contexte
+
+> Ressource : http://references.modernisation.gouv.fr/rgaa-accessibilite/glossaire.html#changement-de-contexte
+
+Par exemple, les listes de sélection qui entraînent un rechargement de la page à la sélection d'une option provoque un changement de contexte (modification majeur de la page sans intervention d'un utilisateur).
+**L'utilisateur doit être averti ou doit être en contrôle.**
+
