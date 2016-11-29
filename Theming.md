@@ -91,6 +91,13 @@ function mytheme_preprocess_page(&$vars) {
 Drupal.settings.basePath + Drupal.settings.pathToTheme
 ```
 
+
+### Nom de classe CSS valide 
+
+```js
+drupal_clean_css_identifier($string);
+```
+
 ### Debug
 
 * Afficher une variable php avec `kpr($var);` (nécessite devel)
