@@ -8,6 +8,7 @@
 * Responsive Email Framework : http://zurb.com/ink/
 * Outlook ne gère pas les padding sur les `<p>` ou les `<hx>`
 * [responsiveemailpatterns.com](http://responsiveemailpatterns.com)
+* http://pulp.glitchpack.com/
 
 > [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/email/email.html)
 
