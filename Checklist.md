@@ -1,6 +1,6 @@
 ## Avant
 
-- Définir le [[Périmètre de test navigateurs]]
+- Définir le [[Périmètre de test navigateurs]] et le faire valider (desktop & OS mobiles)
 - Définir le périmètre de production (Volume / tâches)
 - Définir les outils (SASS, gulp...)
 - Estimer la charge
