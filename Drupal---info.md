@@ -8,7 +8,7 @@ version = 1.0
 core = "7.x"
 ```
 
-## Créer des régions
+## Définir les régions
 
 ```
 ; ------------------------------------------------------------------------------
@@ -25,7 +25,7 @@ regions[sidebar_second] = Barre latérale 2
 regions[footer]         = Pied de page
 
 
-; These regions are not visible
+; These regions are not visible.
 
 regions[page_top]       = Page top
 regions[page_bottom]    = Page bottom
