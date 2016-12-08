@@ -4,7 +4,7 @@
 # Commandes de base
 
 ```
-git clone [url]
+git clone [url] [dossier]
 ```
 
 ## État du projet
