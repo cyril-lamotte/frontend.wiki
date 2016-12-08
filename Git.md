@@ -3,6 +3,10 @@
 
 # Commandes de base
 
+```
+git clone [url]
+```
+
 ## État du projet
 
 ```
