@@ -1,4 +1,4 @@
-# Formule à utiliser
+# Formules à utiliser
 
 ## Créer de la proximité
 
