@@ -37,8 +37,7 @@ Formule rapide à écrire sans abréviation (Cdtl) : On ne raccourcis pas une fo
 
 ## Pour résumer
 
-- /!\ Le ton n'est pas présent à l'écris
-- Les smiley peuvent être envisagés
+- /!\ Le ton n'est pas présent à l'écrit
 - Étre entousiaste avec des `!`
 - Être précis
 - Être honnête
