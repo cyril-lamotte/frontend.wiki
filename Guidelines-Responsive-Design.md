@@ -66,3 +66,14 @@ Petits écrans / Tablettes       | ≥ 768px
 
 
 > Source des gif : http://blog.froont.com/9-basic-principles-of-responsive-web-design/
+
+
+## Méthodologie de test
+
+> Le RWD doit être testé sur les appareils concernés (mobile / tablette).
+
+Dans les fait, la version tablette peut être réellement utilisée sur un ordinateur (petits écrans ou zoom important), dans l'usage, la version mobile affichée en bureau est juste une astuce technique pour tester facilement le `responsive design` sans avoir d'appareil sous la main, **en aucun cas il s'agit d'un cas d'usage réel**. La version "mobile" est une interface dédiée au tactile et n'a pas pour but d'être utilisée avec une souris (même si rien ne l'empêche au final).
+
+
+
+
