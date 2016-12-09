@@ -32,7 +32,6 @@ Critère de qualité                                   | Détails
 -----------------------------------------------------|----------------------------------------
 Structure des niveaux de titre pertinente            | http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html#crit-9-1
 `alt`/`title` complétés si nécessaire et pertinents  | http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html#crit-10-2
-Contenus accessibles sans Javascript                 | http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html#crit-7-2
 Agrandissement à 200% sans perte de contenu          | http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html#crit-10-4
 Validation W3C                                       | http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html#crit-8-2
 La langue est définie                                | http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html#crit-8-3
