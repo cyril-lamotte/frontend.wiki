@@ -1,4 +1,4 @@
-La définition du glossaire pour titre de page (http://references.modernisation.gouv.fr/rgaa/glossaire.html#titrePage) précise: 
+La définition du glossaire pour "titre de page" (http://references.modernisation.gouv.fr/rgaa/glossaire.html#titrePage) précise: 
 
 > Contenu de la balise title d’une page Web permettant d’identifier de manière claire, concise et unique les contenus/la nature de la page.
 
