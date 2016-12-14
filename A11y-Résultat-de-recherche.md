@@ -10,4 +10,7 @@ La définition du glossaire pour [titre de page](http://references.modernisation
 
 Exemple : > Résultats de recherche pour "ma saisie", page 3
 
+
+***
+
 > Source : **Olivier Nourry** sur la liste GTA
