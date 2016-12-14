@@ -8,9 +8,6 @@ La définition du glossaire pour [titre de page](http://references.modernisation
 * La page courante en cas de pagination
 
 
-Exemple :
-
-> Résultats de recherche pour "ma saisie", page 3
-
+Exemple : > Résultats de recherche pour "ma saisie", page 3
 
 > Source : **Olivier Nourry** sur la liste GTA
