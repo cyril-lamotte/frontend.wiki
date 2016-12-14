@@ -30,7 +30,7 @@ Lecteur                                       | Test
 - [[Page-type Accessibilité]]
 - [[Images accessibles]]
 - [[Skip-links]]
-- Player vidéo : [Paypal](https://github.com/paypal/accessible-html5-video-player)
+- Player vidéo : [Paypal](https://github.com/paypal/accessible-html5-video-player) (pas d'audio description)
 ## Points globaux
 
 * La zone d'en-tête de la page possède un rôle ARIA `banner`
