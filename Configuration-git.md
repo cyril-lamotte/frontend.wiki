@@ -10,6 +10,15 @@ git config --global -e
   editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
 ```
 
+```
+[alias]
+  ci = commit
+  st = status
+  co = checkout
+  pr = pull --rebase
+  lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
+```
+
 ## Modifier l'outil de merge
 
 ```
