@@ -1,9 +1,11 @@
-
-## Modifier l'éditeur de texte
+## Éditer la configuration
 
 ```
 git config --global -e
 ```
+
+
+## Modifier l'éditeur de texte
 
 ```
 [core]
