@@ -9,6 +9,7 @@
 * [Résultat de recherche](A11y Résultat de recherche)
 
 
+
 ### Autres ressources
 
 * [Méthodologie de test RGAA 3](http://disic.github.io/rgaa_methodologie)
@@ -29,7 +30,7 @@ Lecteur                                       | Test
 - [[Page-type Accessibilité]]
 - [[Images accessibles]]
 - [[Skip-links]]
-
+- Player vidéo : [Paypal](https://github.com/paypal/accessible-html5-video-player)
 ## Points globaux
 
 * La zone d'en-tête de la page possède un rôle ARIA `banner`
