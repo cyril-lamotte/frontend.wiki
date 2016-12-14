@@ -5,6 +5,7 @@ La définition du glossaire pour [titre de page](http://references.modernisation
 **Bonne pratiques :**
 
 * Rappeler la clé de recherche dans le titre
+* La page courante en cas de pagination
 
 
 Exemple :
