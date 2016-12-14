@@ -30,8 +30,14 @@ Lecteur                                       | Test
 - [[Page-type Accessibilité]]
 - [[Images accessibles]]
 - [[Skip-links]]
-- Player vidéo : [Paypal](https://github.com/paypal/accessible-html5-video-player) (pas d'audio description)
+
+## Player vidéo
+
+* [Paypal](https://github.com/paypal/accessible-html5-video-player) (pas d'audio description)
+* [MFPvideoPlayer](http://access42.net/MFP-lecteur-video-accessible.html?lang=fr) ou [sources sur Github](https://github.com/access42/MFPvideoPlayer)
+
 ## Points globaux
+
 
 * La zone d'en-tête de la page possède un rôle ARIA `banner`
 * Le menu de navigation principal possède un rôle ARIA `navigation`
