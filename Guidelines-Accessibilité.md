@@ -4,7 +4,7 @@
 * [Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile)
 
 
-## Par page
+## Recommandations par type de page
 
 * [Résultat de recherche](A11y Résultat de recherche)
 
