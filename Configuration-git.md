@@ -10,6 +10,8 @@ git config --global -e
   editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
 ```
 
+## Alias
+
 ```
 [alias]
   ci = commit
