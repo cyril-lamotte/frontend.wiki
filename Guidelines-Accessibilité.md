@@ -6,7 +6,7 @@
 
 ## Par page
 
-* [[A11y Résultat de recherche]]
+* [A11y Résultat de recherche](Résultat de recherche)
 
 
 ### Autres ressources
