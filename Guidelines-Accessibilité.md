@@ -60,7 +60,7 @@ Lecteur                                       | Test
 [Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp) | Version n-1 + IE9
 [Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe) | Voix plus agréable
 
-
+> [Base de référence](http://references.modernisation.gouv.fr/rgaa-accessibilite/base-de-reference.html)
 
 ## Autres ressources
 
