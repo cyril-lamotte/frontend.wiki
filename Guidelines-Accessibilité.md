@@ -7,7 +7,7 @@
 ## Recommandations par type de page
 
 * [Résultat de recherche](A11y Résultat de recherche)
-
+* [[Page-type Accessibilité]] (Contenu)
 
 
 ### Autres ressources
@@ -27,7 +27,6 @@ Lecteur                                       | Test
 
 ## Documentation
 
-- [[Page-type Accessibilité]]
 - [[Images accessibles]]
 - [[Skip-links]]
 
@@ -37,7 +36,6 @@ Lecteur                                       | Test
 * [MFPvideoPlayer](http://access42.net/MFP-lecteur-video-accessible.html?lang=fr) ou [sources sur Github](https://github.com/access42/MFPvideoPlayer)
 
 ## Points globaux
-
 
 * La zone d'en-tête de la page possède un rôle ARIA `banner`
 * Le menu de navigation principal possède un rôle ARIA `navigation`
@@ -55,7 +53,7 @@ Lecteur                                       | Test
  * [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
  * [Wave toolbar](http://wave.webaim.org/toolbar/)
  * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
-* Extension Internet Explorer
+ * Extension Internet Explorer
  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
 
 
