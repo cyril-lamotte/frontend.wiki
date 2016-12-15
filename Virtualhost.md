@@ -44,3 +44,10 @@ IncludeOptional "/projet/_config/*.conf"
 ```
 /etc/hosts
 ```
+
+## PHP
+
+```
+# Obtenir le chemin du fichier de configuration.
+php -i | grep php.ini
+```
