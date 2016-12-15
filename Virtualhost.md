@@ -32,6 +32,13 @@ apache/conf/extra/httpd-vhost.conf
 </VirtualHost>
 ```
 
+## httpd.conf
+
+```
+# Inclure un fichier de configuration
+IncludeOptional "/projet/_config/*.conf"
+```
+
 ## Fichier hosts
 
 ```
