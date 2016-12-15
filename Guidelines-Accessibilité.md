@@ -53,13 +53,10 @@ Lecteur                                       | Test
  * [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
  * [Wave toolbar](http://wave.webaim.org/toolbar/)
  * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
- * Extension Internet Explorer
+* Extension Internet Explorer
  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
 
 
-## Exemples
-
-* [service-public.fr](https://www.service-public.fr/)
 
 ## Changement de contexte
 
@@ -67,4 +64,9 @@ Lecteur                                       | Test
 
 Par exemple, les listes de sélection qui entraînent un rechargement de la page à la sélection d'une option provoque un changement de contexte (modification majeur de la page sans intervention d'un utilisateur).
 **L'utilisateur doit être averti ou doit être en contrôle.**
+
+
+## Exemples de sites labellisés.
+
+* [service-public.fr](https://www.service-public.fr/)
 
