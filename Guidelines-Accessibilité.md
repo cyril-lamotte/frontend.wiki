@@ -66,7 +66,7 @@ Par exemple, les listes de sélection qui entraînent un rechargement de la page
 **L'utilisateur doit être averti ou doit être en contrôle.**
 
 
-## Exemples de sites labellisés.
+## Exemples de sites labellisés
 
 * [service-public.fr](https://www.service-public.fr/)
 
