@@ -3,6 +3,7 @@
 * [RGAA v3 2016](http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html)
 * [Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile)
 
+> **Dérogation :** Possibilité d'ajouter une dérogation pour aménagement déraisonnable.
 
 ## Points globaux
 
