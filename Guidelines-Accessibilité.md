@@ -4,37 +4,6 @@
 * [Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile)
 
 
-## Recommandations par type de page
-
-* [Résultat de recherche](A11y Résultat de recherche)
-* [[Page-type Accessibilité]] (Contenu)
-
-
-### Autres ressources
-
-* [Méthodologie de test RGAA 3](http://disic.github.io/rgaa_methodologie)
-* Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
-* [Guide du contributeur](http://disic.github.io/guide-contribuer_accessible/index.html)
-* [Github DISIC](https://github.com/disic)
-
-## Lecteurs d'écrans
-
-Lecteur                                       | Test
-----------------------------------------------|---------------------------------
-[NVDA](http://www.nvda-fr.org/download.php)   | Dernière version + Firefox
-[Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp) | Version n-1 + IE9
-[Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe) | Voix plus agréable
-
-## Documentation
-
-- [[Images accessibles]]
-- [[Skip-links]]
-
-## Player vidéo
-
-* [Paypal](https://github.com/paypal/accessible-html5-video-player) (pas d'audio description)
-* [MFPvideoPlayer](http://access42.net/MFP-lecteur-video-accessible.html?lang=fr) ou [sources sur Github](https://github.com/access42/MFPvideoPlayer)
-
 ## Points globaux
 
 * La zone d'en-tête de la page possède un rôle ARIA `banner`
@@ -43,6 +12,32 @@ Lecteur                                       | Test
 * La zone de pied de page possède un rôle ARIA `contentinfo`
 * Le moteur de recherche sur le site possède un rôle ARIA `search`
 * [Danger! ARIA tabs](http://simplyaccessible.com/article/danger-aria-tabs/)
+
+
+### Recommandations par type de page
+
+* [Résultat de recherche](A11y Résultat de recherche)
+* [[Page-type Accessibilité]] (Contenu)
+
+### Recommandations techniques
+
+- [[Images accessibles]]
+- [[Skip-links]]
+
+
+## Player vidéo
+
+* [Paypal](https://github.com/paypal/accessible-html5-video-player) (pas d'audio description)
+* [MFPvideoPlayer](http://access42.net/MFP-lecteur-video-accessible.html?lang=fr) ou [sources sur Github](https://github.com/access42/MFPvideoPlayer)
+
+
+## Changement de contexte
+
+> Ressource : http://references.modernisation.gouv.fr/rgaa-accessibilite/glossaire.html#changement-de-contexte
+
+Par exemple, les listes de sélection qui entraînent un rechargement de la page à la sélection d'une option provoque un changement de contexte (modification majeur de la page sans intervention d'un utilisateur).
+**L'utilisateur doit être averti ou doit être en contrôle.**
+
 
 ## Outils pour tester l'accessibilité
 
@@ -57,14 +52,22 @@ Lecteur                                       | Test
  * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
 
 
+### Lecteurs d'écrans
 
-## Changement de contexte
+Lecteur                                       | Test
+----------------------------------------------|---------------------------------
+[NVDA](http://www.nvda-fr.org/download.php)   | Dernière version + Firefox
+[Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp) | Version n-1 + IE9
+[Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe) | Voix plus agréable
 
-> Ressource : http://references.modernisation.gouv.fr/rgaa-accessibilite/glossaire.html#changement-de-contexte
 
-Par exemple, les listes de sélection qui entraînent un rechargement de la page à la sélection d'une option provoque un changement de contexte (modification majeur de la page sans intervention d'un utilisateur).
-**L'utilisateur doit être averti ou doit être en contrôle.**
 
+## Autres ressources
+
+* [Méthodologie de test RGAA 3](http://disic.github.io/rgaa_methodologie)
+* Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
+* [Guide du contributeur](http://disic.github.io/guide-contribuer_accessible/index.html)
+* [Github DISIC](https://github.com/disic)
 
 ## Exemples de sites labellisés
 
