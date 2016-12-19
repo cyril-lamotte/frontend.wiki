@@ -1,6 +1,8 @@
 ## FX
 
-http://tympanus.net/Development/LineMenuStyles/
+* https://tympanus.net/Development/InlineAnchorStyles/
+* http://tympanus.net/Development/LineMenuStyles/
+
 
 ## Underline FX
 
