@@ -69,6 +69,7 @@ Lecteur                                       | Test
 * Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
 * [Guide du contributeur](http://disic.github.io/guide-contribuer_accessible/index.html)
 * [Github DISIC](https://github.com/disic)
+* [Module Drupal tota11y](http://gogrow.org/tutorials/tota11y)
 
 ## Exemples de sites labellisés
 
