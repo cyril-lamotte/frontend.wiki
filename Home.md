@@ -102,7 +102,9 @@ Firefox            | [Supprimer l’espace intérieur des buttons ou input dans 
 iOS                | [[iOS Styles des champs]], [[Zoom sur les selects]], [[Afficher l'ascenseurs par défaut]]
 Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kilianvalkhof.com/2010/css-xhtml/how-to-use-rgba-in-ie/), [[Placeholder]], [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/), [IE9 : Limite de 4095 sélecteur par CSS](https://support.microsoft.com/fr-fr/kb/262161)
 
+## Specs
 
+* Généralité sur l'habillage
 
 ## Ergonomie
 
