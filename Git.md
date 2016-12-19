@@ -71,7 +71,6 @@ git push origin 1.0.0
 
 ```
 .DS_Store
-.sass-cache
 .svn
 node_modules/
 ```
