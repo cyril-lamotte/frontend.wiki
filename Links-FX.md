@@ -7,14 +7,13 @@
 ## Underline FX
 
 ```scss
-/// Cool links underline FX
-///
-/// @param {Color} $color - Underline color
-///
-/// @example scss - Usage
-/// a {
-///   @include underlineFX(#000);
-/// }
+// Cool links underline FX
+//
+// @param {Color} $color - Underline color
+//
+// a {
+//   @include underlineFX(#000);
+// }
 @mixin underlineFX($color: #fff) {
   position: relative;
 
@@ -36,8 +35,6 @@
       right: 0;
       left: 0;
     }
-
   }
-
 }
 ```
