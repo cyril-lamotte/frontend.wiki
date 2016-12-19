@@ -32,6 +32,10 @@ git commit -m "Message"
 git push
 ```
 
+```
+git commit --amend # Modifier le commentaire du dernier commit
+``
+
 > alias `ci`
 
 
