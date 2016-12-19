@@ -69,6 +69,12 @@ Petits écrans / Tablettes       | ≥ 768px
 
 ## Ergonomie
 
+### Composants de formulaire standards ou personnalisés ?
+
+Sur les appareils mobile notamment, il est nécessaire de conserver l'usage des composants de formulaire standards (ex : Liste de sélection `<select>`).  En effet chaque système d'exploitation (Android, Windows, Mac OS, iOS) possède sa propre ergonomie à laquelle leurs utilisateurs sont habitués. Il est donc vivement recommandé de conserver l'ergonomie propre au système pour ne pas dérouter les utilisateurs.
+De manière générale, les solutions alternatives ont souvent une accessibilité défaillante, et sont toujours perturbantes pour les utilisateurs de technologie d'assistance.
+Les solutions OS sont de loin les meilleurs solutions et elles s'adaptent à toutes les tailles d'écrans.
+
 ### Clic et survol : 1 seule action
 
 Il ne faut pas d'action différente entre le clic et le survol car il n'est pas possible de déterminer si un appareil est tactile ou pas (ordinateur grand écran tactile, ou petite fenêtre format tablette mais sur un ordinateur de bureau) Donc chaque interface devrait être utilisable sans distinction en tactile ou à la souris.
