@@ -11,7 +11,7 @@
 Ces différences n'altérant pas le rendu global ou l'accès au contenu, elles **ne sont pas considérées comme des anomalies**.
 
 
-Avec ces réserves, l'affichage est garanti pour les configurations suivantes :
+### L'affichage est garanti pour les configurations suivantes
 
 - Pour les navigateurs inclus dans le [[Périmètre de test navigateurs]].
 - Pour un zoom de niveau 100% (réglage navigateur & système).
