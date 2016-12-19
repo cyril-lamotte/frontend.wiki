@@ -71,9 +71,9 @@ Petits écrans / Tablettes       | ≥ 768px
 
 ### Clic et survol : 1 seule action
 
-- Il ne faut pas d'action différente entre le clic et le survol car il n'est pas possible de déterminer si un appareil est tactile ou pas (ordinateur grand écran tactile, ou petite fenêtre format tablette mais sur un ordinateur de bureau) Donc chaque interface devrait être utilisable sans distinction en tactile ou à la souris.
+Il ne faut pas d'action différente entre le clic et le survol car il n'est pas possible de déterminer si un appareil est tactile ou pas (ordinateur grand écran tactile, ou petite fenêtre format tablette mais sur un ordinateur de bureau) Donc chaque interface devrait être utilisable sans distinction en tactile ou à la souris.
 
-Ex: Un lien avec une action au clic ET une bulle au survol est une mauvaise idée. Mieux vaux apporter l'information de la bulle directement dans la page. Un utilisateur de tablette pourrait ne pas voir le contenu de la bulle selon son appareil.
+> Ex: Un lien avec une action au clic ET une bulle au survol est une mauvaise idée. Mieux vaux apporter l'information de la bulle directement dans la page. Un utilisateur de tablette pourrait ne pas voir le contenu de la bulle selon son appareil.
 
 
 
