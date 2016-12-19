@@ -36,6 +36,7 @@ git push
 git commit --amend # Modifier le commentaire du dernier commit
 ``
 
+
 > alias `ci`
 
 
