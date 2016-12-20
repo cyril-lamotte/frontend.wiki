@@ -1,4 +1,4 @@
-Le périmètre de test navigateur est basé sur les parts de marché, il évolue régulièrement :
+Le périmètre de test navigateurs est basé sur les parts de marché, il évolue régulièrement :
 
 Navigateurs       | Version
 ------------------|------------------------
