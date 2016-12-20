@@ -24,7 +24,7 @@ Les navigateurs actuels ont des capacités différentes. Le support ne signifie 
 
 Notre stratégie de support est de proposer la meilleure expérience possible selon les capacités du navigateur de l'utilisateur. Dans tous les cas, la disponibilité et l'accessibilité des contenus est la priorité.
 
-Deux approches sont utilisées, l'_amélioration progressive_ et la _dégradation élégante_ 
+Deux approches sont utilisées, l'_amélioration progressive_ et la _dégradation élégante_.
 
 ### Amélioration progressive
 
