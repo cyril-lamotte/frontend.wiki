@@ -22,7 +22,7 @@ Android           | 4+
 
 Les navigateurs actuels ont des capacités différentes. Le support ne signifie pas que le rendu sera identique sur chaque navigateur cible. 
 
-Notre stratégie de support est de proposer la meilleur expérience possible selon les capacités du navigateur de l'utilisateur. Dans tous les cas, la disponibilité et l'accessibilité des contenu est la priorité.
+Notre stratégie de support est de proposer la meilleure expérience possible selon les capacités du navigateur de l'utilisateur. Dans tous les cas, la disponibilité et l'accessibilité des contenus est la priorité.
 
 Deux approches sont utilisées, l'_amélioration progressive_ et la _dégradation élégante_ 
 
