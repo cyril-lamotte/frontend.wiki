@@ -29,8 +29,20 @@
 }
 ```
 
+## Autre technique
+
+```css
+.container:before {
+  content: '';
+  display: inline-block;
+  height: 100%; 
+  vertical-align: middle;
+}
+```
+
+
 ## Plus
 
-> **Exemple :** [Centrage vertical](http://cyril-lamotte.github.io/framework/components/vertical-centering/)
+> **Exemple :** [Centrage vertical](http://cyril-lamotte.github.io/framework/boilerplate/template/vertical-centering.html)
 
 > **Source :** [Comment centrer verticalement sur tous les navigateurs ?](http://www.alsacreations.com/tuto/lire/1032-comment-centrer-verticalement-sur-tous-les-navigateurs.html)
