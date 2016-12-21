@@ -110,8 +110,5 @@ Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.co
 
 * [[Référentiel ergonomique d'un site mobile]]
 * [[Navigation]]
-* [[CRUD]]
 * [[Carousel et alternatives]]
-* [[Formulaire de contact]]
-* [[Filtres]]
 * [[Menus]]
