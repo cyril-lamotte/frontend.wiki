@@ -2,7 +2,7 @@
 
 ```html
 <div class="text-wrapper">
-	<span>Lorem ipsum</span>
+  <span>Lorem ipsum</span>
 </div>
 ```
 
