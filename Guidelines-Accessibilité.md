@@ -70,7 +70,7 @@ Lecteur                                       | Test
 * [Guide du contributeur](http://disic.github.io/guide-contribuer_accessible/index.html)
 * [Github DISIC](https://github.com/disic)
 * [Module Drupal tota11y](http://gogrow.org/tutorials/tota11y)
-* [Tooltip ccessible](https://github.com/nico3333fr/jquery-accessible-dialog-tooltip-aria)
+* [Tooltip accessible](https://github.com/nico3333fr/jquery-accessible-dialog-tooltip-aria)
 
 ## Exemples de sites labellisés
 
