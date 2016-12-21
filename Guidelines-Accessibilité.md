@@ -69,6 +69,7 @@ Lecteur                                       | Test
 * Les [Techniques WCAG](http://www.w3.org/TR/WCAG20-TECHS/Overview.html#contents)
 * [Guide du contributeur](http://disic.github.io/guide-contribuer_accessible/index.html)
 * [Github DISIC](https://github.com/disic)
+* [Tester avec NVDA](http://webaim.org/blog/testing-with-the-nvda-screen-reader/?utm_content=buffer50a9b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 * [Module Drupal tota11y](http://gogrow.org/tutorials/tota11y)
 * [Tooltip accessible Dialog](https://github.com/nico3333fr/jquery-accessible-dialog-tooltip-aria)
 * [Tooltip accessible Van11y](https://github.com/nico3333fr/van11y-accessible-simple-tooltip-aria)
