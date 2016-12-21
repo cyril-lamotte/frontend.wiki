@@ -2,12 +2,6 @@
 
 [Le Responsive Design c'est quoi ?](Le-Responsive-Design-c'est-quoi)
 
-## Compatibilité
-
-Tous les navigateurs modernes sont compatibles. Pour Internet Explorer, le _RWD_ est compatible à partir d'_IE9_ (http://caniuse.com/#feat=css-mediaqueries).
-
-> Pour les anciennes versions d'IE, mettre un `min-width` sur le _wrapper_ du site pour éviter le redimensionnement. Inutile de surcharger les utilisateurs d'anciennes versions avec des scripts comme Respond.js, *il n'y a pas de tablette/smartphone sous IE8*.
-
 # Un peu de technique
 
 ## `<meta>` dans le `<head>` HTML
@@ -74,13 +68,6 @@ Petits écrans / Tablettes       | ≥ 768px
 Sur les appareils mobile notamment, il est nécessaire de conserver l'usage des composants de formulaire standards (ex : Liste de sélection `<select>`).  En effet chaque système d'exploitation (Android, Windows, Mac OS, iOS) possède sa propre ergonomie à laquelle leurs utilisateurs sont habitués. Il est donc vivement recommandé de conserver l'ergonomie propre au système pour ne pas dérouter les utilisateurs.
 De manière générale, les solutions alternatives ont souvent une accessibilité défaillante, et sont toujours perturbantes pour les utilisateurs de technologie d'assistance.
 Les solutions OS sont de loin les meilleures solutions et elles s'adaptent à toutes les tailles d'écrans.
-
-### Clic et survol : 1 seule action
-
-Il ne faut pas d'action différente entre le clic et le survol car il n'est pas possible de déterminer si un appareil est tactile ou pas (ordinateur grand écran tactile, ou petite fenêtre format tablette mais sur un ordinateur de bureau) Donc chaque interface devrait être utilisable sans distinction en tactile ou à la souris.
-
-> Ex: Un lien avec une action au clic ET une bulle au survol est une mauvaise idée. Mieux vaut apporter l'information de la bulle directement dans la page. Un utilisateur de tablette pourrait ne pas voir le contenu de la bulle selon son appareil.
-
 
 
 
