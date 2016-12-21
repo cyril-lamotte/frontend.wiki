@@ -88,9 +88,7 @@ Il ne faut pas d'action différente entre le clic et le survol car il n'est pas 
 
 > Le RWD doit être testé sur les appareils concernés (mobile / tablette).
 
-Dans l'usage, la version tablette peut être réellement utilisée sur un ordinateur par certains utilisateurs (petits écrans ou zoom important), mais la version mobile affichée en bureau est juste une astuce technique pour tester facilement le `responsive design` sans avoir d'appareil sous la main, **en aucun cas il s'agit d'un cas d'usage réel**.
-La version "mobile" est une interface dédiée au tactile et n'a d'autre but que d'être utilisée avec une souris (même si rien ne l'empêche au final).
-
-
+Dans l'usage, l'affichage de la version "tablette" d'un site web peut être réellement utilisée sur un ordinateur par certains utilisateurs (petits écrans ou zoom important), mais la version mobile affichée en bureau est juste une astuce technique pour tester facilement le `responsive design` sans avoir d'appareil sous la main, **il ne s'agit pas d'un cas d'usage réel**.
+La version "mobile" est une interface dédiée au tactile et n'a pas vocation à être utilisée avec une souris (même si rien ne l'empêche au final).
 
 
