@@ -1,6 +1,6 @@
 * [[twig]]
 
-```
+```bash
 drush cr // Vider le cache
 ```
 
