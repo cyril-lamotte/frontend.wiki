@@ -1,7 +1,7 @@
 * [[twig]]
 
 ```bash
-drush cr // Vider le cache
+drush cr # Vider le cache
 ```
 
 ```php
