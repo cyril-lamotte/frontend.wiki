@@ -3,10 +3,12 @@
 Commande   | Description
 -----------|-----------------------------------
 `history`  | Voir l'historique des dernières commandes
-`!175`     | Executer la commande n°175 dans l'historique
+`!175`     | Exécute la commande n°175 dans l'historique
 `cd`       | Se déplacer dans le répertoire de l'utilisateur
 `cd -`     | Revenir au répertoire précédent
 `pwd`      | Affiche le dossier courant (print working directory)
+`|grep <x>`| Recherche la chaîne '<x>' ex: history |grep alias
+
 
 ## Autres commandes
 
