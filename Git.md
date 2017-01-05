@@ -9,7 +9,7 @@ git clone [repo-url] [dossier]
 
 ## État du projet
 
-```
+```bash
 git status # (alias st)
 git lg # Log
 git add # (`git add .` pour ajouter tous les fichiers)
