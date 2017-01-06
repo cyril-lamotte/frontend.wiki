@@ -1,7 +1,3 @@
-# Qu'est-ce que le _Responsive Web Design_ ?
-
-[Le Responsive Design c'est quoi ?](Le-Responsive-Design-c'est-quoi)
-
 # Un peu de technique
 
 ## `<meta>` dans le `<head>` HTML
