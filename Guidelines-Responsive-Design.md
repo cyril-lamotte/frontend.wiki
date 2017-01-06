@@ -44,6 +44,8 @@ Petits écrans / Tablettes       | ≥ 768px
 * Regrouper les éléments
 ![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/05_Nested-vs-Not-Nested-1.gif)
 
+> Source des gif : http://blog.froont.com/9-basic-principles-of-responsive-web-design/
+
 ## Mauvaises pratiques
 
 * Ne pas utliser `word-break: break-all;` qui coupe les mots au milieu (incorrect en Français).
@@ -54,8 +56,6 @@ Petits écrans / Tablettes       | ≥ 768px
 - [mqtest.io](http://mqtest.io)
 
 
-
-> Source des gif : http://blog.froont.com/9-basic-principles-of-responsive-web-design/
 
 ## Ergonomie
 
