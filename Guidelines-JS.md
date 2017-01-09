@@ -1,6 +1,6 @@
 ## Convention d'écriture
 
-* Les fichiers de script devront limiter la portée de leurs variables en utilisant un _module pattern_, nous utilisons les "[bonnes pratiques recommandées par Drupal](http://drupal.org/node/756722#using-jquery)"
+* Les scripts devront limiter la portée de leurs variables en utilisant un _module pattern_, nous utilisons les "[bonnes pratiques recommandées par Drupal](http://drupal.org/node/756722#using-jquery)"
 
 ```js
 (function ($) {
