@@ -58,3 +58,5 @@ $('div.bar'); // Plus rapide
 
 
 ## Performances
+
+* [Polyfill requestAnimationFrame](https://gist.github.com/paulirish/1579671)
