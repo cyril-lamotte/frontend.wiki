@@ -6,8 +6,10 @@ La propriété `will-change` indique au navigateur qu'une modification devrait a
 En ajoutant la propriété `transform: translateZ(0);`, on force le navigateur à créer un nouveau calque de rendu.
 
 ```css
-transform: translateZ(0);
-will-change: tranform;
+.animated {
+  transform: translateZ(0);
+  will-change: tranform;
+}
 ```
 
 ## Ressources
