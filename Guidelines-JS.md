@@ -53,7 +53,8 @@ $('div.bar'); // Plus rapide
 
 ## Accessibilité
 
-* Les éléments non-fonctionnel quand JavaScript est désactivé ne doivent pas être
-affichés (Ex : Bouton de défilement « Suivant » / « Précédent » d’une galerie photo).
 * Chaque script est utilisable au clavier et à la souris
 * Chaque script générant un mouvement peut être stoppé et relancé.
+
+
+## Performances
