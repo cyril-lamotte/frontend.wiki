@@ -1,3 +1,8 @@
+## Templates
+
+- [Formulaire de connexion](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/formulaires/login.html)
+- [Formulaire de recherche](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/formulaires/search.html)
+
 ## Types de champs
 
 ### Text
