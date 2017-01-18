@@ -105,3 +105,15 @@ drupal_clean_css_identifier($string);
 * [Crash avec node_modules](Drupal---Crash-node_modules)
 * [`cache_field` bug](Drupal - cache_field bug)
 
+### Settings
+
+```php
+$conf['cache'] = 0;
+$conf['page_compression'] = 0;
+$conf['preprocess_css'] = 0;
+$conf['preprocess_js'] = 0;
+$conf['theme_debug'] = 1;
+$conf['error_level'] = 2;
+
+$conf['stage_file_proxy_origin'] = 'http://www.caissedesdepots.fr';
+```
