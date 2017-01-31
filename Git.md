@@ -1,13 +1,14 @@
+# Configuration
 
 > [Configuration](Configuration git)
 
-# Commandes de base
+# Récupérer un projet
 
 ```
 git clone [repo-url] [dossier]
 ```
 
-## État du projet
+# État du projet
 
 ```bash
 git status # alias st
@@ -17,7 +18,7 @@ git diff origin/master # Voir les différences avec origin/master
 ```
 
 
-## Add, commit & push
+# Add, commit & push
 
 ```bash
 git add <files> # git add . pour ajouter tous les fichiers.
