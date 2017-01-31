@@ -1,6 +1,7 @@
 # Configuration
 
 > [Configuration](Configuration git)
+> [Merge](Git merge)
 
 # Récupérer un projet
 
