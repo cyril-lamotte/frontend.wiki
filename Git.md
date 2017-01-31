@@ -10,7 +10,7 @@ git clone [repo-url] [dossier]
 ## État du projet
 
 ```bash
-git status # (alias st)
+git status # alias st
 git lg # Log
 git add # (`git add .` pour ajouter tous les fichiers)
 git diff origin/master # Voir les différences avec origin/master
@@ -19,19 +19,15 @@ git diff origin/master # Voir les différences avec origin/master
 
 ## Add, commit & push
 
-```
-git add <files>
-git commit -m "Message"
+```bash
+git add <files> # git add . pour ajouter tous les fichiers.
+git commit -m "Message" # alias ci
 git push
 ```
-
-> `git add .` pour ajouter tous les fichiers
 
 ```
 git commit --amend # Modifier le commentaire du dernier commit
 ```
-
-> alias `ci`
 
 
 ## Annuler un `git add`
