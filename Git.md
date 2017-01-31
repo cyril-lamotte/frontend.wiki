@@ -17,26 +17,19 @@ git diff origin/master # Voir les différences avec origin/master
 ```
 
 
-## Add
+## Add, commit & push
 
 ```
 git add <files>
-```
-
-> `git add .` pour ajouter tous les fichiers
-
-
-## Commit & push
-
-```
 git commit -m "Message"
 git push
 ```
 
+> `git add .` pour ajouter tous les fichiers
+
 ```
 git commit --amend # Modifier le commentaire du dernier commit
 ```
-
 
 > alias `ci`
 
