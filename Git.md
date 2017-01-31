@@ -17,6 +17,16 @@ git add # (`git add .` pour ajouter tous les fichiers)
 git diff origin/master # Voir les différences avec origin/master
 ```
 
+# Ignorer des fichiers
+
+> Créer un fichier à la racine : `.gitignore`
+
+```
+.DS_Store
+.svn
+node_modules/
+```
+
 
 # Add, commit & push
 
@@ -43,7 +53,7 @@ git reset HEAD <file>
 git checkout 'master@{7 days ago}' -- path/to/file.txt
 ```
 
-## Tags
+# Tags
 
 ```
 # Lister les tags
@@ -56,12 +66,3 @@ git tag -a 1.0.0 -m "tag version 1.0.0"
 git push origin 1.0.0
 ```
 
-## Ignorer des fichiers
-
-> Créer un fichier à la racine : `.gitignore`
-
-```
-.DS_Store
-.svn
-node_modules/
-```
