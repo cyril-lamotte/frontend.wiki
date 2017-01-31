@@ -55,14 +55,9 @@ git checkout 'master@{7 days ago}' -- path/to/file.txt
 
 # Tags
 
-```
-# Lister les tags
-git tag
-
-# Créer un tag (local)
-git tag -a 1.0.0 -m "tag version 1.0.0"
-
-# Publier le tag
-git push origin 1.0.0
+```bash
+git tag # Lister les tags
+git tag -a 1.0.0 -m "tag version 1.0.0" # Créer un tag (local)
+git push origin 1.0.0 # Publier le tag
 ```
 
