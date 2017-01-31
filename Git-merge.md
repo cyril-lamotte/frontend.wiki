@@ -9,14 +9,14 @@ git status
 git mergetool
 ```
 
-## To accept remote/other version. This will reject any local changes you did for that file
-
-```bash
-git checkout --theirs path/file. .
-```
-
-## To accept local/our version, use:
+## Accepter la version locale
 
 ```bash
 git checkout --ours path/file
+```
+
+## Accepter l'autre version.
+
+```bash
+git checkout --theirs path/file. .
 ```
