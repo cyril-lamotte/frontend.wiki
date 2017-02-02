@@ -42,11 +42,18 @@ git commit --amend # Modifier le commentaire du dernier commit
 ```
 
 
-## Annuler un `git add`
+## Annuler / récupérer
 
-```
+```bash
+git reset # Annuler les fichier ajouté dans l'index.
 git reset HEAD <file>
+
+git checkout . # Annuler les changement fait sur la copie de travail.
+
+git clean -f # Supprimer les fichiers non-suivis (-fd pour les dossier).
 ```
+
+
 
 ## Récupérer une ancienne version
 
