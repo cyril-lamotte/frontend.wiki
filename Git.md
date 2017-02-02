@@ -15,7 +15,7 @@ git clone [repo-url] [dossier]
 git status # alias st
 git lg # Log
 git add # (`git add .` pour ajouter tous les fichiers)
-git diff origin/master # Voir les différences avec origin/master
+git remote update # Récupère les références à jour (puis git stats -uno)
 ```
 
 # Ignorer des fichiers
