@@ -49,16 +49,9 @@ git reset # Annuler les fichier ajouté dans l'index.
 git reset HEAD <file>
 
 git checkout . # Annuler les changement fait sur la copie de travail.
+git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienne version.
 
 git clean -f # Supprimer les fichiers non-suivis (-fd pour les dossier).
-```
-
-
-
-## Récupérer une ancienne version
-
-```shell
-git checkout 'master@{7 days ago}' -- path/to/file.txt
 ```
 
 # Tags
