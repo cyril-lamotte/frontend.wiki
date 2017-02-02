@@ -48,3 +48,8 @@ git config --global -e
     cmd = "/c/Program\\ Files\\ \\(x86\\)/WinMerge/WinMergeU.exe" -u -e $LOCAL $REMOTE
 ```
 
+## Ne pas remonter les différence de droits
+
+```
+git config core.filemode false
+```
