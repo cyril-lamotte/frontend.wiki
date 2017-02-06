@@ -1,5 +1,8 @@
 ## Fil d'Ariane accessible
 
+> [HTML](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/breadcrumb.html)
+
+
 ```php
 /**
  * Returns HTML for a breadcrumb trail.
