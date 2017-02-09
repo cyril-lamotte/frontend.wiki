@@ -1,7 +1,8 @@
-## Éditer la configuration
+## Configuration
 
 ```
-git config --global -e
+git config --get remote.origin.url # Obtenir l'url source.
+git config --global -e # Editer la configuration.
 ```
 
 
