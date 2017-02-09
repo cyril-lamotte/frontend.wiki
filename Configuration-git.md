@@ -3,6 +3,7 @@
 ```shell
 git config --get remote.origin.url # Obtenir l'url source.
 git config --global -e # Editer la configuration.
+git config core.filemode false # Ne pas remonter les différence de droits.
 ```
 
 
@@ -47,10 +48,4 @@ git config --global -e # Editer la configuration.
     name = WinMerge
     trustExitCode = true
     cmd = "/c/Program\\ Files\\ \\(x86\\)/WinMerge/WinMergeU.exe" -u -e $LOCAL $REMOTE
-```
-
-## Ne pas remonter les différence de droits
-
-```
-git config core.filemode false
 ```
