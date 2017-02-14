@@ -3,15 +3,13 @@ Conserver le ratio d'une `iframe` ou d'un `object` en responsive design.
 ## SASS
 
 ```scss
-/// Maintain ratio of iframes / objects...
-///
-/// @param {Int} $ratio [9/16] - Ratio 16/9
-/// @group layout
-///
-/// @example scss
-/// .foo {
-///   @include ratio-wrap(3/4);
-/// }
+// Maintain ratio of iframes / objects...
+//
+// @param {Int} $ratio [9/16] - Ratio 16/9
+//
+// .foo {
+//   @include ratio-wrap(3/4);
+// }
 @mixin ratio-wrap($ratio: 9/16) {
   position: relative;
   padding-bottom: $ratio * 100%;
