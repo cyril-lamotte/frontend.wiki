@@ -8,13 +8,14 @@
 ## Adapter la hauteur de l'iframe à son contenu
 
 ```js
-// Adapter la hauteur de l'iframe à son contenu (au chargement)
-$(window).load(function(){
-  $("#content-iframe").css("height", $("#content-iframe").contents().find("body").outerHeight() + 100 );
+// Adapter la hauteur de l'iframe à son contenu (au chargement).
+$(window).on('load', function() {
+  var $iframe = $('#iframe_id');
+  $iframe.css('height', $iframe.contents().find('body').outerHeight());
 });
 ```
 
-Vanilla JS ( `<iframe onload="calculateIFrameHeight(this)" ...>` )
+### Vanilla JS ( `<iframe onload="calculateIFrameHeight(this)" ...>` )
 
 ```js
 <script>
@@ -41,4 +42,4 @@ Vanilla JS ( `<iframe onload="calculateIFrameHeight(this)" ...>` )
 
 ## Responsive avec iframe
 
-* [Responsive avec iframe](http://mobile.smashingmagazine.com/2014/02/27/making-embedded-content-work-in-responsive-design/)
+* [[iframe-Ratio]]
