@@ -4,7 +4,7 @@
 
 ## Cache
 
-```
+```bash
 # Vider tous les caches
 drush cc all
 
@@ -15,7 +15,7 @@ drush cc theme-registry
 
 ## Mettre à jour la configuration de Drupal
 
-```
+```bash
 # Mettre à jour Drupal
 drush up
 
@@ -37,12 +37,11 @@ drush vset theme_default theme
 
 # Restaurer une base de donnée
 drush archive-restore ./base.tar.gz
-
 ```
 
 ## Features
 
-```
+```bash
 # Features status
 drush features
 
@@ -55,7 +54,7 @@ drush features-update -y
 
 ## Modules
 
-```
+```bash
 # Liste des modules activés
 drush pm-list --type=Module --status=enabled
 
