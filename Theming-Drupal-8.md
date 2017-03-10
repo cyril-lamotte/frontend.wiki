@@ -24,13 +24,15 @@ Le logo par défaut est `logo.svg`, un fichier de config peut être créé (http
 
 ## Afficher un block
 
+Renseigner l'id du block et le nom de la variable twig à utiliser.
+
 ```php
-$menu = \Drupal\block\Entity\Block::load('main_menu_block');
-$variables['mainmenu'] = \Drupal::entityTypeManager()
+$block = \Drupal\block\Entity\Block::load('block_id');
+$variables['variable_name'] = \Drupal::entityTypeManager()
   ->getViewBuilder('block')
-  ->view($menu);
+  ->view($block);
 ```
 
 ```twig
-{{ mainmenu }}
+{{ variable_name }}
 ```
