@@ -22,5 +22,15 @@ drupal_get_path('theme', 'theme-name');
 Le logo par défaut est `logo.svg`, un fichier de config peut être créé (https://www.drupal.org/node/2410787) (à faire avant l'installation du thème (ou désinstaller et réinstaller))
 
 
+## Afficher un block
 
+```php
+$menu = \Drupal\block\Entity\Block::load('main_menu_block');
+$variables['mainmenu'] = \Drupal::entityTypeManager()
+  ->getViewBuilder('block')
+  ->view($menu);
+```
 
+```twig
+{{ mainmenu }}
+```
