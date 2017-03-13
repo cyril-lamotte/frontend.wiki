@@ -36,3 +36,23 @@ $variables['variable_name'] = \Drupal::entityTypeManager()
 ```twig
 {{ variable_name }}
 ```
+
+```php
+/**
+ * Get block view.
+ * @param $block_id
+ */
+function _mucem_get_block_view($block_id) {
+
+  $block = \Drupal\block\Entity\Block::load($block_id);
+  return \Drupal::entityTypeManager()
+    ->getViewBuilder('block')
+    ->view($block);
+
+}
+```
+
+```php
+// Exemple :
+$variables['languages'] = _mucem_get_block_view('languageswitcher');
+```
