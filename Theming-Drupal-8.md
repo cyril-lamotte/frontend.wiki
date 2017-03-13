@@ -6,9 +6,6 @@
 
 * [Blocks](d8 Blocks)
 
-```bash
-drush cr # Vider le cache
-```
 
 ```php
 // Disable CSS & JS minification.
