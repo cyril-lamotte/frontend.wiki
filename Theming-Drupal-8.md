@@ -1,5 +1,5 @@
 * [[twig]]
-* [Blocks](d8 Block)
+* [Blocks](d8 Blocks)
 
 ```bash
 drush cr # Vider le cache
