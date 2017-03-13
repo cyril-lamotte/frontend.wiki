@@ -10,7 +10,7 @@ drush cr
 
 ```
 
-## Mettre à jour la configuration de Drupal
+## Configuration de Drupal
 
 ```bash
 # Mettre à jour Drupal
