@@ -24,25 +24,12 @@ Le logo par défaut est `logo.svg`, un fichier de config peut être créé (http
 
 ## Afficher un block
 
-Renseigner l'id du block et le nom de la variable twig à utiliser.
-
-```php
-$block = \Drupal\block\Entity\Block::load('block_id');
-$variables['variable_name'] = \Drupal::entityTypeManager()
-  ->getViewBuilder('block')
-  ->view($block);
-```
-
-```twig
-{{ variable_name }}
-```
-
 ```php
 /**
  * Get block view.
  * @param $block_id
  */
-function _mucem_get_block_view($block_id) {
+function _theme_get_block_view($block_id) {
 
   $block = \Drupal\block\Entity\Block::load($block_id);
   return \Drupal::entityTypeManager()
@@ -54,5 +41,9 @@ function _mucem_get_block_view($block_id) {
 
 ```php
 // Exemple :
-$variables['languages'] = _mucem_get_block_view('languageswitcher');
+$variables['variable_name'] = _mucem_get_block_view('block_id');
+```
+
+```twig
+{{ variable_name }}
 ```
