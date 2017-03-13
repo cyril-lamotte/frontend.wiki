@@ -24,9 +24,9 @@ Le logo par défaut est `logo.svg`, un fichier de config peut être créé (http
 
 ## Afficher un block
 
-```php
-// Theme file.
+### Theme file
 
+```php
 /**
  * Get block view.
  * @param $block_id
@@ -41,12 +41,14 @@ function _theme_get_block_view($block_id) {
 }
 ```
 
+### Preprocess function
+
 ```php
-// preprocess_page.
 $variables['variable_name'] = _mucem_get_block_view('block_id');
 ```
 
+### Template
+
 ```twig
-// Template.
 {{ variable_name }}
 ```
