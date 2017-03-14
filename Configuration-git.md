@@ -1,13 +1,13 @@
 ## Configuration
 
-```shell
+```bash
 git config --get remote.origin.url # Obtenir l'url source.
 git config --global -e # Editer la configuration.
 git config core.filemode false # Ne pas remonter les différence de droits.
 ```
 
 
-## Modifier l'éditeur de texte
+## Paramétrer l'éditeur de texte
 
 ```
 [core]
@@ -25,7 +25,7 @@ git config core.filemode false # Ne pas remonter les différence de droits.
   lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
 ```
 
-## Modifier l'outil de merge
+## Paramétrer l'outil de merge
 
 ```
 [mergetool]
