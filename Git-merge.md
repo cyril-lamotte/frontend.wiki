@@ -18,5 +18,5 @@ git checkout --ours path/file
 ## Accepter l'autre version.
 
 ```bash
-git checkout --theirs path/file. .
+git checkout --theirs path/file
 ```
