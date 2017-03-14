@@ -1,6 +1,6 @@
 ## Configuration
 
-```bash
+```git
 git config --get remote.origin.url # Obtenir l'url source.
 git config --global -e # Editer la configuration.
 git config core.filemode false # Ne pas remonter les différence de droits.
