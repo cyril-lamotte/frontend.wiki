@@ -1,6 +1,6 @@
 ## Configuration
 
-```git
+```bash
 git config --get remote.origin.url # Obtenir l'url source.
 git config --global -e # Editer la configuration.
 git config core.filemode false # Ne pas remonter les différence de droits.
@@ -11,7 +11,7 @@ git config core.filemode false # Ne pas remonter les différence de droits.
 
 ```
 [core]
-  editor = \"D:/Sublime Text 3/sublime_text.exe\" --multiinstance
+  editor = \"D:/Sublime Text 3/sublime_text.exe\" -n -w
 ```
 
 ## Alias
