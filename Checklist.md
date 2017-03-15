@@ -1,4 +1,4 @@
-## Avant
+## Avant de débuter
 
 - Définir le [[Périmètre de test navigateurs]] et le faire valider (desktop & OS mobiles)
 - Définir le périmètre de production (Volume / tâches)
