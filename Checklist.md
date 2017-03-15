@@ -12,6 +12,7 @@
 - Configurer & mettre à jour les packages (`npm`)
 - Récupérer les couleurs (2h)
 - Découper les images (0.5j)
+- Obtenir les fonts (1h)
 - Produire un [[favicon]]
 - Isoler les motifs CSS et établir la base du _styleguide_ (1j)
 - Produire le _layout_ de base
