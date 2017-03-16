@@ -51,7 +51,7 @@ app.skipLinks();
 
 ## SASS
 
-```sass
+```scss
 /* =============================================================================
    Skip links
 ============================================================================= */
@@ -80,6 +80,7 @@ app.skipLinks();
     white-space: nowrap;
     transition: all 300ms;
     text-decoration: none;
+    font-size: 1.6rem;
 
     @include focus {
       top: 0;
@@ -87,10 +88,9 @@ app.skipLinks();
   }
 }
 
-
-// Highlight skip links destinations
+// Highlight skip links targets.
 .skip-links__target {
-  outline: 2px dashed $brand;
+  outline: 2px dashed $yellow;
   overflow: hidden;
 }
 ```
