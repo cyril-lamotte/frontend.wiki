@@ -8,7 +8,6 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 > Balisage à insérer au début du code HTML dans le `<body>`.
 
 ```html
-
 <!--Skip links-->
 <nav id="skip-links" class="skip-links" role="navigation">
   <ul>
@@ -17,7 +16,6 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
     <li><a href="#a_search">Aller à la recherche</a></li>
   </ul>
 </nav>
-
 ```
 
 ## Javascript
