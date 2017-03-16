@@ -26,11 +26,18 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
  */
 app.skipLinks = function() {
 
-  $('#skip-links a').bind('blur', function() {
+  var target_class = 'skip-links__target';
 
-    $( this.hash )
-      .removeClass('skip-links__target')
-      .removeAttr('tabindex');
+  $('#skip-links a')
+  .on('focus', function() {
+
+    $(this.hash)
+      .addClass(target_class);
+
+  }).on('blur', function() {
+
+    $(this.hash)
+      .removeClass(target_class);
 
   });
 
