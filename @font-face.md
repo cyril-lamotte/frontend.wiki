@@ -54,6 +54,10 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 * [ttf 2 eot](http://www.kirsle.net/wizards/ttf2eot.cgi)
 * [woff to woff2](https://everythingfonts.com/woff-to-woff2)
 
+## Générer une police d'icones
+
+* [fontastic.me](http://fontastic.me)
+
 
 ## Pourquoi la police de la maquette HTML est différente de la maquette graphique ?
 
@@ -66,6 +70,7 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * Navigateur
 
 > En savoir plus : [About Text Rendering in Windows Internet Explorer 9](http://msdn.microsoft.com/en-us/library/hh237264(v=vs.85).aspx)
+
 
 
 ## Polices websafe
