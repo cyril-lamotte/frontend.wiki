@@ -24,4 +24,8 @@ drush uli
 
 # Changer un mot de passe
 drush upwd [login] --password=[password]
+
+# Importer une configuration
+drush cim --source=/path/to/support/config/staging/
+
 ```
