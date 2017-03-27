@@ -4,7 +4,7 @@
 
 ## Templates
 
-* [Blocks](d8 Blocks)
+* [Blocks](d8-Blocks)
 
 
 ```php
