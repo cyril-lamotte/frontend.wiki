@@ -7,6 +7,10 @@
 {{ kint() }} {# Si devel est activé #}
 ```
 
+# Ressources
+
+* [Attributes](https://www.drupal.org/docs/8/theming-drupal-8/using-attributes-in-templates)
+
 
 # Utilisation
 
@@ -60,7 +64,3 @@ function theme_preprocess(&$variables, $hook) {
   $variables['base_path'] = base_path();
 }
 ```
-
-## Ressources
-
-* [Attributes](https://www.drupal.org/docs/8/theming-drupal-8/using-attributes-in-templates)
