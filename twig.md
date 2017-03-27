@@ -17,39 +17,39 @@
 $variables['page']['foo'] = 'bar';
 ```
 
-```html
-// page.html.twig
+```twig
+{# page.html.twig #}
 {{ page.foo }}
 ```
 
 
 ## Masquer un champ
 
-```
+```twig
 {{ content|without('field_image') }}
 ```
 
 ## Afficher un champ
 
-```
+```twig
 {{ content.field_image }}
 ```
 
 ## Afficher le résumé d'un node
 
-```
+```twig
 content.body['#object'].body.summary
 ```
 
 ## Traduction
 
-```
+```twig
 {{ 'Translate this'|t }}
 ```
 
 ## Chemin absolu
 
-```
+```twig
 {{ base_path ~ directory }}/image.jpg
 ```
 
@@ -60,3 +60,7 @@ function theme_preprocess(&$variables, $hook) {
   $variables['base_path'] = base_path();
 }
 ```
+
+## Ressources
+
+* [Attributes](https://www.drupal.org/docs/8/theming-drupal-8/using-attributes-in-templates)
