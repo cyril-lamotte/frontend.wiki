@@ -2,7 +2,7 @@
 
 > [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
 
-```
+```twig
 {{ dump() }}
 {{ kint() }} {# Si devel est activé #}
 ```
