@@ -4,7 +4,7 @@
 
 ```
 {{ dump() }}
-{{ kint() }} // Si devel est activé
+{{ kint() }} {# Si devel est activé #}
 ```
 
 
