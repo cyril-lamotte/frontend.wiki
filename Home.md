@@ -27,7 +27,7 @@ Outils              | [Imagemap generator](http://imagemap-generator.dariodomi.d
 
 ## CSS
 
-> [[Guidelines Responsive Design]], [[Guidelines Intégration]]
+> [[Guidelines Responsive Design]], [[Guidelines Intégration]], [[Référentiel ergonomique d'un site mobile]]
 
 Domaine              | Documentations
 ---------------------|---------------
@@ -114,7 +114,5 @@ Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.co
 
 ## Ergonomie
 
-* [[Référentiel ergonomique d'un site mobile]]
-* [[Navigation]]
 * [[Carousel et alternatives]]
 * [[Menus]]
