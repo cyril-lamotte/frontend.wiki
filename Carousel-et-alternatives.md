@@ -1,10 +1,9 @@
 ## Inconvénients du carousel
 
+- C'est une mauvaise hiérarchie de contenu
 - Ralentis l'interface (Mauvais pour le SEO)
 - Le taux de clic est très faible, et si clic, essentiellement sur le premier slide.
 - Trouble l'utilisateur avec du mouvement non-désiré
-- C'est une mauvaise hiérarchie de contenu
-
 
 ## Grille de contenus
 
