@@ -1,5 +1,7 @@
 # Un peu de technique
 
+* [[Navigation]]
+
 ## `<meta>` dans le `<head>` HTML
 
 ```html
