@@ -2,7 +2,7 @@
 Dans un menu de type _burger_, si la rubrique possède sa propre page, ajouter un lien au niveau n+1 pour accéder à celle ci.
 
 ```
-Rubrique 1  | dépliée) |
+Rubrique 1  | dépliée |
   - Rubrique 1
   - Sous-rubrique 1
   - Sous-rubrique 2
