@@ -1,4 +1,4 @@
-## Ergo
+## Ergonomie
 
 :+1:  Menu ou fonctions accessibles rapidement
 :-1:  Une partie du contenu est masquée
