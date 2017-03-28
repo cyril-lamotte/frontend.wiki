@@ -39,7 +39,7 @@ Si le menu est assez conséquent, il peut être affiché après un _tap_ sur le 
 
 ## Clic et survol : 1 seule action
 
-Il ne faut pas appliquer d'actions différentes au clic et au survol car il n'est pas possible de déterminer si un appareil est tactile ou pas (ordinateur grand écran tactile, ou petite fenêtre format tablette mais sur un ordinateur de bureau) 
+Il ne faut pas appliquer d'actions différentes au clic et au survol pour pouvoir gérer le tactile. Il n'est pas possible de déterminer de façon fiable si un appareil est tactile ou pas (ordinateur grand écran tactile, ou petite fenêtre de navigateur sur un ordinateur de bureau) .
 
 _Ex: Un lien avec une action au clic ET une bulle au survol est une mauvaise idée. Mieux vaut apporter l'information de la bulle directement dans la page. Un utilisateur de tablette pourrait ne pas voir le contenu de la bulle selon son appareil._
 
