@@ -58,7 +58,7 @@ app.skipLinks();
 
 .skip-links {
   position: absolute;
-  top: 10px;
+  top: -50px;
   left: 10px;
   z-index: 2;
   height: 0;
@@ -72,9 +72,9 @@ app.skipLinks();
 
   a {
     position: absolute;
-    top: -100px;
+    top: 0;
     left: 0;
-    background-color: $brand;
+    background-color: #000;
     color: #fff;
     padding: 0.5em;
     white-space: nowrap;
@@ -83,14 +83,14 @@ app.skipLinks();
     font-size: 1.6rem;
 
     @include focus {
-      top: 0;
+      top: 60px;
     }
   }
 }
 
 // Highlight skip links targets.
 .skip-links__target {
-  outline: 2px dashed $yellow;
+  outline: 2px dashed #f00;
   overflow: hidden;
 }
 ```
