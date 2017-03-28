@@ -1,6 +1,7 @@
-# Un peu de technique
 
 * [[Navigation]]
+
+# Un peu de technique
 
 ## `<meta>` dans le `<head>` HTML
 
