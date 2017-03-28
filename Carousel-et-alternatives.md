@@ -4,6 +4,7 @@
 - Ralentis l'interface (Mauvais pour le SEO)
 - Le taux de clic est très faible, et si clic, essentiellement sur le premier slide.
 - Trouble l'utilisateur avec du mouvement non-désiré
+- [Should I use a carousel ?](http://shouldiuseacarousel.com/)
 
 ## Grille de contenus
 
