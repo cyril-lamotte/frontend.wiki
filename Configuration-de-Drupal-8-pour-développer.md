@@ -1,7 +1,53 @@
+## Désactiver le cache
 
+1. Copier et renommer `sites/example.settings.local.php` en 'sites/default/settings.local.php'.
+
+2. Éditer 'settings.php' et décommenter les lignes suivantes pour inclure les paramètre locaux :
+
+```php
+if (file_exists(__DIR__ . '/settings.local.php')) {
+  include __DIR__ . '/settings.local.php';
+}
+```
+
+Ajouter les dossiers à ignorer lors du scan de Drupal :
+
+```php
+$settings['file_scan_ignore_directories'] = [
+  'node_modules',
+  'bower_components',
+];
+```
+
+
+3. Éditer 'settings.local.php'
+
+Décommenter ces lignes :
+
+```php
+$settings['container_yamls'][] = DRUPAL_ROOT . '/sites/development.services.yml';
+
+$settings['cache']['bins']['render'] = 'cache.backend.null';
+$settings['cache']['bins']['dynamic_page_cache'] = 'cache.backend.null';
+```
+
+Désactiver l'aggregation des CSS et JS :
 
 ```php
 // Disable CSS & JS minification.
 $config['system.performance']['css']['preprocess'] = 0;
 $config['system.performance']['js']['preprocess'] = 0;
 ```
+
+4. Éditer 'development.services.yml' et ajouter :
+
+```yml
+parameters:
+  twig.config:
+    debug: true
+    auto_reload: true
+    cache: false
+```
+
+6. Vider le cache avec 'drush cr'
+
