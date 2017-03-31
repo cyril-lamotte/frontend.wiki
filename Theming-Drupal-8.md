@@ -4,6 +4,13 @@
 * [[twig]]
 * [Drush](d8-Drush)
 
+## CSS & JS
+
+```twig
+{{ attach_library('theme-name/library-name') }}
+```
+
+
 ## Templates
 
 * [Blocks](d8-Blocks)
