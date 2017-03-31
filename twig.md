@@ -1,6 +1,6 @@
 # Debug twig
 
-> [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
+[[Configuration de Drupal 8 pour développer]]
 
 ```twig
 {{ dump() }}
