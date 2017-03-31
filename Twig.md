@@ -6,7 +6,7 @@
 
 # Debug Twig
 
-[[Configuration de Drupal 8 pour développer]]
+> [[Configuration de Drupal 8 pour développer]]
 
 ```twig
 {{ dump() }}
