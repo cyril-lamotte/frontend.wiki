@@ -4,7 +4,7 @@
 * [[twig]]
 * [Drush](d8-Drush)
 
-## CSS & JS
+## Joindre une _library_ à un template twig
 
 ```twig
 {{ attach_library('theme-name/library-name') }}
