@@ -1,4 +1,4 @@
-# Debug twig
+# Debug Twig
 
 [[Configuration de Drupal 8 pour développer]]
 
