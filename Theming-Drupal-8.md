@@ -1,10 +1,14 @@
 ## Ressources
 
 * [Theming Drupal 8 (officiel)](https://www.drupal.org/docs/8/theming)
+
+## Les bases
+
+* [[Configuration de Drupal 8 pour développer]]
+* [Drush](d8-Drush)
 * [[Libraries (CSS & JS)]]
 * [[twig]]
-* [Drush](d8-Drush)
-* [[Configuration de Drupal 8 pour développer]]
+
 
 ## Templates
 
