@@ -17,3 +17,4 @@ function THEME_preprocess_maintenance_page(&$variables) {
 ## Ressources
 
 * [Gérer les CSS et JS avec les libraries](https://www.drupal.org/docs/8/theming-drupal-8/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-theme)
+* [JS API & behaviors](https://www.drupal.org/node/2269515)
