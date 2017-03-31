@@ -4,10 +4,20 @@
 * [[twig]]
 * [Drush](d8-Drush)
 
-## Joindre une _library_ à un template twig
+## Joindre une _library_
+
+...à un template twig :
 
 ```twig
 {{ attach_library('theme-name/library-name') }}
+```
+
+...ou via un preprocess :
+
+```php
+function THEME_preprocess_maintenance_page(&$variables) {
+  $variables['#attached']['library'][] = 'theme-name/library-name';
+}
 ```
 
 
