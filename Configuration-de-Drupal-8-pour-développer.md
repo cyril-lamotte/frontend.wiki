@@ -1,6 +1,6 @@
 ## Désactiver le cache
 
-Source : > [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
+> Source : [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
 
 1. Copier et renommer `sites/example.settings.local.php` en 'sites/default/settings.local.php'.
 
