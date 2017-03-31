@@ -3,6 +3,7 @@
 * [[Libraries (CSS & JS)]]
 * [[twig]]
 * [Drush](d8-Drush)
+* [[Configuration de Drupal 8 pour développer]]
 
 ## Templates
 
