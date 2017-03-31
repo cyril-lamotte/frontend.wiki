@@ -1,6 +1,6 @@
 ## Ressources
 
-* [Gérer les CSS et JS avec des libraries](https://www.drupal.org/docs/8/theming-drupal-8/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-theme)
+* [Gérer les CSS et JS avec les libraries](https://www.drupal.org/docs/8/theming-drupal-8/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-theme)
 * [[twig]]
 * [Drush](d8-Drush)
 
