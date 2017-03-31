@@ -1,6 +1,7 @@
 # Ressources
 
 * [Documentation (officielle)](http://twig.sensiolabs.org/doc/2.x/)
+* [Extension des templates](http://twig.sensiolabs.org/doc/2.x/tags/extends.html)
 * [Attributes](https://www.drupal.org/docs/8/theming-drupal-8/using-attributes-in-templates)
 
 # Debug Twig
