@@ -7,7 +7,7 @@
 
 > Nécessite `project.namespace`
 
-```
+```js
 // Build Zip.
 gulp.task('archive', function () {
 
