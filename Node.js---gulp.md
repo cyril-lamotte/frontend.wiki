@@ -36,8 +36,10 @@ gulp
 
 ```
 npm install gulp -D
+npm init // Générer package.json
 touch gulpfile.js
 gulp --help
 ```
 
 > -D = --save-dev
+
