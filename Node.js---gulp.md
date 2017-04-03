@@ -35,8 +35,8 @@ gulp
 ## Nouveau projet gulp
 
 ```
-npm install gulp -D
 npm init // Générer package.json
+npm install gulp -D
 touch gulpfile.js
 gulp --help
 ```
