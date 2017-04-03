@@ -26,3 +26,39 @@ gulp.task('archive', function () {
 ```
 gulp archive
 ```
+
+## Lint CSS
+
+> Nécessite `paths.scss` et `gulp-stylelint`.
+
+```js
+// SCSS.
+gulp.task('lint-css', function lintCssTask() {
+
+  return gulp
+    .src(paths.scss + '**/*.scss')
+    .pipe(ignore.exclude('**/_sprites.scss'))
+    .pipe(stylelint({
+      syntax: 'scss',
+      reporters: [
+        {formatter: 'string', console: true}
+      ]
+    }));
+});
+```
+
+## Lint JS
+
+> Nécessite le chemin `paths.js` et `gulp-jshint`.
+
+```js
+// JS
+gulp.task('jshint', function() {
+  return gulp.src(paths.js + '**/*.js')
+    .pipe(ignore.exclude('**/lib/*.js'))
+    .pipe(ignore.exclude('**/plugins/contrib/*.js'))
+    .pipe(jshint())
+    .pipe(jshint.reporter('jshint-stylish'));
+});
+```
+
