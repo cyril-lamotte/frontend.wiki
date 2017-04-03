@@ -30,3 +30,10 @@ gulp
 ### Générer des sprites
 
 * https://github.com/twolfson/gulp.spritesmith
+
+
+## Nouveau projet gulp
+
+```
+npm install gulp -D
+```
