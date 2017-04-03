@@ -37,3 +37,5 @@ gulp
 ```
 npm install gulp -D
 ```
+
+> -D = --save-dev
