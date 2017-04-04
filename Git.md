@@ -18,6 +18,17 @@ git add # (`git add .` pour ajouter tous les fichiers)
 git remote update # Récupère les références à jour (puis git stats -uno)
 ```
 
+# Diff
+
+```bash
+git diff # Modifications non stagées
+git diff --staged # Modifications stagées non committées
+git diff HEAD # Modifications par rapport au référentiel local
+```
+
+> -w : Ignorer les blancs.
+
+
 # Ignorer des fichiers
 
 > Créer un fichier à la racine : `.gitignore`
