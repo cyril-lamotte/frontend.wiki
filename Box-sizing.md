@@ -1,24 +1,14 @@
-
-```css
-*, *:before, *:after {
-  -webkit-box-sizing: border-box;
-     -moz-box-sizing: border-box;
-          box-sizing: border-box;
-}
-```
-
-> Les préfixes peuvent être supprimés sauf pour Firefox <= 28, Android <= 3
-
-```css
+```scss
+// Apply a natural box layout model to all elements (Only IE8+)
 html {
-  -webkit-box-sizing: border-box;
-     -moz-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-*, *:before, *:after {
-  -webkit-box-sizing: inherit;
-     -moz-box-sizing: inherit;
-          box-sizing: inherit;
+// All elements have an inherited box-sizing to let the possibility of overriding
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
 }
+
 ```
