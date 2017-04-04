@@ -72,6 +72,6 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 
 * Font websafe - Ne nécessitent pas de téléchargement (performance++) : http://www.w3schools.com/cssref/css_websafe_fonts.asp
 
-* Sinon, police libre https://www.google.com/fonts en s'assurant d'avoir les caractères latin, ne pas utiliser plus de 3 versions de polices grand max [ex: regular / bold / light]. (sinon performances :-1:).
+* Sinon, police libre https://www.google.com/fonts en s'assurant d'avoir les caractères latin, ne pas utiliser plus de 3 versions de polices grand max [ex: regular / bold / light]. (sinon performances :arrow_lower_right:).
 
-* Éviter plus de 3 polices différentes à télécharger (version comprises) sinon performances :-1:.
+* Éviter plus de 3 polices différentes à télécharger (version comprises) sinon performances :arrow_lower_right:.
