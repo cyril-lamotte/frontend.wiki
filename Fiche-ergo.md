@@ -7,7 +7,7 @@
 3. Comment atteindre le but le plus facilement possible ?
 
 
-## Plusieurs chemins sont possibles pour atteindre un but.
+## Plusieurs chemins sont possibles pour atteindre un but
 
 1. Utilisation classique
 
