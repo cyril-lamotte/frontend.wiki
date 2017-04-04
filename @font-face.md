@@ -22,8 +22,8 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 ```
 
 ```scss
-// Compass syntax
-@include font-face("Open Sans", font-files("OpenSans/opensans-bold-webfont.woff2", "OpenSans/opensans-bold-webfont.woff", "OpenSans/opensans-bold-webfont.ttf"), "OpenSans/opensans-bold-webfont.eot", bold, normal);
+// SASS mixin
+@include font-face('Open Sans', (url("../fonts/OpenSans/opensans-regular-webfont.woff2"), url("../fonts/OpenSans/opensans-regular-webfont.woff"), url("../fonts/OpenSans/opensans-regular-webfont.ttf")), "../fonts/OpenSans/opensans-regular-webfont.eot", normal, normal);
 ```
 
 ### Périmètre de test pour les polices
@@ -33,10 +33,7 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 * IE9 + Win7 (DirectDraw + Cleartype)
 * Mac
 
-> Actuellement (02/2015), 3 formats sont nécessaires : woff, woff2, et eot (IE8+)
-> Navigateurs/Systèmes à tester pour couvrir la majorité des rendus de polices :
-
-
+> Actuellement (04/2017), formats sont nécessaires : woff, woff2 (IE9 est compatible woff).
 
 
 ## Ajouter un contour sur les polices
@@ -50,8 +47,6 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 ## Générateurs de fonts
 
 * [Font squirrel](http://www.fontsquirrel.com/tools/webfont-generator)
-* [freefontconverter](http://www.freefontconverter.com)
-* [ttf 2 eot](http://www.kirsle.net/wizards/ttf2eot.cgi)
 * [woff to woff2](https://everythingfonts.com/woff-to-woff2)
 
 ## Générer une police d'icones
@@ -62,7 +57,7 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 ## Pourquoi la police de la maquette HTML est différente de la maquette graphique ?
 
 La police utilisée est identique au PSD.
-Un lissage des polices, qui offre un aspect différent, est appliqué sur les maquettes graphiques avec **Photoshop**. C'est juste un réglage sur le logiciel mais cet effet n'est pas reproductible dans un navigateur.
+**Photoshop** applique un lissage des polices, qui offre un aspect différent/amélioré. C'est un réglage sur le logiciel mais cet effet n'est pas reproductible dans un navigateur.
 
 Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 * Type et version du système d'exploitation
