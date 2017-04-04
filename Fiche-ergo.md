@@ -9,5 +9,7 @@
 ## Plusieurs chemins sont possible pour atteindre un but.
 
 a. Utilisation classique
+
 b. Utilisation classique alternative
+
 c. Utilisateur avancé (via un geste, une astuce)
