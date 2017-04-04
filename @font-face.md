@@ -70,7 +70,7 @@ Le rendu des polices dans le navigateur est le fruit de multiple facteurs :
 
 ## Polices websafe
 
-* Font websafe - Ne nécessitent pas de téléchargement (performance++) : http://www.w3schools.com/cssref/css_websafe_fonts.asp
+* Font websafe - Ne nécessitent pas de téléchargement (performance :chart_with_upwards_trend:) : http://www.w3schools.com/cssref/css_websafe_fonts.asp
 
 * Sinon, police libre https://www.google.com/fonts en s'assurant d'avoir les caractères latin, ne pas utiliser plus de 3 versions de polices grand max [ex: regular / bold / light]. (sinon performances :chart_with_downwards_trend:).
 
