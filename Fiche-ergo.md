@@ -6,7 +6,8 @@
 
 3. Comment atteindre le but le plus facilement possible ?
 
-Plusieurs méthodes peuvent être envisagées :
+## Plusieurs chemins sont possible pour atteindre un but.
 
 a. Utilisation classique
-b. Utilisateur avancé (via un geste, une astuce)
+b. Utilisation classique alternative
+c. Utilisateur avancé (via un geste, une astuce)
