@@ -28,6 +28,16 @@ git diff HEAD # Modifications par rapport au référentiel local
 
 > -w : Ignorer les blancs.
 
+# Branches
+
+```bash
+git branch # Liste des branches locales.
+git branch <nom_branche> # Création d'une branche à partir de la révision courante.
+git checkout <nom_branche> # Déplacement de la copie de travail vers la branche.
+
+git branch -r # Liste des branches distante.
+```
+
 
 # Ignorer des fichiers
 
