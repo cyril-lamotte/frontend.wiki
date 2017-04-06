@@ -29,9 +29,9 @@
 
 ### HTML
 
-* [Gérer et ordonner les CSS](Drupal - theme_css_alter)
-* [Gérer et ordonner les JavaScripts](Drupal - theme_js_alter)
-* [Supprimer des balises du `head`](Drupal - hook_html_head_ater)
+* [Gérer et ordonner les CSS](Drupal---theme_css_alter)
+* [Gérer et ordonner les JavaScripts](Drupal---theme_js_alter)
+* [Supprimer des balises du `head`](Drupal---hook_html_head_ater)
 * [Meta](Drupal---Meta)
 
 ### Formulaires
