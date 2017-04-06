@@ -5,7 +5,7 @@ Domaine             | Pages
 Intégration   | [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills), [[Conventions de codage]]
 Specs         | [[Fenêtres modales ou popin]], [Impression](Specs---Impression)
 JavaScript    | [JavaScript](#javascript), [jQuery](#jquery)
-Développement | [Drupal](#drupal), [[Vagrant]], [[Wordpress]]
+Développement | [Theming Drupal 7](Theming), [[Theming Drupal 8]], [[Vagrant]], [[Wordpress]]
 Autre         | [[Commandes Linux]], [Workflow](#workflow), [Ergonomie](#ergonomie), [[Photoshop]]
 
 ***
@@ -78,9 +78,8 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 
 Domaine              | Documentations
 ---------------------|---------------
-Theming              | [[Theming]]
 JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
-Workflow             | [[Drush]], [[MySQL]], [[PostgreSQL]], [[Installer un site Drupal existant]]
+Workflow             | [[PostgreSQL]], [[Installer un site Drupal existant]]
 
 
 ## Transverse
