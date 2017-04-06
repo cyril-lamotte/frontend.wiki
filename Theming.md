@@ -11,7 +11,7 @@
 
 * [Drupal JavaScript coding standards](https://www.drupal.org/node/172169)
 * [JavaScript API documentation and comment standards](https://www.drupal.org/node/2183405)
-* [[Drupal---JavaScript]]
+* [[Drupal - JavaScript]]
 
 
 ## Créer un thème
