@@ -1,7 +1,7 @@
 ## Pour commencer
 
 1. Créer le dossier du _theme_ dans `themes/`
-1. Créer un logo (par défaut: _logo.svg_)
+1. Créer un logo (_logo.svg_ par défaut)
 
 
 ## Logo PNG
