@@ -118,5 +118,5 @@ $conf['preprocess_js'] = 0;
 $conf['theme_debug'] = 1;
 $conf['error_level'] = 2;
 
-$conf['stage_file_proxy_origin'] = 'http://www.caissedesdepots.fr';
+$conf['stage_file_proxy_origin'] = 'http://www.url.fr';
 ```
