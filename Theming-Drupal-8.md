@@ -10,7 +10,7 @@
 * [Drush](d8-Drush)
 * [[Libraries (CSS & JS)]]
 * [[Twig]]
-* [[d8 - Créer un theme]]
+* [Créer un theme](d8---Créer-un-theme)
 
 
 ## Templates
