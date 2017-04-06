@@ -2,6 +2,7 @@
 
 * [Theming Drupal 8 (officiel)](https://www.drupal.org/docs/8/theming)
 * [Support de formation drupal 8](http://formations.happyculture.coop/support-formation-d8/)
+* [Coding standards](https://www.drupal.org/docs/develop/standards)
 
 ## Les bases
 
