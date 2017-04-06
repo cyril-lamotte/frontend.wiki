@@ -47,10 +47,10 @@
 
 ### Templates
 
-* [Créer et utiliser des templates](Drupal---Theme function)
-* [field.tpl.php simplifié](Drupal---field.tpl.php simplifié) 
-* [Avoir une classe type de contenu + view mode](Drupal---Classe type de contenu + view mode)
-* [Ajouter une variable dans page.tpl.php](Drupal---Ajouter une variable dans page.tpl.php)
+* [Créer et utiliser des templates](Drupal---Theme-function)
+* [field.tpl.php simplifié](Drupal---field.tpl.php-simplifié) 
+* [Avoir une classe type de contenu + view mode](Drupal---Classe-type-de-contenu-+-view-mode)
+* [Ajouter une variable dans page.tpl.php](Drupal---Ajouter-une-variable-dans-page.tpl.php)
 * [Page 404](Drupal---Page 404)
 * [Block](Drupal---Block)
 * [Views](Drupal---Views)
@@ -63,7 +63,7 @@
 
 ### Autres
 
-* [Modifier le bloc de langue par défaut](Drupal - theme_links__locale_block)
+* [Modifier le bloc de langue par défaut](Drupal---theme_links__locale_block)
 
 ## A trier
 
