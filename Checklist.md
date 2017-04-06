@@ -1,8 +1,8 @@
-## Avant de débuter
+## Avant de débuter, définir...
 
-- Définir le [[Périmètre de test navigateurs]] et le faire valider (desktop & OS mobiles)
-- Définir le périmètre de production (Volume / tâches)
-- Définir les outils (SASS, gulp...)
+- le [[Périmètre de test navigateurs]] et le faire valider (desktop & OS mobiles)
+- le périmètre de production (Volume / tâches)
+- les outils (SASS, gulp, framework...)
 - Estimer la charge
 
 ## Tâches
