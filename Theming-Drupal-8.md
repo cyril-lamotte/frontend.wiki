@@ -17,7 +17,7 @@
 
 * [Blocks](d8-Blocks)
 
-## Obtenir le chemin vers le thème
+## Chemin vers le thème
 
 ```php
 drupal_get_path('theme', 'theme-name');
