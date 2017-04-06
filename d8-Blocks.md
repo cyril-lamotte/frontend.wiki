@@ -7,7 +7,7 @@
  * Get block view.
  * @param $block_id
  */
-function _theme_get_block_view($block_id) {
+function _THEME_get_block_view($block_id) {
 
   $block = \Drupal\block\Entity\Block::load($block_id);
   return \Drupal::entityTypeManager()
