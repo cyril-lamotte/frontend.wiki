@@ -73,15 +73,6 @@ Navitation           | [Menu responsive](http://responsive-nav.com/)
 Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]], [Pop panel](https://github.com/cyril-lamotte/frontend/tree/master/plugins/jquery.popPanel)
 
 
-
-## Drupal
-
-Domaine              | Documentations
----------------------|---------------
-JavaScript           |[JavaScript](Drupal---JavaScript), [[JavaScript avec Drupal]]
-Workflow             | [[PostgreSQL]], [[Installer un site Drupal existant]]
-
-
 ## Transverse
 
 * [[Web-performances]]
