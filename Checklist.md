@@ -9,7 +9,7 @@
 
 - Mettre en place le versionning (SVN | Git)
 - Mettre à jour le `README.md`
-- Configurer & mettre à jour les packages (`npm`)
+- Configurer & mettre à jour les packages et tasks runner (`npm` / `gulp`)
 - Récupérer les couleurs (2h)
 - Découper les images (0.5j)
 - Obtenir les fonts (1h)
