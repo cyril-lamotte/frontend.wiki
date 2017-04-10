@@ -26,12 +26,11 @@ app.datePicker = function() {
     weekHeader: 'Sm', weekStatus: '',
     dayNames: ['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],
     dayNamesShort: ['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'],
-    dayNamesMin: ['D','L','M','M','J','V','S'],
+    dayNamesMin: ['Di','Lu','Ma','Me','Je','Ve','Sa'],
     dayStatus: 'Utiliser DD comme premier jour de la semaine', dateStatus: 'Choisir le DD, MM d',
     dateFormat: 'dd/mm/yy', firstDay: 1,
     initStatus: 'Choisir la date', isRTL: false,
-    buttonImage: "assets/img/calendar.png",
-    showOn: 'both'
+    showOn: 'focus'
   };
 
   $.datepicker.setDefaults($.datepicker.regional.fr);
