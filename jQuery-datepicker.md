@@ -6,11 +6,10 @@
 ## Implémentation avec localisation
 
 ```js
-/* -----------------------------------------------------------------------------
-   datePicker
------------------------------------------------------------------------------ */
-
-var datePicker = function() {
+/**
+  * Enable datepicker widget.
+  */
+app.datePicker = function() {
 
   if(window.jQuery.ui === undefined)
     return;
@@ -39,9 +38,10 @@ var datePicker = function() {
   $('.datepicker').datepicker();
 
 };
+```
 
-
-$(document).ready(function() {
+```js
+$(function() {
   datePicker();
-});
+}); // /ready
 ```
