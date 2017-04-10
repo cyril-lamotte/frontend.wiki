@@ -14,7 +14,7 @@ app.datePicker = function() {
   if(window.jQuery.ui === undefined)
     return;
 
-  $.datepicker.regional['fr'] = {
+  $.datepicker.regional.fr = {
     clearText: 'Effacer', clearStatus: '',
     closeText: 'Fermer', closeStatus: 'Fermer sans modifier',
     prevText: 'Pr&eacute;c', prevStatus: 'Voir le mois pr&eacute;c&eacute;dent',
@@ -34,7 +34,7 @@ app.datePicker = function() {
     showOn: 'both'
   };
 
-  $.datepicker.setDefaults($.datepicker.regional['fr']);
+  $.datepicker.setDefaults($.datepicker.regional.fr);
   $('.datepicker').datepicker();
 
 };
