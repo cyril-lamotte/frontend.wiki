@@ -42,6 +42,6 @@ app.datePicker = function() {
 
 ```js
 $(function() {
-  datePicker();
+  app.datePicker();
 }); // /ready
 ```
