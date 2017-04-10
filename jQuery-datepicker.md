@@ -2,6 +2,7 @@
 
 * [Exemples](http://jqueryui.com/datepicker/#icon-trigger)
 * [API](http://api.jqueryui.com/datepicker/)
+* [Icon date (Google)](https://material.io/icons/#ic_date_range)
 
 ## Implémentation avec localisation
 
