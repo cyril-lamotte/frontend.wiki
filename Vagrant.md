@@ -16,6 +16,7 @@
      ```
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
+    Ou le générer avec `vagrant init NOM_PROJET`.
 
 ## Éviter le cache de vagrant 
 
