@@ -29,6 +29,7 @@ vagrant reload # Redémarrer.
 vagrant ssh    # Se connecter sur la machine.
 
 vagrant global-status # Voir l'état de toutes les box.
+vagrant global-status --prune # Nettoyer le dossier global de vagrant.
 ```
 
 ## Éviter le cache de vagrant
