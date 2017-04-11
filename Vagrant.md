@@ -1,7 +1,7 @@
 ## Installation
 
 1. Installer [Vagrant](https://www.vagrantup.com/)
-1. Installer les plugins
+1. Gérer les plugins
 
      ```bash
      vagrant plugin list   # Lister les plugins installés
