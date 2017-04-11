@@ -4,6 +4,10 @@
 1. Installer les plugins
 
      ```
+     vagrant plugin list   # Lister les plugins installés
+     vagrant plugin update # Mettre à jour
+
+     # Installer
      vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
      vagrant-vbguest
      ```
