@@ -1,7 +1,7 @@
 ## Installation
 
 1. Installer [Vagrant](https://www.vagrantup.com/)
-2. Installer les plugins
+1. Installer les plugins
 
 ```
 vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater vagrant-vbguest
