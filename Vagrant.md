@@ -10,7 +10,7 @@
      vagrant plugin list   # Lister les plugins installés
      vagrant plugin update # Mettre à jour
 
-     # Installer
+     # Installer ces plugins de base :
      vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
      vagrant-vbguest
      ```
