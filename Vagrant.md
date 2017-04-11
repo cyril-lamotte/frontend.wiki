@@ -23,22 +23,18 @@
 ## Commandes de base
 
 ```bash
-vagrant up # Lancer la machine virtuelle.
-vagrant halt # Arrêter la machine virtuelle.
+vagrant up     # Lancer la machine virtuelle.
+vagrant halt   # Arrêter la machine virtuelle.
 vagrant reload # Redémarrer.
-vagrant ssh # Se connecter sur la machine.
+vagrant ssh    # Se connecter sur la machine.
 ```
 
-
-## Éviter le cache de vagrant 
-
+## Éviter le cache de vagrant
 
 ```bash
 # httpd.conf
 EnableSendfile Off
 ```
-
-
 
 ## Repackager une box
 
