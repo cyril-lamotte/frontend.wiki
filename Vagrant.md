@@ -1,6 +1,9 @@
 ## Installation
 
 1. Installer [Vagrant](https://www.vagrantup.com/)
+
+    > Important ! La virtualisation au niveau du processeur doit être activée dans le BIOS.
+
 1. Gérer les plugins
 
      ```bash
@@ -13,8 +16,6 @@
      ```
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
-
-> La virtualisation au niveau du processeur doit être activée dans le BIOS
 
 ## Éviter le cache de vagrant 
 
