@@ -27,6 +27,8 @@ vagrant up     # Lancer la machine virtuelle.
 vagrant halt   # Arrêter la machine virtuelle.
 vagrant reload # Redémarrer.
 vagrant ssh    # Se connecter sur la machine.
+
+vagrant global-status # Voir l'état de toutes les box.
 ```
 
 ## Éviter le cache de vagrant
