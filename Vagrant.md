@@ -15,8 +15,6 @@
      vagrant-vbguest
      ```
 
-    1. `vagrant-hostmanager` 
-
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
 
 ## Éviter le cache de vagrant 
