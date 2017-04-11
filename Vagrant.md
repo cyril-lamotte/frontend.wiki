@@ -20,7 +20,7 @@
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
 
-    Ou le générer avec `vagrant init NOM_PROJET`.
+    Ou le générer avec `vagrant init BOX_URL`.
 
 
 ## Commandes de base
