@@ -3,7 +3,7 @@
 1. Installer [Vagrant](https://www.vagrantup.com/)
 1. Installer les plugins
 
-     ```
+     ```bash
      vagrant plugin list   # Lister les plugins installés
      vagrant plugin update # Mettre à jour
 
