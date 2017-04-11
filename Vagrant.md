@@ -4,7 +4,7 @@
 
     > Important ! La virtualisation au niveau du processeur doit être activée dans le BIOS.
 
-    > Par défaut, _vagrant_ entrepose ses fichiers dans `.vagrant.d`, sous windows, faire :
+    > Par défaut, _vagrant_ entrepose ses fichiers dans `.vagrant.d` (dans le repertoire utilisateur), sous windows, faire :
       `setx VAGRANT_HOME = "D:/path/to/vagrant_home"`
  
 1. Gérer les plugins
