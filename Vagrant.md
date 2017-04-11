@@ -1,4 +1,4 @@
-## Installation
+## Mise en place
 
 1. Installer [Vagrant](https://www.vagrantup.com/)
 
@@ -19,13 +19,6 @@
 
     Ou le générer avec `vagrant init NOM_PROJET`.
 
-## Éviter le cache de vagrant 
-
-
-```bash
-# httpd.conf
-EnableSendfile Off
-```
 
 ## Commandes de base
 
@@ -35,6 +28,17 @@ vagrant halt # Arrêter la machine virtuelle.
 vagrant reload # Redémarrer.
 vagrant ssh # Se connecter sur la machine.
 ```
+
+
+## Éviter le cache de vagrant 
+
+
+```bash
+# httpd.conf
+EnableSendfile Off
+```
+
+
 
 ## Repackager une box
 
