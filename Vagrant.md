@@ -3,10 +3,10 @@
 1. Installer [Vagrant](https://www.vagrantup.com/)
 1. Installer les plugins
 
-  ```
-  vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
-  vagrant-vbguest
-  ```
+     ```
+     vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
+     vagrant-vbguest
+     ```
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
 
