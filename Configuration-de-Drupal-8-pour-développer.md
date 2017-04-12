@@ -12,6 +12,8 @@ yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-d
 
 1. Copier et renommer `sites/example.settings.local.php` en `sites/default/settings.local.php`.
 
+***
+
 2. Éditer 'settings.php' et décommenter les lignes suivantes pour inclure les paramètre locaux :
 
 ```php
@@ -29,6 +31,7 @@ $settings['file_scan_ignore_directories'] = [
 ];
 ```
 
+***
 
 3. Éditer `settings.local.php`
 
@@ -49,6 +52,8 @@ $config['system.performance']['css']['preprocess'] = 0;
 $config['system.performance']['js']['preprocess'] = 0;
 ```
 
+***
+
 4. Éditer `development.services.yml` et ajouter :
 
 ```yml
@@ -59,7 +64,7 @@ parameters:
     cache: false
 ```
 
-6. Vider le cache avec `drush cr`
+5. Vider le cache avec `drush cr`
 
 
 
