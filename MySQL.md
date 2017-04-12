@@ -8,7 +8,7 @@ mysql -uroot -p [bdd_name] --default-character-set=utf8 < [dump.sql]
 mysqldump -uroot [bdd_name] > [dump.sql]
 ```
 
-## Exécuter des requêtes
+## Gestion des bases
 
 ```shell
 sudo mysql
