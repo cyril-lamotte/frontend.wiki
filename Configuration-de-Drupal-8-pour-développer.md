@@ -1,3 +1,9 @@
+## Configuration minimale
+
+```shell
+yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-devel php56w-mysql php56w-intl php56w-mbstring
+```
+
 ## Désactiver le cache
 
 > Source : [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
