@@ -1,4 +1,4 @@
-## Simulaire un titre `<hx>`
+## Simuler un titre `<hx>`
 
 ```html
 <div role="heading" aria-level="2">Lorem ipsum</div>
