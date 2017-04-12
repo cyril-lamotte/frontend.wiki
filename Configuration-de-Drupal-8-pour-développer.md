@@ -10,7 +10,7 @@ yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-d
 
 > Source : [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
 
-1. Copier et renommer `sites/example.settings.local.php` en 'sites/default/settings.local.php'.
+1. Copier et renommer `sites/example.settings.local.php` en `sites/default/settings.local.php`.
 
 2. Éditer 'settings.php' et décommenter les lignes suivantes pour inclure les paramètre locaux :
 
