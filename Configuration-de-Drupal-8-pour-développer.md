@@ -1,6 +1,8 @@
 ## Configuration minimale
 
-```shell
+> Installer php 5.6, pdo, gd etc...
+
+```bash
 yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-devel php56w-mysql php56w-intl php56w-mbstring
 ```
 
