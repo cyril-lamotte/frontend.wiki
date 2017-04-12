@@ -30,7 +30,7 @@ $settings['file_scan_ignore_directories'] = [
 ```
 
 
-3. Éditer 'settings.local.php'
+3. Éditer `settings.local.php`
 
 Décommenter ces lignes :
 
@@ -49,7 +49,7 @@ $config['system.performance']['css']['preprocess'] = 0;
 $config['system.performance']['js']['preprocess'] = 0;
 ```
 
-4. Éditer 'development.services.yml' et ajouter :
+4. Éditer `development.services.yml` et ajouter :
 
 ```yml
 parameters:
@@ -59,7 +59,7 @@ parameters:
     cache: false
 ```
 
-6. Vider le cache avec 'drush cr'
+6. Vider le cache avec `drush cr`
 
 
 
