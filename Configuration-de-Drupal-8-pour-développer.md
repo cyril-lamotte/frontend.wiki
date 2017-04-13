@@ -10,10 +10,11 @@ yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-d
 
 1. [Installer composer](https://getcomposer.org)
 
-2. Installer drush
+1. Installer drush
 
     Copier `examples/drush.wrapper/drush.wrapper` vers la racine de drupal (`/web` par défaut)
-    drush est maintentant accessible avec `./drush`.
+
+    > drush est maintentant accessible avec `./drush`.
 
 ## Mettre à jour Drupal
 
