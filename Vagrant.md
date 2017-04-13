@@ -26,10 +26,11 @@
 ## Commandes de base
 
 ```bash
-vagrant up     # Lancer la machine virtuelle.
-vagrant halt   # Arrêter la machine virtuelle.
-vagrant reload # Redémarrer.
-vagrant ssh    # Se connecter sur la machine.
+vagrant up      # Lancer.
+vagrant halt    # Arrêter.
+vagrant suspend # Suspendre.
+vagrant reload  # Redémarrer.
+vagrant ssh     # Se connecter sur la machine.
 
 vagrant global-status # Voir l'état de toutes les box.
 vagrant global-status --prune # Nettoyer le dossier global de vagrant.
