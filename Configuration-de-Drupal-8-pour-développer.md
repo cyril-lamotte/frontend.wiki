@@ -63,9 +63,11 @@ $settings['cache']['bins']['dynamic_page_cache'] = 'cache.backend.null';
 Désactiver l'aggregation des CSS et JS :
 
 ```php
-// Disable CSS & JS minification.
-$config['system.performance']['css']['preprocess'] = 0;
-$config['system.performance']['js']['preprocess'] = 0;
+/**
+ * Disable CSS and JS aggregation.
+ */
+$config['system.performance']['css']['preprocess'] = FALSE;
+$config['system.performance']['js']['preprocess'] = FALSE;
 ```
 
 ***
