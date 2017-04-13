@@ -12,6 +12,12 @@ yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-d
 
 2. Installer drush
 
+## Mettre à jour Drupal
+
+```bash
+composer update drupal/core --with-dependencies
+```
+
 ## Désactiver le cache
 
 > Source : [Désactiver le cache twig et activer le debug](https://www.drupal.org/node/2598914)
