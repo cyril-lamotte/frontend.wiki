@@ -3,6 +3,11 @@
 > Installer php 5.6, pdo, gd etc...
 
 ```bash
+# CentOS / RHEL 7.x:
+ 
+rpm -Uvh https://mirror.webtatic.com/yum/el7/epel-release.rpm
+rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+
 yum install -y php56w php56w-opcache php56w-xml php56w-mcrypt php56w-gd php56w-devel php56w-mysql php56w-intl php56w-mbstring
 ```
 
