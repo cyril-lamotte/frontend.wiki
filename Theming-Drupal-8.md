@@ -26,7 +26,7 @@
 
 * [Blocks](d8-Blocks)
 
-## Utile
+## Snipets
 
 ```php
 // Get theme path.
