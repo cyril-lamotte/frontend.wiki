@@ -16,7 +16,7 @@
 
 * _Responsive images_, utiliser _*.breakpoints.yml_ et le module pour créer un formateur ([Source](https://www.drupal.org/docs/8/mobile-guide/responsive-images-in-drupal-8))
 
-> Utilise la balise `<picture>`.
+> Utilise la balise `<picture> / <source>`.
 
 
 
