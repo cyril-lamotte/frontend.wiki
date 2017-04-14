@@ -9,7 +9,7 @@
 ...ou via un preprocess :
 
 ```php
-function THEME_preprocess_maintenance_page(&$variables) {
+function THEME_preprocess_HOOK(&$variables) {
   $variables['#attached']['library'][] = 'theme-name/library-name';
 }
 ```
