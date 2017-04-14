@@ -37,8 +37,5 @@ $theme_name = \Drupal::theme()->getActiveTheme()->getName();
 
 // Is logged ?
 if (\Drupal::currentUser()->isAuthenticated()) {...}
-
-// Attach library
-$variables['#attached']['library'][] = "THEME/LIBRARY";
 ```
 
