@@ -12,6 +12,12 @@
 * [[Twig]]
 * [Créer un theme](d8---Créer-un-theme)
 
+## Modules
+
+* _Responsive images_, utiliser _*.breakpoints.yml_ pour créer un formateur ([Source](https://www.drupal.org/docs/8/mobile-guide/responsive-images-in-drupal-8))
+
+
+
 
 ## Templates
 
