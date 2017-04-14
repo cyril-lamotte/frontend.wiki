@@ -1,3 +1,8 @@
+
+* [Optimiser les selecteurs](https://learn.jquery.com/performance/optimize-selectors/)
+
+
+
 ## Version de jQuery
 
 ```js
