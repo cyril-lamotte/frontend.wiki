@@ -8,6 +8,7 @@
 
 * [[Configuration de Drupal 8 pour développer]]
 * [Drush](d8-Drush)
+* [Theme de base custom](https://github.com/cyril-lamotte/drupal-8-base-theme)
 * [[Libraries (CSS & JS)]]
 * [[Twig]]
 * [Créer un theme](d8---Créer-un-theme)
