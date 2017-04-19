@@ -83,7 +83,7 @@ Pops / Sliders       | [[Colorbox]], [[position()]], [[Flexslider]], [[Sliders]]
 Domaine              | Documentations
 ---------------------|---------------
 Projet               | [[Périmètre de test navigateurs]], [[Fichiers et arborescence]], [[Retours d'anomalie]], [[CV]]
-Workflow             | [[Grunt]], [[Checklist]], [[Virtualhost]], [[Logiciels]], [emoji](http://www.emoji-cheat-sheet.com/), [[Versioning]], [[Git]]
+Workflow             | [[Éléments nécessaires pour monter un projet]], [[Grunt]], [[Checklist]], [[Virtualhost]], [[Logiciels]], [emoji](http://www.emoji-cheat-sheet.com/), [[Versioning]], [[Git]]
 Test                 | [[Inspecteur Web sur Android avec Google Chrome]], [[Inspecter sur iOS avec Safari]], [[Modifier l'UUID d'une MV VirtualBox]], [[Éditer le fichier hosts sous Mac]], [Lecteurs d'écrans : Commandes de bases](http://www.paciellogroup.com/blog/2015/01/basic-screen-reader-commands-for-accessibility-testing/)
 Référencement        | [[SEO Règles de base]], [Google et microdonnées](https://support.google.com/webmasters/answer/99170?hl=fr), [Schémas de microdonnées](http://schema.org/docs/full.html)
 Rapport client       | [[Échanges avec un client]]
