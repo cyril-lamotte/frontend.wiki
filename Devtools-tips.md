@@ -1,3 +1,7 @@
+## Activer rapidement un snippet
+
+`CTRL + MAJ + P` puis saisir `!`, la liste des snippets s'affiche.
+
 
 ## Mode édition
 
