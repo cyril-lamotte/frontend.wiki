@@ -1,6 +1,6 @@
 ## Installation d'un environnement `nodejs / gulp`
 
-* [nodejs](https://nodejs.org/en/) v5.5.0
+* [nodejs](https://nodejs.org/en/)
 * `gulp` installé en global `npm install --global gulp`
 * `npm` > 3 (mise à jour: `npm install -g npm`)
 
