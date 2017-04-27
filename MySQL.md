@@ -1,4 +1,4 @@
-## Gérer les dumps
+## Dumps
 
 ```bash
 # Intégrer un dump <
