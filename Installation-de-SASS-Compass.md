@@ -1,3 +1,5 @@
+> :warning: OBSOLETE, ruby n'est plus utilisé
+
 1. Télécharger Ruby sur http://rubyinstaller.org
 2. Télécharger le DevKit Ruby ([Procédure d'installation](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit))
 3. Installer [Bundler](http://bundler.io/) : `gem install bundler` [[Configuration de Bundler]]
