@@ -1,4 +1,17 @@
-## Joindre une _library_
+## Définir une _librairy_
+
+```yml
+librairy-name:
+  version: 1.x
+  css:
+    theme:
+      css/filename.css: {}
+```
+
+> Note : Le mot-clé _theme_ défini le poids (parmi base, layout, component, state et theme) (plus sur [Defining a library](https://www.drupal.org/docs/8/creating-custom-modules/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-module#library))
+
+
+## Attacher une _library_
 
 ...à un template twig :
 
