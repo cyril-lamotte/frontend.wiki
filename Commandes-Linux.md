@@ -8,6 +8,7 @@ Commande   | Description
 `cd -`     | Revenir au répertoire précédent
 `pwd`      | Affiche le dossier courant (print working directory)
 `|grep <x>`| Recherche la chaîne '<x>' ex: history |grep alias
+`more`     | Visualiser un fichier page par page
 
 
 ## Autres commandes
