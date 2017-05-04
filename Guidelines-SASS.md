@@ -19,7 +19,7 @@
 
 ## Arborescence du dossier `scss/`
 
-* Utiliser [cette arborescence de base](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/assets/scss)
+* Utiliser [cette arborescence de base](https://github.com/cyril-lamotte/base/tree/master/sources/scss)
 
 
 ## Snippets
