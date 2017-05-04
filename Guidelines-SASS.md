@@ -1,6 +1,6 @@
 ## Syntaxe
 
-* SASS doit générer un CSS identique à un CSS écrit sans SASS, les [[Guidelines CSS]] s'appliquent également.
+* SASS doit générer un CSS identique à un CSS écrit sans SASS.
 * Décomposer en plusieurs fichiers les plus petits possibles.
 * Les fichiers partials sont nommés `_partial.scss`, c'est une convention.
 * Éviter d'utiliser les styles en cascade, et d'avoir une profondeur importante.
