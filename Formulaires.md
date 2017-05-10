@@ -55,10 +55,10 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 ### Radio
 
 ```html
-<fieldset class="form-options">
+<fieldset class="form__options">
 	<legend>Options &ndash; Radios</legend>
 
-	<div class="options-row">
+	<div class="options__row">
 		<input type="radio" value="" name="rad" id="rad-1" />
 		<label for="rad-1">Radio 1</label>
 
@@ -72,15 +72,15 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 ### Checkbox
 
 ```html
-<fieldset class="form-options">
+<fieldset class="form__options">
   <legend>Options &ndash; Cases à cocher</legend>
 
-  <div class="options-row">
+  <div class="options__row">
     <input type="checkbox" value="" name="cb-1" id="cb-1" />
     <label for="cb-1">Option 1</label>
   </div>
 
-  <div class="options-row">
+  <div class="options__row">
     <input type="checkbox" value="" name="cb-2" id="cb-2" />
     <label for="cb-2">Option 2</label>
   </div>
@@ -91,7 +91,7 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 ### Date
 
 ```html
-<fieldset class="form-options">
+<fieldset class="form__options">
   <legend>Date</legend>
 
 	<span class="label label-inline">Date</span>
