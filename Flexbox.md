@@ -7,7 +7,7 @@
 // Wrapper.
 .container {
   display: flex;
-  flex-flow: row wrap; // En ligne et autorise à aller à la ligne.
+  flex-flow: row wrap; // En ligne + autorise à aller à la ligne.
   justify-content: space-between;
   align-items: center;
   align-content: flex-start;
