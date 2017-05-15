@@ -19,3 +19,8 @@ Depuis le panneau _Elements_, presser la touche `H`
 ## Inspecter avec Android
 
 [[Inspecteur Web sur Android avec Google Chrome]]
+
+
+## Shortcuts
+
+Inverser la position du panneau `CTRL + MAJ + D`
