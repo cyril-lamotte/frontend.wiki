@@ -47,11 +47,11 @@ Par exemple, les listes de sélection qui entraînent un rechargement de la page
 * [Support des attributs ARIA par les lecteurs d'écran](http://blog.atalan.fr/support-des-attributs-aria-par-les-lecteurs-decran/)
 * [Contrast Analyser](http://www.paciellogroup.com/resources/contrastAnalyser)
 * Extensions Firefox
- * [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
- * [Wave toolbar](http://wave.webaim.org/toolbar/)
- * [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
+  - [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
+  - [Wave toolbar](http://wave.webaim.org/toolbar/)
+  - [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
 * Extension Internet Explorer
- * [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
+  - [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
 
 
 ### Lecteurs d'écrans
