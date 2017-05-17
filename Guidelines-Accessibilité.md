@@ -18,7 +18,7 @@
 
 ### Recommandations par type de page
 
-* [Résultat de recherche](A11y Résultat de recherche)
+* [Résultat de recherche](A11y-Résultat-de-recherche)
 * [[Page-type Accessibilité]] (Contenu)
 
 ### Recommandations techniques
