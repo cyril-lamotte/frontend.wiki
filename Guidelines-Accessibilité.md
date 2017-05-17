@@ -80,3 +80,7 @@ Lecteur                                       | Test
 
 * [service-public.fr](https://www.service-public.fr/)
 
+## Entreprises
+
+* [Temesis](http://temesis.com/) - Pilote le RGAA
+* [Access42](http://access42.net/) - A piloté l'écriture du référentiel Accessiweb
