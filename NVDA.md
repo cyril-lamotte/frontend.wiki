@@ -1,9 +1,15 @@
+> Téléchargement : [Télécharger NVDA](https://www.nvda-fr.org)
+
 ## Configuration
 
-* Préférences / Paramètres du clavier > :ballot_box_with_check: Écho clavier par mot 
-* Outils > Gérer les modules complémentaires > Obtenir des modules complémentaires > Rechercher "Focus Highlight".
+* Préférences / Paramètres du clavier > :ballot_box_with_check: Écho clavier par mot  (Évite de prononcer lettre par lettre la saisie)
+* Outils > Gérer les modules complémentaires > Obtenir des modules complémentaires > Rechercher "Focus Highlight". (Met en avant la zone lue)
 
-## Command	Description
+Commandes      | Description
+---------------|---------------------------------
+"NVDA" key     | Insert/Caps Lock
+
+Command	Description
 * "NVDA" key	Insert/Caps Lock
 * Stop	Ctrl
 * Open	Ctrl + Alt + N
