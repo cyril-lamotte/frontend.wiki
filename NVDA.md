@@ -3,35 +3,31 @@
 ## Configuration
 
 * Préférences / Paramètres du clavier > :ballot_box_with_check: Écho clavier par mot
-  > Évite de prononcer lettre par lettre la saisie
+  > Évite de prononcer la saisie lettre par lettre.
 
 * Outils > Gérer les modules complémentaires > Obtenir des modules complémentaires > Rechercher "Focus Highlight".
-  > Met en avant la zone lue
+  > Met en avant la zone lue.
+
+## Commande génériques
+
+Commandes           | Description
+--------------------|---------------------------------
+`Insert/Caps Lock`  | "NVDA" key
+`CTRL`              | Arrêter la lecture
+`NVDA + Q`          | Quitter NVDA
+`NVDA + ↑`          | Relire la ligne
+
+## Commande dans un navigateur
+
+> Utiliser `maj/shift` pour atteindre les éléments précédents.
 
 Commandes      | Description
 ---------------|---------------------------------
-"NVDA" key     | Insert/Caps Lock
+`f`            | Naviguer dans les formulaires
+`h`            | Naviguer dans les titres
+`1` à `6`      | Aller vers le prochain titre de niveau `x`
 
-Command	Description
-* "NVDA" key	Insert/Caps Lock
-* Stop	Ctrl
-* Open	Ctrl + Alt + N
-* Quit	NVDA + Q
-* Faster/Slower	Ctrl + NVDA + ↑/↓
-* Read previous/next line	↑/↓
-* Re-read current line	NVDA + ↑
-* Read all	NVDA + ↓
-* Forms/Links	Tab
-* Headings	H, 1–6
-* Forms	F
-* Buttons	B
-* Links	L
-* Landmarks	D
-* Tables	T
-* Table Cells	Ctrl + Alt + ↑/↓/←/→
-* Navigate Backwards	Shift (+ Tab, H, etc.)
-* Toggle forms mode	NVDA + Space
 
 ## Bug
 
-- Si les pages ne se lises pas, il faut reconstruire les dll
+Si les pages ne se lisent pas, il faut reconstruire les dll.
