@@ -2,8 +2,11 @@
 
 ## Configuration
 
-* Préférences / Paramètres du clavier > :ballot_box_with_check: Écho clavier par mot  (Évite de prononcer lettre par lettre la saisie)
-* Outils > Gérer les modules complémentaires > Obtenir des modules complémentaires > Rechercher "Focus Highlight". (Met en avant la zone lue)
+* Préférences / Paramètres du clavier > :ballot_box_with_check: Écho clavier par mot
+  > Évite de prononcer lettre par lettre la saisie
+
+* Outils > Gérer les modules complémentaires > Obtenir des modules complémentaires > Rechercher "Focus Highlight".
+  > Met en avant la zone lue
 
 Commandes      | Description
 ---------------|---------------------------------
