@@ -6,7 +6,7 @@
 <script src="js/jquery.customselect.js"></script>
 ```
 
-> [SCSS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/tools/SASS/scss/components/form/_form-select.scss)
+> [SCSS](https://github.com/cyril-lamotte/base/blob/master/sources/scss/theme/__components/forms/_form-select-custom.scss)
 
 
 
