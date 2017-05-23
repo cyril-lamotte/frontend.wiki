@@ -94,5 +94,6 @@ parameters:
 5. Vider le cache avec `drush cr`
 
 
-##
+## Afficher toutes les erreurs durant le développement
 
+* [Show all errors while developing](https://www.drupal.org/node/1056468)
