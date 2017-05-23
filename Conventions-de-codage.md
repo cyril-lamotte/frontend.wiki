@@ -1,5 +1,5 @@
 
-Langages        | Convention
+Languages       | Convention
 ----------------|------------------------------------------
 Commentaires JS | [jsdoc](http://usejsdoc.org/)
 CSS             | [CSSguidelines](http://cssguidelin.es)
