@@ -1,3 +1,5 @@
+> Fonctionne sur iOS et Android
+
 ```js
 // Touch devices : Show hover on tap.
 var $cards = $('.hover-tap');
