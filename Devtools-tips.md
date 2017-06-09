@@ -18,8 +18,8 @@ Depuis le panneau _Elements_, presser la touche `H`
 
 ## Shortcuts
 
-`CTRL + MAJ + D` Inverser la position du panneau 
-`CTRL + MAJ + M` Activer le mode Device
+* `CTRL + MAJ + D` Inverser la position du panneau 
+* `CTRL + MAJ + M` Activer le mode Device
 
 ## Inspecter avec Android
 
