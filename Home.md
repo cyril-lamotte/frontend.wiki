@@ -32,7 +32,7 @@ Outils              | [Imagemap generator](http://imagemap-generator.dariodomi.d
 Domaine              | Documentations
 ---------------------|---------------
 Préprocesseurs       | [[Guidelines SASS]], [[Susy]], [[LESS]]
-CSS3                 | [[rem]], [[CSS Animations]], [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com), [box-shadow](https://coveloping.com/tools/css-box-shadow-generator), [[Box-sizing]], [HEX To RGB Converter](https://coveloping.com/tools/hex-rgb-converter), [[Effet de défilement sur iOS]], [Full width containers with limited width parents](https://css-tricks.com/full-width-containers-limited-width-parents/), [Links FX](https://github.com/cyril-lamotte/links-fx)
+CSS3                 | [[rem]], [[CSS Animations]], [css3please](http://css3please.com/), [Éditeur de dégradé](http://www.colorzilla.com/gradient-editor/), [CSS Arrows](http://cssarrowplease.com), [box-shadow](https://coveloping.com/tools/css-box-shadow-generator), [[Box-sizing]], [HEX To RGB Converter](https://coveloping.com/tools/hex-rgb-converter), [Full width containers with limited width parents](https://css-tricks.com/full-width-containers-limited-width-parents/), [Links FX](https://github.com/cyril-lamotte/links-fx)
 Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 Styles               | [[Image overlay]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]], [[Checkbox & Radio CSS]], [[Text-overflow]]
 Performances         | [[Data URI]]
