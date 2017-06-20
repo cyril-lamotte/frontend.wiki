@@ -95,7 +95,7 @@ Rapport client       | [[Échanges avec un client]]
 Navigateur         | Documentations
 -------------------|--------------------------------
 Firefox            | [Supprimer l’espace intérieur des buttons ou input dans Firefox](http://codepen.io/cyril-lamotte/pen/LtjJI), [[Firefox ignore le max-width des images]]
-iOS                | [[iOS Styles des champs]], [[Zoom sur les selects]], [[Afficher l'ascenseurs par défaut]]
+iOS                | [[iOS Styles des champs]], [[Zoom sur les selects]], [[Défilement naturel de l'ascenseur]]
 Internet Explorer  | [IE10 : Masquer le 'clear-button'](http://msdn.microsoft.com/en-us/library/windows/apps/hh465740.aspx), [RGBa pour IE](http://kilianvalkhof.com/2010/css-xhtml/how-to-use-rgba-in-ie/), [[Placeholder]], [IE expand select width](http://powerkiki.github.io/ie_expand_select_width/), [IE9 : Limite de 4095 sélecteur par CSS](https://support.microsoft.com/fr-fr/kb/262161)
 
 ## Specs
