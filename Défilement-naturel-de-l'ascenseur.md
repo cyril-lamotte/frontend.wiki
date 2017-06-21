@@ -6,3 +6,22 @@
   -webkit-overflow-scrolling: touch;
 }
 ```
+
+## Custom scroll
+
+```css
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #dadada;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb {
+  color: #fff;
+  background-color: #aaa;
+  border-radius: 0;
+}
+```
