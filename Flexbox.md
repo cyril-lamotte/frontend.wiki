@@ -18,3 +18,17 @@
   align-self: stretch;
 }
 ```
+
+## Exemple 3 colonnes sur 1 ligne
+
+```scss
+.flex--3 {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+
+  > div {
+    width: 31.9%;
+  }
+}
+```
