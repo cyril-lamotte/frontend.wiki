@@ -5,7 +5,7 @@
 
 ### Réserves
 
-* Il est courant que le rendu diffère légèrement entre les navigateurs / systèmes (Polices, espacements animations...). 
+* Il est courant que le rendu diffère légèrement entre les navigateurs / systèmes (Polices, espacements, animations...). 
 * Les limites des capacités des navigateurs peuvent entraîner des différences ergonomiques (mise en page, animation...).
 
 Ces différences n'altérant pas le rendu global ou l'accès au contenu, elles **ne sont pas considérées comme des anomalies**.
