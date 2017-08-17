@@ -12,29 +12,31 @@
 <link rel="stylesheet" href="assets/css/plugins/colorbox.css" />
 ```
 
+> Ou intégrer la CSS dans le SASS.
+
 ## Markup
 
-Le lien doit pointer vers le contenu de la popin :
+Le lien doit pointer vers le contenu de la modale (ancre ou url) :
 
 ```html
-<a href="#target" class="popin-trigger">Colorbox inline</a>
-<a href="target.html" class="popin-trigger">Colorbox iframe</a>
+<a href="#target" class="modal-trigger">Colorbox inline</a>
+<a href="target.html" class="modal-trigger">Colorbox iframe</a>
 ```
 
-### Mettre en place le _popin inline_
+### Mettre en place la _modale inline_
 
-> Insérer le/les popins dans un conteneur avec `display: none` pour les laisser invisibles avant le déclenchement du script.
+> Insérer le/les modales dans un conteneur avec `display: none` pour les laisser invisibles avant le déclenchement du script.
 
 ```html
-<div class="popins-wrap">
-  <div id="popin-exemple">
+<div class="modals-wrap">
+  <div id="modal-example">
     [HTML]
   </div>
-</div><!--/popins-wrap-->
+</div><!--/modals-wrap-->
 ```
 
 ```css
-.popins-wrap { display: none; }
+.modals-wrap { display: none; }
 ```
 
 
@@ -44,7 +46,7 @@ Le lien doit pointer vers le contenu de la popin :
 /**
  * Defines popins
  */
-app.ui.popin = function (options) {
+app.ui.modals = function (options) {
 
   // Avoid error if colorbox is not defined
   if ( ! $.fn.colorbox )
