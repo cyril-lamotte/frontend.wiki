@@ -3,9 +3,9 @@
 - [Formulaire de connexion](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/forms/login.html)
 - [Formulaire de recherche](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/forms/search.html)
 
-> Eviter la saisie automatique sur les login/password
+## Pour éviter la saisie automatique sur les login/password
 
-```
+```html
 <input type="password" [...] autocomplete="new-password">
 ```
 
