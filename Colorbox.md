@@ -19,9 +19,12 @@
 Le lien doit pointer vers le contenu de la modale (ancre ou url) :
 
 ```html
-<a href="#target" class="modal-trigger">Colorbox inline</a>
-<a href="target.html" class="modal-trigger">Colorbox iframe</a>
+<a href="#target" data-init="colorbox">Colorbox inline</a>
+<a href="target.html" data-init="colorbox" data-modal-type="small">Colorbox iframe</a>
 ```
+
+> Les attributs `data-init` permettent le déclenchement, et `data-modal-type` permet de préciser des options.
+
 
 ### Mettre en place la _modale inline_
 
@@ -44,88 +47,74 @@ Le lien doit pointer vers le contenu de la modale (ancre ou url) :
 
 ```js
 /**
- * Defines popins
- */
-app.ui.modals = function (options) {
+  * Enable modals.
+  */
+app.modals = function() {
 
-  // Avoid error if colorbox is not defined
-  if ( ! $.fn.colorbox )
-    return false;
-
-
-  // Default inline-popin config
-  var defaults = {
-    trigger: '.popin-trigger',
+  var colorboxDefault = {
     inline: true,
     innerWidth: '80%',
     innerHeight: '90%',
     maxWidth: '80%',
     maxHeight: '95%',
-    opacity: 0.5,
+    opacity: 0,
     overlayClose: true,
-    close: '<img src="assets/img/buttons/close.png" alt="Fermer la fenêtre" title="Fermer la fenêtre">',
     fadeOut: 100,
-    closeButton: true
+    closeButton: true,
+    close: '<img src="assets/img/buttons/close.png" alt="Fermer la fenêtre" title="Fermer la fenêtre">',
+    onOpen: function() {
+      $('body').addClass('modal-is-open');
+    },
+    onClosed: function() {
+      $('body').removeClass('modal-is-open');
+    }
   };
 
-  var settings = {};
+  var $triggers = $('a[data-init="colorbox"]');
 
-  // Merge user's options
-  settings = $.extend({}, defaults, options);
+  // Custom settings.
+  $triggers.each(function(i, el) {
 
-  $(settings.trigger).colorbox( settings );
+    var colorboxSettings = colorboxDefault;
+    var modalType = $(this).attr('data-modal-type');
 
-};
+    if (modalType == 'small') {
+      colorboxSettings.innerWidth = '480';
+      colorboxSettings.innerHeight = '400';
+    }
 
+    $(this).colorbox(colorboxSettings);
+  });
 
-
-
-app.ui.popinsDefault = function() {
-
-  // Close inline
+  // Close inline.
   $('.close-popin').click(function() {
     $.fn.colorbox.close();
   });
 
-  // Close iframe
+  // Close iframe.
   $('.close-popin-iframe').click(function() {
     window.parent.$.fn.colorbox.close();
   });
 
-
 };
 ```
 
-```js
-// Popins
-app.ui.popinsDefault();
 
-app.ui.popin({
-  trigger: 'a.trigger--login',
-  innerWidth: '400',
-  innerHeight: 'auto',
-});
-```
-
-
-
-## Redimensionner par rapport au contenu
+## Redimensionner la fenêtre par rapport au contenu
 
 ```js
-/* -----------------------------------------------------------------------------
-   refreshPopinHeight
------------------------------------------------------------------------------ */
+/**
+  * Resize modal.
+  */
+function refreshModalHeight() {
 
-function refreshPopinHeight() {
-
-  // Get popin height
-  var popinHeight = $('body').outerHeight();
-  var popinMaxHeight = $(parent.window).height() * 0.75;
+  // Get modal height
+  var modalHeight = $('body').outerHeight();
+  var modalMaxHeight = $(parent.window).height() * 0.75;
 
   // Call parent's colorbox resize function
-
   parent.$.fn.colorbox.resize({
-    innerHeight: Math.min(popinMaxHeight, popinHeight) + "px"
+    innerHeight: Math.min(modalMaxHeight, modalHeight) + "px"
   });
 }
 ```
