@@ -1,3 +1,5 @@
+<script src="https://gist.github.com/cyril-lamotte/3ec0fc611fc276ccfafb1df210740cac.js"></script>
+
 ```html
 <input id="field-1" maxlength="4" data-focus-next="field-2" [...]>
 <input id="field-2" [...]>
