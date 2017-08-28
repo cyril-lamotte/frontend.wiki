@@ -4,6 +4,7 @@
 git config --get remote.origin.url # Obtenir l'url source.
 git config --global -e # Editer la configuration.
 git config core.filemode false # Ne pas remonter les différence de droits.
+git config core.autocrlf true # Ne pas remonter les différence de fin de ligne.
 ```
 
 
