@@ -15,6 +15,13 @@ git config core.autocrlf true # Ne pas remonter les différence de fin de ligne.
   editor = \"D:/Sublime Text 3/sublime_text.exe\" -n -w
 ```
 
+## Éviter les warnings pour les caractères de fin de ligne.
+
+```
+autocrlf = true
+safecrlf = false
+```
+
 ## Alias
 
 ```
