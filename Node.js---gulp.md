@@ -10,7 +10,7 @@
 npm install package-name
 ```
 
-> --save-dev : Ajouter dans la liste des dépendances (`gulpfile.js`)
+> `--save-dev` ou `-D` : Ajouter dans la liste des dépendances
 
 
 ```js
