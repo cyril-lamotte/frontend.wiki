@@ -12,13 +12,6 @@ npm install package-name
 > `--save-dev` ou `-D` : Ajouter dans la liste des dépendances
 
 
-```js
-// Vérifier si des packages sont dépassés
-npm outdated
-```
-
-
-
 ## Gulp
 
 ```js
@@ -27,6 +20,11 @@ gulp
 ```
 
 ## En cas de problème
+
+```js
+// Vérifier si des packages sont dépassés
+npm outdated
+```
 
 ```js
 npm cache clean
