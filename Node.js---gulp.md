@@ -23,8 +23,14 @@ npm outdated
 ## Gulp
 
 ```js
-Lancer la tâche gulp par défaut
+// Lancer la tâche gulp par défaut.
 gulp
+```
+
+## En cas de problème
+
+```js
+npm cache clean
 ```
 
 ### Générer des sprites
