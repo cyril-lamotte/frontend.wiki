@@ -2,8 +2,7 @@
 
 * [nodejs](https://nodejs.org/en/)
 * `gulp` installé en global `npm install --global gulp`
-* `npm` > 3 (mise à jour: `npm install -g npm`)
-
+* `npm` (mise à jour: `npm install -g npm`)
 
 ```js
 // Installation de packages
