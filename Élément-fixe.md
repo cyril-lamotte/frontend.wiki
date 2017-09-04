@@ -1,3 +1,8 @@
+## Ressources
+
+* https://abouolia.github.io/sticky-sidebar/
+
+
 ## Appel du plugin
 
 ```js
