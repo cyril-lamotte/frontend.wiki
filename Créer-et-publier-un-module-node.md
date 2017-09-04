@@ -5,5 +5,5 @@
 ## Publier
 
 ```
-npm pusblish
+npm publish
 ```
