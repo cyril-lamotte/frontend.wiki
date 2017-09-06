@@ -1,3 +1,5 @@
+Plugin custom scroller : http://manos.malihu.gr/jquery-custom-content-scroller/
+
 > Effet naturel de défilement (avec inertie)
 
 ```css
