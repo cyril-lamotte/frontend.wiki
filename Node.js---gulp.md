@@ -27,7 +27,7 @@ npm outdated
 ```
 
 ```js
-npm cache clean
+npm cache clean --force
 ```
 
 ### Générer des sprites
