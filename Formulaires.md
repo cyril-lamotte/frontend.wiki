@@ -62,17 +62,34 @@ Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car l
 
 ```html
 <fieldset class="form__options">
-	<legend>Options &ndash; Radios</legend>
+  <legend>Options &ndash; Radios</legend>
 
-	<div class="options__row">
-		<input type="radio" value="" name="rad" id="rad-1" />
-		<label for="rad-1">Radio 1</label>
+  <div class="options__row">
+    <input type="radio" value="" name="rad" id="rad-1" />
+    <label for="rad-1">Radio 1</label>
 
-		<input type="radio" value="" name="rad" id="rad-2" />
-		<label for="rad-2">Radio 2</label>
-	</div>
+    <input type="radio" value="" name="rad" id="rad-2" />
+    <label for="rad-2">Radio 2</label>
+  </div>
 
 </fieldset>
+```
+
+Ou alors un regroupement avec aria.
+
+```html
+<div class="form__options">
+  <h2 id="legend-1">Options &ndash; Radios</h2>
+
+  <div class="options__row" role="group" aria-labelledby="legend-1">
+    <input type="radio" value="" name="rad" id="rad-1" />
+    <label for="rad-1">Radio 1</label>
+
+    <input type="radio" value="" name="rad" id="rad-2" />
+    <label for="rad-2">Radio 2</label>
+  </div>
+
+</div>
 ```
 
 ### Checkbox
