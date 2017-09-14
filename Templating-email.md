@@ -28,7 +28,11 @@ Apps            | Apple Mail (iOS) / App Gmail*
 Le codage HTML des emails étant particulièrement difficile à rendre accessible en regard du support des différents clients mail, il est conseillé d'**envoyer en option une version texte de l'email et/ou de proposer un contenu équivalent en ligne (Source GTA)**.
 
 * Ajouter `role="presentation"` sur les tableaux de mise en page
-
+* Maintenir un ordre de lecture logique
+* Maintenir un bon niveau de contraste
+* Utiliser des niveaux de titres
+* Insérer des alternatives textuelles aux images
+* Avoir des liens explicites
 
 ## Design
 
