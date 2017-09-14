@@ -1,3 +1,8 @@
+## Ressources
+
+- [Forms HTML Living Standard](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html)
+
+
 ## Templates
 
 - [Formulaire de connexion](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/forms/login.html)
