@@ -17,10 +17,14 @@ app.datePicker = function() {
 
   $.datepicker.regional.fr = {
     clearText: 'Effacer', clearStatus: '',
-    closeText: 'Fermer', closeStatus: 'Fermer sans modifier',
-    prevText: 'Pr&eacute;c', prevStatus: 'Voir le mois pr&eacute;c&eacute;dent',
-    nextText: 'Suiv', nextStatus: 'Voir le mois suivant',
-    currentText: 'Courant', currentStatus: 'Voir le mois courant',
+    closeText: 'Fermer',
+    closeStatus: 'Fermer sans modifier',
+    prevText: 'Pr&eacute;c',
+    prevStatus: 'Voir le mois pr&eacute;c&eacute;dent',
+    nextText: 'Suiv',
+    nextStatus: 'Voir le mois suivant',
+    currentText: 'Courant',
+    currentStatus: 'Voir le mois courant',
     monthNames: ['Janvier','F&eacute;vrier','Mars','Avril','Mai','Juin','Juillet','Ao&ucirc;t','Septembre','Octobre','Novembre','D&eacute;cembre'],
     monthNamesShort: ['Jan','F&eacute;v','Mar','Avr','Mai','Jun','Jul','Ao&ucirc;','Sep','Oct','Nov','D&eacute;c'],
     monthStatus: 'Voir un autre mois', yearStatus: 'Voir un autre ann&eacute;e',
@@ -38,10 +42,4 @@ app.datePicker = function() {
   $('.datepicker').datepicker();
 
 };
-```
-
-```js
-$(function() {
-  app.datePicker();
-}); // /ready
 ```
