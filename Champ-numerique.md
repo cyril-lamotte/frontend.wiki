@@ -18,3 +18,10 @@ input::-webkit-inner-spin-button {
 ```
 
 > En cas de problème, l'utilisation de `<input type="tel">` ne provoque pas l'affichage de flèche.
+
+## `max-length`
+
+L'attribut `max-length` ne fonctionne pas avec les champs number et tel.
+A faire via javascript.
+
+
