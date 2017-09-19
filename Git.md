@@ -63,6 +63,9 @@ git push
 git commit --amend # Modifier le commentaire du dernier commit
 ```
 
+```
+git add --all && git commit -m "MAQ - Feeback RSI" && git push # Add, commit & push en une ligne
+```
 
 ## Annuler / récupérer
 
