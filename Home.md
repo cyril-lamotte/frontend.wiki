@@ -36,7 +36,7 @@ CSS3                 | [[rem]], [[CSS Animations]], [css3please](http://css3plea
 Layout               | [Micro clearfix](http://nicolasgallagher.com/micro-clearfix-hack/)
 Styles               | [[Image overlay]], [[Curseur personnalisé]], [[Centrer verticalement]], [[Flip]], [[Flexbox]], [[Overlay]], [[@font-face]], [[Checkbox & Radio CSS]], [[Text-overflow]]
 Performances         | [[Data URI]]
-Responsive Design    | [[Passer un tableau de mise en page sur 1 colonne]], [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps), [[iframe Ratio]]
+Responsive Design    | [Plugin Responsive tables](https://github.com/filamentgroup/tablesaw), [Responsive Image Maps](https://github.com/stowball/jQuery-rwdImageMaps), [[iframe Ratio]]
 Outils               | [Aspect Ratio Calculator](https://coveloping.com/tools/aspect-ratio-calculator), [css2sass](http://css2sass.herokuapp.com/)
 
 
