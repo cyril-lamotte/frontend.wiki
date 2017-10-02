@@ -15,7 +15,6 @@ git clone [repo-url] [dossier]
 ```bash
 git status # alias st
 git lg # Log
-git add # (`git add .` pour ajouter tous les fichiers)
 git remote update # Récupère les références à jour (puis git stats -uno)
 ```
 
