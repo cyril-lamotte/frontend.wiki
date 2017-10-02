@@ -4,13 +4,13 @@
 * [Merge](Git-merge)
 * [[Conventions des descriptions de commit]]
 
-# Récupérer un projet
+## Récupérer un projet
 
 ```
 git clone [repo-url] [dossier]
 ```
 
-# État du projet
+## État du projet
 
 ```bash
 git status # alias st
@@ -19,7 +19,7 @@ git add # (`git add .` pour ajouter tous les fichiers)
 git remote update # Récupère les références à jour (puis git stats -uno)
 ```
 
-# Diff
+## Diff
 
 ```bash
 git diff # Modifications non stagées
@@ -29,7 +29,7 @@ git diff HEAD # Modifications par rapport au référentiel local
 
 > -w : Ignorer les blancs.
 
-# Branches
+## Branches
 
 ```bash
 git branch # Liste des branches locales.
@@ -40,7 +40,7 @@ git branch -r # Liste des branches distante.
 ```
 
 
-# Ignorer des fichiers
+## Ignorer des fichiers
 
 > Créer un fichier à la racine : `.gitignore`
 
@@ -51,7 +51,7 @@ node_modules/
 ```
 
 
-# Add, commit & push
+## Add, commit & push
 
 ```bash
 git add <files> # git add . pour ajouter tous les fichiers.
@@ -79,7 +79,7 @@ git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienn
 git clean -f # Supprimer les fichiers non-suivis (-fd pour les dossier).
 ```
 
-# Tags
+## Tags
 
 ```bash
 git tag # Lister les tags
