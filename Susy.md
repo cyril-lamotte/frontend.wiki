@@ -1,45 +1,42 @@
-## Installer susy
 
-```
-gem install susy
-```
+> Les notes ci-dessous concernent le package "susy" en version > 3
 
-## Ajouter susy dans le config.rb de compass
-
-```
-# Plugins
-require 'susy';
-```
-
-## Importer susy dans le scss
+## Configuration SASS
 
 ```scss
-@import "susy";
-```
-
-
-## Exemple
-
-```scss
-// Susy conf
+// Susy configuration.
+// @link http://oddbird.net/susy/docs/.
+@import 'susy';
 $susy: (
-  columns: 12,
-  global-box-sizing: border-box,
-  gutters: 1/4,
-  last-flow: to
+  'columns': susy-repeat(12),
+  'gutters': 0.5,
+  'spread': 'narrow',
+  'container-spread': 'narrow'
 );
 
-.lorem-row {
-  @include container;
-
-  .lorem-left {
-    @include span(5 of 12);
-  }
-
-  .lorem-right {
-    @include span(7 of 12 last);
-  }
-}
+$susy--no-gutter: (
+  'columns': susy-repeat(12),
+  'gutters': 0,
+  'spread': 'narrow',
+  'container-spread': 'narrow'
+);
 ```
 
-$override: (gutters: 0);
+## Gulpfile
+
+Inclure le code de susy directement via gulp et node-sass.
+
+```js
+.pipe(sass({
+  includePaths: ['node_modules/susy/sass']
+}))
+```
+
+## Usage
+
+```scss
+div {
+  width: span(4);
+  padding-right: gutter();
+}
+```
