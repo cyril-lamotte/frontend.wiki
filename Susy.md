@@ -7,6 +7,7 @@
 // Susy configuration.
 // @link http://oddbird.net/susy/docs/.
 @import 'susy';
+
 $susy: (
   'columns': susy-repeat(12),
   'gutters': 0.5,
