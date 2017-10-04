@@ -1,5 +1,5 @@
 
-> Les notes ci-dessous concernent le package "susy" en version > 3
+> Les notes ci-dessous concernent le package "susy" en version >= 3.0
 
 ## Configuration SASS
 
