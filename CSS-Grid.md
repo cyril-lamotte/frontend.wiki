@@ -1,3 +1,8 @@
+## Ressources
+
+* [CSS Grid playground](https://mozilladevelopers.github.io/playground/)
+
+## Syntaxe
 
 ```scss
 div {
