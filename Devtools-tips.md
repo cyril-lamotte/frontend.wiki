@@ -21,6 +21,10 @@ Depuis le panneau _Elements_, presser la touche `H`
 * `CTRL + MAJ + D` Inverser la position du panneau 
 * `CTRL + MAJ + M` Activer le mode Device
 
+## Debugger JS
+
+Ajouter `debugger;` dans un script pour ouvrir automatiquement le debugger à la ligne correspondante.
+
 ## Inspecter avec Android
 
 [[Inspecteur Web sur Android avec Google Chrome]]
