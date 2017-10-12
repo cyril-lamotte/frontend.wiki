@@ -1,2 +1,2 @@
 
-[Microtip](https://microtip.now.sh) (Accessible)
+* [Microtip](https://microtip.now.sh) (Accessible)
