@@ -8,7 +8,7 @@ Durant le chargement, pour éviter d'avoir un affichage sans texte (en attendant
 <link rel="preload" href="assets/fonts/Roboto/Bold/Roboto-Bold.woff2" as="font" type="font/woff2" crossorigin>
 ```
 
-> Compatible avec Firefox / Chrome / Android (Octobre 2017)
+> Compatible avec Firefox / Chrome / Android (58% Octobre 2017)
 
 ## JavaScript
 
@@ -44,4 +44,6 @@ Durant le chargement, pour éviter d'avoir un affichage sans texte (en attendant
   }
 </script>
 ```
+
+> Le support est un peu plus important (85% en Octobre 2017)
 
