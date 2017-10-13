@@ -19,14 +19,11 @@
 - [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG) - mobile
 - [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - pagination
 
-## FX
-
-- [Card flip](https://codepen.io/cyril-lamotte/pen/PJdGBE) - transition, animation
-
-## Design
-
-- [Full screen video](https://codepen.io/cyril-lamotte/pen/MEqjxM)
-
 ## Responsive design
 
 - [Responsive images](https://codepen.io/cyril-lamotte/pen/Jrabjb)
+
+## FX
+
+- [Card flip](https://codepen.io/cyril-lamotte/pen/PJdGBE) - transition, animation
+- [Full screen video](https://codepen.io/cyril-lamotte/pen/MEqjxM) - video
