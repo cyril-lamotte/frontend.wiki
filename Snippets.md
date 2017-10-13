@@ -10,6 +10,11 @@
 
 - [Bloc ou section](https://codepen.io/cyril-lamotte/pen/hAnke)
 
+#### Formulaires
+
+- [Login](https://codepen.io/cyril-lamotte/pen/iJdKk)
+- [Recherche](https://codepen.io/cyril-lamotte/pen/QqVKJJ)
+
 ### Navigation
 
 - [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG) - mobile
