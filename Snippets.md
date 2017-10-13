@@ -18,7 +18,8 @@
 
 ### Champs
 
-[Groupe de champs](https://codepen.io/cyril-lamotte/pen/wrEojb)
+- [Groupe de champs](https://codepen.io/cyril-lamotte/pen/wrEojb)
+- [Champs texte](https://codepen.io/cyril-lamotte/pen/PJdWzY)
 
 ## Navigation
 
