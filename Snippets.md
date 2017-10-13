@@ -11,16 +11,6 @@
 - [Media](https://codepen.io/cyril-lamotte/pen/aoCvq)
 - [Liste d'icônes](https://codepen.io/cyril-lamotte/pen/JraEPL) - icônes, toolbar, outils
 
-## Formulaires
-
-- [Login](https://codepen.io/cyril-lamotte/pen/iJdKk)
-- [Recherche](https://codepen.io/cyril-lamotte/pen/QqVKJJ)
-
-### Champs
-
-- [Groupe de champs](https://codepen.io/cyril-lamotte/pen/wrEojb)
-- [Champs texte](https://codepen.io/cyril-lamotte/pen/PJdWzY)
-
 ## Navigation
 
 - [Breadcrumb](https://codepen.io/cyril-lamotte/pen/GMXNrB) - ariane
