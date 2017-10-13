@@ -6,6 +6,10 @@
 
 ## Composants
 
+### Structure
+
+- [Bloc ou section](https://codepen.io/cyril-lamotte/pen/hAnke)
+
 ### Navigation
 
 - [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG) - mobile
