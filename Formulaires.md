@@ -17,12 +17,14 @@
 
 ## Types de champs
 
-### Text
-
 > [Champs texte](https://codepen.io/cyril-lamotte/pen/PJdWzY)
 
+> [Select ou liste de choix](https://codepen.io/cyril-lamotte/pen/jgxFA)
 
-### Mention et Champs obligatoires
+> [Sélection de fichier](https://codepen.io/cyril-lamotte/pen/lIyck) - [Styler un input file](http://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/)
+
+
+## Mention et Champs obligatoires
 
 Indiquer les champs obligatoire avec une image plutôt qu'une astérisque, car la plupart des lecteurs d'écrans l'ignore ([Source dboudreau.tumblr.com](http://dboudreau.tumblr.com/post/80455015929/indicate-required-form-controls-using-image-indicators))
 
@@ -31,25 +33,6 @@ Le message doit être présent avant le formulaire.
 > ARIA : Ajouter `aria-required="true"` sur la zone de saisie.
 
 
-### Select
-
-```html
-<label for="select-1">Liste déroulante</label>
-<select name="select-1" id="select-1">
-  <option value="o1">Option 1</option>
-  <option value="o2">Option 2</option>
-  <option value="o3">Option 3</option>
-</select>
-```
-
-### File
-
-```html
-<label for="fname-file">Sélection de fichier</label>
-<input type="file" id="fname-file" name="fname-file" />
-```
-
-> [Styler un input file](http://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/)
 
 
 ### Radio
