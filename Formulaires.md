@@ -9,12 +9,6 @@
 - [Groupe de champs](https://codepen.io/cyril-lamotte/pen/wrEojb)
 
 
-## Pour éviter la saisie automatique sur les login/password
-
-```html
-<input type="password" [...] autocomplete="new-password">
-```
-
 ## Types de champs
 
 > [Champs texte](https://codepen.io/cyril-lamotte/pen/PJdWzY)
@@ -38,3 +32,9 @@ Le message doit être présent avant le formulaire.
 
 > ARIA : Ajouter `aria-required="true"` sur la zone de saisie.
 
+
+## Pour éviter la saisie automatique sur les login/password
+
+```html
+<input type="password" [...] autocomplete="new-password">
+```
