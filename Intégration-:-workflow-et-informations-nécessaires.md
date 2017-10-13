@@ -8,7 +8,7 @@
 
 ## Workflow
 
-[Méthodologie front-end](https://docs.google.com/spreadsheets/d/1T-_NBi1UsvojCWUjcETeurcPOKk6698IEXIdj7zgCeo/edit#gid=1204112438)
+[Méthodologie front-end](https://drive.google.com/open?id=1T-_NBi1UsvojCWUjcETeurcPOKk6698IEXIdj7zgCeo)
 
 ### HTML
 
