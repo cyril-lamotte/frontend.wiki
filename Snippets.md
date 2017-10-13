@@ -7,3 +7,4 @@
 ### Navigation
 
 - [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG)
+- [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - Pagination
