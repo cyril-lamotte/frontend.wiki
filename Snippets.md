@@ -27,6 +27,10 @@
 - [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - pagination
 - [Lexique](https://codepen.io/cyril-lamotte/pen/WZgoqv) - de A à Z
 
+## Layout
+
+- [Centrage vertical](https://codepen.io/cyril-lamotte/pen/ZXMLGK)
+
 ## Responsive design
 
 - [Responsive images](https://codepen.io/cyril-lamotte/pen/Jrabjb)
