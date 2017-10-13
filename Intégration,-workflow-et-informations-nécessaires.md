@@ -1,5 +1,5 @@
 
-## Informations nécessaire avant de débuter
+## Informations nécessaires avant de débuter
 
 - Compatibilité navigateur ?
 - Responsive Design ?
