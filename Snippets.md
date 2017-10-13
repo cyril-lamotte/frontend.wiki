@@ -28,3 +28,4 @@
 
 - [Card flip](https://codepen.io/cyril-lamotte/pen/PJdGBE) - transition, animation
 - [Full screen video](https://codepen.io/cyril-lamotte/pen/MEqjxM) - video
+- [Canvas](https://codepen.io/cyril-lamotte/pen/zEJozo)
