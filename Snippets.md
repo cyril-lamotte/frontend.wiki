@@ -8,5 +8,5 @@
 
 ### Navigation
 
-- [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG)
-- [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - Pagination
+- [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG) - mobile
+- [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - pagination
