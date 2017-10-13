@@ -11,7 +11,7 @@
 ### HTML
 
 - Convention de codage : `BEM` (classes HTML).
-- Pour éviter les répétition, un plugin `gulp` permettant les `includes` est utilisé.
+- Pour éviter les répétitions, un plugin `gulp` permettant les `includes` est utilisé.
 
 ### CSS
 
