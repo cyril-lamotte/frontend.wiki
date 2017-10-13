@@ -2,7 +2,7 @@
 
 Domaine             | Pages
 --------------------|-------------------------------------------------------
-Intégration   | [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills), [[Conventions de codage]]
+Intégration   | [[Snippets]] [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills), [[Conventions de codage]]
 Specs         | [[Fenêtres modales ou popin]], [Impression](Specs---Impression)
 JavaScript    | [JavaScript](#javascript), [jQuery](#jquery)
 Développement | [Theming Drupal 7](Theming), [[Theming Drupal 8]], [[Vagrant]], [[Wordpress]]
