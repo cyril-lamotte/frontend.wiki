@@ -27,6 +27,8 @@
 
 > [Date](https://codepen.io/cyril-lamotte/pen/Dfgyo)
 
+> [Boutons](https://codepen.io/cyril-lamotte/pen/gLElo)
+
 
 ## Mention et Champs obligatoires
 
@@ -36,19 +38,3 @@ Le message doit être présent avant le formulaire.
 
 > ARIA : Ajouter `aria-required="true"` sur la zone de saisie.
 
-### Checkbox &laquo;&nbsp;CGU&nbsp;&raquo;
-
-```html
-<input type="checkbox" value="" name="cb-cgu-1" id="cb-cgu-1" />
-<label for="cb-cgu-1" class="label-inline">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam vulputate fringilla orci a tempus. Curabitur tempor ultrices euismod. Sed vel dui dapibus sapien rhoncus elementum sed at elit. Sed venenatis magna quis elit dignissim tempor. Mauris feugiat augue ut mauris consequat</label>
-```
-
-### Boutons
-
-```html
-<div class="btn-wrap">
-  <a href="#" class="btn btn--cancel">Bouton lien</a>
-  <input type="submit" name="submit" value="Input submit" />
-  <button type="submit">Button</button>
-</div><!--/btn-group-->
-```
