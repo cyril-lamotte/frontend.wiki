@@ -22,4 +22,8 @@
 
 ### FX
 
-- [Card flip](https://codepen.io/cyril-lamotte/pen/PJdGBE)
+- [Card flip](https://codepen.io/cyril-lamotte/pen/PJdGBE) - transition, animation
+
+### Design
+
+- [Full screen video](https://codepen.io/cyril-lamotte/pen/MEqjxM)
