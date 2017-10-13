@@ -23,6 +23,8 @@
 
 > [Sélection de fichier](https://codepen.io/cyril-lamotte/pen/lIyck) - [Styler un input file](http://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/)
 
+> [Radio et checkboxes](https://codepen.io/cyril-lamotte/pen/wrEojb)
+
 
 ## Mention et Champs obligatoires
 
