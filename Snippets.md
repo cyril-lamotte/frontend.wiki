@@ -1,4 +1,4 @@
-[Tous les snippets](https://codepen.io/cyril-lamotte/pens/public/?grid_type=list)
+[Tous les snippets sur CodePen](https://codepen.io/cyril-lamotte/pens/public/?grid_type=list)
 
 ## Contenu
 
