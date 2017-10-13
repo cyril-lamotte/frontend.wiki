@@ -1,17 +1,15 @@
 > [Tous les snippets sur CodePen](https://codepen.io/cyril-lamotte/pens/public/?grid_type=list)
 
-# Contenu
+## Contenu
 
 - [Contenu de base "article"](https://codepen.io/cyril-lamotte/pen/oGPxop)
-
-# Composants
 
 ## Structure
 
 - [Bloc ou section](https://codepen.io/cyril-lamotte/pen/hAnke)
 - [Media](https://codepen.io/cyril-lamotte/pen/aoCvq)
 
-### Formulaires
+## Formulaires
 
 - [Login](https://codepen.io/cyril-lamotte/pen/iJdKk)
 - [Recherche](https://codepen.io/cyril-lamotte/pen/QqVKJJ)
