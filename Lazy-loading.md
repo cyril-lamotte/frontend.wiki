@@ -1,3 +1,6 @@
+## Technique #1
+
+Les images sont chargées après l'évènement `load`.
 
 ```html
 <img data-src="qrcode.jpg" alt="">
