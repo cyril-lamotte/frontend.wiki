@@ -7,8 +7,8 @@ Les images sont chargées après l'évènement `load`.
 ```
 
 ```js
-<!--Image lazy loading-->
 <script>
+// Images lazy loading.
 window.addEventListener('load', function(){
   var images = document.querySelectorAll('.js-lazy');
   for (var i = 0; i < images.length; i++) {
