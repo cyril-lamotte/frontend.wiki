@@ -44,5 +44,5 @@ La _Dégradation élégante_ au contraire, propose de base une fonctionnalité e
 **Degrés B :** Navigateur ancien (d'au moins 3 générations ou plus), fonctionnellement identique au degré A, mais le rendu visuel de certain composant peut être dégradé par rapport au design initial.
 > Ex: Internet Explorer 8
 
-**Degrés C :** Navigateur antique ou rare, le contenu est prioritairement affiché, mais certaines fonctionnalités avancées peuvent être désactivées pour un maintient des performances et de l'accessibilité.
+**Degrés C :** Navigateur antique ou rare, le contenu est prioritairement affiché, mais certaines fonctionnalités avancées peuvent être désactivées pour un maintien des performances et de l'accessibilité.
 > Ex: Internet Explorer 6 et 7, Safari Windows, navigateurs n'étant plus mis à jour, navigateurs rares.
