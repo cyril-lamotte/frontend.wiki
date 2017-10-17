@@ -1,12 +1,11 @@
 ```js
-/* -----------------------------------------------------------------------------
-   Get URL params
------------------------------------------------------------------------------ */
-
-function getParams() {
+/**
+ * Get URL params.
+ */
+var getParam = function() {
 
   var url = window.location.href.split('?')[1];
-  if( !url)
+  if (!url)
     return false;
 
   var params = url.split('&');
@@ -16,11 +15,10 @@ function getParams() {
   $.each(params, function(k, v) {
 
     var p = v.split('=');
-
     var obj = {};
+
     obj[p[0]] = p[1];
     output_params.push(obj);
-
   });
 
   return output_params;
