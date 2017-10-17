@@ -2,7 +2,7 @@
 /**
  * Get URL params.
  */
-var getParam = function() {
+var getParam s= function() {
 
   var url = window.location.href.split('?')[1];
   if (!url)
