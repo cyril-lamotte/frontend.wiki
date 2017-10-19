@@ -1,7 +1,6 @@
-
 ## Vidéo
 
-[mediaelement](https://github.com/mediaelement/mediaelement)
+* [mediaelement](https://github.com/mediaelement/mediaelement)
 
 ## Audio
 
