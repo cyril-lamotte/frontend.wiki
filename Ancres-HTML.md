@@ -37,36 +37,4 @@ function scrollToTarget(targetId)
   var scrollDestination = $target.offset().top - headerHeight;
   $('body, html').animate({ scrollTop: scrollDestination }, 500);
 }
-
-
-/**
- * Scroll toward anchor
- * targetID = "#anchor"
- */
-app.ui.scrollToTarget = function(targetId)
-{
-  var $target = $(targetId);
-
-  if( ! $target.length )
-    return;
-
-  var scrollDestination = $target.offset().top;
-  $('body, html').animate({ scrollTop: scrollDestination }, 500);
-};
-```
-
-```js
-/**
- * smoothScroll
- */
-app.ui.smoothScroll = function() {
-
-  $('#a_nav a').click(function (event) {
-
-    event.preventDefault();
-    app.ui.scrollToTarget( $(this).attr('href') );
-
-  });
-
-};
 ```
