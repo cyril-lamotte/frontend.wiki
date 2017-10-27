@@ -19,15 +19,14 @@ anchor = anchor.substring(1, anchor.length);
 > [Plugin `Back to top`](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/plugins/custom/jquery.back-to-top)
 
 
-## Scroll vers une ancre avec ou sans header fixe
+## Défilement vers une ancre avec ou sans header fixe
 
 ```js
 /**
  * Scroll toward anchor with fixed header
  * targetID = "#anchor"
  */
-function scrollToTarget(targetId)
-{
+function scrollToTarget(targetId) {
   var headerHeight = $('header').outerHeight();
   var $target = $(targetId);
 
