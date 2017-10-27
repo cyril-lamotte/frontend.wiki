@@ -1,12 +1,11 @@
-* Accessibilité (Contrôles natifs)
 
 > Source : [Personnaliser l’aspect de boutons radio et checkbox en CSS](http://www.creativejuiz.fr/blog/tutoriels/personnaliser-aspect-boutons-radio-checkbox-css)
 
-> **Note accessibilité :** Aucune image ne doit être utlisée sans couleur fallback. Car en cas de désactivation/erreur de téléchargement des images, les cases ne seraient alors plus visibles.
+* Accessibilité (Contrôles natifs)
 
 ## Code SASS
 
-* [Code SASS](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/assets/scss/style/common/_form-checkbox-radio.scss)
+* [Code SASS](https://github.com/cyril-lamotte/base/blob/master/sources/scss/theme/__mixins/forms/_checkbox.scss)
 
 
 ## Code CSS
