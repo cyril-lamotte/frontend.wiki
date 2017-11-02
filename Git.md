@@ -2,7 +2,7 @@
 
 * [Configuration](Configuration-git)
 * [Merge](Git-merge)
-* [[Conventions des descriptions de commit]]
+* [[Conventions de description des commits GIT]]
 
 ## Récupérer un projet
 
