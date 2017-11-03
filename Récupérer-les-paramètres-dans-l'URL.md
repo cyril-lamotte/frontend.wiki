@@ -2,7 +2,7 @@
 /**
  * Get URL params.
  */
-var getParam s= function() {
+app.getParams = function() {
 
   var url = window.location.href.split('?')[1];
   if (!url)
@@ -17,10 +17,16 @@ var getParam s= function() {
     var p = v.split('=');
     var obj = {};
 
-    obj[p[0]] = p[1];
+    if (p[1].indexOf('#') != -1) {
+      obj[p[0]] = p[1].substring(0, p[1].indexOf('#'));
+    }
+    else {
+      obj[p[0]] = p[1];
+    }
     output_params.push(obj);
   });
 
   return output_params;
+
 };
 ```
