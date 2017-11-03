@@ -35,3 +35,8 @@
 - [Card hover](https://codepen.io/cyril-lamotte/pen/PJdbdL) - transition, animation 
 - [Full screen video](https://codepen.io/cyril-lamotte/pen/MEqjxM) - video
 - [Canvas](https://codepen.io/cyril-lamotte/pen/zEJozo)
+
+
+## JavaScript
+
+- [Récupérer les paramètre dans l'URL](https://codepen.io/cyril-lamotte/pen/zPrQZp)
