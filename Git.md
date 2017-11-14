@@ -55,7 +55,12 @@ node_modules/
 ```bash
 git add <files> # git add . pour ajouter tous les fichiers.
 git commit -m "Message" # alias ci
+git pull --rebase # alias pr, mettre à jour la version locale.
 git push
+```
+
+```
+git rebase --abort # Annuler un rebase.
 ```
 
 ```
