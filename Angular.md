@@ -13,3 +13,13 @@
 // Variable à déclarer.
 public burgerOpen: boolean = false;
 ```
+
+## Masquer une zone
+
+```html
+<div *ngIf="edit"></div>
+```
+
+```ts
+public edit = false;
+```
