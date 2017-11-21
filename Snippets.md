@@ -40,4 +40,4 @@
 ## JavaScript
 
 - [Récupérer les paramètre dans l'URL](https://codepen.io/cyril-lamotte/pen/zPrQZp)
-- [Révéler un champ password](https://codepen.io/cyril-lamotte/pen/OOvLNQ)
+- [Révéler un champ password](https://codepen.io/cyril-lamotte/pen/OOvLNQ) - mot de passe
