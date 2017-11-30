@@ -10,10 +10,13 @@ function theme_preprocess_field(&$variables, $hook) {
   $variables['attributes']['class'][] = $variables['field_name'];
   $variables['title_attributes']['class'][] = 'field__label';
 
+}
+```
+
+
+```php
   // Add 'btn' class.
   if ($variables['field_name'] == 'field_group_news_button') {
     $variables['items'][0]['content']['#attributes']['class'][] = 'btn';
   }
-
-}
 ```
