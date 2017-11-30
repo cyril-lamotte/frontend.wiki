@@ -13,6 +13,7 @@ function theme_preprocess_field(&$variables, $hook) {
 }
 ```
 
+## Ajouter une classe sur un champ.
 
 ```php
   // Add 'btn' class.
