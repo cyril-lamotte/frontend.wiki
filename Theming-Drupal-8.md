@@ -25,6 +25,7 @@
 ## Templates
 
 * [Blocks](d8-Blocks)
+* [Fields](d8-fields)
 
 ## Snipets
 
