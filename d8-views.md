@@ -12,4 +12,4 @@ function theme_preprocess_views_view_fields(&$variables) {
 }
 ```
 
-> [API](https://api.drupal.org/api/drupal/core%21modules%21views%21views.theme.inc/function/template_preprocess_views_view_fields/8.4.x)
+> [function template_preprocess_views_view_fields](https://api.drupal.org/api/drupal/core%21modules%21views%21views.theme.inc/function/template_preprocess_views_view_fields/8.4.x)
