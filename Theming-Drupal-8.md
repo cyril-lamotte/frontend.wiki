@@ -6,6 +6,7 @@
 
 ## Les bases
 
+* [Debug](d8-Debug)
 * [[Configuration de Drupal 8 pour développer]]
 * [Drush](d8-Drush)
 * [Créer un theme](d8---Créer-un-theme) ([Theme de base custom](https://github.com/cyril-lamotte/drupal-8-base-theme))
