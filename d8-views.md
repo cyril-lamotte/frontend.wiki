@@ -13,7 +13,7 @@ function theme_preprocess_views_view_fields(&$variables) {
   $variables['fields']['title']->element_type = 'h3';
 
   // Add classes.
-  $attributes['class'][] = 'last-news-title';
+  $attributes['class'] = array('new-class');
   $variables['fields']['title']->element_attributes = new Attribute($attributes);
 
 }
