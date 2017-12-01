@@ -6,6 +6,9 @@ function theme_preprocess_views_view_fields(&$variables) {
   $fields = $variables['fields'];
   $view = $variables['view'];
 
+  // Get view's id.
+  $viewId = Html::cleanCssIdentifier($view->id());
+
   // Get fields names.
   kint(array_keys($fields));
 
