@@ -2,12 +2,19 @@
 
 ```php
 function theme_preprocess_views_view_fields(&$variables) {
+  
+  // Get fields names.
+  kint(array_keys($variables['fields']));
 
   // Update wrapper ('' = remove) .
   $variables['fields']['title']->wrapper_element = '';
 
   // Update tag.
   $variables['fields']['title']->element_type = 'h3';
+
+  // Add classes.
+  $attributes['class'][] = 'last-news-title';
+  $variables['fields']['title']->element_attributes = new Attribute($attributes);
 
 }
 ```
