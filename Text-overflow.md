@@ -15,6 +15,7 @@
 
 ```css
 .text {
+  word-break: break-all;
   overflow-wrap: break-word;
 }
 ```
