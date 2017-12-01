@@ -3,18 +3,22 @@
 ```php
 function theme_preprocess_views_view_fields(&$variables) {
   
+  $fields = $variables['fields'];
+  $view = $variables['view'];
+
   // Get fields names.
-  kint(array_keys($variables['fields']));
+  kint(array_keys($fields));
+
 
   // Update wrapper ('' = remove) .
-  $variables['fields']['title']->wrapper_element = '';
+  $fields['title']->wrapper_element = '';
 
   // Update tag.
-  $variables['fields']['title']->element_type = 'h3';
+  $fields['title']->element_type = 'h3';
 
   // Add classes.
   $attributes['class'] = array('new-class');
-  $variables['fields']['title']->element_attributes = new Attribute($attributes);
+  $fields['title']->element_attributes = new Attribute($attributes);
 
 }
 ```
