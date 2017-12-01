@@ -14,11 +14,23 @@ function theme_preprocess_field(&$variables, $hook) {
 }
 ```
 
+## Tester le nom du champ
+
+```php
+if ($variables['field_name'] == 'field_group_news_button') {
+}
+```
+
 ## Ajouter une classe sur un champ.
 
 ```php
-  // Add 'btn' class.
-  if ($variables['field_name'] == 'field_group_news_button') {
-    $variables['items'][0]['content']['#attributes']['class'][] = 'btn';
-  }
+// Add 'btn' class.
+$variables['items'][0]['content']['#attributes']['class'][] = 'btn';
+```
+
+## Wrapper le contenu d'un champ
+
+```php
+// Wrap content.
+$variables['items'][0]['content']['#title'] = Drupal\Core\Render\Markup::create('<span>' . $variables['items'][0]['content']['#title'] . '</span>');
 ```
