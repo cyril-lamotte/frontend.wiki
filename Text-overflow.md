@@ -1,4 +1,4 @@
-Ajouter "..." à la fin d'un texte coupé.
+## Ajouter "..." à la fin d'un texte coupé.
 
 ```css
 .text {
@@ -10,3 +10,16 @@ Ajouter "..." à la fin d'un texte coupé.
 ```
 
 > Note : Fonctionne uniquement avec un texte sur 1 seule ligne.
+
+## Forcer les césures uniquement sur les mots trop longs.
+
+```css
+.text {
+  overflow-wrap: break-word;
+}
+```
+
+> [Compatibilité](https://caniuse.com/#search=overflow-w)
+
+
+> [overflow-wrap](https://developer.mozilla.org/fr/docs/Web/CSS/overflow-wrap)
