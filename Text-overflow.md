@@ -22,4 +22,4 @@
 > [Compatibilité](https://caniuse.com/#search=overflow-w)
 
 
-> [overflow-wrap](https://developer.mozilla.org/fr/docs/Web/CSS/overflow-wrap)
+> [MDN overflow-wrap](https://developer.mozilla.org/fr/docs/Web/CSS/overflow-wrap)
