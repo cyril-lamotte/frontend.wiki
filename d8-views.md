@@ -3,7 +3,7 @@
 ```php
 function theme_preprocess_views_view_fields(&$variables) {
 
-  // Update wrapper ('' = remove) 
+  // Update wrapper ('' = remove) .
   $variables['fields']['title']->wrapper_element = '';
 
   // Update tag.
