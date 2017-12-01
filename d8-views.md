@@ -1,4 +1,4 @@
-## Preprocess
+## Preprocess fields
 
 ```php
 function theme_preprocess_views_view_fields(&$variables) {
