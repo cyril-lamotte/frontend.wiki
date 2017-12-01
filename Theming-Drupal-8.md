@@ -26,6 +26,7 @@
 
 * [Blocks](d8-Blocks)
 * [Fields](d8-fields)
+* [Views](d8-views)
 
 ## Snipets
 
