@@ -1,4 +1,4 @@
-## Définir une _librairy_
+## Définir une _library_
 
 ```yml
 librairy-name:
