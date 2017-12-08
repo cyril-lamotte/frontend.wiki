@@ -1,4 +1,6 @@
 
+## Récupérer l'URL d'un media
+
 ```php
 /**
  * Get media URL from its id.
