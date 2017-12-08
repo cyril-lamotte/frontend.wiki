@@ -1,9 +1,3 @@
-## Ressources
-
-* [Theming Drupal 8 (officiel)](https://www.drupal.org/docs/8/theming)
-* [Support de formation drupal 8](http://formations.happyculture.coop/support-formation-d8/)
-* [Coding standards](https://www.drupal.org/docs/develop/standards)
-
 ## Les bases
 
 * [Debug](d8-Debug)
@@ -23,13 +17,15 @@
 
 
 
-## Templates
+## Snippets
 
 * [Blocks](d8-Blocks)
 * [Fields](d8-fields)
 * [Views](d8-views)
+* [Media](d8-media)
+* [Global](d8-global)
 
-## Snipets
+## Snippets
 
 ```php
 // Get theme path.
@@ -42,3 +38,8 @@ $theme_name = \Drupal::theme()->getActiveTheme()->getName();
 if (\Drupal::currentUser()->isAuthenticated()) {...}
 ```
 
+## Ressources
+
+* [Theming Drupal 8 (officiel)](https://www.drupal.org/docs/8/theming)
+* [Support de formation drupal 8](http://formations.happyculture.coop/support-formation-d8/)
+* [Coding standards](https://www.drupal.org/docs/develop/standards)
