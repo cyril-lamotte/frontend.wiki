@@ -25,19 +25,6 @@
 * [Media](d8-media)
 * [Global](d8-global)
 
-## Snippets
-
-```php
-// Get theme path.
-drupal_get_path('theme', 'theme-name');
-
-// Get active theme.
-$theme_name = \Drupal::theme()->getActiveTheme()->getName();
-
-// Is logged ?
-if (\Drupal::currentUser()->isAuthenticated()) {...}
-```
-
 ## Ressources
 
 * [Theming Drupal 8 (officiel)](https://www.drupal.org/docs/8/theming)
