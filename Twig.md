@@ -65,3 +65,9 @@ function theme_preprocess(&$variables, $hook) {
   $variables['base_path'] = base_path();
 }
 ```
+
+## If
+
+```twig
+{% if slider_img_url %}<div class="slider__image" style="background-image: url('{{ slider_img_url }}');"</div>{% endif %}>
+```
