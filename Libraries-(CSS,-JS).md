@@ -27,6 +27,18 @@ function THEME_preprocess_HOOK(&$variables) {
 }
 ```
 
+## Supprimer les CSS du thème de base
+
+Dans `info.yml`
+
+```yml
+libraries-override:
+  classy/base:
+    css:
+      component:
+        css/components/menu.css: false
+```
+
 ## Ressources
 
 * [Gérer les CSS et JS avec les libraries](https://www.drupal.org/docs/8/theming-drupal-8/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-theme)
