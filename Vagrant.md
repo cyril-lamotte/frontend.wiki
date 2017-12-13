@@ -22,6 +22,12 @@
 
     Ou le générer avec `vagrant init BOX_URL`.
 
+```
+# Port forwarding for mobile access.
+dev.vm.network "forwarded_port", guest: 80, host: 8081
+```
+
+> Accéder ensuite à X.X.X.X:8081
 
 ## Commandes de base
 
