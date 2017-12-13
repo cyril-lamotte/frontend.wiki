@@ -2,12 +2,10 @@
 * [A complete guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 
-
 ```scss
-// Wrapper.
 .container {
-  display: flex;
-  flex-flow: row wrap; // En ligne + autorise à aller à la ligne.
+  display: flex; // Aussi 'inline-flex'
+  flex-flow: row wrap; // row | column + autorise à aller à la ligne (sinon "nowrap").
   justify-content: space-between;
   align-items: center;
   align-content: flex-start;
@@ -18,6 +16,8 @@
   align-self: stretch;
 }
 ```
+
+> flex-flow = flex-direction + flex-wrap.
 
 ## Exemple 3 colonnes sur 1 ligne
 
