@@ -66,6 +66,17 @@ function theme_preprocess(&$variables, $hook) {
 }
 ```
 
+```php
+// template_preprocess_html
+
+// Get theme path in JavaScript.
+$variables['#attached']['drupalSettings']['path']['themeUrl'] = \Drupal::theme()->getActiveTheme()->getPath();
+```
+
+```js
+console.log(drupalSettings.path.themeUrl);
+```
+
 ## If
 
 ```twig
