@@ -66,6 +66,8 @@ function theme_preprocess(&$variables, $hook) {
 }
 ```
 
+## Récupérer le chemin du theme en JavaScript
+
 ```php
 // template_preprocess_html
 
