@@ -22,6 +22,11 @@
 
     Ou le générer avec `vagrant init BOX_URL`.
 
+
+## Accès depuis un mobile/tablette
+
+Ajouter cette ligne dans le vagrant file :
+
 ```
 # Port forwarding for mobile access.
 dev.vm.network "forwarded_port", guest: 80, host: 8081
