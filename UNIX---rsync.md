@@ -4,8 +4,8 @@ rsync -av --exclude 'path/to/excludedfolder' /path/to/source /path/to/destinatio
 ```
 
 
-Paramètre | Détails
--------------------------------------------------------------------
--a        | Archive -- Conserve les droits des fichiers
--v        | Verbose -- Affiche les détails de l'opération
---exclude | Pour exclure un dossier -- Est relatif à la source
+Paramètre    | Détails
+-------------|-----------------------------------------------------
+-a           | Archive -- Conserve les droits des fichiers
+-v           | Verbose -- Affiche les détails de l'opération
+--exclude    | Pour exclure un dossier -- Est relatif à la source
