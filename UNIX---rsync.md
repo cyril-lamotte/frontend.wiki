@@ -1,8 +1,9 @@
 
 ```unix
-rsync -av --exclude 'path/to/excludedfolder' /path/to/source /path/to/destination
+rsync -av --exclude 'path/to/excludedfolder' /path/to/source/ /path/to/destination/
 ```
 
+> Le "/" final à la fin de la source est important (il évite de générer un dossier 'source' dans 'destination')
 
 Paramètres   | Détails
 -------------|-----------------------------------------------------
