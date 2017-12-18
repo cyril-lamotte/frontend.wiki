@@ -5,7 +5,8 @@ librairy-name:
   version: 1.x
   css:
     theme:
-      css/filename.css: {}
+      assets/css/filename.css: {}
+      assets/css/print.css: { media: print }
 ```
 
 > Note : Le mot-clé _theme_ défini le poids (parmi base, layout, component, state et theme) (plus sur [Defining a library](https://www.drupal.org/docs/8/creating-custom-modules/adding-stylesheets-css-and-javascript-js-to-a-drupal-8-module#library))
