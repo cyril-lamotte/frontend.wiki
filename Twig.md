@@ -2,16 +2,11 @@
 
 * [Documentation (officielle)](http://twig.sensiolabs.org/doc/2.x/)
 * [Extension des templates](http://twig.sensiolabs.org/doc/2.x/tags/extends.html)
+
+* [Striptags](https://twig.symfony.com/doc/2.x/filters/striptags.html)
 * [Attributes](https://www.drupal.org/docs/8/theming-drupal-8/using-attributes-in-templates)
 
-# Debug Twig
 
-> [[Configuration de Drupal 8 pour développer]]
-
-```twig
-{{ dump() }}
-{{ kint() }} {# Si devel est activé #}
-```
 
 # Utilisation
 
@@ -28,15 +23,10 @@ $variables['page']['foo'] = 'bar';
 ```
 
 
-## Masquer un champ
+## Afficher ou masquer un champ
 
 ```twig
 {{ content|without('field_image') }}
-```
-
-## Afficher un champ
-
-```twig
 {{ content.field_image }}
 ```
 
@@ -49,7 +39,7 @@ content.body['#object'].body.summary
 ## Traduction
 
 ```twig
-{{ 'Translate this'|t }}
+{{ 'Translate this'|t }} // Traduction
 ```
 
 ## Chemin absolu
@@ -83,4 +73,14 @@ console.log(drupalSettings.path.themeUrl);
 
 ```twig
 {% if slider_img_url %}<div class="slider__image" style="background-image: url('{{ slider_img_url }}');"</div>{% endif %}>
+```
+
+
+# Debug Twig
+
+> [[Configuration de Drupal 8 pour développer]]
+
+```twig
+{{ dump() }}
+{{ kint() }} {# Si devel est activé #}
 ```
