@@ -20,7 +20,7 @@ function _get_block_view($block_id) {
 ### Preprocess function
 
 ```php
-$variables['variable_name'] = _THEME_get_block_view('block_id');
+$variables['variable_name'] = _get_block_view('block_id');
 ```
 
 ### Template
