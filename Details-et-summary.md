@@ -1,6 +1,6 @@
 ## Supprimer la flèche par défaut
 
-```css
+```scss
 summary {
   display: block;
 
