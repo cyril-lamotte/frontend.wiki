@@ -12,8 +12,8 @@
 - http://h5bp.github.io/Effeckt.css/
 
 
+> Pour lancer des animations au `resize` ou au `scroll`, utiliser `[throttle](https://github.com/cowboy/jquery-throttle-debounce)` qui permet de ne déclencher une fonction qu'une seule fois dans un laps de temps donné
 
-> Note : Dans les exemples, uniquement les notations `-webkit` sont utilisées par soucis de clarté. Aujourd'hui seul le préfixe `-webkit` est encore nécessaire (en plus de la notation officielle)
 
 ## Appel d'une animation
 
