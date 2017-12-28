@@ -51,7 +51,7 @@
 
 ```css
 .animation-example {
-  animation: <single-animation-name> || <time> || <single-animation-timing-function> || <single-animation-iteration-count> || <single-animation-direction> || <single-animation-fill-mode> || <single-animation-play-state>
+  animation: <single-animation-name> || <time> || <single-animation-timing-function> || <single-animation-iteration-count> || <single-animation-direction> || <single-animation-fill-mode> || <single-animation-play-state>;
 
   animation: my-animation 500ms ease-out 1 normal forwards;
 }
