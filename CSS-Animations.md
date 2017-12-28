@@ -12,6 +12,8 @@
 - http://h5bp.github.io/Effeckt.css/
 
 
+## Performances avec JavaScript
+
 > Pour lancer des animations au `resize` ou au `scroll`, utiliser "[throttle](https://github.com/cowboy/jquery-throttle-debounce)" qui permet de ne déclencher une fonction qu'une seule fois dans un laps de temps donné.
 
 ```js
