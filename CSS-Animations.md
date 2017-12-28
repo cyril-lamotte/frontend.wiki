@@ -60,30 +60,6 @@
 
 ## Helpers
 
-```css
-/* -----------------------------------------------------------------------------
-   Delayed animations
------------------------------------------------------------------------------ */
-
-.anim-delayed-100ms { animation-delay: 100ms; }
-.anim-delayed-200ms { animation-delay: 200ms; }
-.anim-delayed-300ms { animation-delay: 300ms; }
-.anim-delayed-1s { animation-delay: 1s; }
-.anim-delayed-2s { animation-delay: 2s; }
-.anim-delayed-3s { animation-delay: 3s; }
-.anim-delayed-4s { animation-delay: 4s; }
-.anim-delayed-5s { animation-delay: 5s; }
-
-
-/* -----------------------------------------------------------------------------
-   Play-state control
------------------------------------------------------------------------------ */
-
-.anim-run { animation-play-state : running !important; }
-.anim-pause { animation-play-state : paused !important; }
-```
-
-
 ## Exemples
 
 ```css
