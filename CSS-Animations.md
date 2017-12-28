@@ -1,15 +1,7 @@
-## Références
 
-- http://www.w3.org/TR/css3-animations/
-- http://www.w3.org/TR/css3-transforms/
-- [Caniuse CSS3 Animations](http://caniuse.com/#search=css3%20animation)
-- [CSS Animation Generator](https://coveloping.com/tools/css-animation-generator)
+## Déclencher des animations au scroll
 
-## Bibliothèques d'effets
-
-- http://daneden.github.io/animate.css/
-- http://ianlunn.github.io/Hover/
-- http://h5bp.github.io/Effeckt.css/
+[[Animations CSS au scroll]]
 
 
 ## Performances avec JavaScript et `throttle`
@@ -84,3 +76,16 @@ $window.scroll($.throttle(250, maFonction));
   to { transform: rotateZ(-12deg); }
 }
 ```
+
+## Références
+
+- http://www.w3.org/TR/css3-animations/
+- http://www.w3.org/TR/css3-transforms/
+- [Caniuse CSS3 Animations](http://caniuse.com/#search=css3%20animation)
+- [CSS Animation Generator](https://coveloping.com/tools/css-animation-generator)
+
+## Bibliothèques d'effets
+
+- http://daneden.github.io/animate.css/
+- http://ianlunn.github.io/Hover/
+- http://h5bp.github.io/Effeckt.css/
