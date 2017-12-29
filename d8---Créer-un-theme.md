@@ -11,3 +11,7 @@ Le logo par défaut est `logo.svg`, un fichier de config peut être créé pour 
 
 > à faire **avant** l'installation du thème (ou désinstaller et réinstaller)
 
+## Regions
+
+> Les `regions` ne sont pas héritées du theme de base, si une seule est définie, il est nécessaire de toutes les définir.
+
