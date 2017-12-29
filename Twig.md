@@ -5,9 +5,17 @@
 * [Striptags](https://twig.symfony.com/doc/2.x/filters/striptags.html)
 * [Attributes](https://www.drupal.org/docs/8/theming-drupal-8/using-attributes-in-templates)
 
+# Snippets
 
+```twig
+{% spaceless %}
+<div>
+  <strong>foo</strong>
+</div>
+{% endspaceless %}
+{# output will be <div><strong>foo</strong></div> #}
+```
 
-# Utilisation
 
 ## Variable dans un template twig
 
