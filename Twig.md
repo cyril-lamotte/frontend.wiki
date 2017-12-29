@@ -7,6 +7,8 @@
 
 # Snippets
 
+## Supprimer les espaces
+
 ```twig
 {% spaceless %}
 <div>
