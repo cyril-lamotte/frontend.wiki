@@ -1,6 +1,7 @@
 * [CanIUse : Flexbox](http://caniuse.com/flexbox)
+* [MDN - Basic concepts](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Basic_Concepts_of_Flexbox)
 * [A complete guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-
+* *[Demo codepen](https://codepen.io/cyril-lamotte/pen/ypXzry)*
 
 ```scss
 .container {
