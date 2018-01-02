@@ -21,7 +21,7 @@ gulp
 
 ## En cas de problème
 
-```js
+```bach
 npm outdated # Vérifier si des packages sont dépassés
 npm list --depth=0 # Obtenir la version des packages
 npm cache clean --force # Vider le cache
