@@ -22,12 +22,9 @@ gulp
 ## En cas de problème
 
 ```js
-// Vérifier si des packages sont dépassés
-npm outdated
-```
-
-```js
-npm cache clean --force
+npm outdated # Vérifier si des packages sont dépassés
+npm list --depth=0 # Obtenir la version des packages
+npm cache clean --force # Vider le cache
 ```
 
 ### Générer des sprites
@@ -43,8 +40,6 @@ npm install gulp -D
 touch gulpfile.js
 gulp --help
 ```
-
-> -D = --save-dev
 
 ## Gulpfile
 
