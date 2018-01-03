@@ -10,3 +10,9 @@ Paramètres   | Détails
 -a           | Archive -- Conserve les droits des fichiers
 -v           | Verbose -- Affiche les détails de l'opération
 --exclude    | Pour exclure un dossier -- Est relatif à la source
+
+Exemple :
+
+```unix
+rsync -av --exclude '.git*' --exclude 'node_modules*' /project/source/ /project/destination/
+```
