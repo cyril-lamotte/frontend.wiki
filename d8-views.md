@@ -50,3 +50,5 @@ function YOURTHEME_preprocess_views_view_field(&$variables) {
 
 }
 ```
+
+> [function template_preprocess_field](https://api.drupal.org/api/drupal/core%21includes%21theme.inc/function/template_preprocess_field/8.4.x)
