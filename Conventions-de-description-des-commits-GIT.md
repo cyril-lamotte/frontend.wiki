@@ -15,3 +15,4 @@ FEAT    | Ajout/modification/suppression d'une fonctionnalité
 CSS     | Theming
 MAQ     | Maquette
 FORMAT  | Formatage
+DOC     | Documentation / Commentaire
