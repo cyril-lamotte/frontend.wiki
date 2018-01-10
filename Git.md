@@ -67,6 +67,8 @@ git rebase --abort # Annuler un rebase.
 git commit --amend # Modifier le commentaire du dernier commit
 ```
 
+> [Changer le message d'un commit ancien (non push)](https://help.github.com/articles/changing-a-commit-message/)
+
 ```
 git add --all && git commit -m "MAQ - Feeback RSI" && git push # Add, commit & push en une ligne
 ```
