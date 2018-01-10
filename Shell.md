@@ -7,4 +7,6 @@ echoLabel () {
 }
 ```
 
+![Show big title](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/shell__title.png)
+
 > [Gestion des styles](https://www.admin-linux.fr/bash-de-la-couleur-dans-le-shell/)
