@@ -31,16 +31,19 @@ git diff HEAD # Modifications par rapport au référentiel local
 ## Branches
 
 ```bash
-git branch # Liste des branches locales.
-git branch -r # Liste des branches distante.
+# Lister des branches (`-r` pour remote).
+git branch
 
-git branch <nom_branche> # Création d'une branche à partir de la révision courante.
+# Création d'une branche à partir de la révision courante ou d'un commit.
+git branch <nom_branche>
+git branch branchname <sha1-of-commit>
 
-git checkout <nom_branche> # Changer la branche active.
-git co - # Switcher avec la branche précédente (co est un alias de checkout)
+# Changer la branche active (`-` : switcher avec la branche précédente).
+git checkout <nom_branche>
+git co -
 
-git branch -d the_local_branch # Supprimer la branche locale.
-
+# Supprimer la branche locale.
+git branch -d the_local_branch 
 ```
 
 
