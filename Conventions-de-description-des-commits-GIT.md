@@ -1,10 +1,10 @@
 # Convention Git/SVN des commentaires
 
-```
+***
 _Type_ _Module_ - Description brève
 
 Description longue si nécessaire
-```
+***
 
 ## Type
 
