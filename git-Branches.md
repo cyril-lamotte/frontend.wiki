@@ -1,4 +1,4 @@
-## Branches
+# Branches
 
 ```bash
 # Lister des branches (`-r` pour remote).
