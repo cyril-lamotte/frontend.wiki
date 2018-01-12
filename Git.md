@@ -4,6 +4,11 @@
 * [Merge](Git-merge)
 * [[Conventions de description des commits GIT]]
 
+## Commandes
+
+* [Branches](git Branches)
+
+
 ## Récupérer un projet
 
 ```
