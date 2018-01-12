@@ -2,7 +2,6 @@
 
 ## Commentaire type
 
-***
 _Type_ _Module_ - Description brève
 
 Description longue si nécessaire
