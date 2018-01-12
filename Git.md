@@ -1,12 +1,12 @@
 ## Configuration
 
 * [Configuration](Configuration-git)
-* [Merge](Git-merge)
 * [[Conventions de description des commits GIT]]
 
 ## Commandes
 
-* [Branches](git Branches)
+* [Branches](git-Branches)
+* [Merge](Git-merge)
 
 
 ## Récupérer un projet
