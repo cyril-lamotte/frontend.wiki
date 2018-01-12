@@ -1,7 +1,7 @@
 # Convention Git/SVN des commentaires
 
 ```
-[Type] [Module] - Description brève
+_Type_ _Module_ - Description brève
 
 Description longue si nécessaire
 ```
