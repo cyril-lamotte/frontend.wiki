@@ -7,13 +7,13 @@
 .container {
   display: flex; // Aussi 'inline-flex'
   flex-flow: row wrap; // row | column + autorise à aller à la ligne (sinon "nowrap").
-  justify-content: space-between;
-  align-items: center;
-  align-content: flex-start;
+  justify-content: space-between; // flex-start | flex-end | center | space-between | space-around | space-evenly
+  align-items: center; // flex-start | flex-end | center | baseline | stretch
+  align-content: flex-start; // flex-start | flex-end | center | space-between | space-around | stretch
 }
 
 .item {
-  width: 48%;
+  flex-basis: 25%
   align-self: stretch;
 }
 ```
