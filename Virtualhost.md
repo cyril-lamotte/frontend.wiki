@@ -2,6 +2,7 @@
 
 ```
 sudo httpd -k restart
+sudo service httpd restart
 ```
 
 ## Modifier les configurations des `virtualhosts`
