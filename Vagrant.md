@@ -6,17 +6,18 @@
 
     >  :warning: Attention à l'espace disque ! Par défaut, _vagrant_ entrepose ses fichiers dans `.vagrant.d` (dans le repertoire utilisateur), sous windows, faire :
       `setx VAGRANT_HOME = "D:/path/to/vagrant_home"`
+
+    >  :warning: Nécessite powsershell
  
 1. Gérer les plugins
 
-     ```bash
-     vagrant plugin list   # Lister les plugins installés
-     vagrant plugin update # Mettre à jour
+```bash
+vagrant plugin list   # Lister les plugins installés
+vagrant plugin update # Mettre à jour
 
-     # Installer ces plugins de base :
-     vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
-     vagrant-vbguest
-     ```
+# Installer ces plugins de base :
+vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater vagrant-vbguest
+```
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
 
