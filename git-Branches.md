@@ -22,3 +22,10 @@ git push origin --delete <nom_branche>
 # Pusher une branche.
 git push origin <nom_branche>
 ```
+
+## Merge
+
+```ssh
+git checkout <nom_branche_à_maj>
+git merge <nom_branche_fix>
+```
