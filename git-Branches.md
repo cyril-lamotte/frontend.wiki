@@ -17,4 +17,7 @@ git branch -d the_local_branch
 
 # Supprimer la branche distante.
 git push origin --delete the_remote_branch
+
+# Pusher une branche.
+git push origin nom-de-la-branche
 ```
