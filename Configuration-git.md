@@ -30,6 +30,7 @@ safecrlf = false
   st = status
   co = checkout
   pr = pull --rebase
+  br = branch
   lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
 ```
 
