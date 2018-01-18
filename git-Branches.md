@@ -14,11 +14,11 @@ git checkout <nom_branche>
 git co -
 
 # Supprimer la branche locale.
-git branch -d the_local_branch 
+git branch -d <nom_branche> 
 
 # Supprimer la branche distante.
-git push origin --delete the_remote_branch
+git push origin --delete <nom_branche>
 
 # Pusher une branche.
-git push origin nom-de-la-branche
+git push origin <nom_branche>
 ```
