@@ -3,6 +3,7 @@
 Commande   | Description
 -----------|-----------------------------------
 `history`  | Voir l'historique des dernières commandes
+`CTRL+R`   | Rechercher dans les dernières commandes saisies
 `!175`     | Exécute la commande n°175 dans l'historique
 `cd`       | Se déplacer dans le répertoire de l'utilisateur
 `cd -`     | Revenir au répertoire précédent
