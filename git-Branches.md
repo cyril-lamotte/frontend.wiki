@@ -13,6 +13,9 @@ git checkout -b <nom_branche> # Créer et accéder à la nouvelle branche.
 git checkout <nom_branche>
 git co -
 
+# Renommer une branche locale.
+git branch -m <ancien_nom> <nouveau_nom>
+
 # Supprimer la branche locale.
 git branch -d <nom_branche> 
 
