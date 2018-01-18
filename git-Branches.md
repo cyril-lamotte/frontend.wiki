@@ -14,4 +14,7 @@ git co -
 
 # Supprimer la branche locale.
 git branch -d the_local_branch 
+
+# Supprimer la branche distante.
+git push origin --delete the_remote_branch
 ```
