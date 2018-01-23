@@ -21,6 +21,7 @@ git clone [repo-url] [dossier]
 git status # alias st
 git lg # Log
 git remote update # Récupère les références à jour (puis git stats -uno)
+git remote get-url origin # Récupérer l'URL du projet
 ```
 
 ## Diff
