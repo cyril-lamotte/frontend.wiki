@@ -1,3 +1,23 @@
+## Suggestions de template
+
+```php
+/**
+ * Implements hook_theme_suggestions_HOOK_alter()
+ */
+function <theme>_theme_suggestions_field_alter(array &$suggestions, array $variables) {
+
+  // Add theme_suggestion field-name + view-mode.
+  $suggestions[] = 'field__' .
+    $variables['element']['#field_name'] . '__' .
+    $variables['element']['#view_mode'];
+
+  // Add theme_suggestion field-type + view-mode.
+  $suggestions[] = 'field__' .
+    $variables['element']['#field_type'] . '__' .
+    $variables['element']['#view_mode'];
+}
+```
+
 ## Preprocess
 
 ```php
