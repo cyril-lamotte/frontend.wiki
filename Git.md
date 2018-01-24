@@ -89,3 +89,27 @@ git tag -a 1.0.0 -m "tag version 1.0.0" # Créer un tag (local)
 git push origin 1.0.0 # Publier le tag
 ```
 
+## Stash
+
+```bash
+# Mettre de coté le code non-commité pour avoir un working directory propre.
+git stash save "<description>"
+
+# Lister les bouts de code
+git stash list
+
+# Voir les fichiers
+git stash show
+
+# Appliquer le code sur le working directory
+git stash apply
+
+# Supprimer un bout de code
+git stash drop stash@{0}
+```
+
+```bash
+git tag # Lister les tags
+git tag -a 1.0.0 -m "tag version 1.0.0" # Créer un tag (local)
+git push origin 1.0.0 # Publier le tag
+```
