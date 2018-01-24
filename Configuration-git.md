@@ -18,8 +18,9 @@ git config core.autocrlf true # Ne pas remonter les différence de fin de ligne.
 ## Éviter les warnings pour les caractères de fin de ligne.
 
 ```
-autocrlf = true
-safecrlf = false
+[core]
+  autocrlf = true
+  safecrlf = false
 ```
 
 ## Alias
@@ -31,6 +32,7 @@ safecrlf = false
   co = checkout
   pr = pull --rebase
   br = branch
+  stl = stash list
   lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
 ```
 
