@@ -4,6 +4,10 @@
 // Get URL anchor
 var anchor = window.location.hash;
 anchor = anchor.substring(1, anchor.length);
+
+
+// Add hash in URL.
+var hash = location.hash = 'anchor';
 ```
 
 ## Haut de page
