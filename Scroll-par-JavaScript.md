@@ -7,4 +7,4 @@ $('#id').animate({ scrollTop: 1000 }, 300);
 
 ## Voir aussi
 
-- (Ancre HTML)[Ancres-HTML]
+- [Ancre HTML](Ancre-HTML)
