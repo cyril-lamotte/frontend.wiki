@@ -34,8 +34,9 @@ Le codage HTML des emails étant particulièrement difficile à rendre accessibl
 * Insérer des alternatives textuelles aux images
 * Avoir des liens explicites
 
-## Recommandation design
+## Contraintes design
 
+* Pas de police custom
 * La mise au point d'emails compatibles est très complexe, il est nécessaire de rester simple dans la mise ne page.
 * Ne pas superposer du texte éditable sur une image.
 * Largeur de `600px` maximum.
