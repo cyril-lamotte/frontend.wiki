@@ -26,6 +26,7 @@
 * [Media](d8-media)
 * [Menu](d8-menu)
 * [Global](d8-global)
+* [CKEditor](d8-ckeditor)
 
 ## Ressources
 
