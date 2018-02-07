@@ -7,8 +7,8 @@ Mozilla Firefox   | Dernière version stable
 Microsoft Edge    | Dernière version stable
 Safari (Mac)      | Dernière version stable
 Internet Explorer | 11
-Safari (iOS)      | iOS 9+
-Android           | 4+
+Safari (iOS)      | iOS 10+
+Android           | 5+
 
 * [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201701-201712)
 * [Part de marché des versions d'android](https://developer.android.com/about/dashboards/index.html)
