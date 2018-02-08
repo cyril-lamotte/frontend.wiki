@@ -8,6 +8,8 @@
       `setx VAGRANT_HOME = "D:/path/to/vagrant_home"`
 
     >  :warning: Nécessite powsershell
+
+    > :warning: Hyper-V activé [Installer pour Win7](https://www.microsoft.com/en-us/download/details.aspx?id=7887)
  
 1. Gérer les plugins
 
