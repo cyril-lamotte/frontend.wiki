@@ -1,6 +1,6 @@
 ## Mise en place
 
-1. Installer [Vagrant](https://www.vagrantup.com/)
+1. Installer [Vagrant](https://www.vagrantup.com/) :warning: 2.0.1 (la version 2.0.2 est buggée)
 
     >  :warning: La virtualisation au niveau du processeur doit être activée dans le BIOS.
 
