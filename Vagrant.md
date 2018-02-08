@@ -9,8 +9,6 @@
 
     >  :warning: Nécessite powsershell
 
-    > :warning: Nécessite Hyper-V activé - [Installer pour Win7](https://www.microsoft.com/en-us/download/details.aspx?id=7887)
- 
 1. Gérer les plugins
 
 ```bash
