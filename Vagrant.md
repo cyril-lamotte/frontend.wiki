@@ -11,13 +11,14 @@
 
 1. Gérer les plugins
 
-```bash
-vagrant plugin list   # Lister les plugins installés
-vagrant plugin update # Mettre à jour
-
-# Installer ces plugins de base :
-vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater vagrant-vbguest
-```
+  ```bash
+  vagrant plugin list   # Lister les plugins installés
+  vagrant plugin update # Mettre à jour
+  
+  # Installer ces plugins de base :
+  vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
+  vagrant-vbguest
+  ```
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
 
