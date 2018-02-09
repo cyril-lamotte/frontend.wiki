@@ -42,3 +42,10 @@ Le codage HTML des emails étant particulièrement difficile à rendre accessibl
 * La mise au point d'emails compatibles est très complexe, il est nécessaire de rester simple dans la mise ne page.
 * Ne pas superposer du texte éditable sur une image.
 * Largeur de `600px` maximum.
+
+## Envoyer un mail HTML avec Outlook
+
+- Nouveau message / Onglet format du texte = HTML
+- Insertion / Un fichier / Sélectionner le fichier HTML / Dans la fenêtre, choisir "Insérer comme texte" dans le bouton de validation.
+
+> Source : https://www.learnup.fr/index.php/tutoriels/microsoft-office/267-creer-un-mail-outlook-a-partir-d-une-source-html
