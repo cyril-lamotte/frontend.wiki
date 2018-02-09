@@ -33,3 +33,24 @@
   </tr>
 </table>
 ```
+
+
+## Liste
+
+```css
+<!--[if gte mso 9]>
+<style>
+li {
+    text-indent: -1em; /* Normalise space between bullets and text */
+}
+</style>
+<![endif]-->
+```
+
+```html
+<!--Liste-->
+<ul style="padding: 0; Margin: 0 0 0 40px;">
+    <li style="Margin: 0 0 10px 0">Will look the same</li>
+    <li style="Margin: 0 0 10px 0">Across all mail clients</li>
+</ul>
+```
