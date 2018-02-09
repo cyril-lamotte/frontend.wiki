@@ -38,7 +38,7 @@ Le codage HTML des emails étant particulièrement difficile à rendre accessibl
 
 ## Contraintes design
 
-* Pas de police custom ([supporté sur une poignée de navigateur](https://www.campaignmonitor.com/css/text-fonts/font-face/))
+* Pas de police custom ([supporté sur une poignée de navigateurs](https://www.campaignmonitor.com/css/text-fonts/font-face/))
 * La mise au point d'emails compatibles est très complexe, il est nécessaire de rester simple dans la mise ne page.
 * Ne pas superposer du texte éditable sur une image.
 * Largeur de `600px` maximum.
