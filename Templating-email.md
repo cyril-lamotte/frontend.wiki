@@ -12,6 +12,8 @@
 
 > [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/email/email.html)
 
+> [[Template email Élements]]
+
 ## Périmètre de test
 
 Type            | Exemple
