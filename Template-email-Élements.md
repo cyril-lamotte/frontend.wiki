@@ -41,7 +41,7 @@
 <!--[if gte mso 9]>
 <style>
 li {
-    text-indent: -1em; /* Normalise space between bullets and text */
+  text-indent: -1em; /* Normalise space between bullets and text */
 }
 </style>
 <![endif]-->
