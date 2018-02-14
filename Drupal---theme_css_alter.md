@@ -25,8 +25,9 @@ function mytheme_css_alter(&$css) {
 
 ```php
 // hook_preprocess_page.
+$theme_path = drupal_get_path('theme', 'my_theme');
 if (drupal_is_front_page()) {
   // Add CSS for front page.
-  drupal_add_css($vars['theme_path'] . '/css/home.css');
+  drupal_add_css($theme_path . '/css/home.css');
 }
 ```
