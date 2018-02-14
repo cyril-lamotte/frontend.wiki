@@ -20,3 +20,13 @@ function mytheme_css_alter(&$css) {
   //var_dump($css);
 }
 ```
+
+## Ajouter une CSS sur une page particulière
+
+```php
+// hook_preprocess_page.
+if (drupal_is_front_page()) {
+  // Add CSS for front page.
+  drupal_add_css($vars['theme_path'] . '/css/home.css');
+}
+```
