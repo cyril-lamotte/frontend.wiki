@@ -1,18 +1,18 @@
 ```php
 /**
  * Implements hook_js_alter().
- * Change JS inclusion order & positions
+ * Change JS inclusion order & positions.
  */
 function mytheme_js_alter(&$javascript) {
 
   $theme_path = drupal_get_path('theme', 'mytheme');
-  // $parent_theme_path = drupal_get_path('theme', 'parent_theme'); // If there is a parent theme
+  $parent_theme_path = drupal_get_path('theme', 'parent_theme'); // If there is a parent theme
 
   // Modernizr should be the first loaded script
   $javascript[$theme_path .'/assets/js/lib/modernizr.js']['group'] = -500;
 
 
-  // Move scripts to the footer for better performances
+  // Move scripts to the footer for better performances.
   $scriptsFooter = array(
     $theme_path .'/assets/js/plugins/dev/jquery.equalize.js',
     $theme_path .'/assets/js/plugins/contrib/position.min.js',
@@ -30,7 +30,7 @@ function mytheme_js_alter(&$javascript) {
   }
 
 
-  // Do not link unused JS in this theme
+  // Do not link unused JS in this theme.
   $unset = array(
     $parent_theme_path .'/assets/js/plugins/dev/jquery.dropDownNav.js',
   );
