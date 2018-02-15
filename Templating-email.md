@@ -1,6 +1,8 @@
 ## Ressources
 
+
 > Le moteur de rendu d'Outlook est _Word_
+
 
 * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
