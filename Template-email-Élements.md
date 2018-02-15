@@ -1,4 +1,9 @@
 
+## Tips
+
+- Les `line-height` doivent être définis en px (Outlook les ignore les valeurs sans unité)
+
+
 ## Image
 
 ```html
@@ -19,7 +24,7 @@
 
 ```html
 <!--Style de texte-->
-<p style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 1.5; font-weight: normal; color: #ff0000; text-align: left; margin: 0;"></p>
+<p style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 18px; font-weight: normal; color: #ff0000; text-align: left; margin: 0;"></p>
 ```
 
 ## Tableau
@@ -54,3 +59,6 @@ li {
     <li style="Margin: 0 0 10px 0">Across all mail clients</li>
 </ul>
 ```
+
+
+
