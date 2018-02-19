@@ -2,9 +2,9 @@
 
 ```bash
 git config --get remote.origin.url # Obtenir l'url source.
-git config --global -e # Editer la configuration.
-git config core.filemode false # Ne pas remonter les différence de droits.
-git config core.autocrlf true # Ne pas remonter les différence de fin de ligne.
+git config --global -e             # Editer la configuration.
+git config core.filemode false     # Ne pas remonter les différence de droits.
+git config core.autocrlf true      # Ne pas remonter les différence de fin de ligne.
 ```
 
 
@@ -27,13 +27,15 @@ git config core.autocrlf true # Ne pas remonter les différence de fin de ligne.
 
 ```
 [alias]
-  ci = commit
-  st = status
-  co = checkout
-  pr = pull --rebase
-  br = branch
-  stl = stash list
-  lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
+	ci  = commit
+	st  = status
+	co  = checkout
+	pr  = pull --rebase
+	br  = branch
+	sl = stash list
+	sa = stash apply
+	ss = stash save
+	lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
 ```
 
 ## Paramétrer l'outil de merge
