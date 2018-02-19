@@ -81,6 +81,14 @@ git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienn
 git clean -f # Supprimer les fichiers non-suivis (-fd pour les dossier).
 ```
 
+## Cherrypick
+
+> Aller chercher un commit précis sur une autre branche.
+
+```bash
+git cherry-pick cc600920d
+```
+
 ## Tags
 
 ```bash
