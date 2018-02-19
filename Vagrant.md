@@ -25,6 +25,9 @@
     Ou le générer avec `vagrant init BOX_URL`.
 
 
+> Voir [[Vagrant File]]
+
+
 ## Accès depuis un mobile/tablette
 
 Ajouter cette ligne dans le vagrant file :
