@@ -9,4 +9,14 @@ config.vm.network "forwarded_port", guest: 8082, host: 8082
 
 Le virtualhost apache doit écouter le port "guest".
 
-Ensuite, accéder à l'url <votre-ip>:8082
+Ajouter les directives d'écoute de ports
+
+```
+Listen 80
+Listen 8082
+Listen 8083
+Listen 8084
+```
+
+Redémarrer apache, ensuite, accéder à l'url <votre-ip>:8082
+
