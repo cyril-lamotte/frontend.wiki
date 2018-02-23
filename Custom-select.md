@@ -1,5 +1,15 @@
 > Privilégier un style CSS standard sur le `<select>` plutôt que ce plugin, sauf si c'est "nécessaire" pour IE.
 
+```css
+select {
+
+  // Remove IE arrows.
+  &::-ms-expand {
+    display: none;
+  }
+}
+```
+
 ## Installation
 
 ```html
