@@ -44,3 +44,14 @@ function theme_theme($existing, $type, $theme, $path) {
 
 }
 ```
+
+## Suggestions
+
+```php
+// hook_preprocess_page.
+if (in_array(current_path(), array('my-path'))) {
+  $vars['theme_hook_suggestions'][] =  'page__two_cols';
+}
+```
+
+> `page--two-cols.tpl.php` doit être créé. Noter les underscores à la place des tirets.
