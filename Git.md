@@ -1,4 +1,4 @@
-## En savoir plus sur :
+## En savoir plus
 
 * [Configuration](Configuration-git)
 * [[Conventions de description des commits GIT]]
