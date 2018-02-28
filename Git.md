@@ -1,10 +1,7 @@
-## Configuration
+## En savoir plus sur :
 
 * [Configuration](Configuration-git)
 * [[Conventions de description des commits GIT]]
-
-## Commandes
-
 * [Branches](git-Branches)
 * [Merge](Git-merge)
 
