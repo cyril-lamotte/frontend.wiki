@@ -27,9 +27,10 @@ git remote get-url origin # Récupérer l'URL du projet
 ## Diff
 
 ```bash
-git diff # Modifications non stagées
-git diff --staged # Modifications stagées non committées
-git diff HEAD # Modifications par rapport au référentiel local
+git diff            # Modifications non stagées
+git diff --staged   # Modifications stagées non committées
+git diff HEAD       # Modifications par rapport au référentiel local
+git difftool <file> # Voir le diff dans l'outil externe
 ```
 
 > -w : Ignorer les blancs.
