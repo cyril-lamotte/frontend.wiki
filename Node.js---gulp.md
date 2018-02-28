@@ -7,15 +7,17 @@
 ```js
 // Installation de packages.
 npm install package-name
+```
 
+> `--save-dev` ou `-D` : Ajouter dans la liste des dépendances
+
+```js
 // Mettre à jour le package.json.
 npm install -g npm-check-updates
 ncu  --packageFile package.json
 ncu  --packageFile package.json -u
 npm update
 ```
-
-> `--save-dev` ou `-D` : Ajouter dans la liste des dépendances
 
 
 ## Gulp
