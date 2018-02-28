@@ -18,9 +18,9 @@ git clone [repo-url] [dossier]
 ## État du projet
 
 ```bash
-git status # alias st
-git lg # Log
-git remote update # Récupère les références à jour (puis git stats -uno)
+git status                # alias st
+git lg                    # Log
+git remote update         # Récupère les références à jour (puis git stats -uno)
 git remote get-url origin # Récupérer l'URL du projet
 ```
 
@@ -50,18 +50,16 @@ node_modules/
 ## Add, commit & push
 
 ```bash
-git add <files> # git add . pour ajouter tous les fichiers.
+git add <files>         # git add . pour ajouter tous les fichiers.
 git commit -m "Message" # alias ci
-git pull --rebase # alias pr, mettre à jour la version locale.
+git pull --rebase       # alias pr, mettre à jour la version locale.
 git push
 ```
 
 ```
-git rebase --abort # Annuler un rebase.
-```
-
-```
-git commit --amend # Modifier le commentaire du dernier commit
+git rebase --abort      # Annuler un rebase.
+git reflog              # Visualiser les modifications du HEAD (git reset --hard HEAD@{2} pour revenir à un état précédent)
+git commit --amend      # Modifier le commentaire du dernier commit
 ```
 
 > [Changer le message d'un commit ancien (non push)](https://help.github.com/articles/changing-a-commit-message/)
@@ -73,13 +71,13 @@ git add --all && git commit -m "MAQ - Feeback RSI" && git push # Add, commit & p
 ## Annuler / récupérer
 
 ```bash
-git reset # Annuler les fichier ajouté dans l'index.
+git reset                # Annuler les fichier ajouté dans l'index.
 git reset HEAD <file>
 
-git checkout . # Annuler les changement fait sur la copie de travail.
+git checkout .                                         # Annuler les changement fait sur la copie de travail.
 git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienne version.
 
-git clean -f # Supprimer les fichiers non-suivis (-fd pour les dossier).
+git clean -f             # Supprimer les fichiers non-suivis (-fd pour les dossier).
 ```
 
 ## Cherrypick
@@ -93,27 +91,20 @@ git cherry-pick cc600920d
 ## Tags
 
 ```bash
-git tag # Lister les tags
+git tag                                 # Lister les tags
 git tag -a 1.0.0 -m "tag version 1.0.0" # Créer un tag (local)
-git push origin 1.0.0 # Publier le tag
+git push origin 1.0.0                   # Publier le tag
 ```
 
 ## Stash
 
+> Mettre de coté le code non-commité pour avoir un working directory propre.
+
 ```bash
-# Mettre de coté le code non-commité pour avoir un working directory propre.
-git stash save "<description>"
-
-# Lister les bouts de code
-git stash list
-
-# Voir les fichiers
-git stash show
-
-# Appliquer le code sur le working directory
-git stash apply
-
-# Supprimer un bout de code
-git stash drop stash@{0}
+git stash save "<description>" # Sauvegarder les modifications
+git stash list                 # Lister les bouts de code (alias sl)
+git stash show                 # Voir les fichiers
+git stash apply                # Appliquer le code sur le working directory
+git stash drop stash@{0}       # Supprimer un bout de code
 ```
 
