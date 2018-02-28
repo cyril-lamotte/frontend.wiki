@@ -55,14 +55,13 @@ git push
 
 ```bash
 git rebase --abort      # Annuler un rebase.
-git reflog              # Visualiser les modifications du HEAD (git reset --hard HEAD@{2} pour revenir à un état précédent)
 git commit --amend      # Modifier le commentaire du dernier commit
 ```
 
 > [Changer le message d'un commit ancien (non push)](https://help.github.com/articles/changing-a-commit-message/)
 
 ```bash
-git add --all && git commit -m "MAQ - Feeback RSI" && git push # Add, commit & push en une ligne
+git add --all && git commit -m "MAQ - Feeback" && git push # Add, commit & push en une ligne
 ```
 
 ## Annuler / récupérer
@@ -71,10 +70,12 @@ git add --all && git commit -m "MAQ - Feeback RSI" && git push # Add, commit & p
 git reset                # Annuler les fichier ajouté dans l'index.
 git reset HEAD <file>
 
-git checkout .                                         # Annuler les changement fait sur la copie de travail.
+git checkout .           # Annuler les changement fait sur la copie de travail.
 git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienne version.
 
 git clean -f             # Supprimer les fichiers non-suivis (-fd pour les dossier).
+
+git reflog               # Visualiser les modifications du HEAD (git reset --hard HEAD@{2} pour revenir à un état précédent)
 ```
 
 ## Cherrypick
