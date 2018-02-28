@@ -20,6 +20,8 @@
 
 > Créer d'abord les png aux formats png (format carré), puis générer le favicon
 
+Dans une console windows (git bash ne fonctionne pas) :
+
 ```bat
 D:\ImageMagick-6.8.9-7>convert favicon16.png favicon32.png favicon64.png favicon.ico
 ```
