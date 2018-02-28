@@ -1,5 +1,3 @@
-# Convention Git/SVN des commentaires
-
 ## Commentaire type
 
 _Type_ _Module_ - Description brève
