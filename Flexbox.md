@@ -13,7 +13,7 @@
 }
 
 .item {
-  flex-basis: 25%
+  flex-basis: 25%;
   align-self: stretch;
 }
 ```
