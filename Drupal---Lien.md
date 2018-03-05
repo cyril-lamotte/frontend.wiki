@@ -6,7 +6,8 @@ print l('Accueil', $base_url, array(
   'attributes' => array(
     'class' => array('class-name'),
     'title' => 'Accueil',
-    'target'=>'_blank'
+    'target' => '_blank'
+    'html' => TRUE
     )
   )
 );
