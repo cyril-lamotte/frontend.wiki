@@ -1,6 +1,6 @@
 :warning: Ne pas rebaser des commits déjà pushé.
 
-1. Squash (:fr: écraser) : réunir plusieurs commit en 1
+### Squash (:fr: écraser) : réunir plusieurs commit en 1
 
 a/ Récupérer le sha1 du commit précédent (dernier commit qu'on ne veut pas modifier).
 
