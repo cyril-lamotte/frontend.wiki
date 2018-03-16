@@ -4,7 +4,7 @@
 * [[Conventions de description des commits GIT]]
 * [Branches](git-Branches)
 * [Merge](Git-merge)
-* [Rebase / Réécrire l'historique][Git-rebase]
+* [Rebase / Réécrire l'historique](Git-rebase)
 
 
 ## Récupérer un projet
