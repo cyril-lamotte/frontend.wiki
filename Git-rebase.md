@@ -8,7 +8,7 @@ a/
 git log  # Récupérer le sha1 du commit précédent (dernier commit qu'on ne veut pas modifier).
 ```
 
-![](https://github.com/cyril-lamotte/frontend/blob/master/wiki/git/git-rebase-1-log.png?raw=true)
+![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/git/git-rebase-1-log.png)
 
 ```bash
 git rebase -i <sha1>  # Lancer le rebase interactif
