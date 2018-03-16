@@ -2,16 +2,25 @@
 
 1. Squash (:fr: écraser) : réunir plusieurs commit en 1
 
-a/ 
+a/ Récupérer le sha1 du commit précédent (dernier commit qu'on ne veut pas modifier).
 
 ```bash
-git log  # Récupérer le sha1 du commit précédent (dernier commit qu'on ne veut pas modifier).
+git log
 ```
 
 ![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/git/git-rebase-1-log.png)
 
+b/ Lancer le rebase interactif
+
 ```bash
-git rebase -i <sha1>  # Lancer le rebase interactif
+git rebase -i <sha1>
 ```
 
-<Mettre des images>
+Puis remplacer `pick` par `squash` sauf pour la 1ère ligne pour fusionner les commits.
+
+![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/git/git-rebase-2-squash.png)
+
+c/ Éditer le nouveau message de commit
+
+![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/git/git-rebase-3-commit.png)
+
