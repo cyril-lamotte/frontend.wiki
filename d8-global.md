@@ -8,4 +8,7 @@ $theme_name = \Drupal::theme()->getActiveTheme()->getName();
 
 // Is logged ?
 if (\Drupal::currentUser()->isAuthenticated()) {...}
+
+// Image link
+{{ base_path ~ directory }}/img/image.jpg
 ```
