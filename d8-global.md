@@ -11,6 +11,6 @@ if (\Drupal::currentUser()->isAuthenticated()) {...}
 ```
 
 ```twig
-{# Image link #}
+{# Image path #}
 {{ base_path ~ directory }}/img/image.jpg
 ```
