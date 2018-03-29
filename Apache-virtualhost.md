@@ -1,9 +1,11 @@
 ## Restart apache
 
-```
+```bash
 sudo httpd -k restart
 sudo service httpd restart
+sudo systemctl enable httpd  # Lancer automatiquement apache
 ```
+
 
 ## Modifier les configurations des `virtualhosts`
 
