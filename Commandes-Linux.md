@@ -20,11 +20,3 @@ Commande               | Description
 
 
 - [[VIM Éditeur de texte]]
-
-## Apache
-
-```bash
-sudo systemctl enable httpd # Lancer automatiquement apache
-sudo service httpd restart  # Restart apache
-```
-
