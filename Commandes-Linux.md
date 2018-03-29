@@ -23,7 +23,7 @@ Commande               | Description
 
 ## Apache
 
-```
+```bash
 sudo systemctl enable httpd # Lancer automatiquement apache
 sudo service httpd restart  # Restart apache
 ```
