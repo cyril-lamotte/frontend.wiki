@@ -22,6 +22,7 @@
 
 * [Blocks](d8-Blocks)
 * [Fields](d8-fields)
+* [Forms](d8-forms)
 * [Views](d8-views)
 * [Media](d8-media)
 * [Menu](d8-menu)
