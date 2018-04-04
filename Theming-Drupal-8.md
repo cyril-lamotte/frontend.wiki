@@ -28,6 +28,7 @@
 * [Menu](d8-menu)
 * [Global](d8-global)
 * [CKEditor](d8-ckeditor)
+* [Custom template](d8-custom-template)
 
 ## Ressources
 
