@@ -10,7 +10,7 @@ Internet Explorer | 11
 Safari (iOS)      | iOS 10+
 Android           | 5+
 
-* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201701-201712)
+* [Part de marché des navigateurs en France](http://gs.statcounter.com/#browser_version_partially_combined-FR-monthly-201701-201804)
 * [Part de marché des versions d'android](https://developer.android.com/about/dashboards/index.html)
 
 
