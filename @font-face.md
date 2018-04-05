@@ -52,6 +52,7 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 ## Générer une police d'icones
 
 * [fontastic.me](http://fontastic.me)
+* [FontDrop : Voir le contenu d'une police](https://fontdrop.info/)
 
 
 ## Pourquoi la police de la maquette HTML est différente de la maquette graphique ?
