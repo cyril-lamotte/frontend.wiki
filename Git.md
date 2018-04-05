@@ -22,6 +22,12 @@ git remote update         # Récupère les références à jour (puis git stats 
 git remote get-url origin # Récupérer l'URL du projet
 ```
 
+## Rechercher un commit
+
+```bash
+git lg --all --grep="<string>"
+```
+
 ## Diff
 
 ```bash
