@@ -5,6 +5,7 @@
 * [Branches](git-Branches)
 * [Merge](Git-merge)
 * [Rebase / Réécrire l'historique](Git-rebase)
+* [Diff](Git-diff)
 
 
 ## Récupérer un projet
