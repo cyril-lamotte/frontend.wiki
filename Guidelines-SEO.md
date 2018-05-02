@@ -1,4 +1,10 @@
 
+# Ressources 
+
+- https://optimiz.me/guide-complet-du-referencement/
+- https://support.google.com/webmasters/answer/7451184?hl=fr
+- https://support.google.com/webmasters/answer/35769
+
 ## SEO ou Référencement naturel
 
 - Le nom de domaine est le 1er critère clé : Ancienneté, Santé / Réputation (ex: Spammeur Emailing), Backlinks (“Quality Score”), situation géographique de l’hébergeur (idéalement dans le pays cible)
