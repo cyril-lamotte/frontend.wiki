@@ -2,5 +2,6 @@
 ```scss
 .grid {
   display: grid;
+  grid-gap: 10px;
 }
 ```
