@@ -1,0 +1,6 @@
+
+```scss
+.grid {
+  display: grid;
+}
+```
