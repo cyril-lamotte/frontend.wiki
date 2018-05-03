@@ -5,6 +5,15 @@ $('body, html').animate({ scrollTop: 1000 }, 300);
 $('#id').animate({ scrollTop: 1000 }, 300);
 ```
 
+```js
+// Smooth scrool.
+$toc.find('a').on('click', function(event) {
+  event.preventDefault();
+  var targetOffset = $($(this).attr('href')).offset().top - 98;
+  $('body, html').animate({ scrollTop: targetOffset }, 150);
+});
+```
+
 ## Voir aussi
 
 - [Ancres HTML](Ancres-HTML)
