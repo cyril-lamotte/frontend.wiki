@@ -1,5 +1,7 @@
 ## Technique #1
 
+> [Lazy loading](https://developers.google.com/web/fundamentals/performance/lazy-loading-guidance/images-and-video/?utm_source=CSS-Weekly&utm_campaign=Issue-310&utm_medium=email)
+
 Les images sont chargées après l'évènement `load`.
 
 ```html
