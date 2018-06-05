@@ -7,6 +7,13 @@
 
 # Snippets
 
+## Attributs
+
+```twig
+<div{{ attributes.setAttribute('id', 'myID') }}></div>
+<div{{ attributes.removeAttribute('id') }}></div>
+```
+
 ## Supprimer les espaces
 
 ```twig
