@@ -10,7 +10,10 @@
 ## Attributs
 
 ```twig
+{# Ajouter un attribut #}
 <div{{ attributes.setAttribute('id', 'myID') }}></div>
+
+{# Supprimer un attribut #}
 <div{{ attributes.removeAttribute('id') }}></div>
 ```
 
