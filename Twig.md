@@ -15,6 +15,9 @@
 
 {# Supprimer un attribut #}
 <div{{ attributes.removeAttribute('id') }}></div>
+
+{# Ajouter/supprimer une class #}
+<div{{ attributes.addClass(classes).removeClass('green') }}></div>
 ```
 
 ## Supprimer les espaces
