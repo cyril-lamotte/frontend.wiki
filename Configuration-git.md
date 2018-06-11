@@ -28,14 +28,17 @@ git config core.autocrlf true      # Ne pas remonter les différence de fin de l
 ```
 [alias]
 	ci  = commit
+	cim = commit -m
+	cia = commit -a -m
 	st  = status
 	co  = checkout
 	pr  = pull --rebase
 	br  = branch
-	sl = stash list
-	sa = stash apply
-	ss = stash save
-	lg = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
+	sl  = stash list
+	sa  = stash apply
+	ss  = stash save --include-untracked
+	lg  = log --graph --pretty=tformat:'%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%an %ar)%Creset'
+	dt  = difftool
 ```
 
 ## Paramétrer l'outil de merge
