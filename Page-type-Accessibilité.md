@@ -53,9 +53,3 @@ Utilisateurs de clavier, vous avez la possibilité d’imprimer n’importe quel
 ## Nous contacter
 
 Si vous rencontrez des difficulté, vous pouvez [nous contacter](mailto:test@site.fr).
-
-
-## Technologie utilisées sur le site
-* HTML5
-* CSS
-* JavaScript
