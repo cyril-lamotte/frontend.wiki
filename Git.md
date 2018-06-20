@@ -68,6 +68,7 @@ git add --all && git commit -m "MAQ - Feeback" && git push # Add, commit & push 
 ```bash
 git reset                # Annuler les fichier ajouté dans l'index.
 git reset HEAD <file>
+git reset --hard         # Annuler les modifications.
 
 git checkout .           # Annuler les changement fait sur la copie de travail.
 git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienne version.
