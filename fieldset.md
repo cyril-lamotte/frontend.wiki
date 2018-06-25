@@ -1,7 +1,7 @@
 
 ## A11y
 
-Une balise `fieldset` peut être remplacée par des attributs [ARIA](ARIA) :
+Une balise `fieldset` peut être remplacée par des attributs [[ARIA]] :
 
 ````html
 <div role="group" aria-labelledby="id-du-label">
