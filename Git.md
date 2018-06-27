@@ -5,6 +5,7 @@
 * [Branches](git-Branches)
 * [Merge](Git-merge)
 * [Rebase / Réécrire l'historique](Git-rebase)
+* [[Git flow]]
 * [Diff](Git-diff)
 
 
