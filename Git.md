@@ -79,7 +79,7 @@ git clean -f             # Supprimer les fichiers non-suivis (-fd pour les dossi
 git reflog               # Visualiser les modifications du HEAD (git reset --hard HEAD@{2} pour revenir à un état précédent)
 ```
 
-## Cherrypick
+## Cherry-pick
 
 > Aller chercher un commit précis sur une autre branche.
 
