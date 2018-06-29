@@ -3,7 +3,7 @@
 ```
 
 ```js
-// Print
+// Print.
 $('button[data-init="print"]').click(function (event) {
   window.print();
 });
