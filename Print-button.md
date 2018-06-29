@@ -1,10 +1,10 @@
 ```html
-<button type="button" class="js-print"><img src="print.png alt="Imprimer" title="Imprimer"></button>
+<button type="button" data-init="print" title="Imprimer"><span>Imprimer</span></button>
 ```
 
 ```js
 // Print
-$('button.js-print').click(function (event) {
+$('button[data-init="print"]').click(function (event) {
   window.print();
 });
 ```
