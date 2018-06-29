@@ -32,3 +32,14 @@ git push origin <nom_branche>
 git checkout <nom_branche_à_maj>
 git merge <nom_branche_fix>
 ```
+
+## Rebaser une branche
+
+Prérequis : La branche master est up-to-date avec `git pr`.
+
+### Réintégrer les changements de master.
+
+```ssh
+git co <branche>
+git rebase master
+```
