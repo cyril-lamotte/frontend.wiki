@@ -2,7 +2,7 @@
 
 Le critère 12.1 demande à ce que le site possède 2 systèmes de navigation parmi les 3 reconnus : menu de navigation, moteur de recherche et plan du site.
 
-Si vous décidez que le moteur de recherche ne référence pas une partie du site alors, le moteur de recherche ne peut plus être considéré comme un système de navigation.
+**Si vous décidez que le moteur de recherche ne référence pas une partie du site alors, le moteur de recherche ne peut plus être considéré comme un système de navigation.**
 
 Par contre, il reste toujours le menu de navigation et la plan du site, ce qui viendrait rendre le 12.1 conforme.
 
