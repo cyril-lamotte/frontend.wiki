@@ -1,3 +1,3 @@
 
 - Récupérer la [base de travail](https://github.com/cyril-lamotte/base)
-- Compléter le README (Aide : [[Périmètre de test navigateurs]], [[Node.js--gulp]])
+- Compléter le README (Aide : [[Périmètre de test navigateurs]], [[Node.js-gulp]])
