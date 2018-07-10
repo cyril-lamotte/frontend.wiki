@@ -1,4 +1,6 @@
 
+(Vue générale de l')[intégration]
+
 ## Informations nécessaires avant de débuter
 
 - Compatibilité navigateur ?
