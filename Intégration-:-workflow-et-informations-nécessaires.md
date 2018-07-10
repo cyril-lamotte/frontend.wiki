@@ -10,13 +10,14 @@
 
 ## Initialisation
 
-- Récupérer la [base de travail](https://github.com/cyril-lamotte/base)
-- Compléter le README (Aide : [[Périmètre de test navigateurs]], [[Node.js   gulp]])
-- Brancher le gestionnaire de versions (Git)
-- Lire la documentation du projet et reporter dans documentation/
-- Lister les liens dans `index.html`
+- Récupérer la [base de travail](https://github.com/cyril-lamotte/base).
+- Compléter le README (Aide : [[Périmètre de test navigateurs]], [[Node.js   gulp]]).
+- Brancher le gestionnaire de versions (Git).
+- Lire la documentation du projet et reporter dans `documentation/`.
+- Lister les liens dans `index.html`.
 - Extraire les images, et les répartir (sprite ou image classique) (Voir [[Photoshop]]).
 - Extraire les codes couleur et les reporter dans le CSS.
+- Définir les `breakpoints` et la largeur du site.
 
 
 ## Méthodologie
