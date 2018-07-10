@@ -6,6 +6,14 @@
 - Accessibilité ?
 - Conventions de codage ?
 
+## Initialisation
+
+- Récupérer la [base de travail](https://github.com/cyril-lamotte/base)
+- Compléter le README (Aide : [[Périmètre de test navigateurs]], [[Node.js   gulp]])
+- Brancher le gestionnaire de versions (Git)
+- Lister les liens dans `index.html`
+- Lire la documentation du projet et reporter dans documentation/
+
 ## Workflow
 
 [Méthodologie front-end](https://drive.google.com/open?id=1T-_NBi1UsvojCWUjcETeurcPOKk6698IEXIdj7zgCeo)
