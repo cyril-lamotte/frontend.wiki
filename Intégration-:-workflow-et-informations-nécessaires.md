@@ -15,7 +15,7 @@
 - Brancher le gestionnaire de versions (Git)
 - Lire la documentation du projet et reporter dans documentation/
 - Lister les liens dans `index.html`
-- Extraire les images, et les répartir (sprite ou image classique).
+- Extraire les images, et les répartir (sprite ou image classique) (Voir [[Photoshop]]).
 
 
 ## Méthodologie
