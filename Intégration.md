@@ -1,4 +1,4 @@
-L'intégration d'une charte graphique implique la maitrise de plusieurs langages techniques parmi HTML, CSS, JavaScript, jQuery, SASS, Responsive Design. Nous employons chacune de ces technologies de façon à atteindre des objectifs de performance, de maintenabilité et d’accessibilité.
+L'intégration d'une charte graphique implique la maitrise de plusieurs langages techniques parmi HTML, CSS, JavaScript, jQuery, SASS, Responsive Design. Nous employons chacune de ces technologies de façon à atteindre des objectifs de performance, d’accessibilité et de maintenabilité.
 
 ## HTML
 - La norme HTML5 est utilisée. 
