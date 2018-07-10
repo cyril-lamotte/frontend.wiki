@@ -12,7 +12,7 @@ L'intégration d'une charte graphique implique la maitrise de plusieurs langages
 - Le formattage du code est controlé par des outils automatiques afin d'obtenir un code uniforme. 
 
 ## JavaScript 
-- jQuery est utilisé pour gérer les composants dynamiques des interfaces. 
+- jQuery est utilisé pour gérer les composants d'interfaces dynamiques. 
 - Nous utilisons le tasks-runner "gulp" pour automatiser le contrôle de code, les optimisations des images, compilation du SASS... 
 - Le formattage du code est controlé par des outils automatiques afin d'obtenir un code uniforme. 
 
