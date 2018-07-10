@@ -1,5 +1,5 @@
 
-[Vue générale de l'intégration](Intégration)
+> [Vue générale de l'intégration](Intégration)
 
 ## Informations nécessaires avant de débuter
 
