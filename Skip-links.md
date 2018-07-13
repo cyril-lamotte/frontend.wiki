@@ -45,7 +45,7 @@ app.skipLinks = function() {
 ```
 
 ```js
-// Skip links
+// Skip links.
 app.skipLinks();
 ```
 
