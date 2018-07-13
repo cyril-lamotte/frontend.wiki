@@ -1,3 +1,5 @@
+> :warning: OBSOLETE, ce n'est plus utilisé.
+
 `Bundler` permet d'exécuter des version de gem différentes pour chaque projet.
 
 ## Gemfile
