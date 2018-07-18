@@ -1,6 +1,6 @@
-> Tranformer temporairement le champ password en champ texte classique afin de dévoiler la saisie.
+> Transformer temporairement le champ password en champ texte classique afin de dévoiler la saisie.
 
-```
+```js
 var $input_pwd = $('#pwd');
 
 // See password.
