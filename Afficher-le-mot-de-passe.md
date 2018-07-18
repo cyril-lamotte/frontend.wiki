@@ -1,5 +1,9 @@
 > Transformer temporairement le champ password en champ texte classique afin de dévoiler la saisie.
 
+```html
+<button type="button" id="see-password" class="see-password" title="Voir le mot de passe"><span>Voir le mot de passe</span></button>
+```
+
 ```js
 var $input_pwd = $('#pwd');
 
