@@ -16,6 +16,16 @@
   flex-basis: 25%;
   align-self: stretch;
 }
+
+// Par défaut
+.container {
+  display: flex;
+  //flex-direction: row;
+  //flex-wrap: nowrap;
+  //justify-content: flex-start;
+  //align-items: stretch;
+  //align-content: stretch;
+}
 ```
 
 > flex-flow = flex-direction + flex-wrap.
@@ -29,7 +39,7 @@
   justify-content: space-between;
 
   > div {
-    width: 31.9%;
+    flex-basis: 31%;
   }
 }
 ```
