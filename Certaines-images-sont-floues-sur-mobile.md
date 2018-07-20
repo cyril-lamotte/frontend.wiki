@@ -8,4 +8,6 @@ Ensuite, techniquement, l'image doit être de 200px doit être affichée sur 100
 
 > :warning: Une image avec 4 fois plus de pixels à un impact sur les performances.
 
-Recommandation : N'utiliser les images HD pour les visuels très importants pour l'utilisateur.
+## Recommandation
+
+N'utiliser les images HD pour les visuels très importants pour l'utilisateur.
