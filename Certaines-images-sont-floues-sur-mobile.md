@@ -10,4 +10,4 @@ Ensuite, techniquement, l'image de 200px doit être affichée sur 100px (ex : vi
 
 ## Recommandation
 
-N'utiliser les images HD pour les visuels très importants pour l'utilisateur.
+N'utiliser les images HD que pour les visuels très importants pour l'utilisateur.
