@@ -5,8 +5,8 @@
 
 ```scss
 .container {
-  display: flex; // Aussi 'inline-flex'
-  flex-flow: row wrap; // row | column + autorise à aller à la ligne (sinon "nowrap").
+  display: flex; // Aussi 'inline-flex'.
+  flex-flow: row wrap; // row | column + autorise à aller à la ligne (sinon "nowrap")
   justify-content: space-between; // flex-start | flex-end | center | space-between | space-around | space-evenly
   align-items: center; // flex-start | flex-end | center | baseline | stretch
   align-content: flex-start; // flex-start | flex-end | center | space-between | space-around | stretch
@@ -17,7 +17,7 @@
   align-self: stretch;
 }
 
-// Par défaut
+// Par défaut.
 .container {
   display: flex;
   //flex-direction: row;
