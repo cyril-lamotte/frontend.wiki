@@ -6,7 +6,7 @@
 
 - [Login](https://codepen.io/cyril-lamotte/pen/iJdKk)
 - [Recherche](https://codepen.io/cyril-lamotte/pen/QqVKJJ)
-- [Groupe de champs](https://codepen.io/cyril-lamotte/pen/wrEojb)
+- [Groupe de champs / fieldset](https://codepen.io/cyril-lamotte/pen/wrEojb)
 
 
 ## Types de champs
