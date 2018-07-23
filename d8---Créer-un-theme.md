@@ -3,7 +3,7 @@
 1. Créer le dossier du _theme_ dans `themes/`
 1. Créer un logo (_logo.svg_ par défaut)
 1. Éditer `THEME.info.yml`
-1. Créer un screenshot (screenshot.png 294x219) à la racine du thème.
+1. Créer un`screenshot.png` 294x219 à la racine du thème.
 
 
 ## Logo PNG
