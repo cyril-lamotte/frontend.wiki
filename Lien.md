@@ -1,3 +1,5 @@
+# rel="noopener"
+
 Les liens pointant vers des sites externes dans un nouvel onglet devrait avoir l'attribut `rel="noopener"`.
 
 ```html
