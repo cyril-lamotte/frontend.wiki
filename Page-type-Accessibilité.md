@@ -1,6 +1,11 @@
 
+Une page d'aide à destination des utilisateurs, rédigée dans un langage non technique, pour les informer du niveau d'accessibilité de l'application ou des contenus et les aider à s'orienter. Cette page d'aide doit mentionner les coordonnées d'un contact au sein de l'administration en cas de difficulté et fournir les coordonnées du défenseur des droits. On doit pouvoir y accéder depuis toutes les pages du site ;
+
 > http://references.modernisation.gouv.fr/rgaa/guide-accompagnement-RGAA.html voir 2.7.6.
 
+Contenu :
+
+********
 
 # Accessibilité
 
