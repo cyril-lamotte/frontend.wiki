@@ -29,6 +29,7 @@
 * [Global](d8-global)
 * [CKEditor](d8-ckeditor)
 * [Custom template](d8-custom-template)
+* [Chaine t()](d8-t)
 
 ## Ressources
 
