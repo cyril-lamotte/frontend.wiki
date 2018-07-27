@@ -1,3 +1,7 @@
+
+> http://references.modernisation.gouv.fr/rgaa/guide-accompagnement-RGAA.html voir 2.7.6.
+
+
 # Accessibilité
 
 > La mise en application de [l'article 47 de la loi du 11 février 2005](http://www.legifrance.gouv.fr/affichTexteArticle.do?idArticle=JORFARTI000001290363&cidTexte=JORFTEXT000000809647) sur l'égalité des chances stipule que tous les services en ligne de l'État doivent être accessibles à tous.
