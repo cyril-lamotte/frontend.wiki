@@ -24,3 +24,13 @@ L'attribut peut contenir plusieurs `id`.
 ```html
 <button type="button" aria-label="Fermer">X</button>
 ```
+
+## Progressive ARIA
+
+En cas de dépendance à JavaScript, les attributs ARIA devraient être insérés via JavaScript également.
+
+```html
+<a href="#disclosure" class="button" role="button">Additional information</a>
+```
+
+Dans ce cas, une bonne implémentation serait de gérer la touche `ESPACE` sur le lien pour simuler le comportement d'un bouton. En cas d'absence de JavaScript, il faudrait que le rôle ne soit plus présent dans le code HTML.
