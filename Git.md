@@ -20,8 +20,6 @@ git clone [repo-url] [dossier]
 git remote -v # Obtenir le nom du dépôt distant et son URL.
 ```
 
-
-
 ## État du projet
 
 ```bash
