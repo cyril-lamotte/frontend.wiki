@@ -1,3 +1,7 @@
+## Ressources
+
+- https://tink.uk/using-the-aria-current-attribute/
+
 ## Simuler un titre `<hx>`
 
 ```html
