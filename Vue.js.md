@@ -20,7 +20,7 @@ v-on:click = @click
 
 ## Lier la valeur d'un input à une donnée avec `v-model`
 
-```
+```html
 <input type="number" v-model:value="score_limit">
 ```
 
