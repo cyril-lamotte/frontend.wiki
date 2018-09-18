@@ -31,3 +31,11 @@ v-on:click = @click
 ```html
 <div v-bind:class="{ active: isActive }"></div>
 ```
+
+## Evènements
+
+Envoyer un évènement depuis un composant :
+
+```html
+this.$emit('event-name');
+```
