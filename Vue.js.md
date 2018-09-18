@@ -18,6 +18,12 @@ v-bind:href = :href
 v-on:click = @click
 ```
 
+## Lier la valeur d'un input à une donnée avec `v-model`
+
+```
+<input type="number" v-model:value="score_limit">
+```
+
 ## Classe conditionnelle
 
 [Guide : Liaison de Classes HTML](https://fr.vuejs.org/v2/guide/class-and-style.html#Liaison-de-Classes-HTML)
