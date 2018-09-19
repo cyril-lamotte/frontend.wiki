@@ -13,10 +13,6 @@ Pour saisir du texte en live, entrer dans la console :
 document.designMode = "on"
 ```
 
-## Masquer un élément
-
-Depuis le panneau _Elements_, presser la touche `H`
-
 
 ## Shortcuts
 
@@ -31,6 +27,10 @@ Ajouter `debugger;` dans un script pour ouvrir automatiquement le debugger à la
 
 [[Inspecteur Web sur Android avec Google Chrome]]
 
-## Network
+# Elements
+
+Masquer un élément en pressant la touche `H`.
+
+# Network
 
 Survoler une requête en maintenant `SHIFT` pour voir son initiateur et ses dépendances.
