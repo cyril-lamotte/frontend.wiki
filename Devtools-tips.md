@@ -1,3 +1,5 @@
+# Général
+
 ## Activer rapidement un snippet
 
 `CTRL + MAJ + P` puis saisir `!`, la liste des snippets s'affiche.
@@ -28,3 +30,7 @@ Ajouter `debugger;` dans un script pour ouvrir automatiquement le debugger à la
 ## Inspecter avec Android
 
 [[Inspecteur Web sur Android avec Google Chrome]]
+
+## Network
+
+Survoler une requête en maintenant `SHIFT` pour voir son initiateur et ses dépendances.
