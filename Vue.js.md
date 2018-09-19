@@ -1,3 +1,7 @@
+## Ressources
+
+- [Vidéo : Intro to vue.js](https://www.vuemastery.com/courses/intro-to-vue-js/vue-instance)
+
 
 ## Afficher de l'HTML
 
