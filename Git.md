@@ -33,6 +33,8 @@ git remote get-url origin # Récupérer l'URL du projet
 
 ```bash
 git lg --all --grep="<string>"
+git log --follow -- <filename> # Liste les commits de ce fichier.
+git log -p <file>              # Visualiser les modifications d'un fichier.
 ```
 
 ## Ignorer des fichiers
@@ -79,7 +81,6 @@ git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienn
 git clean -f             # Supprimer les fichiers non-suivis (-fd pour les dossier).
 
 git reflog               # Visualiser les modifications du HEAD (git reset --hard HEAD@{2} pour revenir à un état précédent).
-git log -p <file>        # Visualiser les modifications d'un fichier.
 ```
 
 ## Cherry-pick
