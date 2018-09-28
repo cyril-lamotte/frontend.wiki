@@ -23,7 +23,7 @@
 
 1. Créer d'abord les png aux formats png (format carré), puis générer le favicon
 2. Les images doivent être copiées dans le dossier `ImageMagick`
-3. Dans une console windows (:warning: git bash ne fonctionne pas) :
+3. Dans une console windows (:warning:  ne fonctionne pas dans `git bash`) :
 
 ```bat
 D:\ImageMagick-6.8.9-7>convert favicon16.png favicon32.png favicon64.png favicon.ico
