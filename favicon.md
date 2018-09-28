@@ -18,10 +18,14 @@
 * [imagemagick.org](http://www.imagemagick.org/script/binary-releases.php#windows)
 * Utilisation d'imagemagik : https://blog.fynydd.com/create-a-favicon-using-png-images/
 
-> Créer d'abord les png aux formats png (format carré), puis générer le favicon
 
-Dans une console windows (git bash ne fonctionne pas) :
+## Procédure
+
+1. Créer d'abord les png aux formats png (format carré), puis générer le favicon
+2. Les images doivent être copiées dans le dossier `ImageMagick`
+3. Dans une console windows (:warning: git bash ne fonctionne pas) :
 
 ```bat
 D:\ImageMagick-6.8.9-7>convert favicon16.png favicon32.png favicon64.png favicon.ico
 ```
+
