@@ -76,6 +76,7 @@ Lecteur                                       | Test
 * [Tooltip accessible Dialog](https://github.com/nico3333fr/jquery-accessible-dialog-tooltip-aria)
 * [Tooltip accessible Van11y](https://github.com/nico3333fr/van11y-accessible-simple-tooltip-aria)
 * [Modale accessible](http://humaan.com/modaal/)
+* [Présentation audit d'accessibilité](https://a42formations.gitlab.io/auditeur/#D1)
 
 ## Exemples de sites labellisés
 
