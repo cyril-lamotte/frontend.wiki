@@ -23,7 +23,7 @@
 
 ### Recommandations techniques
 
-- [[Images accessibles]]
+- [[Images]]
 - [[Skip-links]]
 
 
