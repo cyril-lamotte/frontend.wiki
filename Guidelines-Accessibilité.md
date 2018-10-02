@@ -77,6 +77,7 @@ Lecteur                                       | Test
 * [Tooltip accessible Van11y](https://github.com/nico3333fr/van11y-accessible-simple-tooltip-aria)
 * [Modale accessible](http://humaan.com/modaal/)
 * [Présentation audit d'accessibilité](https://a42formations.gitlab.io/auditeur/#D1)
+* [Ressources RGAA](https://gta2017.access42.net/2/ressources/)
 
 ## Exemples de sites labellisés
 
