@@ -14,6 +14,6 @@ function mytheme_form_alter(&$form, &$form_state, $form_id){
 
 ## Ajouter une zone HTML
 
-```html
+```php
 $form['some_text']['#markup'] = '<h2>Some text</h2>';
 ```
