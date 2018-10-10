@@ -1,5 +1,4 @@
-Selon le RGAA la légende d'une image devrait être codée de cette manière :
-
+Codage pour une légende accessible.
 
 ```html
 <figure role="group">
