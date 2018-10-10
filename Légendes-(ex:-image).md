@@ -1,4 +1,4 @@
-Selon le RGAA une légende d'une image devrait être codée de cette manière :
+Selon le RGAA la légende d'une image devrait être codée de cette manière :
 
 
 ```html
