@@ -1,3 +1,6 @@
+
+> Utiliser le moteur de recherche à droite pour retrouver une fiche :arrow_right: 
+
 ## Sommaire
 
 Domaine             | Pages
