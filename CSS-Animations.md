@@ -1,7 +1,10 @@
 
-## Déclencher des animations au scroll
 
-[[Animations CSS au scroll]]
+
+## Ressources
+
+- [[Bon usage des animations]]
+- [[Animations CSS au scroll]]
 
 
 ## Appel d'une animation
