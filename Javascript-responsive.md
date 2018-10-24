@@ -17,7 +17,35 @@ Le script applique le bon affichage et désactive le précédent.
 :warning: Les scripts doivent avoir une fonction "destroy" pour revenir à l'état initial. Il faut revenir à l'état "sans javascript" pour appliquer l'autre version.
 
 
+```js
 
+/**
+ * Execute functions based on the given mediaquerie.
+ *
+ * @param {Int} mediaquerie - Mediaquerie for matchMedia.
+ * @param {function} handleSmallScreens - A function, add behaviors for small
+ * screens and remove large screen behaviors.
+ * @param {function} handleLargeScreens - A function, add behaviors for large
+ * screens and remove small screen behaviors.
+ */
+root.rwdJS = function(mediaquerie, handleSmallScreens, handleLargeScreens) {
+
+  $(window).on('resize refresh.js', function() {
+
+    // Only enable collapsible filters on small screens.
+    if (window.matchMedia(mediaquerie).matches) {
+      handleSmallScreens();
+    } else {
+      handleLargeScreens();
+    }
+
+  }).trigger('refresh.js');
+
+};
+
+// Execution.
+root.rwdJS('(max-width: 767px)', app.enableFilters, app.disableFilters);
+```
 
 ## Performances
 
