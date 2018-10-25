@@ -21,11 +21,7 @@
   ```
 
 1. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
-
     Ou le générer avec `vagrant init BOX_URL`.
-
-
-> Voir [[Vagrant File]]
 
 
 ## Accès depuis un mobile/tablette
