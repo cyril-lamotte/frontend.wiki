@@ -3,6 +3,7 @@
 
 > Transformer temporairement le champ password en champ texte classique afin de dévoiler la saisie.
 
+[Voir cette function JavaScript](https://github.com/cyril-lamotte/unmask-password)
 
 
 ```html
