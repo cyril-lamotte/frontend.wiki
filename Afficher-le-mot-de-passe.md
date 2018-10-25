@@ -1,7 +1,8 @@
 
+:thumbsup: [Bonne pratique opquast N°91 - Les caractères saisis dans un champ de mot de passe peuvent être affichés en clair](https://checklists.opquast.com/fr/oqs-v3/criteria/les-caracteres-saisis-dans-un-champ-de-mot-de-passe-peuvent-etre-affiches-en-clair)
+
 > Transformer temporairement le champ password en champ texte classique afin de dévoiler la saisie.
 
-:thumbsup: [Bonne pratique opquast N°91 - Les caractères saisis dans un champ de mot de passe peuvent être affichés en clair](https://checklists.opquast.com/fr/oqs-v3/criteria/les-caracteres-saisis-dans-un-champ-de-mot-de-passe-peuvent-etre-affiches-en-clair)
 
 
 ```html
