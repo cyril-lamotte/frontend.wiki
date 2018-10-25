@@ -1,6 +1,6 @@
 ## Mise en place
 
-1. Installer [Vagrant](https://www.vagrantup.com/) 2.0.2 (Au 08/02/2018).
+### Installer [Vagrant](https://www.vagrantup.com/) 2.0.2 (Au 08/02/2018).
 
     >  :warning: La virtualisation au niveau du processeur doit être activée dans le BIOS.
 
@@ -9,19 +9,21 @@
 
     >  :warning: Nécessite powsershell
 
-1. Gérer les plugins
+### Gérer les plugins
 
-  ```bash
-  vagrant plugin list   # Lister les plugins installés
-  vagrant plugin update # Mettre à jour
-  
-  # Installer ces plugins de base :
-  vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
-  vagrant-vbguest
-  ```
+```bash
+vagrant plugin list   # Lister les plugins installés
+vagrant plugin update # Mettre à jour
 
-3. Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
-   Ou le générer avec `vagrant init BOX_URL`.
+# Installer ces plugins de base :
+vagrant plugin install vagrant-hostmanager vagrant-auto_network vagrant-winnfsd vagrant-cachier vagrant-hostsupdater 
+vagrant-vbguest
+```
+
+### Vagrant file
+
+Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
+Ou le générer avec `vagrant init BOX_URL`.
 
 
 ## Accès depuis un mobile/tablette
@@ -33,7 +35,7 @@ Ajouter cette ligne dans le vagrant file :
 dev.vm.network "forwarded_port", guest: 80, host: 8081
 ```
 
-> Accéder ensuite à X.X.X.X:8081
+> Accéder ensuite à votre ip + le port, exemple X.X.X.X:8081
 
 ## Commandes de base
 
