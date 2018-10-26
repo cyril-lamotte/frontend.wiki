@@ -98,6 +98,15 @@ console.log(drupalSettings.path.themeUrl);
 ```
 
 
+# Extends
+
+Parfois, le nom du template ne suffit pas (:question:), il faut utiliser : @nom_du_theme/path/file.html.twig
+
+```twig
+{% extends "@mmh/field/basics/field-basic.html.twig" %}
+```
+
+
 # Debug Twig
 
 > [[Configuration de Drupal 8 pour développer]]
