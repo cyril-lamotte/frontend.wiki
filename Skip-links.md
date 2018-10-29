@@ -18,7 +18,7 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 </nav>
 ```
 
-## Javascript
+## Javascript (vanilla)
 
 ```js
 /**
@@ -27,17 +27,17 @@ Ils permettent d'accéder rapidement à une zone de contenu et **évitent potent
 app.skipLinks = function() {
 
   var target_class = 'skip-links__target';
+  var $links = document.querySelectorAll('#skip-links a');
 
-  $('#skip-links a')
-  .on('focus', function() {
+  [].forEach.call($links, function(link) {
 
-    $(this.hash)
-      .addClass(target_class);
+    link.addEventListener('focus', function() {
+      document.querySelector(this.hash).classList.add(target_class);
+    });
 
-  }).on('blur', function() {
-
-    $(this.hash)
-      .removeClass(target_class);
+    link.addEventListener('blur', function() {
+      document.querySelector(this.hash).classList.remove(target_class);
+    });
 
   });
 
