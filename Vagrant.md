@@ -63,6 +63,6 @@ EnableSendfile Off
 vagrant package --output mynew.box
 ```
 
-## Bug rencontrés
+## Bugs rencontrés
 
 - Fichier manquant dans le plugin `vagrant-winnfsd-1.4.0`. FIX: Réinstaller le plugin
