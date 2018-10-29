@@ -21,3 +21,23 @@ el.classList.remove('bad');
 // Add Class
 el.classList.add('good');
 ```
+
+
+## Events
+
+```js
+var $links = document.querySelectorAll('#my-div a');
+
+[].forEach.call($links, function(link) {
+
+  link.addEventListener('focus', function() {
+    document.querySelector(this.hash).classList.add(target_class);
+  });
+
+  link.addEventListener('blur', function() {
+    document.querySelector(this.hash).classList.remove(target_class);
+  });
+
+});
+```
+
