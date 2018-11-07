@@ -1,5 +1,3 @@
-* [Definitive guide - Forms](http://themery.com/dgd7/advanced-theming/forms)
-
 ```php
 /**
  * Forms alter
