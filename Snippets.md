@@ -21,7 +21,7 @@
 - [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG) - mobile
 - [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - pagination
 - [Lexique](https://codepen.io/cyril-lamotte/pen/WZgoqv) - de A à Z
-- [Drupal admin tabs](https://codepen.io/cyril-lamotte/pen/WZgoqv) - Onglets admin drupal
+- [Drupal admin tabs](https://codepen.io/cyril-lamotte/pen/QJjPLE) - Onglets admin drupal
 
 ## Layout
 
