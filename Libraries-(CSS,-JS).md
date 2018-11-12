@@ -44,7 +44,7 @@ libraries-override:
       component:
         css/components/menu.css: false
 
-# Technique 2 :
+# Technique 3 :
 stylesheets-remove:
   - core/assets/vendor/jquery.ui/themes/base/theme.css
   - core/modules/system/css/components/align.module.css
