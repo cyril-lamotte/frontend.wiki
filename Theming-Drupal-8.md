@@ -30,6 +30,7 @@
 * [CKEditor](d8-ckeditor)
 * [Custom template](d8-custom-template)
 * [Chaine t()](d8-t)
+* [Générer du markup HTML](d8-markup-html)
 
 ## Ressources
 
