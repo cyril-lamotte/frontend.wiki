@@ -1,7 +1,7 @@
 ## Définir une _library_
 
 ```yml
-librairy-name:
+library-name:
   version: 1.x
   css:
     theme:
