@@ -33,13 +33,18 @@ function THEME_preprocess_HOOK(&$variables) {
 Dans `info.yml`
 
 ```yml
+# Technique 1 :
+libraries-override:
+  classy/base: false
+
+# Technique 2 :
 libraries-override:
   classy/base:
     css:
       component:
         css/components/menu.css: false
 
-# Technique 2 (approved) :
+# Technique 2 :
 stylesheets-remove:
   - core/assets/vendor/jquery.ui/themes/base/theme.css
   - core/modules/system/css/components/align.module.css
