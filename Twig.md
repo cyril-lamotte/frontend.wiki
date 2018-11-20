@@ -97,6 +97,12 @@ console.log(drupalSettings.path.themeUrl);
 {% if slider_img_url %}<div class="slider__image" style="background-image: url('{{ slider_img_url }}');"</div>{% endif %}>
 ```
 
+## Tester si un champ est présent
+
+```twig
+{% if content.field_name|render %}OK{% endif %}>
+```
+
 
 # Extends
 
