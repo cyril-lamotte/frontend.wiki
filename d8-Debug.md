@@ -14,7 +14,6 @@ print get_class($view); // Obtenir le nom de la classe de l'objet.
 $_kintSettings['maxLevels'] = 6;
 ```
 
-> Ajouter `exit;` juste après `kint($var);` pour visualiser les gros tableaux.
 
 ## Voir les erreurs
 
