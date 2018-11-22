@@ -21,23 +21,3 @@ var hash = location.hash = 'anchor';
 > L'ancre vide ne fonctionne pas sur iPad
 
 > [Plugin `Back to top`](https://github.com/cyril-lamotte/frontend/tree/master/boilerplate/plugins/custom/jquery.back-to-top)
-
-
-## Défilement vers une ancre avec ou sans header fixe
-
-```js
-/**
- * Scroll toward anchor with fixed header
- * targetID = "#anchor"
- */
-function scrollToTarget(targetId) {
-  var headerHeight = $('header').outerHeight();
-  var $target = $(targetId);
-
-  if( ! $target.length )
-    return;
-
-  var scrollDestination = $target.offset().top - headerHeight;
-  $('body, html').animate({ scrollTop: scrollDestination }, 500);
-}
-```
