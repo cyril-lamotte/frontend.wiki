@@ -36,32 +36,6 @@ $toc.find('a').on('click', function(event) {
 });
 ```
 
-## Voir aussi
-
-- [Ancres HTML](Ancres-HTML)
-
-
-## Custom scroll
-
-> Note: Attention, `-webkit-overflow-scrolling: touch;` sur un parent provoque l'annulation du style.
-
-```css
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background-color: #dadada;
-  border-radius: 0;
-}
-
-::-webkit-scrollbar-thumb {
-  color: #fff;
-  background-color: #aaa;
-  border-radius: 0;
-}
-```
-
 ## Défilement vers une ancre avec ou sans header fixe
 
 ```js
@@ -92,3 +66,29 @@ app.scrollToTarget = function(targetId, offset) {
 
 };
 ```
+
+## Custom scroll
+
+> Note: Attention, `-webkit-overflow-scrolling: touch;` sur un parent provoque l'annulation du style.
+
+```css
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #dadada;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb {
+  color: #fff;
+  background-color: #aaa;
+  border-radius: 0;
+}
+```
+
+## Voir aussi
+
+- [Ancres HTML](Ancres-HTML)
+
