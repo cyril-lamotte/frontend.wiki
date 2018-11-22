@@ -61,3 +61,34 @@ $toc.find('a').on('click', function(event) {
   border-radius: 0;
 }
 ```
+
+## Défilement vers une ancre avec ou sans header fixe
+
+```js
+/**
+ * Scroll toward anchor with fixed header.
+ *
+ * @param {String} targetID - Id of the target
+ * @param {Int|jQuery Object} offset - jQuery Object or int
+ */
+app.scrollToTarget = function(targetId, offset) {
+
+  var $target = $(targetId);
+  if (!$target.length) {
+    return false;
+  }
+
+  var scrollDestination = $target.offset().top;
+
+  if (typeof(offset) == 'number') {
+    scrollDestination -= offset;
+  } else if (offset !== undefined && offset.length) {
+    // Manage fixed header height.
+    var headerHeight = offset.outerHeight();
+    scrollDestination -= headerHeight;
+  }
+
+  $('body, html').animate({scrollTop: scrollDestination}, 150);
+
+};
+```
