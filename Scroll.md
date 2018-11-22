@@ -8,7 +8,7 @@ html {
 }
 ```
 
-## ffet naturel de défilement (avec inertie)
+## Effet naturel de défilement (avec inertie)
 
 Plugin custom scroller : http://manos.malihu.gr/jquery-custom-content-scroller/
 
