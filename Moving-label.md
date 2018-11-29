@@ -12,7 +12,7 @@
   line-height: 1.2;
   top: 7px;
   left: 5px;
-  @include transition(all 300ms);
+  transition: all 150ms;
 }
 
 .moving-label-focus {
