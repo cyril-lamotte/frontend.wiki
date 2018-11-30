@@ -23,6 +23,7 @@ Conserver le ratio d'une `iframe` ou d'un `object` en responsive design.
     width: 100%;
     height: 100%;
   }
+
 }
 ```
 
@@ -52,5 +53,5 @@ app.ratioWrap = function($el) {
 ```
 
 ```js
-app.ratioWrap( $('iframe') );
+app.ratioWrap($('iframe'));
 ```
