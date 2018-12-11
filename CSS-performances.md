@@ -23,5 +23,7 @@ Décomposer les CSS selon les tailles d'écran permet de les dé-prioriser.
 <script>Console.log(I will not run until slow-loading-stylesheet.css is downloaded.)</script>
 ```
 
+> Note : il ne faut pas que le script dépende de CSS, car il n'est pas encore chargé.
+
 > Source : [csswizardry.com](https://csswizardry.com/2018/11/css-and-network-performance/)
 
