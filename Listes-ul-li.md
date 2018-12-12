@@ -42,4 +42,4 @@ L'apport pour l'utilisateur c'est zéro, y compris si le type était supporté. 
 JPV
 ```
 
-> Source : Jean-Pierre Vilain
+> Source : Jean-Pierre Vilain sur la liste GTA
