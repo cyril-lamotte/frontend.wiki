@@ -15,3 +15,9 @@
 Si la réponse est "parce qu'il y a un bug dans tel ou tel navigateur", "parce que l'utilisateur ne connait pas cette fonctionnalité", "parce que telle ou telle fonctionnalité est complexe à déclencher" appuyez vous sur les critères du RGAA : si ça n'est pas demandé par le RGAA c'est que ça n'est pas obligatoire, si ce n'est pas obligatoire ça ne peut pas être une NC.
 
 > Source : Jean-Pierre Villain sur la liste GTA
+
+## Dérogation
+
+> Possibilité d'ajouter une dérogation pour aménagement déraisonnable. (Source : JPV, liste GTA)
+
+Il faut alors l'indiquer dans la page accessibilité du site.
