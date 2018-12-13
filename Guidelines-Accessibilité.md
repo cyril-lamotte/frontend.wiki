@@ -1,10 +1,11 @@
+
+> Voir [[RGAA]]
+
 ## Référentiels
 
 * [RGAA v3 2017](http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html)
 * [Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile)
 * [ARIA Design patterns](https://www.w3.org/TR/wai-aria-practices/#aria_ex)
-
-> **Dérogation :** Possibilité d'ajouter une dérogation pour aménagement déraisonnable. (Source : JPV, liste GTA)
 
 ## Points globaux
 
