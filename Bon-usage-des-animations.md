@@ -3,7 +3,7 @@
 
 La durée de l'animation doit être suffisante pour que l'utilisateur remarque le changement mais assez rapide pour ne pas provoquer d'attente.
 
-> Entre 150 et 500ms sont des durée optimales pour les animations d'interface.
+> Entre 150 et 500ms sont des durées optimales pour les animations d'interface.
 
 ![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/animations/fast-animation.gif)
 
