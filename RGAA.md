@@ -4,6 +4,30 @@
 - [:iphone: Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile) (en cours d'élaboration)
 - [ARIA Design patterns](https://www.w3.org/TR/wai-aria-practices/#aria_ex)
 
+
+## Outils pour tester l'accessibilité
+
+* [Support des attributs ARIA par les lecteurs d'écran](http://blog.atalan.fr/support-des-attributs-aria-par-les-lecteurs-decran/)
+* [Contrast Analyser](http://www.paciellogroup.com/resources/contrastAnalyser)
+* Extensions Firefox
+  - [HTML validator](https://addons.mozilla.org/fr/firefox/addon/html-validator/)
+  - [Wave toolbar](http://wave.webaim.org/toolbar/)
+  - [Web developer](https://addons.mozilla.org/fr/firefox/addon/web-developer/)
+* Extension Internet Explorer
+  - [Web Accessibility Toolbar](http://www.paciellogroup.com/resources/wat/ie)
+
+
+### Lecteurs d'écrans
+
+Lecteur                                       | Test
+----------------------------------------------|---------------------------------
+[NVDA](http://www.nvda-fr.org/download.php)   | Dernière version + Firefox
+[Jaws](http://www.freedomscientific.com/downloads/demo/FS-demo-downloads.asp) | Version n-1 + IE9
+[Voix 'Virginie'](http://dl.free.fr/getfile.pl?file=/MSqbyVaB/3-RSSolo4FrenchVirginie.exe) | Voix plus agréable
+
+> [Base de référence](http://references.modernisation.gouv.fr/rgaa-accessibilite/base-de-reference.html)
+
+
 ## Refuser une non-conformité lors d'un audit
 
 > Exiger de l'auditeur qu'il apporte la preuve que, faute d'utiliser des DL, des utilisateurs seraient dans l'incapacité de comprendre le récapitulatif.
@@ -23,3 +47,13 @@
 > Possibilité d'ajouter une dérogation pour aménagement déraisonnable. (Source : JPV, liste GTA)
 
 Il faut alors l'indiquer dans la page accessibilité du site.
+
+
+## Exemples de sites labellisés
+
+* [service-public.fr](https://www.service-public.fr/)
+
+## Entreprises
+
+* [Temesis](http://temesis.com/) - Pilote le RGAA
+* [Access42](http://access42.net/) - A piloté l'écriture du référentiel Accessiweb
