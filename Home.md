@@ -1,5 +1,5 @@
 
-> Utiliser le moteur de recherche pour retrouver une fiche rapidement :arrow_right: 
+> Privilégier le moteur de recherche pour retrouver une fiche rapidement :arrow_right: 
 
 ## Sommaire
 
