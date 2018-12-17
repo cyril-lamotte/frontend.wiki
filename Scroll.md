@@ -2,6 +2,8 @@
 
 Fonctionne sur les ancres.
 
+> Cela génère une temporisation au clic, et j'ai rencontré des anomalie sur mobile (12/2018), je déconseille.
+
 ```css
 html {
   scroll-behavior: smooth;
