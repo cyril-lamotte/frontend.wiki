@@ -1,9 +1,7 @@
 ## Vidéo
 
 * [mediaelement](https://github.com/mediaelement/mediaelement)
-
-* [:wheelchair: MFPvideoPlayer](http://access42.net/MFP-lecteur-video-accessible.html?lang=fr) ou [sources sur Github](https://github.com/access42/MFPvideoPlayer)
-
+* [:wheelchair: MFPvideoPlayer Github](https://github.com/mfpaccessibilite/MFP_AccessPlayer)
 
 ## Audio
 
