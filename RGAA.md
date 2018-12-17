@@ -1,6 +1,8 @@
 
 - [Liste des critères](http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html)
 - [Guide de l'auditeur](https://disic.github.io/guide-auditeur/)
+- [:iphone: Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile) (en cours d'élaboration)
+- [ARIA Design patterns](https://www.w3.org/TR/wai-aria-practices/#aria_ex)
 
 ## Refuser une non-conformité lors d'un audit
 
