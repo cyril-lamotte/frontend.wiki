@@ -19,8 +19,6 @@ Autre         | [[Commandes Linux]], [Workflow](#workflow), [Ergonomie](#ergonom
 
 ## HTML
 
-> :wheelchair: [[Guidelines Accessibilité]]
-
 Domaine              | Documentations
 ---------------------|-------------------------------------------------------------------------
 Docs                 | [[favicon]], [[iframe]], [[Templating email]], [[ARIA]], [[SVG]]
