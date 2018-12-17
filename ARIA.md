@@ -2,6 +2,16 @@
 
 - https://tink.uk/using-the-aria-current-attribute/
 
+## Zone de page
+
+* La zone d'en-tête de la page possède un rôle ARIA `banner`
+* Le menu de navigation principal possède un rôle ARIA `navigation`
+* La zone de contenu principal possède un rôle ARIA `main`
+* La zone de pied de page possède un rôle ARIA `contentinfo`
+* Le moteur de recherche sur le site possède un rôle ARIA `search`
+* [Danger! ARIA tabs](http://simplyaccessible.com/article/danger-aria-tabs/)
+
+
 ## Simuler un titre `<hx>`
 
 ```html
