@@ -2,7 +2,7 @@
 
 - https://tink.uk/using-the-aria-current-attribute/
 
-## Zone de page
+## Zones de page
 
 * La zone d'en-tête de la page possède un rôle ARIA `banner`
 * Le menu de navigation principal possède un rôle ARIA `navigation`
