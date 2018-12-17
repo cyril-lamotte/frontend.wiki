@@ -1,6 +1,7 @@
 * Editeurs
   * [WinMerge](http://winmerge.org/?lang=fr)
   * [Sublime Text](http://www.sublimetext.com)
+  * [VS Code](https://code.visualstudio.com/)
 
 * Test
   * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
@@ -9,7 +10,6 @@
   * [FileZilla](https://filezilla-project.org/download.php?type=client)
   * [TortoiseSVN](http://tortoisesvn.net/downloads.html)
   * [Clover](http://ejie.me/) &mdash; _Onglet avec l'explorateur windows_
-  * [SVNCleaner](https://code.google.com/p/svn-cleaner/)
   * [Github](http://windows.github.com)
 
 * Image
