@@ -7,20 +7,6 @@
 * [Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile)
 * [ARIA Design patterns](https://www.w3.org/TR/wai-aria-practices/#aria_ex)
 
-## Points globaux
-
-* La zone d'en-tête de la page possède un rôle ARIA `banner`
-* Le menu de navigation principal possède un rôle ARIA `navigation`
-* La zone de contenu principal possède un rôle ARIA `main`
-* La zone de pied de page possède un rôle ARIA `contentinfo`
-* Le moteur de recherche sur le site possède un rôle ARIA `search`
-* [Danger! ARIA tabs](http://simplyaccessible.com/article/danger-aria-tabs/)
-
-
-### Recommandations par type de page
-
-* [Résultat de recherche](A11y-Résultat-de-recherche)
-* [[Page-type Accessibilité]] (Contenu)
 
 ### Recommandations techniques
 
