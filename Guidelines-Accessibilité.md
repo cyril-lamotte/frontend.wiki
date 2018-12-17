@@ -1,25 +1,6 @@
 
 > Voir [[RGAA]]
 
-## Référentiels
-
-* [RGAA v3 2017](http://references.modernisation.gouv.fr/rgaa-accessibilite/criteres.html)
-* [Référentiel mobile](https://github.com/DISIC/referentiel-mobile-tactile)
-* [ARIA Design patterns](https://www.w3.org/TR/wai-aria-practices/#aria_ex)
-
-
-### Recommandations techniques
-
-- [[Images]]
-- [[Skip-links]]
-
-
-## Player vidéo
-
-* [Paypal](https://github.com/paypal/accessible-html5-video-player) (pas d'audio description)
-* [MFPvideoPlayer](http://access42.net/MFP-lecteur-video-accessible.html?lang=fr) ou [sources sur Github](https://github.com/access42/MFPvideoPlayer)
-
-
 ## Changement de contexte
 
 > Ressource : http://references.modernisation.gouv.fr/rgaa-accessibilite/glossaire.html#changement-de-contexte
