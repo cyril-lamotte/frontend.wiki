@@ -8,6 +8,7 @@ ng serve --open
 
 ## Ressources
 
+* [[TypeScript]]
 * [Primeng](https://www.primefaces.org/primeng/#/) Collection de composants UI
 
 
