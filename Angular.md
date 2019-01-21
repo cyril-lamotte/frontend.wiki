@@ -18,11 +18,6 @@ ng serve --open
 <button type="button" [ngClass]="{'active': burgerOpen }" (click)="burgerOpen = !burgerOpen"></button>
 ```
 
-```ts
-// Variable à déclarer.
-public burgerOpen: boolean = false;
-```
-
 ## Masquer une zone
 
 ```html
