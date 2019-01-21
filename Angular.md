@@ -1,3 +1,11 @@
+## Initialiser et lancer un projet
+
+```
+ng new <my-app>
+cd my-app
+ng serve --open
+```
+
 ## Ressources
 
 * [Primeng](https://www.primefaces.org/primeng/#/) Collection de composants UI
