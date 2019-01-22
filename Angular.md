@@ -12,6 +12,28 @@ ng serve --open
 * [Primeng](https://www.primefaces.org/primeng/#/) Collection de composants UI
 
 
+## Insérer du CSS/SCSS
+
+> Modifier les extensions en `.scss` pour utiliser SASS.
+
+Dans `angular.json`
+
+```json
+            "styles": [
+              "src/scss/common.scss"
+            ],
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "src/scss",
+                "src/scss/abstract/base",
+                "src/scss/abstract/base/content"
+              ]
+            },
+```
+
+> `stylePreprocessorOptions['includePaths']` permet d'inclure des partials SASS sans spécifier le chemin complet.
+
+
 ## Toggle class
 
 ```html
