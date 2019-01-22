@@ -1,7 +1,7 @@
 ## Initialiser et lancer un projet
 
 ```
-ng new <my-app>
+ng new <my-app> --style scss
 cd <my-app>
 ng serve --open
 ```
