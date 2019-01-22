@@ -12,3 +12,5 @@ ng serve --open
 ng generate component Items
 ng generate component Items/List // Sous-composant
 ```
+
+> Ajouter `--spec false` pour ne pas générer les fichiers .spec.ts
