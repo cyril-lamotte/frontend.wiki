@@ -9,6 +9,6 @@ ng serve --open
 ## Générer un composant
 
 ```
-ng generate component Item
-ng generate component Item/List // Sous-composant
+ng generate component Items
+ng generate component Items/List // Sous-composant
 ```
