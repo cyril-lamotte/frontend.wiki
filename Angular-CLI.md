@@ -14,3 +14,5 @@ ng generate component Items/List --skip-tests // Sous-composant
 ```
 
 > Ajouter `--skip-tests` pour ne pas générer les fichiers .spec.ts
+
+Pour afficher un composant, utiliser la balise relative au `selector` (ex: `<app-lost-password></app-lost-password>`)
