@@ -9,8 +9,8 @@ ng serve --open
 ## Générer un composant
 
 ```
-ng generate component Items
-ng generate component Items/List // Sous-composant
+ng generate component Items --skip-tests
+ng generate component Items/List --skip-tests // Sous-composant
 ```
 
-> Ajouter `skipTests` pour ne pas générer les fichiers .spec.ts
+> Ajouter `--skip-tests` pour ne pas générer les fichiers .spec.ts
