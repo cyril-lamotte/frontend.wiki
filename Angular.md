@@ -33,11 +33,6 @@ Dans `angular.json`
 <button type="button" [ngClass]="{'active': burgerOpen }" (click)="burgerOpen = !burgerOpen"></button>
 ```
 
-## Masquer une zone
-
-```html
-<div *ngIf="edit"></div>
-```
 
 ```ts
 public edit = false;
