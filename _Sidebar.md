@@ -12,6 +12,7 @@
 - [[Angular CLI]]
 - [[Angular templates]]
 - [[Angular Config]]
+- [[Angular Routes]]
 
 
 ## Autres
