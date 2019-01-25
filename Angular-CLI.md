@@ -8,7 +8,7 @@ ng serve --open
 
 ## Générer un composant / module / service
 
-```
+```bash
 ng generate component Items --skip-tests
 ng generate component Items/List --skip-tests # Sous-composant.
 ng generate module questions --skip-tests
