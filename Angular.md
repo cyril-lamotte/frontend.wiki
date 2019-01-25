@@ -1,7 +1,9 @@
 ## Ressources
 
 * [[TypeScript]]
+* [Angular API](https://angular.io/api)
 * [Angular Materials](https://material.angular.io/components/categories)
+* [RXjs](https://angular.io/guide/rx-library)
 * [Primeng](https://www.primefaces.org/primeng/#/) Collection de composants UI
 
 
