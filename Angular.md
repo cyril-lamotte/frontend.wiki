@@ -32,8 +32,3 @@ Dans `angular.json`
 ```html
 <button type="button" [ngClass]="{'active': burgerOpen }" (click)="burgerOpen = !burgerOpen"></button>
 ```
-
-
-```ts
-public edit = false;
-```
