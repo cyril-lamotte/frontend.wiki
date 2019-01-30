@@ -1,3 +1,13 @@
+## Définir le chemin des CSS
+
+`angular.json`
+
+```json
+"styles": [
+  "src/assets/scss/styles.scss"
+],
+```
+
 ## Créer des alias
 
 > Dans `tsconfig.json`, créer des alias pour simplifier l'import des composants.
