@@ -15,5 +15,6 @@ L'impression des pages contenus est optimisé pour une **meilleur lisibilité su
 .logo {
   background-color: #000;
   -webkit-print-color-adjust: exact;
+  color-adjust: exact;
 }
 ```
