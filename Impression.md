@@ -9,7 +9,7 @@ L'impression des pages contenus est optimisé pour une **meilleur lisibilité su
 
 ## Forcer l'impression des backgrounds
 
-> Webkit uniquement.
+> Webkit / Firefox uniquement.
 
 ```css
 .logo {
