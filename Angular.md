@@ -3,6 +3,7 @@
 * [[TypeScript]]
 * [Angular API](https://angular.io/api)
 * [Angular Materials](https://material.angular.io/components/categories)
+* [Http Client tutorial](https://www.youtube.com/watch?v=_05v0mrNLh0)
 * [RXjs](https://angular.io/guide/rx-library)
 * [Primeng](https://www.primefaces.org/primeng/#/) Collection de composants UI
 
