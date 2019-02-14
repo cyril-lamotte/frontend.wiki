@@ -1,4 +1,18 @@
 
+## Route actuelle
+
+```ts
+this.router.url !== '/login'
+```
+
+## Template, rendre actif le lien courant
+
+```html
+<a routerLink="/list" routerLinkActive="active">List</a>
+```
+
+## Créer les routes
+
 ```ts
 import { RouterModule, Routes } from '@angular/router';
 ```
@@ -34,8 +48,3 @@ const appRoutes: Routes = [
 })
 ```
 
-## Template, rendre actif le lien courant
-
-```html
-<a routerLink="/list" routerLinkActive="active">List</a>
-```
