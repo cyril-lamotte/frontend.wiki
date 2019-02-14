@@ -12,12 +12,15 @@
 > Avec [Imagemagick](http://www.imagemagick.org), on peut générer le fichier ico à partir des fichier png. 
 
 * [Favicon cheat-sheet](https://github.com/audreyr/favicon-cheat-sheet)
+* [realfavicongenerator](https://realfavicongenerator.net/)
+
 
 ## Générer un fichier `ico` à partir de `.png` de plusieurs formats
 
 * [imagemagick.org](http://www.imagemagick.org/script/binary-releases.php#windows)
 * Utilisation d'imagemagik : https://blog.fynydd.com/create-a-favicon-using-png-images/
 
+ou 
 
 ## Procédure
 
