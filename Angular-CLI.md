@@ -1,10 +1,12 @@
 ## Initialiser et lancer un projet
 
 ```
-ng new <my-app> --style scss
+ng new <my-app> --style scss --skipTest
 cd <my-app>
 ng serve --open
 ```
+
+
 
 ## Générer un composant / module / service
 
