@@ -1,7 +1,7 @@
 ## Initialiser et lancer un projet
 
 ```
-ng new <my-app> --style scss --skipTest
+ng new <my-app> --style scss --skip-tests
 cd <my-app>
 ng serve --open
 ```
