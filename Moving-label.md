@@ -1,3 +1,5 @@
+Change la position du label au focus du champ ou s'il le champ est complété.
+
 ## HTML
 
 ```html
