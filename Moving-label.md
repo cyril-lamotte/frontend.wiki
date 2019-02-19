@@ -1,7 +1,16 @@
+## HTML
+
+```html
+<div class="field-wrapper">
+  <label class="moving-label">Nom</label>
+  <input type="text" [...]>
+</div>
+```
+
 ## CSS
 
 ```css
-.form-row {
+.field-wrapper {
   position: relative;
 }
 
@@ -15,7 +24,7 @@
   transition: all 150ms;
 }
 
-.moving-label-focus {
+.moving-label--focus {
   background: #fff;
   top: -7px;
 }
@@ -24,10 +33,9 @@
 ## JavaScript
 
 ```js
-/* -----------------------------------------------------------------------------
-   Moving label   
------------------------------------------------------------------------------ */
-
+/**
+ * Change label position when the field has focus / is not empty.
+ */
 $.fn.movingLabel = function() {
 
   $(this).each(function(i, el) {
@@ -42,11 +50,11 @@ $.fn.movingLabel = function() {
 
     // Focus on input
     $input.focus(function (event) {
-      $label.addClass('moving-label-focus');
+      $label.addClass('moving-label--focus');
     }).blur(function (event) {
 
       if( ! $input.val() ) {
-        $label.removeClass('moving-label-focus');
+        $label.removeClass('moving-label--focus');
       }
 
     });
@@ -56,10 +64,8 @@ $.fn.movingLabel = function() {
   return $(this);
 
 };
-```
 
-```js
-$(document).ready(function() {
-  $('label.moving-label').movingLabel();
-});
+
+// Call.
+$('label.moving-label').movingLabel();
 ```
