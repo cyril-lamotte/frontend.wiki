@@ -3,6 +3,8 @@ Une page d'aide à destination des utilisateurs, rédigée dans un langage non t
 
 > http://references.modernisation.gouv.fr/rgaa/guide-accompagnement-RGAA.html voir 2.7.6.
 
+> Voir https://www.w3.org/WAI/planning/statements/complete-example/
+
 Contenu :
 
 ********
