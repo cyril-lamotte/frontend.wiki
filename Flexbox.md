@@ -43,3 +43,8 @@
   }
 }
 ```
+
+
+## IE11
+
+IE11 ne gère pas correctement `flex-grow: 1` ET `flex-basis: auto`.
