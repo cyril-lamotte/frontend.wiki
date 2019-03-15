@@ -1,4 +1,11 @@
 
+## Afficher une image depuis un twig
+
+```twig
+<img src="{{ directory }}/assets/img/image.svg" [...] />
+```
+
+
 ## Récupérer l'url d'une image stylée
 
 ```php
