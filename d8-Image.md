@@ -2,7 +2,7 @@
 ## Afficher une image depuis un twig
 
 ```twig
-<img src="{{ directory }}/assets/img/image.svg" [...] />
+<img src="{{ base_path ~ directory }}/assets/img/image.svg" [...] />
 ```
 
 
