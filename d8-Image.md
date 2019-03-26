@@ -1,8 +1,22 @@
 
 ## Afficher une image depuis un twig
 
+```php
+/**
+ * Implements hook_preprocess().
+ */
+function mytheme_preprocess(&$variables) {
+
+  // Pass the active theme path to the theme.
+  // {{ theme_path }} is accessible in twigs.
+  $theme_name = \Drupal::theme()->getActiveTheme()->getName();
+  $variables['theme_path'] = base_path() . drupal_get_path('theme', $theme_name);
+
+}
+```
+
 ```twig
-<img src="{{ base_path ~ directory }}/assets/img/image.svg" [...] />
+<img src="{{ theme_path }}/assets/img/image.svg" [...] />
 ```
 
 
