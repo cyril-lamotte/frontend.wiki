@@ -55,7 +55,7 @@ $variables['page']['foo'] = 'bar';
 ## Afficher le résumé d'un node
 
 ```twig
-content.body['#object'].body.summary
+{{ content.body['#object'].body.summary }}
 ```
 
 ## Traduction
