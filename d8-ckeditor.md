@@ -6,5 +6,5 @@
 ```yml
 # theme.info.yml
 ckeditor_stylesheets:
-  - assets/css/editor-custom.css
+  - assets/css/editor.css
 ```
