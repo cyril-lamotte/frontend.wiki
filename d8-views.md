@@ -1,6 +1,8 @@
 ## Preprocess fields
 
 ```php
+use Drupal\Component\Utility\Html;
+
 function YOURTHEME_preprocess_views_view_fields(&$variables) {
   
   // Shortcuts.
