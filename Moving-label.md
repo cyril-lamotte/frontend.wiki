@@ -35,39 +35,49 @@ Change la position du label au focus du champ ou s'il le champ est complété.
 ## JavaScript
 
 ```js
-/**
- * Change label position when the field has focus / is not empty.
- */
-$.fn.movingLabel = function() {
+(function($) {
 
-  $(this).each(function(i, el) {
+  $.movingLabel = function(element, options) {
 
-    var $label = $(this);
+    var plugin = this,
+        $label = $(element);
     var $input = $label.next();
 
-    // Move focus on load if the field isn't empty
-    if( $input.val() ) {
+
+    // Move focus on load if the field isn't empty.
+    if ($input.val()) {
       $label.addClass('moving-label-focus');
     }
 
-    // Focus on input
+    // Focus on input.
     $input.focus(function (event) {
-      $label.addClass('moving-label--focus');
+      $label.addClass('moving-label-focus');
     }).blur(function (event) {
 
-      if( ! $input.val() ) {
-        $label.removeClass('moving-label--focus');
+      if (!$input.val()) {
+        $label.removeClass('moving-label-focus');
       }
 
     });
 
-  });
+  };
 
-  return $(this);
+  $.fn.movingLabel = function(options) {
 
-};
+    return this.each(function() {
 
+      if (undefined === $(this).data('movingLabel')) {
+        var plugin = new $.movingLabel(this, options);
+        $(this).data('movingLabel', plugin);
+      }
 
+    });
+
+  };
+
+})(jQuery);
+
+```js
 // Call.
 $('label.moving-label').movingLabel();
 ```
