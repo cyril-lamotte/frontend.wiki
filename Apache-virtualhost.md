@@ -3,6 +3,7 @@
 ```bash
 sudo httpd -k restart
 sudo service httpd restart
+sudo systemctl restart httpd
 sudo systemctl enable httpd  # Lancer automatiquement apache
 ```
 
