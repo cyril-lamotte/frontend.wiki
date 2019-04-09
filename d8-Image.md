@@ -23,6 +23,9 @@ function mytheme_preprocess(&$variables) {
 ## Récupérer l'url d'une image stylée
 
 ```php
+use Drupal\file\Entity\File;
+use Drupal\image\Entity\ImageStyle;
+
 // Get image styled URL.
 $image = \Drupal\file\Entity\File::load($elu->field_image->target_id);
 $file_uri = $image->getFileUri();
