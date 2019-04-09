@@ -28,3 +28,27 @@ function _get_media_url_from_id($media_id) {
   return $file_url;
 }
 ```
+
+
+```
+/**
+ * Get media URL from its id.
+ * @param $media_id - Media id
+ *
+ * @return bool|string - false | Media URL
+ */
+function _get_media_url_from_id($media_id) {
+
+  if (!$media_id) {
+    return false;
+  }
+
+  $file = Drupal\file\Entity\File::load($media_id);
+  if (!empty($file)) {
+    $file_uri = $file->getFileUri();
+    $file_url = file_create_url($file_uri);
+  }
+
+  return $file_url;
+}
+```
