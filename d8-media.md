@@ -30,7 +30,7 @@ function _get_media_url_from_id($media_id) {
 ```
 
 
-```
+```php
 /**
  * Get media URL from its id.
  * @param $media_id - Media id
