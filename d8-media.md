@@ -1,6 +1,8 @@
 
 ## Récupérer l'URL d'un media
 
+
+
 ```php
 /**
  * Get media URL from its id.
@@ -29,6 +31,8 @@ function _get_media_url_from_id($media_id) {
 }
 ```
 
+
+On connait l'id du media (`$media_id = $node->field_panoramic->getValue()[0]['target_id'];`)
 
 ```php
 /**
