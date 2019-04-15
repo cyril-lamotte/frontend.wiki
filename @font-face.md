@@ -48,6 +48,7 @@ font-family: 'Times New Roman', Times, Georgia, serif;
 
 * [web-font-generator](https://www.web-font-generator.com)
 * [woff to woff2](https://everythingfonts.com/woff-to-woff2)
+* [fontsquirrel](https://www.fontsquirrel.com/tools/webfont-generator)
 
 ## Générer une police d'icones
 
