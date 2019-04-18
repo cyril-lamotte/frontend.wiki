@@ -26,6 +26,7 @@
 * [Views](d8-views)
 * [Media](d8-media)
 * [Menu](d8-menu)
+* [Paragraph](d8-paragraph)
 * [Global](d8-global)
 * [CKEditor](d8-ckeditor)
 * [Custom template](d8-custom-template)
