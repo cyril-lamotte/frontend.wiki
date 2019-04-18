@@ -1,4 +1,6 @@
 
+http://kenwheeler.github.io/slick/
+
 ## Slick & flex
 
 Si le slider est enfant d'un élément flex, il peut s'agrandir anormalement.
