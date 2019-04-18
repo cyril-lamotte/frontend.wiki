@@ -1,3 +1,10 @@
+## 
+
+```php
+// Get view'stitle.
+$variables['title'] = $view->getTitle();
+```
+
 ## Preprocess fields
 
 ```php
