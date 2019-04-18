@@ -28,4 +28,6 @@ drush upwd [login] --password=[password]
 # Importer une configuration
 drush cim --source=/path/to/support/config/staging/
 
+# Exporter la configuration
+drush cex -y
 ```
