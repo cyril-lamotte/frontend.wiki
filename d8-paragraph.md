@@ -16,6 +16,9 @@ function mytheme_preprocess_paragraph(&$variables) {
     $variables['style'] = 'style-' . Html::getClass($style);
   }
 
+  // Get current node id.
+  $nid = $paragraph->parent_id->value;
+
 }
 
 ```
