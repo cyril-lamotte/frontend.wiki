@@ -7,6 +7,13 @@
 {{ link(link_text, item.url, item.attributes.setAttribute('title', 'Suivez-nous sur ' ~ item.title)) }}
 ```
 
+## Récupérer le title (champ description)
+
+```twig
+{{ item.original_link.getDescription() }}
+```
+
 ## Retirer le lien
 
 Dans le champ de l'URL insérer `route:<nolink>`.
+
