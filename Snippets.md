@@ -17,7 +17,6 @@
 
 ## Navigation
 
-- [Breadcrumb](https://codepen.io/cyril-lamotte/pen/GMXNrB) - ariane
 - [Burger](https://codepen.io/cyril-lamotte/pen/GMXZqG) - mobile
 - [Pager](https://codepen.io/cyril-lamotte/pen/aBrzi) - pagination
 - [Lexique](https://codepen.io/cyril-lamotte/pen/WZgoqv) - de A à Z
