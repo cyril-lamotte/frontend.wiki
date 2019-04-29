@@ -1,5 +1,7 @@
 > Sources : [Github](https://github.com/jackmoore/colorbox) ( [Script](https://raw.github.com/jackmoore/colorbox/master/jquery.colorbox-min.js) / [Feuille de style](https://raw.github.com/jackmoore/colorbox/master/example3/colorbox.css) )
 
+> [Clean CSS 1.6.4](https://codepen.io/cyril-lamotte/pen/xeerVw)
+
 > Options : www.jacklmoore.com/colorbox
 
 ## Installation
