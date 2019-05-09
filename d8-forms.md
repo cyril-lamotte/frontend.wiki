@@ -22,7 +22,7 @@ Les champs sont accessibles via `element`.
 ## Checkbox render array
 
 ```php
-$form['secondary']['checkbox_name'] = array(
+$form['checkbox_name'] = array(
   '#type' => 'checkbox',
   '#title' => 'Label',
 );
