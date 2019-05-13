@@ -26,9 +26,12 @@ $(this).slick({
 
 ## Hauteur égale de chaque slide.
 
-```js
-$(this).slick()
-  .on('setPosition', function (event, slick) {
-    slick.$slides.css('height', slick.$slideTrack.height() + 'px');
-  });
+```scss
+.slick-track {
+  display: flex !important;
+}
+
+.slick-slide {
+  height: 100%; // Supprimer cette ligne dans le CSS de slick.
+}
 ```
