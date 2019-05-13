@@ -1,4 +1,4 @@
-
+```js
 /**
  * Determine if the specified DOM object is in the viewport.
  *
