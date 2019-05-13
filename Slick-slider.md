@@ -23,3 +23,12 @@ $(this).slick({
   dots: true
 });
 ```
+
+## Hauteur égale de chaque slide.
+
+```js
+$(this).slick()
+  .on('setPosition', function (event, slick) {
+    slick.$slides.css('height', slick.$slideTrack.height() + 'px');
+  });
+```
