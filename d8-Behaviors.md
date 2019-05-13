@@ -3,10 +3,7 @@
 ```js
 (function ($, Drupal) {
 
-  /**
-   * Enable nursery scripts.
-   */
-  Drupal.behaviors.nursery = {
+  Drupal.behaviors.behavior_name = {
     attach: function (context, settings) {
       // Code.
     },
