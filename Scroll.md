@@ -73,7 +73,7 @@ app.scrollToTarget = function(targetId, offset) {
 
 > Note: Attention, `-webkit-overflow-scrolling: touch;` sur un parent provoque l'annulation du style.
 
-```css
+```scss
 // Standard (Firefox)
 div {
   overflow: auto;
@@ -82,7 +82,7 @@ div {
 }
 ```
 
-```css
+```scss
 ::-webkit-scrollbar {
   width: 10px;
 }
@@ -96,6 +96,19 @@ div {
   color: #fff;
   background-color: #aaa;
   border-radius: 0;
+}
+```
+
+```scss
+div {
+  // IE.
+  scrollbar-face-color: $brand;
+  scrollbar-arrow-color: $brand;
+  scrollbar-track-color: $light-bg;
+  scrollbar-shadow-color: $brand;
+  scrollbar-highlight-color: $brand;
+  scrollbar-3dlight-color: #808080;
+  scrollbar-darkshadow-Color: #202020;
 }
 ```
 
