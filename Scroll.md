@@ -74,6 +74,12 @@ app.scrollToTarget = function(targetId, offset) {
 > Note: Attention, `-webkit-overflow-scrolling: touch;` sur un parent provoque l'annulation du style.
 
 ```css
+// Standard (Firefox)
+scrollbar-color: #f00 #00f;
+scrollbar-width: thin;
+```
+
+```css
 ::-webkit-scrollbar {
   width: 10px;
 }
