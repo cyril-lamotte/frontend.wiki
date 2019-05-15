@@ -75,8 +75,11 @@ app.scrollToTarget = function(targetId, offset) {
 
 ```css
 // Standard (Firefox)
-scrollbar-color: #f00 #00f;
-scrollbar-width: thin;
+div {
+  overflow: auto;
+  scrollbar-color: #f00 #00f;
+  scrollbar-width: thin;
+}
 ```
 
 ```css
