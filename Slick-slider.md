@@ -24,6 +24,20 @@ $(this).slick({
 });
 ```
 
+## N'afficher qu'une slide avant le chargement du script.
+
+```scss
+.slider:not(.slick-initialized) {
+
+  .slide:not(:first-child) {
+    display: none;
+  }
+
+}
+
+
+```
+
 ## Hauteur égale de chaque slide.
 
 ```scss
