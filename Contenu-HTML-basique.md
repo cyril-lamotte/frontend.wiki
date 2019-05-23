@@ -1,2 +1,2 @@
 
-[Codepen](https://codepen.io/cyril-lamotte/pen/oGPxop)
+[Voir sur Codepen](https://codepen.io/cyril-lamotte/pen/oGPxop)
