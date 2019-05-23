@@ -1,4 +1,8 @@
 
+## CSS
+
+[Exemple sur Codepen](- [Liste à bulle](https://codepen.io/cyril-lamotte/pen/wpaBer) - liste, bullets)
+
 ## Accessibilité : Quand utiliser une liste HTML ?
 
 Une liste `ul li` doit uniquement être utilisée pour baliser une liste de liens, une liste de textes courts etc..
