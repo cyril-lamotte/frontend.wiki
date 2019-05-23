@@ -1,7 +1,8 @@
 
 ## CSS
 
-[Exemple sur Codepen](- [Liste à bulle](https://codepen.io/cyril-lamotte/pen/wpaBer) - liste, bullets)
+- [Exemple sur codepen](https://codepen.io/cyril-lamotte/pen/wpaBer)
+
 
 ## Accessibilité : Quand utiliser une liste HTML ?
 
