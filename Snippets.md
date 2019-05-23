@@ -2,7 +2,6 @@
 
 ## Contenu
 
-- [Contenu de base "article"](https://codepen.io/cyril-lamotte/pen/oGPxop)
 - [Image map & France coords](https://codepen.io/cyril-lamotte/pen/yzxVGJ)
 
 ## Structure
