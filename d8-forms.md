@@ -31,7 +31,7 @@ $form['checkbox_name'] = array(
 ## Envoyer une variable vers twig.
 
 ```php
-$form['#step_count'] = $this->getNbSteps();
+$form['#step_count'] = 4;
 ```
 
 ```twig
