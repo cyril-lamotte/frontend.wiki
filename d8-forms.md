@@ -28,3 +28,14 @@ $form['checkbox_name'] = array(
 );
 ```
 
+## Envoyer une variable vers twig.
+
+```php
+$form['#step_count'] = $this->getNbSteps();
+```
+
+```twig
+{% if element['#step_count'] == 4 %}
+...
+```
+
