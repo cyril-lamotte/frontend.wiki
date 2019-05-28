@@ -1,8 +1,11 @@
 ## 
 
 ```php
-// Get view'stitle.
+// Get view's title.
 $variables['title'] = $view->getTitle();
+
+// Get view's display.
+$view->current_display
 ```
 
 ## Preprocess fields
