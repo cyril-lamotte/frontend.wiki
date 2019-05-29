@@ -1,3 +1,21 @@
+## Preprocess
+
+```php
+/**
+ * Implements hook_preprocess_HOOK().
+ */
+function theme_preprocess_block__plugin_id(&$variables) {
+
+  $block = $variables['elements'];
+  $style = $block['content']['field_color'][0]['#markup'] ?? FALSE;
+
+  if ($style) {
+    $variables['style'] = 'style-' . Html::getClass($style);
+  }
+
+}
+```
+
 ## Afficher un block
 
 ### Theme file
