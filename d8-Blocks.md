@@ -17,14 +17,13 @@ function _get_block_view($block_id) {
 }
 ```
 
-### Preprocess function
+### Obtenir le rendu d'un bloc dans une variable
 
 ```php
 $variables['variable_name'] = _get_block_view('block_id');
 ```
 
-### Template
-
 ```twig
 {{ variable_name }}
 ```
+
