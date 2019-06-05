@@ -14,7 +14,7 @@ if ($route = $request->attributes->get(\Symfony\Cmf\Component\Routing\RouteObjec
 }
 ```
 
-## Type du noeud de la page courante
+## Type du n&oelig;ud de la page courante
 
 ```php
 // Get node type.
