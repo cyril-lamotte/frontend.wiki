@@ -13,3 +13,11 @@ if ($route = $request->attributes->get(\Symfony\Cmf\Component\Routing\RouteObjec
   $title = \Drupal::service('title_resolver')->getTitle($request, $route);
 }
 ```
+
+## Type du noeud de la page courante
+
+```php
+// Get node type.
+$node = \Drupal::routeMatch()->getParameter('node');
+$node_type = $node->bundle();
+```
