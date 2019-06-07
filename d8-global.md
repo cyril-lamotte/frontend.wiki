@@ -18,6 +18,8 @@ if ($route = $request->attributes->get(\Symfony\Cmf\Component\Routing\RouteObjec
 
 ```php
 // Get node type.
-$node = \Drupal::routeMatch()->getParameter('node');
-$node_type = $node->bundle();
+$node = \Drupal::routeMatch()->getParameter('node') ?? FALSE;
+if ($node) {
+  $node_type = $node->bundle();
+}
 ```
