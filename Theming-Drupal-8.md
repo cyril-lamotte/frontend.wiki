@@ -20,6 +20,7 @@
 
 ## Snippets
 
+* [Global](d8-global)
 * [Blocks](d8-Blocks)
 * [Fields](d8-fields)
 * [Forms](d8-forms)
@@ -27,7 +28,6 @@
 * [Media](d8-media)
 * [Menu](d8-menu)
 * [Paragraph](d8-paragraph)
-* [Global](d8-global)
 * [CKEditor](d8-ckeditor)
 * [Custom template](d8-custom-template)
 * [Chaine t()](d8-t)
