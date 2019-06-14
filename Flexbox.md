@@ -30,6 +30,17 @@
 
 > flex-flow = flex-direction + flex-wrap.
 
+## Éviter l’agrandissement à cause d'un long contenu.
+
+Ajouter min-width sur le flex-item.
+
+```css
+.flex-item {
+  min-width: 0;
+}
+```
+
+
 ## Exemple 3 colonnes sur 1 ligne
 
 ```scss
