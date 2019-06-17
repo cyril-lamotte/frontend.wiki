@@ -1,3 +1,16 @@
+## Inclure les fichiers d'un dossier
+
+```php
+define('THEME_PATH', drupal_get_path('theme', 'bab'));
+
+/* Import all lib files. */
+$lib_files = glob(THEME_PATH . "/lib/*.inc");
+foreach ($lib_files as $filename) {
+  include_once($filename);
+}
+```
+
+## L'utilisateur est-il identifié ?
 
 ```php
 // Is logged ?
