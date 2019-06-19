@@ -18,4 +18,7 @@ $variables['label'] = 'New title';
 if ($node->hasField('field_name')) {}
 $node->get('field_name')->getString();
 $node->get('field_name')->getValue()[0]['value'];
+
+// Get content type label.
+$node->type->entity->label();
 ```
