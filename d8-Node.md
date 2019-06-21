@@ -21,4 +21,7 @@ $node->get('field_name')->getValue()[0]['value'];
 
 // Get content type label.
 $node->type->entity->label();
+
+// Get URL.
+$node->toUrl();
 ```
