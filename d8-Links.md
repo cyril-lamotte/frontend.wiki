@@ -1,3 +1,13 @@
+## Render array
+
+```php
+$link = [
+  '#type' => 'link',
+  '#title' => $image,
+  '#url' => $node->url(),
+];
+```
+
 ```php
 // $url = 'https://...'.
 $url = Url::fromUri($url);
