@@ -1,3 +1,11 @@
+## Créer un nom de class valide
+
+```php
+use Drupal\Component\Utility\Html;
+
+Html::getClass($variable);
+```
+
 ## Inclure les fichiers d'un dossier
 
 ```php
