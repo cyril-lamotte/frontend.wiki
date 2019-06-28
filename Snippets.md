@@ -1,8 +1,4 @@
 
-## Navigation
-
-- [Drupal admin tabs](https://codepen.io/cyril-lamotte/pen/QJjPLE) - Onglets admin drupal
-
 ## FX
 
 - [Box-shadow](https://codepen.io/cyril-lamotte/pen/jGJBdM) - CSS3, ombre portée
