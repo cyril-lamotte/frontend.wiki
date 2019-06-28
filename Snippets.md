@@ -1,8 +1,3 @@
-> [Tous les snippets sur CodePen](https://codepen.io/cyril-lamotte/pens/public/?grid_type=list)
-
-## Contenu
-
-- [Image map & France coords](https://codepen.io/cyril-lamotte/pen/yzxVGJ)
 
 ## Structure
 
