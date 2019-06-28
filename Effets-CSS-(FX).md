@@ -6,8 +6,6 @@
 
 ## JavaScript
 
-- [Récupérer les paramètre dans l'URL](https://codepen.io/cyril-lamotte/pen/zPrQZp)
-- [Révéler un champ password](https://codepen.io/cyril-lamotte/pen/OOvLNQ) - mot de passe
 - [Afficher/masquer un panneau](https://codepen.io/cyril-lamotte/pen/eVraXL)
 - [Canvas](https://codepen.io/cyril-lamotte/pen/zEJozo)
 
