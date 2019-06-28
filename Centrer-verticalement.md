@@ -1,3 +1,5 @@
+> Se fait maintenant facilement avec `flexbox`.
+
 ## HTML
 
 ```html
@@ -7,6 +9,8 @@
 ```
 
 > Un espace doit être présent autour du span pour IE7
+
+- [Centrage vertical](https://codepen.io/cyril-lamotte/pen/ZXMLGK)
 
 ## CSS
 
