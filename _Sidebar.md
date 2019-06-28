@@ -1,5 +1,4 @@
 - [Accueil frontend](Home)
-- [[Snippets]]
 
 ## Drupal
 
