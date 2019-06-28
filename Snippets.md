@@ -15,10 +15,6 @@
 - [Lexique](https://codepen.io/cyril-lamotte/pen/WZgoqv) - de A à Z
 - [Drupal admin tabs](https://codepen.io/cyril-lamotte/pen/QJjPLE) - Onglets admin drupal
 
-## Layout
-
-- [Centrage vertical](https://codepen.io/cyril-lamotte/pen/ZXMLGK)
-
 ## Responsive design
 
 - [Responsive images](https://codepen.io/cyril-lamotte/pen/Jrabjb)
