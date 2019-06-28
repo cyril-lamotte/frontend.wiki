@@ -7,5 +7,5 @@
 ## JavaScript
 
 - [Afficher/masquer un panneau](https://codepen.io/cyril-lamotte/pen/eVraXL)
-- [Canvas](https://codepen.io/cyril-lamotte/pen/zEJozo)
+
 
