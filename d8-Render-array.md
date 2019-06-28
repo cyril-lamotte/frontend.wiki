@@ -1,6 +1,6 @@
 ## Add custom HTML to a form
 
-```
+```php
 $form['action_button'] = [
   '#theme' => 'action_button',
   '#block_class' => 'form',
