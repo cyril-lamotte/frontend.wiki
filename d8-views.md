@@ -1,6 +1,8 @@
-## 
+## Utilities
 
 ```php
+use Drupal\views\Views;
+
 // Get view's title.
 $variables['title'] = $view->getTitle();
 
