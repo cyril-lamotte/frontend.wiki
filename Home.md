@@ -5,7 +5,7 @@
 
 Domaine             | Pages
 --------------------|-------------------------------------------------------
-Intégration   | [[Snippets]], [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills)]
+Intégration   | [HTML](#html), [CSS](#css), [Composants UI](#composants-ui), [Bug fixes / Polyfills](#bug-fixes--polyfills)]
 Specs         | [[Fenêtres modales ou popin]], [Impression](Specs---Impression)
 JavaScript    | [JavaScript](#javascript), [jQuery](#jquery)
 Développement | [[Wordpress]]
