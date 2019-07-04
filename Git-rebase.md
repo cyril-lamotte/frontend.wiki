@@ -1,8 +1,17 @@
-:warning: Ne pas rebaser des commits déjà pushé.
+
+## Rebaser
+
+1. Sur la branche `my-feature`, faire `git rebase develop`
+
+2. Résoudre les conflits si nécessaire.
+
+3. Aller sur la branche `develop`, puis `git rebase my-feature`
 
 ***
 
 ## Squash : réunir plusieurs commit en 1
+
+:warning: Ne pas squasher des commits déjà pushé.
 
 a/ Récupérer le sha1 du commit précédent (dernier commit qu'on ne veut pas modifier).
 
@@ -27,11 +36,3 @@ c/ Éditer le nouveau message de commit
 ![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/git/git-rebase-3-commit.png)
 
 
-
-## Rebaser
-
-1. Sur la branche `my-feature`, faire `git rebase develop`
-
-2. Résoudre les conflits si nécessaire.
-
-3. Aller sur la branche `develop`, puis `git rebase my-feature`
