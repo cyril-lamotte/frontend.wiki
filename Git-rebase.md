@@ -26,3 +26,12 @@ c/ Éditer le nouveau message de commit
 
 ![](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/git/git-rebase-3-commit.png)
 
+
+
+## Rebaser
+
+1. Sur la branche `my-feature`, faire `git rebase develop`
+
+2. Résoudre les conflits si nécessaire.
+
+3. Aller sur la branche `develop`, puis `git rebase my-feature`
