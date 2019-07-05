@@ -9,8 +9,6 @@
 * Les marges CSS en ligne `style="margin:..."` sont filtrées par _Outlook.com_ 
 * Responsive Email Framework : http://zurb.com/ink/
 * Outlook ne gère pas les padding sur les `<p>` ou les `<hx>`
-* [responsiveemailpatterns.com](http://responsiveemailpatterns.com)
-* http://pulp.glitchpack.com/
 
 > [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/email/email.html)
 
