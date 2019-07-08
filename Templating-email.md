@@ -25,6 +25,14 @@ Apps            | Apple Mail (iOS) / App Gmail*
 (*) Ne gère pas le responsive design
 
 
+## Webfonts
+
+> Les polices custom sont peu supportées ([support de font-face](https://www.campaignmonitor.com/css/text-fonts/font-face/))
+
+```html
+<link href="http://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
+```
+
 ## :wheelchair: Accessibilité
 
 Le codage HTML des emails étant particulièrement difficile à rendre accessible en regard du support des différents clients mail, il est conseillé d'**envoyer en option une version texte de l'email et/ou de proposer un contenu équivalent en ligne (Source GTA)**.
