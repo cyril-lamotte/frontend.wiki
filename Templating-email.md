@@ -1,18 +1,18 @@
 ## Ressources
 
-
 > Le moteur de rendu d'Outlook est _Word_
-
 
 * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
-* Les marges CSS en ligne `style="margin:..."` sont filtrées par _Outlook.com_ 
 * Responsive Email Framework : http://zurb.com/ink/
-* Outlook ne gère pas les padding sur les `<p>` ou les `<hx>`
 
 > [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/email/email.html)
 
 > [[Template email Élements]]
+
+* Les `line-height` doivent être définis en px (Outlook les ignore les valeurs sans unité)
+* Outlook ne gère pas les padding sur les `<p>` ou les `<hx>`
+* Les marges CSS en ligne `style="margin:..."` sont filtrées par _Outlook.com_ 
 
 ## Périmètre de test
 
