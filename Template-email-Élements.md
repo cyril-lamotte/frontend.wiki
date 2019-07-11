@@ -1,9 +1,4 @@
 
-## Tips
-
-- Les `line-height` doivent être définis en px (Outlook les ignore les valeurs sans unité)
-
-
 ## Image
 
 ```html
