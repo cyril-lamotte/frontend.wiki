@@ -6,8 +6,6 @@
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
 * Responsive Email Framework : http://zurb.com/ink/
 
-> [Template email de base](https://github.com/cyril-lamotte/frontend/blob/master/boilerplate/templates/email/email.html)
-
 > [[Template email Élements]]
 
 * Les `line-height` doivent être définis en px (Outlook les ignore les valeurs sans unité)
