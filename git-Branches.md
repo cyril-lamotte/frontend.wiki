@@ -8,6 +8,8 @@ git branch
 git branch <nom_branche>
 git branch branchname <sha1-of-commit>
 git checkout -b <nom_branche> # Créer et accéder à la nouvelle branche.
+git checkout -b <local-branch-name> origin/<remote-branch-name> # Créer une version locale d'une branche distante.
+
 
 # Changer la branche active (`-` : switcher avec la branche précédente).
 git checkout <nom_branche>
