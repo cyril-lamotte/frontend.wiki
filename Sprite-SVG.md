@@ -1,4 +1,15 @@
 
+## HTML
+
+```html
+<svg class="icon icon--map-marker" viewBox="0 0 16 21">
+  <use xlink:href="assets/img/svg-sprites.svg#map-marker" />
+</svg>
+```
+
+> Masquer pour les lecteur d'écran avec `<svg [..] aria-hidden="true>`
+
+
 ## CSS
 
 ```scss
@@ -19,16 +30,3 @@
 }
 ```
 
-## HTML
-
-```html
-<svg class="icon icon--map-marker" viewBox="0 0 16 21">
-  <use xlink:href="assets/img/svg-sprites.svg#map-marker" />
-</svg>
-```
-
-## Masquer pour les lecteur d'écran
-
-```html
-<svg [..] aria-hidden="true>
-```
