@@ -19,12 +19,6 @@
 
 > Masquer pour les lecteur d'écran avec `<svg [..] aria-hidden="true>`
 
-> Précharger le fichier avec preload pour les performances :
-
-```html
-<link rel="preload" href="/path/to/icons.svg" as="image">
-```
-
 
 ## CSS
 
@@ -46,3 +40,16 @@
 }
 ```
 
+## Stratégie de chargement
+
+Précharger les SVG pour les performances :
+
+```html
+<link rel="preload" href="/path/to/sprite.svg" as="image">
+```
+
+Générer plusieurs sprites différents selon les usages :
+
+- 1 contenant les icônes si sont affichés sur toutes les pages (header / footer).
+- 1 contenant les autres icônes
+- Sur des gros projets, regrouper des icônes pour des fonctionnalités spécifiques.
