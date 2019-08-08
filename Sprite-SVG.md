@@ -19,7 +19,7 @@
 
 > Masquer pour les lecteur d'écran avec `<svg [..] aria-hidden="true>`
 
-> Performances : Précharger le fichier avec preload :
+> Précharger le fichier avec preload pour les performances :
 
 ```html
 <link rel="preload" href="/path/to/icons.svg" as="image">
