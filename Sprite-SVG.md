@@ -1,7 +1,7 @@
 
 > [Comment travailler avec des icônes en SVG](https://la-cascade.io/comment-travailler-avec-des-icones-en-svg/)
 
-## Edition des SVG
+## Édition des SVG
 
 - Dans Inkscape, ajouter des marges de 0.5 autour des icones pour pallier à l'anticrénelage des navigateurs.
 - Supprimer les attribut `fill` si besoin (ils empèchent la surcharge en CSS).
