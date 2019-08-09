@@ -55,7 +55,17 @@ Ajouter min-width sur le flex-item.
 }
 ```
 
+## CSS masonry with flexbox, :nth-child(), and order
+
+Une hauteur doit être spécifiée.
+
+> https://tobiasahlin.com/blog/masonry-with-css/?utm_source=CSS-Weekly&utm_campaign=Issue-360&utm_medium=email
+
+
 
 ## IE11
 
 IE11 ne gère pas correctement `flex-grow: 1` ET `flex-basis: auto`.
+
+
+
