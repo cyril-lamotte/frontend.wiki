@@ -1,6 +1,8 @@
 
 > La norme SVG actuelle est la 1.1
 
+- [A Practical Guide To SVG And Design Tools](https://www.smashingmagazine.com/2019/05/svg-design-tools-practical-guide/)
+
 ## Support de SVG
 
 Seul IE8 n'est pas compatible (http://caniuse.com/#search=svg)
