@@ -32,7 +32,7 @@ Ajouter cette ligne dans le vagrant file :
 
 ```
 # Port forwarding for mobile access.
-dev.vm.network "forwarded_port", guest: 80, host: 8081
+dev.vm.network "forwarded_port", guest: 8081, host: 8081
 ```
 
 > Accéder ensuite à votre ip + le port, exemple X.X.X.X:8081
