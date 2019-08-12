@@ -1,3 +1,11 @@
+## Standard
+
+> [CanIUse Lazy loading via attribute for images & iframes](https://caniuse.com/#feat=loading-lazy-attr)
+
+```html
+<img src="image.png" loading="lazy" alt="…" width="200" height="200">
+<iframe src="https://example.com" loading="lazy"></iframe>
+```
 
 ## Plugin
 
