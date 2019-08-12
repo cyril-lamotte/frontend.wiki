@@ -6,7 +6,7 @@
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
 * Responsive Email Framework : http://zurb.com/ink/
 
-> [[Template email Élements]]
+> [Template](https://github.com/cyril-lamotte/email-html/blob/master/README.md)
 
 * Les `line-height` doivent être définis en px (Outlook les ignore les valeurs sans unité)
 * Outlook ne gère pas les padding sur les `<p>` ou les `<hx>`
