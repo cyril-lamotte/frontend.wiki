@@ -27,6 +27,8 @@ Créer un fichier `json`.
 
 ## Lancer un audit
 
+Un fichier HTML de synthèse est généré.
+
 ```
 lighthouse https://www.babilou.fr/ --budget-path=budget.json
 ```
