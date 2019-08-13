@@ -1,3 +1,14 @@
+## Accès
+
+```php
+$paragraph->getType();
+$paragraph->field_name->value
+
+// Get current node id.
+$nid = $paragraph->parent_id->value;
+```
+
+
 ```php
 /**
  * Implements hook_preprocess_hook().
