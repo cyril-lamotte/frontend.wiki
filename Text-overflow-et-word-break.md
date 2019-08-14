@@ -12,7 +12,7 @@
 > Note : Fonctionne uniquement avec un texte sur 1 seule ligne.
 
 
-> Pour du multiligne (Edge 17) : [Line-clamp](https://codepen.io/cyril-lamotte/pen/zYOrVaK)
+> Pour du multiligne (Edge 17+) : [Line-clamp](https://codepen.io/cyril-lamotte/pen/zYOrVaK)
 
 
 ## Forcer les césures uniquement sur les mots trop longs.
