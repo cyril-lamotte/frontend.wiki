@@ -1,3 +1,7 @@
+## Shortcuts
+
+> [Keyboard shortcuts for Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+
 ## Editor extensions
 
 - Blackboard Theme
