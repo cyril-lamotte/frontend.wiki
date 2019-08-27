@@ -1,9 +1,15 @@
 
+
 # Ressources 
 
 - https://optimiz.me/guide-complet-du-referencement/
 - https://support.google.com/webmasters/answer/7451184?hl=fr
 - https://support.google.com/webmasters/answer/35769
+
+## Google utilise en priorité la version mobile des sites
+
+> Source : https://developers.google.com/search/mobile-sites/mobile-first-indexing
+
 
 ## SEO ou Référencement naturel
 
