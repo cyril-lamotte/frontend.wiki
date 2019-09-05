@@ -39,3 +39,9 @@
 * [Theming Drupal 8 (officiel)](https://www.drupal.org/docs/8/theming)
 * [Support de formation drupal 8](http://formations.happyculture.coop/support-formation-d8/)
 * [Coding standards](https://www.drupal.org/docs/develop/standards)
+
+## Supprimer les modules manquant
+
+```
+drush sql-query "DELETE FROM key_value WHERE collection='system.schema' AND name='MODULE_NAME';"
+```
