@@ -1,5 +1,8 @@
+Objectif : Amélioré le temps du 1er rendu significatif et le time to interact.
+
 ![](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/images/progressive-rendering.png).
 
+> Source https://developers.google.com
 
 Les plus :
 
