@@ -24,6 +24,17 @@ Plugin custom scroller : http://manos.malihu.gr/jquery-custom-content-scroller/
 ## Scroll par JavaScript
 
 ```js
+// Basic.
+window.scrollTo(0, 0);
+
+// Smooth.
+window.scroll({
+  top: 0, 
+  left: 0, 
+  behavior: 'smooth'
+});
+
+// jQuery.
 // Scroll principal (1000 = hauteur à scroller en px / 300 = Durée en millisecondes)
 $('body, html').animate({ scrollTop: 1000 }, 300);
 $('#id').animate({ scrollTop: 1000 }, 300);
