@@ -1,6 +1,6 @@
 L'idée est d'avoir des données objectives pour comparer deux versions.
 
-## Préparation de Drupal
+## Préparation de Drupal (le cas échéant)
 
 - Activer les compression CSS et JS (Désactiver les settings de dev)
 - Vider les caches drupal
