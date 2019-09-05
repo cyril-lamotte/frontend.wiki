@@ -1,4 +1,4 @@
-!(https://developers.google.com/web/fundamentals/performance/critical-rendering-path/images/progressive-rendering.png).
+![](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/images/progressive-rendering.png).
 
 
 Les plus :
