@@ -81,6 +81,7 @@ git checkout 'master@{7 days ago}' -- path/to/file.txt # Récupérer une ancienn
 git clean -f             # Supprimer les fichiers non-suivis (-fd pour les dossier).
 
 git reflog               # Visualiser les modifications du HEAD (git reset --hard HEAD@{2} pour revenir à un état précédent).
+git reflog --pretty='%h %Cred%cD%Creset %gd %gn %Cgreen%gs%Creset' # Pretty
 ```
 
 ## Cherry-pick
