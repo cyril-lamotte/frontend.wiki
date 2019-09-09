@@ -31,3 +31,13 @@ drush cim --source=/path/to/support/config/staging/
 # Exporter la configuration
 drush cex -y
 ```
+
+## Module
+
+```bash
+# Activer un module
+drush en <module_name>
+
+# Activer un module
+drush pm-uninstall <module_name>
+```
