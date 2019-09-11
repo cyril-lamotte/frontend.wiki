@@ -49,3 +49,7 @@ $(this).slick({
   height: 100%; // Supprimer cette ligne dans le CSS de slick.
 }
 ```
+
+## Transition cut
+
+`'speed': 0,`
