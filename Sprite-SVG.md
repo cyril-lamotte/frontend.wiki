@@ -18,7 +18,7 @@
 
 > Dans cet exemple c'est un sprite externe à la page, pour Edge / IE <= 12 il faut utiliser un sprite inline ou utiliser un polyfill (voir [Browser support for SVG symbol sprites](https://fvsch.com/svg-symbol-support/)).
 
-> Masquer pour les lecteur d'écran avec `<svg [..] aria-hidden="true>`
+> Masquer pour les lecteur d'écran avec `<svg [..] aria-hidden="true">`
 
 
 ## CSS
