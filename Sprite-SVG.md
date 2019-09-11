@@ -6,6 +6,7 @@
 - Dans Inkscape, ajouter des marges de 0.5 autour des icones pour pallier à l'anticrénelage des navigateurs.
 - Supprimer les attribut `fill` si besoin (ils empèchent la surcharge en CSS).
 - Sauvegarder en faisant Enregistrer sous > SVG Optimisé puis cocher Supprimer les métadonnées, commentaires...
+- Pour supprimer les `transforms`, dégrouper puis regrouper si nécessaire.
 
 ## HTML
 
