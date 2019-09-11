@@ -78,6 +78,12 @@ function theme_preprocess(&$variables, $hook) {
 }
 ```
 
+## Afficher la date courante
+
+```twig
+{{ "now"|date("Y") }}
+```
+
 ## Récupérer le chemin du theme en JavaScript
 
 ```php
