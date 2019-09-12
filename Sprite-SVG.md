@@ -12,7 +12,7 @@
 
 ```html
 <svg class="icon icon--map-marker" viewBox="0 0 16 21">
-  <use xlink:href="assets/img/svg-sprites.svg#map-marker" />
+  <use href="assets/img/svg-sprites.svg#map-marker" />
 </svg>
 ```
 
