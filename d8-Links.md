@@ -9,6 +9,9 @@ $link = [
 ```
 
 ```php
+use Drupal\Core\Url;
+use Drupal\Core\Link;
+
 // $url = 'https://...'.
 $url = Url::fromUri($url);
 $link = Link::fromTextAndUrl('Text label', $url);
