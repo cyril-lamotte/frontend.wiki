@@ -46,16 +46,16 @@ Change la position du label au focus du champ ou s'il le champ est complété.
 
     // Move focus on load if the field isn't empty.
     if ($input.val()) {
-      $label.addClass('moving-label-focus');
+      $label.addClass('moving-label--focus');
     }
 
     // Focus on input.
     $input.focus(function (event) {
-      $label.addClass('moving-label-focus');
+      $label.addClass('moving-label--focus');
     }).blur(function (event) {
 
       if (!$input.val()) {
-        $label.removeClass('moving-label-focus');
+        $label.removeClass('moving-label--focus');
       }
 
     });
