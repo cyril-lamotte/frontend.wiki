@@ -11,14 +11,13 @@ ckeditor_stylesheets:
 
 ## Supprimer le h1 de la liste des formats
 
+Dans un module :
+
 ```php
 /**
  * Implements hook_editor_js_settings_alter().
  */
-/**
- * Implements hook_editor_js_settings_alter().
- */
-function mytheme_editor_js_settings_alter(array &$settings) {
+function mymodule_editor_js_settings_alter(array &$settings) {
   $settings['editor']['formats']['rich_text']['editorSettings']['format_tags'] = "p;h2;h3;h4;h5;h6";
 }
 ```
