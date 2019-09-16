@@ -15,7 +15,6 @@ ckeditor_stylesheets:
 /**
  * Implements hook_editor_js_settings_alter().
  */
-function rugby_editor_js_settings_alter(array &$settings) {
-  $settings['editor']['formats']['rich_text']['editorSettings']['format_tags'] = "p;h2;h3;h4;h5;h6";
+function mytheme_editor']['formats']['rich_text']['editorSettings']['format_tags'] = "p;h2;h3;h4;h5;h6";
 }
 ```
