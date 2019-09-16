@@ -46,7 +46,7 @@ if ($node->hasField('field_name')) {
 
 ## Nombre de commentaires
 
-```
+```php
   // Get comment count.
   $nid = $variables['node']->nid->value;
   $num_comment = db_query('SELECT comment_count FROM {comment_entity_statistics} WHERE entity_id = ' . $nid)->fetchAssoc();
