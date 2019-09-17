@@ -9,13 +9,11 @@
 * Expert accessibilité
 * Développement Frontend (HTML / Responsive Design / JavaScript...)
 
-Au sein de l’équipe de développement Web, Cyril intervient comme développeur frontend. A ce titre, Cyril maîtrise tous les outils techniques d’intégration HTML. Il conçoit et développe des maquettes HTML dans le respect des normes W3C et des référentiels d'accessibilité. Il est certifié Expert Accessiweb.
-
-Chez Jouve depuis 2006, Cyril a acquis une expérience significative en développement d’applications techniques. Il est titulaire d’un DUT Services et Réseaux de Communication (SRC) à l’IUT de Cherbourg.
+Au sein de l’équipe de développement Web depuis 2006, Cyril intervient comme développeur frontend. A ce titre, Cyril maîtrise les techniques d’intégration HTML pour une compatibilité maximale avec appareils d'aujourd'hui (Responsive Design...). Ses travaux sont réalisés en conformité avec les normes en vigueur telles que le W3C et le référentiel d'accessibilité RGAA. Il est certifié Expert Accessiweb.
 
 ## Compétences
 
-> **Technologies :** HTML5 / CSS3 / JavaScript / Responsive Design / jQuery / PHP/MySQL
+> **Technologies :** HTML5 / CSS3 / JavaScript / Responsive Design / jQuery
 
 > **Outils :** Bootstrap / SASS / Compass / Photoshop / Systèmes de versionning SVN
 
