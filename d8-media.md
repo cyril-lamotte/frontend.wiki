@@ -1,3 +1,38 @@
+## Add link to image
+
+```php
+
+/**
+ * Implements hook_preprocess_hook().
+ */
+function theme_preprocess_field(&$variables) {
+
+  $field_name = $variables['field_name'];
+
+  // Add wider image link to images.
+  if (in_array($field_name, ['field_media_photos'])) {
+    _link_to_modal_image($variables);
+  }
+
+}
+
+
+/**
+ * Implements hook_preprocess_hook().
+ */
+ function _link_to_modal_image(&$variables) {
+
+  foreach ($variables['items'] as $i => $image) {
+
+    $file_id = $variables['items'][$i]['content']['#item']->getValue()['target_id'];
+    $img_full_url = _get_media_url_from_file_id($file_id, 'full_width');
+    $variables['items'][$i]['content']['#url'] = $img_full_url;
+
+  }
+
+}
+```
+
 
 ## Récupérer l'URL d'un media
 
