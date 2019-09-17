@@ -3,9 +3,8 @@
 * [Profil LinkedIn Cyril Lamotte](https://www.linkedin.com/pub/cyril-lamotte/7b/226/597)
 * [Profil Github](https://github.com/cyril-lamotte)
 
-## Profil
+## Points forts
 
-* 30 ans
 * Expert accessibilité
 * Développement Frontend (HTML / Responsive Design / JavaScript...)
 
