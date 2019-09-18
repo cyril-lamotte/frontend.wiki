@@ -1,11 +1,15 @@
 
-## Accéder au serveur apache depuis un mobile ou via l'ip de l'hôte.
+## Accès depuis un mobile/tablette
 
-Ajouter cette ligne dans le vagrant file (les ports peuvent être modifiés).
+Ajouter cette ligne dans le `VagrantFile` :
 
 ```
-config.vm.network "forwarded_port", guest: 8082, host: 8082
+# Port forwarding for mobile access.
+dev.vm.network "forwarded_port", guest: 8082, host: 8082
 ```
+
+> Accéder ensuite à votre ip + le port, exemple X.X.X.X:8082
+
 
 ## Le virtualhost apache doit écouter le port "guest".
 
@@ -13,6 +17,7 @@ Ajouter les directives d'écoute de ports (ex: ports.conf /etc/httpd/conf)
 
 ```
 Listen 80
+Listen 8081
 Listen 8082
 Listen 8083
 Listen 8084
