@@ -5,7 +5,7 @@
 >  :warning: La virtualisation au niveau du processeur doit être activée dans le BIOS.
 
 >  :warning: Attention à l'espace disque ! Par défaut, _vagrant_ entrepose ses fichiers dans `.vagrant.d` (dans le repertoire utilisateur), sous windows, faire :
-      `setx VAGRANT_HOME = "D:/path/to/vagrant_home"`
+      `setx VAGRANT_HOME = "D:/vagrant_home"`
 
 >  :warning: Nécessite powsershell
 
