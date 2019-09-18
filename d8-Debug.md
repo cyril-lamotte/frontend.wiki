@@ -1,5 +1,6 @@
 
 ```php
+dump($variables['items']);
 dpm($variables['items']);
 kint($variables['items']); // Mise en forme avancée.
 print gettype($variables['more']); // Obtenir le type de la variable.
