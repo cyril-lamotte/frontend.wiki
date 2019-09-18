@@ -25,18 +25,6 @@ vagrant-vbguest
 Placer le [Vagrant File](https://github.com/cyril-lamotte/frontend/blob/master/config/Vagrantfile) dans le répertoire
 Ou le générer avec `vagrant init BOX_URL`.
 
-
-## Accès depuis un mobile/tablette
-
-Ajouter cette ligne dans le vagrant file :
-
-```
-# Port forwarding for mobile access.
-dev.vm.network "forwarded_port", guest: 8081, host: 8081
-```
-
-> Accéder ensuite à votre ip + le port, exemple X.X.X.X:8081
-
 ## Commandes de base
 
 ```bash
