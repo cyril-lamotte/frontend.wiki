@@ -23,7 +23,7 @@ Listen 8083
 Listen 8084
 ```
 
-Et ajouter le port dans la déclararion du virtualhost :
+Et ajouter le port dans la déclararion du virtualhost (`/etc/httpd/conf.d`) :
 
 ```
 <VirtualHost *:80 *:8082>
