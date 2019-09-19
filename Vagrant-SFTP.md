@@ -3,7 +3,7 @@
 
 ## Configuration
 
-> Commange `SFTP: Config`
+> Commande `SFTP: Config`
 
 ```
 {
