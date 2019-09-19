@@ -1,6 +1,6 @@
 ## Mise en place
 
-### Installer [Vagrant](https://www.vagrantup.com/) 2.0.2 (Au 08/02/2018).
+### Installer [Vagrant](https://www.vagrantup.com/) 2.2.5 (Au 19/09/2019).
 
 >  :warning: La virtualisation au niveau du processeur doit être activée dans le BIOS.
 
@@ -54,3 +54,4 @@ vagrant package --output mynew.box
 ## Bugs rencontrés
 
 - Fichier manquant dans le plugin `vagrant-winnfsd-1.4.0`. FIX: Réinstaller le plugin
+- Erreur hostmanager : `No such file or directory - VBoxManage guestproperty get a3e44536-eaeb-4ccf-9c3d-116c1af37182 "/VirtualBox/GuestInfo/Net/1/V4/IP" (Errno::ENOENT)`. FIX : Ajouter le dossier d'instalation de VirtualBox dans la variable d'environnement `PATH`.
