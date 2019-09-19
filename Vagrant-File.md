@@ -33,7 +33,8 @@ Et ajouter le port dans la déclaration du virtualhost (`/etc/httpd/conf.d`) :
 `sudo vim your-config-file.conf`
 
 ```
-<VirtualHost *:80 
+<VirtualHost *:80 *:8082>
+```
 
 
 Redémarrer apache avec `sudo systemctl restart httpd`, puis accéder à l'url <votre-ip>:8082
