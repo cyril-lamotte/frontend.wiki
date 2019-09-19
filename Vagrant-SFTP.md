@@ -1,7 +1,7 @@
 
 > https://marketplace.visualstudio.com/items?itemName=liximomo.sftp
 
-##Configuration
+## Configuration
 
 > Commange `SFTP: Config`
 
