@@ -51,7 +51,27 @@ EnableSendfile Off
 vagrant package --output mynew.box
 ```
 
+***
+***
+
+
 ## Bugs rencontrés
 
 - Fichier manquant dans le plugin `vagrant-winnfsd-1.4.0`. FIX: Réinstaller le plugin
 - Erreur hostmanager : `No such file or directory - VBoxManage guestproperty get a3e44536-eaeb-4ccf-9c3d-116c1af37182 "/VirtualBox/GuestInfo/Net/1/V4/IP" (Errno::ENOENT)`. FIX : Ajouter le dossier d'installation de VirtualBox dans la variable d'environnement `PATH`.
+
+### Le site ne répond pas
+
+Selon les machines, Vagrant n'utilise pas la bonne ip, dans le VagrantFile, changer le `Net/0/V4` en `Net/1/V4`
+
+```
+  config.hostmanager.ip_resolver = proc do |vm, resolving_vm|
+    if vm.id
+      `VBoxManage guestproperty get #{vm.id} "/VirtualBox/GuestInfo/Net/1/V4/IP"`.split()[1]
+    end
+  end
+```
+
+### Erreur sur le dossier `files/`
+
+Probablement à cause du partage windows, changer les droit du dossier en `chmod 775 -R web/sites/default/files`
