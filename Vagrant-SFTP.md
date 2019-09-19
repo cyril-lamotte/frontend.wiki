@@ -14,6 +14,23 @@
   "username": "vagrant",
   "password": "vagrant",
   "remotePath": "/projet/project/drupal",
-  "uploadOnSave": true
+  "uploadOnSave": true,
+  "syncOption": {
+    "update": true,
+    "delete": true
+  },
+  "watcher": {
+    "files": "[!.git][!node_modules]**",
+    "autoUpload": true,
+    "autoDelete": true
+  },
+  "ignore": [
+    ".vscode",
+    ".git",
+    ".DS_Store",
+    "node_modules"
+  ]
+}
+
 }
 ```
