@@ -15,15 +15,18 @@ dev.vm.network "forwarded_port", guest: 8082, host: 8082
 
 Ajouter les directives d'écoute de ports (ex: ports.conf /etc/httpd/conf)
 
+`sudo vim /etc/httpd/conf/ports.conf`
+
 ```
 Listen 80
+Listen 8080
 Listen 8081
 Listen 8082
 Listen 8083
 Listen 8084
 ```
 
-Et ajouter le port dans la déclararion du virtualhost (`/etc/httpd/conf.d`) :
+Et ajouter le port dans la déclaration du virtualhost (`/etc/httpd/conf.d`) :
 
 ```
 <VirtualHost *:80 *:8082>
