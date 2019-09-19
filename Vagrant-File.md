@@ -28,6 +28,10 @@ Listen 8084
 
 Et ajouter le port dans la déclaration du virtualhost (`/etc/httpd/conf.d`) :
 
+`cd /etc/httpd/conf.d/`
+
+`sudo vim your-config-file.conf`
+
 ```
 <VirtualHost *:80 *:8082>
 ```
