@@ -5,7 +5,7 @@
 
 > Commande `SFTP: Config`
 
-```
+```json
 {
   "name": "project",
   "host": "url.project.local",
