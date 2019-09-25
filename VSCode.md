@@ -8,6 +8,7 @@
 - Todo Tree (Liste les TODO dans le code)
 - Visual Studio IntelliCode
 - vscode-icons
+- [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 
 ## Code control
 
