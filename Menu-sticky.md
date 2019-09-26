@@ -1,3 +1,6 @@
+
+> [stickybits](https://dollarshaveclub.github.io/stickybits/)
+
 ## Ergonomie
 
 :+1:  Menu ou fonctions accessibles rapidement
