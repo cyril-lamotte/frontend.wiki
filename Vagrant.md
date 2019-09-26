@@ -55,6 +55,14 @@ vagrant package --output mynew.box
 ***
 
 
+## Dossier partagés
+
+```
+config.vm.synced_folder "../local", "/remote",
+  SharedFoldersEnableSymlinksCreate: true,
+  create: true
+```
+
 ## Bugs rencontrés
 
 - Fichier manquant dans le plugin `vagrant-winnfsd-1.4.0`. FIX: Réinstaller le plugin
