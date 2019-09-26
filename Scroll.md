@@ -1,4 +1,4 @@
-> [scrollTo](https://github.com/flesler/jquery.scrollTo)
+> [jQuery scrollTo](https://github.com/flesler/jquery.scrollTo)
 
 ## Activer le défilement doux natif (Chrome / Edge)
 
