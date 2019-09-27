@@ -40,7 +40,7 @@ git log -p <file>              # Visualiser les modifications d'un fichier.
 ## Rechercher une chaine dans les fichiers versionnés
 
 ```git
-git grep
+git grep <string>
 ```
 
 ## Ignorer des fichiers
