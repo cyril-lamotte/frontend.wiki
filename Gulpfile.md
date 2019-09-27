@@ -4,6 +4,9 @@
 
 ```js
 
+  const  md5          = require('md5'),      // MD5 hashing.
+         fs           = require('fs'),
+
   var cache_buster = 0;
 
   fs.readdirSync(paths.sprites).forEach(element => {
