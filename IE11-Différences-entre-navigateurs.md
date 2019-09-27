@@ -1,6 +1,4 @@
 
-# IE11
-
 ## Formulaire
 
 ### Select
