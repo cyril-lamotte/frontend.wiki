@@ -43,17 +43,6 @@ git log -p <file>              # Visualiser les modifications d'un fichier.
 git grep <string>
 ```
 
-## Ignorer des fichiers
-
-> Créer un fichier à la racine : `.gitignore`
-
-```
-.DS_Store
-.svn
-node_modules/
-```
-
-
 ## Add, commit & push
 
 ```bash
