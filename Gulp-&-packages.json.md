@@ -16,7 +16,7 @@ npm install package-name
 npm install -g npm-check-updates
 ncu  --packageFile package.json
 ncu  --packageFile package.json -u
-npm update
+npm install
 ```
 
 
