@@ -32,9 +32,15 @@ git remote -v             # Obtenir le nom du dépôt distant et son URL.
 ## Rechercher un commit
 
 ```bash
-git lg --all --grep="<string>"
+git lg --all --grep="<string>" # Rechercher dans les commmits.
 git log --follow -- <filename> # Liste les commits de ce fichier.
 git log -p <file>              # Visualiser les modifications d'un fichier.
+```
+
+## Rechercher une chaine dans les fichiers versionnés
+
+```git
+git grep
 ```
 
 ## Ignorer des fichiers
