@@ -55,15 +55,16 @@ git push
 ```
 
 ```bash
+git add --all && git commit -m "MAQ - Feeback" && git push # Add, commit & push en une ligne
+```
+
+```bash
 git rebase --abort      # Annuler un rebase.
 git commit --amend      # Modifier le commentaire du dernier commit
 ```
 
 > [Changer le message d'un commit ancien (non push)](https://help.github.com/articles/changing-a-commit-message/)
 
-```bash
-git add --all && git commit -m "MAQ - Feeback" && git push # Add, commit & push en une ligne
-```
 
 ## Annuler / récupérer
 
@@ -87,25 +88,5 @@ git reflog --pretty='%h %Cred%cD%Creset %gd %gn %Cgreen%gs%Creset -50' # Pretty
 
 ```bash
 git cherry-pick cc600920d
-```
-
-## Tags
-
-```bash
-git tag                                 # Lister les tags
-git tag -a 1.0.0 -m "tag version 1.0.0" # Créer un tag (local)
-git push origin 1.0.0                   # Publier le tag
-```
-
-## Stash
-
-> Mettre de coté le code non-commité pour avoir un working directory propre.
-
-```bash
-git stash save "<description>" # Sauvegarder les modifications
-git stash list                 # Lister les bouts de code (alias sl)
-git stash show                 # Voir les fichiers
-git stash apply                # Appliquer le code sur le working directory
-git stash drop stash@{0}       # Supprimer un bout de code
 ```
 
