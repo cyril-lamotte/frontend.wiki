@@ -17,7 +17,6 @@
 
 ```bash
 git clone [repo-url] [dossier]
-git remote -v # Obtenir le nom du dépôt distant et son URL.
 ```
 
 ## État du projet
@@ -27,6 +26,7 @@ git status                # alias st
 git lg                    # Log
 git remote update         # Récupère les références à jour (puis git stats -uno)
 git remote get-url origin # Récupérer l'URL du projet
+git remote -v             # Obtenir le nom du dépôt distant et son URL.
 ```
 
 ## Rechercher un commit
