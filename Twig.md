@@ -109,6 +109,18 @@ console.log(drupalSettings.path.themeUrl);
 {% if content.field_name|render %}OK{% endif %}>
 ```
 
+## Tester si un champ est vide
+
+```twig
+{% set body_markup = content.body|render %}
+{% if body_markup|remove_html_comments|trim is not empty %}
+  <details>
+    <summary>More Information</summary>
+    {{ body_markup }}
+  </details>
+{% endif %}
+```
+
 
 # Extends
 
