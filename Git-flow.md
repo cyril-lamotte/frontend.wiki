@@ -11,9 +11,6 @@ git flow init
 ## Features
 
 ```bash
-git flow feature start <feature_name>
-```
-
-```bash
-git flow feature track <branch> # Récupérer et travailler sur une branche
+git flow feature start <feature_name> # Créer une nouvelle feature.
+git flow feature track <branch>       # Récupérer et travailler sur une branche
 ```
