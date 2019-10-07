@@ -46,6 +46,4 @@ gulp --help
 
 ## Gulpfile
 
-[[Gulpfile]]
-
 * https://github.com/twolfson/gulp.spritesmith
