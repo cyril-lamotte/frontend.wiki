@@ -1,4 +1,6 @@
 
+> Une modale doit uniquement être utilisée pour une action qui nécessite toute l'attention de l'utilisateur et dans être en rapport avec l'action qu'essaie de mener l'utilisateur.
+
 ### Plugin
 
 a/ Les fenêtres modales [intégrées dans Bootstrap](http://getbootstrap.com/javascript/#modals) sont utilisées.
