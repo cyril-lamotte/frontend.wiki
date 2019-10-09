@@ -1,5 +1,6 @@
 
 > [Comment travailler avec des icônes en SVG](https://la-cascade.io/comment-travailler-avec-des-icones-en-svg/)
+
 > [Script pour voir le contenu d'un sprite SVG](https://css-tricks.com/a-snippet-to-see-all-svgs-in-a-sprite/)
 
 ## Édition des SVG
