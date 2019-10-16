@@ -1,6 +1,7 @@
-## Shortcuts
+## Ressources
 
 > [Keyboard shortcuts for Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+> [Snippet generator](https://snippet-generator.app)
 
 ## Editor extensions
 
@@ -19,21 +20,19 @@
 
 ## File managment
 
-- ftp-sync
+- SFTP
 
 
 ## SCSS
 
+- Beautify css/sass/scss/less
 - IntelliSense for CSS class names in HTML
 - SCSS IntelliSense
 
 
-## Drupal
+## Drupal / twig
 
 - Drupal Syntax Highlighting
-
-
-## Twig
-
 - Twig
 - Twig Language 2
+
