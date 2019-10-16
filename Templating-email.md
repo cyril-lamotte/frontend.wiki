@@ -2,9 +2,10 @@
 
 > Le moteur de rendu d'Outlook est _Word_
 
+* [Caniemail](https://www.caniemail.com/)
 * [Support du HTML et CSS dans les clients email courants](http://www.campaignmonitor.com/css/)
 * [Email-a-table.fr - Règles d'intégration](http://email-a-table.fr/ressources-techniques/regles-dintegration)
-* Responsive Email Framework : http://zurb.com/ink/
+* [RWD Email framework](https://foundation.zurb.com/emails.html)
 
 > [Template](https://github.com/cyril-lamotte/email-html/blob/master/README.md)
 
