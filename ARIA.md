@@ -1,6 +1,7 @@
 ## Ressources
 
 - https://tink.uk/using-the-aria-current-attribute/
+- [Design patterns](https://www.w3.org/TR/wai-aria-practices/#aria_ex)
 
 ## Zones de page
 
