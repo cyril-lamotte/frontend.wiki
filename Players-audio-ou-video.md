@@ -13,6 +13,8 @@
 * [mediaelement](https://github.com/mediaelement/mediaelement)
 * [:wheelchair: MFPvideoPlayer Github](https://github.com/mfpaccessibilite/MFP_AccessPlayer)
 
+* Sous-titre optimisé : Texte blanc sur bandeau noir translucide 30%.
+
 ## Audio
 
 * [mediaelement](https://github.com/mediaelement/mediaelement)
