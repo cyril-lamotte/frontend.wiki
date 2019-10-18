@@ -1,4 +1,6 @@
-```
+Cette exemple prends des screenshot d'un ensemble de page.
+
+```js
 const puppeteer = require('puppeteer');
 
 let settings = {
