@@ -4,7 +4,7 @@
 ## Exemple correct
 ![Better](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/repainting-better.gif)
 
-> Peu de `repaint` même sur les éléments fixes avec la propriété `will-change: transform;`
+> Peu de `repaint` même sur les éléments fixes avec la propriété `will-change: transform;` (Firefox implémente automatiquement, mais pas Chrome (18/10/2019))
 
 ## Problème de performances
 ![Bad](https://raw.githubusercontent.com/cyril-lamotte/frontend/master/wiki/img/repainting-bad.gif)
