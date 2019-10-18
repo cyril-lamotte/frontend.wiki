@@ -1,3 +1,7 @@
+
+- [Vidéo Paris Web Accessibilité chez Orange](https://www.youtube.com/watch?v=L1wdoLFOxKU&list=WL&index=7&t=3767s)
+
+
 ## Référentiel général d'amélioration de l'accessibilité
 
 > Ressource : https://numerique.gouv.fr/uploads/RGAA-v4.0.pdf
