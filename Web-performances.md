@@ -1,6 +1,8 @@
 
 ## Forcer le navigateur à créer un nouveau calque de rendu
 
+> Sur chrome
+
 La propriété `will-change` indique au navigateur qu'une modification devrait avoir lieu. La navigateur décide lui-même de l'optimisation à faire.
 
 En ajoutant la propriété `transform: translateZ(0);`, on force le navigateur à créer un nouveau calque de rendu.
