@@ -1,3 +1,12 @@
+## Placer des indicateurs de performance personnalisés
+
+> Ex: Affichage de la première fiche produit.
+
+```
+performance.mark('Indicator name');
+performance.measure();
+```
+
 
 ## Forcer le navigateur à créer un nouveau calque de rendu
 
