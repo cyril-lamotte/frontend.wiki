@@ -8,4 +8,3 @@
 ## Autres
 
 - [[Git]]
-- [[MySQL]]
