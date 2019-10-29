@@ -1,1 +1,0 @@
-- [Exemple de canvas](https://codepen.io/cyril-lamotte/pen/zEJozo)
