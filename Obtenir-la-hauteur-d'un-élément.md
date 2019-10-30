@@ -1,3 +1,0 @@
-```js
-element.getBoundingClientRect().height;
-```
